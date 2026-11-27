@@ -1,0 +1,862 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-vedntaphilosop00vive-text/practical-vedanta.html">
+<link rel="prev" href="the-freedom-of-the-soul.html">
+<link rel="next" href="practical-vedanta-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e059dc87bc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>12. PRACTICAL VEDANTA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#121-practical-vedanta" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+12. PRACTICAL VEDANTA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Vedânta philosophy; lectures by the Swâmi Vivekânanda on jnâna yoga (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-song-of-the-sannyasin.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE SONG OF THE SANNYASIN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-necessity-of-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE NECESSITY OF RELIGION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-real-nature-of-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE REAL NATURE OF MAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="maya-and-illusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. MAYA AND ILLUSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="maya-and-the-evolution-of-the-conception-of-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. MAYA AND THE EVOLUTION OF THE CONCEPTION OF GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="maya-and-freedom.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. MAYA AND FREEDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-absolute-and-manifestation.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE ABSOLUTE AND MANIFESTATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="unity-in-diversity.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. UNITY IN DIVERSITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="god-in-everything.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. GOD IN EVERYTHING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="realization.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. REALIZATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-freedom-of-the-soul.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE FREEDOM OF THE SOUL
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+12. PRACTICAL VEDANTA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="practical-vedanta.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+12. PRACTICAL VEDANTA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121-practical-vedanta" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 PRACTICAL VEDANTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="practical-vedanta-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. PRACTICAL VEDANTA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="practical-vedanta-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. PRACTICAL VEDANTA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="practical-vedanta-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. PRACTICAL VEDANTA (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedanta-in-all-its-phases.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. VEDANTA IN ALL ITS PHASES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. VEDANTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121-practical-vedanta" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 PRACTICAL VEDANTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-12-practical-vedanta">Chapter 12: PRACTICAL VEDANTA<a class="headerlink" href="#chapter-12-practical-vedanta" title="Permanent link">&para;</a></h1>
+<h2 id="121-practical-vedanta">12.1 PRACTICAL VEDANTA<a class="headerlink" href="#121-practical-vedanta" title="Permanent link">&para;</a></h2>
+<p>is very good indeed, but how are we told you, theory it be absolutely impractito carry it into practice? cable no theory is of any value whatever, except as</p>
+<p>The</p>
+<p>Vedanta, gymnastics. intellectual therefore, become a religion, must be intensely practical. must be able to carry it out in every part of our lives. And not only this, the fictitious differentiation between religion and the life of the world must vanish, for the Vedanta teaches Oneness—one</p>
+<p>The life throughout. ideals of religion must cover the whole field of life, they must enter into every one of our thoughts, and more and more into our practice.</p>
+<p>will enter gradas we go</p>
+<p>But ually into the practical side this is intended to be a basis, and so we series of lectures must first apply ourselves to theories, and understand how worked from they are proceeding out, forest to busy and</p>
+<p>; and one caves, peculiar streets, cities feature we find is that many of these thoughts have been the outcome, not of retirement into forests, but have emanated from thrones—from persons whom we</p>
+<p>201 expect to be the busiest in this Hfe of ours, from ruling monarchs. S'vetaketu was the son of Aruni, a sage, most proba-</p>
+<p>He was brought up in the bly a recluse.</p>
+<p>forest, but he went into the city of the Panchalas and there went to the court of the king, Pravdhana</p>
+<p>Taivali, and the</p>
+<p>**Do you know how beings king asked him:</p>
+<p>depart</p>
+<p>"Do you know how hence death?"</p>
+<p>Sir."</p>
+<p>Do you know they return hither?"</p>
+<p>Sir." way of the fathers and the way of the gods?"</p>
+<p>Then the king asked other questions.</p>
+<p>S'vetaketu Sir."</p>
+<p>Then the king told him that could not answer them. he knew nothing.</p>
+<p>The boy went back to his father and the father admitted that he could not answer these</p>
+<p>It was he had not not taught questions.</p>
+<p>that boy, but he did not know these things himself.</p>
+<p>to the king with father and S'vetaketu returned his</p>
+<p>The king they both asked to be taught this secret.</p>
+<p>only known was said philosophy, this secret, this among kings hitherto</p>
+<p>; the priests never knew however, proceeded to teach them what he knew about</p>
+<p>Thus we find in various Upanishads the these things. same idea, that this Vedanta philosophy is not the outcome of meditation in the only, but that the forests very best parts of it were thought out and expressed by brains which were busiest in the affairs of this life</p>
+<p>We cannot conceive any man busier than an of ours. absolute monarch, one man who is ruling absolutely over millions of people, and yet some of these rulers were deep thinkers.</p>
+<p>Everything goes to show that this philosophy must be very practical, and later on, when we come to the Bhagavad Gita—most of you, perhaps, have read best commentary we have on the Vedanta philosophy—curiously enough the scene is laid on the field, where Krishna teaches this philosophy to battle Arjuna, and the doctrine which stands out luminously in every page of the Gita is intense activity, but in the</p>
+<p>And calmness. midst eternal this idea that, attain which the "Secret of Work,'* to called</p>
+<p>Inactivity as we understand goal of the Vedanta. in the sense of passivity, certainly cannot be the goal. Were w^alls around us would be so then most</p>
+<p>Clods they are intelligent;</p>
+<p>inactive.</p>
+<p>earth, trees, would be the greatest sages stumps of in the</p>
+<p>Nor does inactivity become world</p>
+<p>; they are inactive. activity when it is combined with passion.</p>
+<p>Real activity, which is the goal of Vedanta, is that which is combined with eternal calmness, the calmness which cannot be ruffled, the balance of mind which is never disturbed,</p>
+<p>And we all know from whatever happens around our experience in life that that is the best attitude for work. I have been asked many times how we can work we do not feel the passions which we generally feel</p>
+<p>I also thought in that way years ago, but for work.</p>
+<p>I am growing getting more experience, older,</p>
+<p>The less passion there is, the better it is not true. find we work.</p>
+<p>The calmer we are, the better for us, and</p>
+<p>When we the more the amount of work we do.</p>
+<p>let loose our feelings we spoil so much of energy, shatter our nerves, disturb our minds, and accomplish very</p>
+<p>The energy which ought little work.</p>
+<p>to have gone out as work is spent as mere feeling, which counts for is only when the mind is very calm and nothing. collected that the whole of its energy is spent in doing</p>
+<p>And if you read the good work.</p>
+<p>lives of the great workers which the world has produced, you will find that they were wonderfully calm men.</p>
+<p>Nothing, it were, could throw them off their balance.</p>
+<p>That why the man who becomes angry never does a great amount of work, and the man whom nothing can make</p>
+<p>The man who gives angry accomplishes much more. way to anger, or hatred, or any other passion, cannot work life of ours; he only breaks himself this pieces, and does nothing practical.</p>
+<p>It is the calm, forgiving, equable, well-balanced mind that does the greatest amount of work. The Vedanta preaches the ideal, and the ideal, we know, is always far ahead of the real, of the practical; as we may</p>
+<p>There are two tendencies in call life of ours, one to harmonize the ideal with the this life, and the other to elevate the life to the ideal. is a great thing to understand this, for the former tendency is the temptation of our</p>
+<p>I think that lives.</p>
+<p>Most of can only do a certain class of work.</p>
+<p>it, peris bad; most of it, perhaps, has a motive power haps, of passion behind anger, or greed, or selfishness. Now if any man comes to preach to me a certain ideal, and the first step is to give up selfishness, to give up</p>
+<p>But when self-enjoyment, I think that is impractical.</p>
+<p>reconciles my a man comes to bring an ideal which all my vileness to selfishness, which reconciles itself, I am glad once, and jump</p>
+<p>That at the ideal.</p>
+<p>As the word "orthodox" has been the ideal for me. manipulated into various forms, so has been the word</p>
+<p>"My doxy is orthodoxy; your doxy "practical."</p>
+<p>What</p>
+<p>So with practicality.</p>
+<p>I think heterodoxy."</p>
+<p>in the world.</p>
+<p>is the only practicality practical am a shopkeeper I think sh(2)Opkeeping the only practi-</p>
+<p>If I am a thief I think the cal religion in the world. best means of stealing is the only practical thing</p>
+<p>You see how we all use this others arc not practical. word practical for things we can do, as we are at present situated, and circumstanced.</p>
+<p>Therefore I will ask you to understand that Vedanta, though it is intensely is always so in the sense of the practical, ideal. does not preach an impossible ideal however high it is, is high enough for an ideal.</p>
+<p>In one word, and its is that "Thou art That," you are divine.</p>
+<p>That ideal is the result of all this teaching ; after all its ramificagymnastics you tions and arrive intellectual human soul as pure and omniscient</p>
+<p>; you see that such superstititions as birth and death would be entire nonsense when spoken of the soul.</p>
+<p>The soul was never all these ideas that we born and die, and will never are going to die and are afraid to die are mere super-</p>
+<p>And all such ideas, as we can do or cannot stitions.</p>
+<p>We can do everything.</p>
+<p>The do, are also superstition. Vedanta preaches to men to have faith in themselves</p>
+<p>As certain religions of the world say a man who first. does not believe in a personal god outside of himself is an atheist, so the Vedanta says, a man who does not</p>
+<p>Not believing in the believe in himself is an atheist.</p>
+<p>of your own is what the Vedanta glory soul calls</p>
+<p>To many this is, no doubt, atheism.</p>
+<p>a terrible idea, and most can never be think that this ideal reached, but the Vedanta insists that it can be realized is neither man nor woman nor by every one.</p>
+<p>There child, nor difference of race or sex, nor anything that stands as a bar to the reaHzation of the ideal, because Vedanta shows that it is realized already, it is already here. All the powers in the universe are already ours. is we who have put our hands before our eyes, and</p>
+<p>Know that there is no darkness cry that is dark.</p>
+<p>Take the hands off and there is light from round us.</p>
+<p>Darkness weakness beginning.</p>
+<p>never existed,</p>
+<p>We who that we never cry are existed.</p>
+<p>are fools</p>
+<p>; we who are fools cry that we are impure.</p>
+<p>Thus weak not only Vedanta insists that the ideal is practical, but all the time, and it has been this apparent</p>
+<p>Ideal, is our own nature.</p>
+<p>Everything else that this Reality,</p>
+<p>As soon as you say "I am you see false, untrue. a little mortal being," you are saying something which is not true, you are giving the lie to yourselves, you something vile and are hypnotizing yourselves into weak and wretched. It recognizes no error: and it recognizes sin, greatest error, says the Vedanta, is to say you are weak, and a sinner, and a miserable creature, and that you have no power, and cannot do this and</p>
+<p>Every that. time you think in that way you, as it were, rivet one more link in the chain that holds you down, you add but one more layer of hypnotism to your own soul. Therefore, whosoever thinks he is weak is wrong, whosoever thinks he is wrong, and is throwing is impure,</p>
+<p>This we must bear in a bad thought into the world. mind always</p>
+<p>\: that in the Vedanta there is no attempt at reconciling the present life, the hypnotized life, this false life which we have assumed, with the ideal, but life must go, and life, which real this false always existing, must manifest itself, must shine out. No man becomes purer and purer:</p>
+<p>is more or less</p>
+<p>The veil goes away, and the native of manifestation.</p>
+<p>soul begins to manifest</p>
+<p>All purity of the itself. ours already, infinite purity, freedom, love and power. Also, the Vedanta says, not only can this be realized in the depths of forests, or hidden in caves, but just as we have seen, the first people who discovered these truths for us were neither living in caves nor forests, nor were they ordinary persons life, but persons whom we have every reason to believe had the busiest lives to lead, persons who had to command armies, to sit on thrones, and look to the welfare of their subjects—and in those days of absolute monarchs, not in these days when a king is to a great extent a mere</p>
+<p>Yet they could find time to think out all figure head. these thoughts, to realize them, and to teach them to</p>
+<p>How much more then should humanity.</p>
+<p>it be practical for us whose lives, compared with theirs, are lives</p>
+<p>That we cannot realize them of leisure?</p>
+<p>is a shame seeing that we are comparatively free all</p>
+<p>My wants are as nothing time, have very little to do. to the wants of one of those ancient absolute monarchs. My wants are as nothing to the wants of Arjuna on at Kurukshetra, commanding a huge battle-field army, and yet finding time in the midst of the din of battle to talk of the highest philosophy, and to carry it into his life also : and we ought to be able to do as much in this life of ours, comparatively free, mostly of ease and comfort.</p>
+<p>Most of us here have more time than we think or know if we really want</p>
+<p>We can attain two hundred ideals in use it for good.</p>
+<p>if we want them, with the amount of this life of ours, freedom we have, but we must not degrade the ideal the most</p>
+<p>This is one insinuating actual. things that comes to us in the shape of persons who apologize for us here, and teach us how to make special excuses for all our foolish wants, foolish desires, and is the only ideal we can have, but we think that this</p>
+<p>The Vedanta teaches no such thing.</p>
+<p>The is not is to be reconciled to the ideal, the present actual life is to be made to coincide with the eternal life. For you must always remember that the one central ideal of Vedanta is this Oneness.</p>
+<p>There are not two in anything, no two lives, or two kinds of life for two</p>
+<p>^ You the Vedas worlds _even.</p>
+<p>speaking find will heavens and all these things at first, but later on, when they come to the highest ideals of their philosophy, they</p>
+<p>There is but One Life, and brush off all these things. One World, and One Existence.</p>
+<p>Everything is that Oneness, and the difference in degree and not of</p>
+<p>The difference between our lives is not of kind. kind. The Vedanta. entirely denies such that the ideals separate from men, and that they were animals are made and created by God to be used for our food.</p>
+<p>Some people have been kind enough to start an anti-a member, "Why, my asked vivisection society. friend, do you think is quite lawful to kill animals and or two not one for food, for kill scientific</p>
+<p>He replied, "That vivisection is most experiments?" horrible, but animals have been given to us for food." The Oneness</p>
+<p>If man's includes animals.</p>
+<p>all life</p>
+<p>The difference is only in immortal so is the animal's.</p>
+<p>The amoeba is the same as I degree and not in kind.</p>
+<p>degree, and from only difference standpoint of the highest life all these little differences</p>
+<p>A man may a great deal of difference vanish.</p>
+<p>see between grass and ^ little tree, but if you climb a very high mountain, grass and the biggest tree will appear much the same.</p>
+<p>So, from the standpoint of the high-ideals are the same, and if you believe all these est, is a God, the animals and the highest creatures there</p>
+<p>A God who must be the same.</p>
+<p>is partial to his children called men, and his children so cruel called</p>
+<p>I would rather is worse than a demon. brute-beasts, die a hundred times than worship such a God. whole life would be a fight with such a God.</p>
+<p>But</p>
+<p>Those who say so do not know, they are is not irresponsible, heartless people, who do not know. 'Here is again a case of the practical used in the wrong sense. We want to</p>
+<p>I myself may not be a very eat.</p>
+<p>strict</p>
+<p>When vegetarian, but</p>
+<p>I understand the ideal.</p>
+<p>eat</p>
+<p>I know</p>
+<p>Even meat is wrong.</p>
+<p>I were bound ta</p>
+<p>I know it under certain circumstances eat is cruel. I must not drag the ideal down to the actual and try to apologize for my weak conduct</p>
+<p>The in this way. ideal is not eating flesh, not injuring any being, for the is my brother; so animal is the cat and the dog. you can think of them as that, you have arrived a little towards the brotherhood of souls, not to speak of all the brotherhood of man!</p>
+<p>You</p>
+<p>That is child's play. generally find that this is not very acceptable to many, to give up the because it teaches actual, and go up</p>
+<p>; but if you bring out a theory which higher to the ideal their present conduct they regard that as reconciles entirely practical. There tendency strongly conservative this</p>
+<p>\: we do not like to move one step human nature for-</p>
+<p>I think of mankind just as ward.</p>
+<p>I read of persons who have become frozen in snow;</p>
+<p>all such, they say, want to go to sleep, and if you try to drag them up they say, *'Let me sleep.</p>
+<p>It is so beautiful to sleep in the snow," and they die there in that sleep.</p>
+<p>So is our</p>
+<p>That is what we are doing all our life, getting nature. frozen from feet upwards, and yet wanting</p>
+<p>Therefore you must struggle towards the ideal, sleep. and if there comes any one to bring the ideal down to your level, if a man comes to teach you a religion that is not the highest ideal, do not listen to him.</p>
+<p>That if a man comes for me.</p>
+<p>But impracticable religion</p>
+<p>I am the highest work and says religion life,</p>
+<p>This one guarded ready him.</p>
+<p>thing for</p>
+<p>Beware when against, one thing to be taken care of.</p>
+<p>for sense vanities and any one is trying to apologize sense weaknesses.</p>
+<p>If any one wants to preach that way, sense-bound clods of earth as we have made ourif we follow in that teaching, we shall never selves,</p>
+<p>I have seen a number progress.</p>
+<p>these things, have had some experience of the world, and my counis the land where religious sects grow like mushtry</p>
+<p>Every year new sects arise. rooms.</p>
+<p>But one thing I have marked, that is only those that never want to reconcile the man of flesh with the man of truth that make progress.</p>
+<p>Wherever there is this false idea of reconciling fleshly vanities with the highest ideals^ of dragging down God to the level of man, there comes to man where</p>
+<p>Man should not be degraded decay.</p>
+<p>; he should be raised up to (^od. At the same time, there is another side to the queslook down must contempt not with tion.</p>
+<p>All of us are going towards the same goal. others. The difference between weakness and strength is one</p>
+<p>; the difference between light and darkness is of degree one of degree; the difference between virtue and vice is one of degree; the difference between heaven and is one of degree; the difference between life and hell all difference in this world death is one of degree; one of degree, and not of kind, because Oneness is the is all One, either as thought, secret of everything.</p>
+<p>soul, or as body, and the difference or as life, or as such we have only degree.</p>
+<p>right look down those who contempt upon with are not that we</p>
+<p>Condemn the same exactly degree are. none;</p>
+<p>if you can stretch out a helping hand, do If you cannot, fold your hands, bless your brothers and let them go their own way.</p>
+<p>Dragging down and is not the way to work.</p>
+<p>is work condemning</p>
+<p>Never</p>
+<p>We spend our energies in accomplished in that way. condemning others.</p>
+<p>Criticism and condemnation is a vain way of spending our energies, for in the long run we come to learn that all are seeing the same thing, are more or less approaching the same ideal, and that most of our differences are merely differences of language. Take even the idea of sin, what</p>
+<p>I was telling you just now, the Vedanta idea and the other idea, that man is a sinner; they are practically the same, only</p>
+<p>One takes the negathe one is a mistaken direction.</p>
+<p>One shows to tive side and the Vedanta the positive. man his weakness, the other says weakness there may be, but never mind, we want to grow.</p>
+<p>Disease was found out as soon as man was born.</p>
+<p>Every one knows it requires no one to tell us what our dishis disease</p>
+<p>We may forget anything outside, we may eases are. try to become hypocrites to the external world, but in hearts we all know our weakness. the heart of our says the Vedanta, being reminded of weakness But, will not help much;</p>
+<p>give medicine, medicine not making man think that he diseased time.</p>
+<p>all The remedy for weakness is not by making men think of their weakness all the time, but letting them think</p>
+<p>Teach them of the strength that is of their strength.</p>
+<p>Instead of telling men they are already within them.</p>
+<p>the Vedanta stand, and sinners, takes opposite says, **You are pure and perfect, and all you call sin</p>
+<p>Sins are very low degrees does not belong to you." of manifestation</p>
+<p>; manifest yourself in a higher degree if you can.</p>
+<p>That is one thing to remember</p>
+<p>; all of us</p>
+<p>Never say no; never say, "I cannot."</p>
+<p>It must can.</p>
+<p>Time and space even are not be, for you are infinite.</p>
+<p>You can do anynothing compared to your nature. thing and everything, you are almighty. These of course are the principles of ethics. shall have to come down still lower and work into the shall have to see how this Vedanta can details. be carried into this everyday life of ours, the city life, life in every nation, the home life of the country life, help man every</p>
+<p>For, cannot nation.</p>
+<p>religion wherever he may be, wherever he stands, not much use;</p>
+<p>it will remain only a theory for a chosen</p>
+<p>213</p>
+<p>Religion, to help mankind, must be ready and few. able to help him wherever he in servitude or full freedom of life, in the depths of degradation everywhere equally heights purity, should be able to help mankind, and then alone the principles of Vedanta, or the ideal of Religion, or however you may call it, will be fulfilled. The one ideal of faith in ourselves is the greatest</p>
+<p>Had help that can come to mankind.</p>
+<p>in ourfaith selves been more extensively taught and practiced am sure a very large portion of the evils and miseries that we have would have vanished.</p>
+<p>Throughout the history of mankind, if any motive power in the lives of all great men and women from their very birth has been more potent than another is that of faith themselves; born in the consciousness that they were</p>
+<p>Let a man go down to be great, they became great. as low as he likes, but there must come a time when out of sheer desperation an upward curve will be taken and he</p>
+<p>But for will learn to have in himself.</p>
+<p>faith is better that we know it from the very first. Why should we be compelled to have this bitter all in order to have experience in ourselves?</p>
+<p>faith can see that all the difference between man and man is owing to the existence or non-existence of faith in</p>
+<p>Faith in ourselves will do everything.</p>
+<p>I have himslf.</p>
+<p>it in my own life, and am doing so conexperienced grow and becomes older tinually, that faith</p>
+<p>He is an atheist who does not stronger and stronger.</p>
+<p>The old religions said he was the believe in himself. atheist who did not believe in God.</p>
+<p>The new religion says he is the atheist who does ngt believe in himself.</p>
+<p>it is not selfish faith, because the Vedanta, again, But</p>
+<p>It means doctrine oneness.</p>
+<p>faith all,</p>
+<p>Love for yourselves means love because you are pure. for all, for you are one</p>
+<p>; faith in animals, faith in everyv^ill make the faith which</p>
+<p>This is the great thing.</p>
+<p>I am sure of that. world better.</p>
+<p>is the highest man who dares to say "1 know all about myself." you know how many powers, how many forces, how many energies are still lurking behind that frame of</p>
+<p>What scientist has yet known yours?</p>
+<p>all that</p>
+<p>Millions of years have passed since man was man? here, and yet but one infinitesimal part of his power</p>
+<p>Therefore, how dare you say has been manifested.</p>
+<p>How do you know what is behind that you are weak ?</p>
+<p>How do you know everydegradation on the surface ? thing that is within you?</p>
+<p>Behind you is the ocean of infinite power and blessedness.</p>
+<p>'This Atman is first to be listened to, to be heard." Hear day and night that you are that Soul.</p>
+<p>Repeat it to yourselves day and night it enters into your till very veins, till it tingles in every drop of blood, till it is in your flesh and bone.</p>
+<p>Let the whole body be full of that one ideal, "I am the birthless, the deathless, the blissful, the omniscient, the omnipotent, ever-glorious</p>
+<p>Think on it day and night; think on Soul."</p>
+<p>till it becomes part and parcel of your life.</p>
+<p>Meditate upon it, and out of that will come work.</p>
+<p>Out of the fulness of the heart the mouth speaketh, and out of the fulness the hand worketh heart</p>
+<p>Practice also.</p>
+<p>will</p>
+<p>Fill yourselves with the ideal; whatever you come. do, think well on</p>
+<p>All your actions will be transdeified, magnified, raised, by the very power formed,</p>
+<p>215 thought matter powerful, thought.</p>
+<p>Bring that thought, fill yourselves with omnipotent. the thought of your almightiness, your majesty, and</p>
+<p>Would to God all the other superstitious your glory.</p>
+<p>Would to things had not been put into your head! God we had not been born surrounded by all these influences and paralyzing ideas of our superstitious</p>
+<p>Would to God that mankind weakness and vileness had an easier path through which attain</p>
+<p>But man noblest and highest has pass truths!</p>
+<p>all this; do not make the path more through difficult for those who are coming after you. These are sometimes terrible doctrines to teach. know people who get frightened, but for those who want to be practical this is the first practice.</p>
+<p>Tell not</p>
+<p>Do good yourselves or others that you are weak.</p>
+<p>You know in you can, but do not injure the world.</p>
+<p>that many of your your inmost heart limited ideas, humbling yourself, and weeping imaginary this</p>
+<p>Tell me one where beings, are case superstitions. these prayers have been answered.</p>
+<p>All the answers that came were from our own hearts.</p>
+<p>You all know there are no ghosts, but no sooner are you in the dark than there is a little creepy sensation.</p>
+<p>It is so because in our childhood we have all these fearful ideas put</p>
+<p>Do not do</p>
+<p>But here is the practice. into our heads. the same to others, through fear of society, through fear of public opinion, through fear of the hatred of</p>
+<p>Be masour friends, for fear of loss of superstition.</p>
+<p>What is there more to be taught ters of all.</p>
+<p>Oneness in this Universe, and to have faith religion ? in yourselves. 2l6 That is all there is to teach.</p>
+<p>All the works of mankind for thousands of years have been this one for goal, and mankind is working it out yet.</p>
+<p>is yours</p>
+<p>We know it. now.</p>
+<p>It has been taught from all sides. Not only philosophy and psychology, but materialistic</p>
+<p>Where is the scisciences have every day declared entific man to-day who fears to acknowledge the truth</p>
+<p>Who is there who this oneness of the universe? dares talk of many worlds, and so on ?</p>
+<p>All these were</p>
+<p>There is only one life and one world, superstitions. and this one life and one world is appearing to us as manifold, just as when you dream, one dream passes</p>
+<p>You do not away and another comes.</p>
+<p>in your live</p>
+<p>The dreams come one after the other, scene dreams. after scene unfolds before you.</p>
+<p>it is in this world of ours, of ninety per cent, misery and ten per cent,</p>
+<p>Perhaps will appear happiness.</p>
+<p>while after ninety per cent, happiness, and we shall call it heaven but a time will come to the sage when the whole thing will appear as God will vanish, and this very world Himself, and our own soul as God.</p>
+<p>is not therefore that there are many worlds, it is not that there are many</p>
+<p>All this manifoldness is the manifestalives.</p>
+<p>That One tion of that One.</p>
+<p>is manifesting Himself as many, either in matter, or in spirit, or in mind, or in thought</p>
+<p>; or in any other thing.</p>
+<p>It is that One, manifesting Himself as many.</p>
+<p>Therefore the first practice for us is to teach the truth to ourselves and to others. Let the world resound with this ideal and let super-it to men who are weak; persist stitions vanish.</p>
+<p>Tell</p>
+<p>You are the pure one it to them.</p>
+<p>; arise and in telling awake, oh mighty one, sleep does not represent this</p>
+<p>Think not</p>
+<p>Arise and go it does not befit you. you. that you are weak and miserable.</p>
+<p>Almighty, arise and your own and manifest not awake, nature.</p>
+<p>that you yourself a not think sinner. fitting</p>
+<p>Say that to the fitting that you think yourself weak.</p>
+<p>it to yourselves, and see what a practical world, say result will come, see how with an electric flash everymanifested, how everything thing will will</p>
+<p>Tell that to mankind and show them their changed.</p>
+<p>Then we shall learn how to practise it In our power. daily lives. What we call viveka (discrimination), we shall come to later on, we shall learn how in every moment of our every one our actions, discriminate lives, between what is right and wrong, true or false, and( to know the shall have, therefore, test of truth,;</p>
+<p>Everything that makes for which is purity, oneness.</p>
+<p>Love is truth, and hatred oneness is truth.</p>
+<p>false, because hatred makes is hatred for multiplicity. that separates man from man;</p>
+<p>is wrong and false is a disintegrating power; therefore.</p>
+<p>it separates and destroys.</p>
+<p>You are Love binds, love makes for that oneness. become one, the mother with the child, families become</p>
+<p>The whole world becomes one with one with the city.</p>
+<p>is existence, God Himself, and</p>
+<p>For love the animals.</p>
+<p>is the manifestation of that one love, more or all this</p>
+<p>The difference less expressed.</p>
+<p>is only in degree, but is the manifestation of that one love throughout. Therefore in all our actions we have to judge whether is making for diversity for oneness.</p>
+<p>for diversity we have to give it up, but if it makes for one- 2l8 ness we are sure is a good</p>
+<p>So with our action.</p>
+<p>to understand whether they make thoughts we have for disintegration, the many, or for oneness, for binding soul unto soul, and bringing one influence tp bear. they do this we will take them up, and if not we will throw them off as criminal. The whole idea of ethics it does not depend is that on anything unknowable, it does not teach anything unknown, but in the language of the Upanishad, "The God whom we worship as an unknown God, the same is through that Self that you I preach unto thee." know anything</p>
+<p>I know the chair, but to know else.</p>
+<p>to know myself and then the</p>
+<p>I have chair first is in and through the Self that the chair chair. known.</p>
+<p>in and through the</p>
+<p>Self that you are known to me, that the whole world is known to me, is unknown and say therefore</p>
+<p>Self sheer this</p>
+<p>Take off the Self and the whole universe; nonsense.</p>
+<p>In and through Self all knowledge comes. vanishes.</p>
+<p>it is the most known of all. Therefore is yourself,</p>
+<p>You may wonder how this that which you call 'T." "I'* of me can be the "1" of you.</p>
+<p>You may wonder how</p>
+<p>"I" can be limited that unlimited this</p>
+<p>Infinite,</p>
+<p>The limited is a mere fiction. and yet it is so.</p>
+<p>It has been covered up, and a little of it is manifesting as the</p>
+<p>The "I," but as yet is only a part of the</p>
+<p>Infinite. limitation never comes upon the unlimited</p>
+<p>; the limited</p>
+<p>The Self is known, therefore, to every one is a fiction.</p>
+<p>us, man, woman even animals.</p>
+<p>child, Without knowing Him we can neither live nor move, nor have our being.</p>
+<p>Without knowing this Lord of all we cannot breathe a second, or live a second, for He</p>
+<p>2ig must be there to make us move, and think, and live. The most known of all, the God of the Vedanta, not the outcome of imagination. If this is not preaching a practical God, how would you teach a practical God? A God omnipresent, more than senses ours. every these being, real is there a more practical God than Him I see Where</p>
+<p>For you are He, the Omnipresent God before me?</p>
+<p>souls, and</p>
+<p>I say you Almighty, the Soul of your</p>
+<p>I know it, whether at tell an untruth. are not I all</p>
+<p>He is the oneness, the unity it or not. times I realize of all, the reality of all life and all existence.</p>
+<p>of Vedanta have These to be ideas ethics detail, and therefore you must worked out in great</p>
+<p>I have told you, we want have a little patience.</p>
+<p>and work through take subject detail thoroughly, to see how the ideas grow from very low ideals, how the one great ideal of oneness has started out from all the surrounding ideas, and become shaped love, and we ought to study that universal into all</p>
+<p>But the world cannot these, in order to avoid dangers.</p>
+<p>What wait for time to work up from the lowest steps. is the use of our standing on higher steps if we cannot same coming give truth others afterwards. Therefore its workings;</p>
+<p>is better to study it in all and first, it is absolutely necessary to clear the intellectual portion, although we know that intellectuality almost nothing, is of most imperis the heart that is through the heart that the Lord is seen tance.</p>
+<p>The not through only intellect.</p>
+<p>intellect street cleaner, cleansing the path for us, a secondary worker, the watchman, the policeman</p>
+<p>; but the policeman for the workings of is not a positive necessity only check stop disturbances, society. wrong-doing, and that is all the work required of the</p>
+<p>When you read you books, intellectual intellect. think when you have mastered them</p>
+<p>* "Bless the Lord that I am out of them once more," because the intellect blind and has no motion it has neither itself, hands nor is the worker, that is feeling that feet. moves with speed infinitely superior to that of elec-</p>
+<p>Do you feel, is the question. tricity or any thing else. If you do, through that you will see the Lord. this feeling that you have to-day that will be intensified, deified, raised to the highest platform, it feels till it feels God "everything, the oneness in everything, till</p>
+<p>The intellect can never do itself and others.</p>
+<p>"Different methods of speaking words, different that. methods of explaining the texts of books, these are for the enjoyment of the learned, not for the salvation of the soul." Those of you who have read Thomas a Kempis will have found how in every page he insists on this</p>
+<p>\: and almost every holy man in the world has insisted on it we without into crude necessary, Intellect fall error, make crude sorts mistakes.</p>
+<p>Intellect all checks this, but beyond that, do not try to build anything upon is an inactive, secondary help; the</p>
+<p>Do you feel for others ? real help is feeling, love. you do you are growing in oneness.</p>
+<p>If you do not feel for others you may be the most intellectual giant ever born, but you will be nothing ; you are but dry intellect,</p>
+<p>And if you feel, even , and you will remain so.</p>
+<p>if you cannot read any book, and do not know any language,</p>
+<p>The Lord is yours. you are in the right way.</p>
+<p>Do you not know history of the world the in the power the prophets had, and where was</p>
+<p>In the</p>
+<p>Did any of them write a fine book on philintellect ? osophy, on the most intricate ratiocinations of logic?</p>
+<p>They spoke only a handful of words. Not one.</p>
+<p>Feel</p>
+<p>; feel like Buddha like Christ and you will be a Christ will be a Buddha. and you is the feeling that life, the strength, the vitality without which no amount of intellectual activity can reach God.</p>
+<p>Intellect is like is only when limbs without power of locomotion. feeling enters and gives them motion that they move</p>
+<p>That has been the way all over the and strike others. world, and you must remember</p>
+<p>This is one of the most in Vedantic practical things morality, for the teaching of the Vedanta that you are all prophets,</p>
+<p>The book and all must be prophets.</p>
+<p>is not the proof of your conduct, but you are the proof of the book. How know you book preaches truth?</p>
+<p>that Because you do it and feel</p>
+<p>That is what Vedanta</p>
+<p>What is the proofs of the Christs and Buddhas says. of the world ?</p>
+<p>That you or I feel like them.</p>
+<p>That is how I and you understand that they were true.</p>
+<p>Our</p>
+<p>Your prophet soul</p>
+<p>Is the proof of their prophet soul. godhead is the proof of God Himself.</p>
+<p>If you are not a prophet there never has been anything true of God. If you are not God there never was any God, and never</p>
+<p>This, says the Vedanta, is the ideal to follow. will be. Every one of us has to become a prophet, and you are</p>
+<p>Only, know</p>
+<p>Never think that already.</p>
+<p>there anything impossible for the is the greatest soul. heresy to say that.</p>
+<p>If there be sin this is the only sin, to say that you are weak, or that others are weak.</p>
+<p>XIII</p>
+<p>Part II</p>
+<p><em>Scan pages 205–225 of the <a href="https://archive.org/details/vedntaphilosop00vive">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-freedom-of-the-soul.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 11. THE FREEDOM OF THE SOUL">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+11. THE FREEDOM OF THE SOUL
+</div>
+</div>
+</a>
+<a href="practical-vedanta-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: 13. PRACTICAL VEDANTA (2)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+13. PRACTICAL VEDANTA (2)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

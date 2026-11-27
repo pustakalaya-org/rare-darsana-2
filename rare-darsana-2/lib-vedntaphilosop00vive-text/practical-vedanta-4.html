@@ -1,0 +1,853 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-vedntaphilosop00vive-text/practical-vedanta-4.html">
+<link rel="prev" href="practical-vedanta-3.html">
+<link rel="next" href="vedanta-in-all-its-phases.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e059dc87bc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>15. PRACTICAL VEDANTA (4) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#151-practical-vedanta-4" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+15. PRACTICAL VEDANTA (4)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Vedânta philosophy; lectures by the Swâmi Vivekânanda on jnâna yoga (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-song-of-the-sannyasin.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE SONG OF THE SANNYASIN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-necessity-of-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE NECESSITY OF RELIGION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-real-nature-of-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE REAL NATURE OF MAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="maya-and-illusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. MAYA AND ILLUSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="maya-and-the-evolution-of-the-conception-of-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. MAYA AND THE EVOLUTION OF THE CONCEPTION OF GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="maya-and-freedom.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. MAYA AND FREEDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-absolute-and-manifestation.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE ABSOLUTE AND MANIFESTATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="unity-in-diversity.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. UNITY IN DIVERSITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="god-in-everything.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. GOD IN EVERYTHING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="realization.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. REALIZATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-freedom-of-the-soul.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE FREEDOM OF THE SOUL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="practical-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. PRACTICAL VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="practical-vedanta-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. PRACTICAL VEDANTA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="practical-vedanta-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. PRACTICAL VEDANTA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+15. PRACTICAL VEDANTA (4)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="practical-vedanta-4.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+15. PRACTICAL VEDANTA (4)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-practical-vedanta-4" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 PRACTICAL VEDANTA (4)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="vedanta-in-all-its-phases.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. VEDANTA IN ALL ITS PHASES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. VEDANTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-practical-vedanta-4" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 PRACTICAL VEDANTA (4)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-15-practical-vedanta-4">Chapter 15: PRACTICAL VEDANTA (4)<a class="headerlink" href="#chapter-15-practical-vedanta-4" title="Permanent link">&para;</a></h1>
+<h2 id="151-practical-vedanta-4">15.1 PRACTICAL VEDANTA (4)<a class="headerlink" href="#151-practical-vedanta-4" title="Permanent link">&para;</a></h2>
+<p>We have been dealing more with the universal so far.</p>
+<p>morning you This bring before try will Vedantic ideas of the relation of the particular to the</p>
+<p>As we have seen in the dualistic form of universal. Vedic doctrines, the earlier forms, there was a clearly particular and for every being. defined limited soul There have been a great many theories about this particular soul in each individual, but the main discussion was between ancient Buddhists and ancient the one Vedantists, believing individual soul itself, the other denying in toto the existcomplete in ence of such an individual told you the soul.</p>
+<p>is pretty much the same discussion you other day, had in Europe substance and quality, one set holding that behind is something there qualities in which inhere, and substance, qualities other denying the of such substance existence qualities may live by thembeing unnecessary;</p>
+<p>The most ancient theory of the soul, of course, self-identity—"I selves.</p>
+<p>upon based argument from am I"—that the "F' of yesterday is the "I" of to-day, and the "I" of to-day will be the *T" of to-morrow,</p>
+<p>261 all the changes that are happening to that in spite of</p>
+<p>I am the same "I."</p>
+<p>This the body,</p>
+<p>I yet believe that to have been the central argument with those seems who believed in a limited, and yet perfectly complete, individual soul. On the other hand, the ancient Buddhists denied the</p>
+<p>They brought fornecessity of such an assumption. ward the argument that all that we know, and all that we possibly can know, are simply these changes.</p>
+<p>The positing of an unchangeable and unchanging substance is simply superfluous, and then, if there were any such unchangeable thing, we could never understand it, nor should we ever be able to cognize it in any sense of</p>
+<p>The same discussion you the word.</p>
+<p>at the will find present time going on in Europe between religionists and the idealists on the one side, and the modpositivists and ern agnostics other;</p>
+<p>one set is something which does not change believing there of whom the latest representative has been your Herbert Spencer—that we catch a glimpse of something</p>
+<p>And the other which it were, unchangeable.</p>
+<p>is, as represented by the modern Comtists and modern Agof you who</p>
+<p>Those were few nostics.</p>
+<p>interested years ago in the discussions between Mr. Harrison and Mr. Herbert Spencer, may have found out that the same old difficulty, the one party standing for a substance behind the changeful, and the other party denying the necessity</p>
+<p>One for such an assumption.</p>
+<p>says, we party cannot conceive of changes without conceiving of something which does not change, the other party brings out the argument that this is superfluous; we can only conceive of something which changing.</p>
+<p>unchanging, can neither know, feel, nor sense The great question in India did not find its solution in the very ancient times, because we have seen that the assumption substance which is behind qualities, and which is not the qualities, can never be from argument nay, even substantiated;</p>
+<p>self-identity, from memory, that I am the "I" of yesterday</p>
+<p>I remember it, and therefore</p>
+<p>I have been a because continuous something—cannot be substantiated.</p>
+<p>The other quibble that is generally put forward is a mere de-</p>
+<p>For instance, a man may take a long lusion of words. series of such sentences as "1 do," "I go," *T dream," "I sleep," "I move," and here you will find it claimed that the doing, going and dreaming, etc., have been changing, but what remained constant was that As such they conclude that the *T" is something which constant, and an individual itself, but all these changes belong to the body.</p>
+<p>This, though apparently very convincing and is based upon word punclear,</p>
+<p>The "I" and the doing, going and dreaming, ning. may be separate in black and white, and on a piece of paper, but no one can separate them in his mind. When I eat I think of myself as eating—I am iden-</p>
+<p>When I run I and the running are tified with eating. not two separate things.</p>
+<p>Thus the argument from per-</p>
+<p>The sonal identity does not seem to be very strong. other argument, from memory, also weak.</p>
+<p>If the of my being is represented by my memory, identity many things which have lost from forgotten are</p>
+<p>And we know that people under that identity.</p>
+<p>cer-</p>
+<p>In many tain conditions will forget their whole past. cases of lunacy a man will think of himself as made of glass, or as being an animal.</p>
+<p>If the existence of that man depends on memory he has become glass, which not being the case we cannot make the identity of the self depend on such a flimsy argument as mem-</p>
+<p>What remains?</p>
+<p>That on the side of the ory.</p>
+<p>soul, limited, yet complete and continuing, its identity cannot be established as separate from the qualities.</p>
+<p>establish a narrowed down, cannot limited existence behind which there is a bunch of qualities.</p>
+<p>the argument hand, other ancient Buddhists seems to be stronger—that we do not know, and cannot know, anything that is beyond the bunch</p>
+<p>According to them the soul consists of of qualities.</p>
+<p>sensations and a bundle qualities called feelings. A mass of such is what soul, and called the this</p>
+<p>The Advaitist theory mass is continually changing. of the soul reconciles both these positions. The position of the Advaitist is that is true that we cannot think of the substance as separate from the qualities; at the same time we cannot think of change and not change;</p>
+<p>it would be impossible; but the very thing which the same which substance</p>
+<p>Substance and quality are not two.</p>
+<p>It is the quality. unchangeable appearing that changeable. The unchangeable substance universe not</p>
+<p>The something separate from this changeful universe. noumenon not something different from the phenomena, but it is the very noumenon which has become the phenomena.</p>
+<p>There is a soul which is unchanging, and what we call feelings and perceptions, nay, even the body, is the very same soul seen from another point</p>
+<p>We have got into the habit of thinking that of View. we have bodies and souls and but forth, really speaking we can only have one, not two even. When I think of myself as a body I am a body alone</p>
+<p>And when</p>
+<p>I am something is useless to say else. I think of myself as the soul the body vanishes, per-</p>
+<p>None can get ception of the body does not remain. the perception of the</p>
+<p>Self without his perception the body having vanished, none can get perception of the substance without his perception of the qualities vanishing. The</p>
+<p>Advaita, rope ancient illustration taken for a snake, may be brought in here to illustrate that when a man mistakes further rope little for a snake the rope has vanished, and when he takes for a rope the snake vanished, and has rope</p>
+<p>These ideas that we have of dual existence remains. and existence come from and treble analysis, after analysis they are written in books, and we read those until we come under the books or hear about them, delusion that we really have a dual perception of the soul and the body, but such a perception never really</p>
+<p>The perception is either for body or for soul. exists.</p>
+<p>You can verify It requires no other arguments.</p>
+<p>it in your own minds. Try to think of yourself as a soul, as a disembodied</p>
+<p>You will find is almost impossible, and something. those few who find it possible will find that at the time when they have no they themselves realize soul</p>
+<p>You have heard, or have seen, perhaps, idea of body. some persons who had been at certain times in peculiar of mind, brought either by hypnotism about states</p>
+<p>From some drugs.</p>
+<p>hysterical disease, their experience you may gather that when they were perceiving the internal something, the external had van-</p>
+<p>This shows that for them;</p>
+<p>it did not remain. ished</p>
+<p>That one is appearing in these whatever exists is one.</p>
+<p>forms, and all these various forms give various rise relation of cause and</p>
+<p>The to the relation of is one of evolution—^the one becomes effect. cause and effect</p>
+<p>The cause, other, and so it were, sometimes vanishes, and in its place leaves the effect.</p>
+<p>is the cause of the body, the soul, as it were, the soul being, and the body the time remains, vanishes for and when the body vanishes the soul remains.</p>
+<p>This theory would meet the arguments of the</p>
+<p>Buddhists, the arguments that were levelled against the assumption of the dualism of body and soul, by denying the duality, and showing that the substance and the qualities are one and the same thing, appearing in various forms. We have seen also that this idea of the unchangeable can only be established as regards the whole, but</p>
+<p>The never very regards idea part part. comes from the</p>
+<p>Everyof change, of motion.</p>
+<p>idea limited we understand and know thing can that and whole must because changeable, it cannot change—there unchangeable because is no</p>
+<p>Change other thing besides is always in regard to something which does not change, or which changes relatively less.</p>
+<p>According</p>
+<p>Advaita, therefore, idea soul as universal, unchangeable and immortal, can be</p>
+<p>The difficulty would as far as possible demonstrated.</p>
+<p>What shall we do with be as regards the particular. the old dualistic theories which have got such a hold on us, which we have all to pass through, these beliefs little, individual souls? in limited, We have seen that we are immortal with regard to is, we desire so much to the whole, but the difficulty</p>
+<p>We have be immortal with regard to the parts of us. seen that we are infinite, and that that is our real indi-</p>
+<p>But we want so much to make these viduality.</p>
+<p>little</p>
+<p>What becomes of them when we souls individual find in our everyday experience that these little souls are continuously growing and cannot really be indi-</p>
+<p>The</p>
+<p>They are the same yet not the same. vidual? "I" of yesterday is the 'T" of to-day, and yet not. is changed somewhat, and if we take the most modern of conceptions, that of evolution for instance, we find changing, expanding continuously that identity.</p>
+<p>it be true that man is the evolution of a mollusc, is the same as the man, only the mollusc individual</p>
+<p>From mollusc has to becom_e expanded a great deal. to man has been a continuous expansion towards the</p>
+<p>Therefore the limited soul can be state infinity. styled an individual which is continuously expanding towards the Individual.</p>
+<p>Perfect individuality will only be reached when</p>
+<p>Infinite, but on it has reached this side of the Infinite is a continuously changing, growing personality. The Advaitist system of the Vedanta has one peculiar tendency, the tendency to harmonize the preceding</p>
+<p>In many cases it was very helpful systems.</p>
+<p>; in others</p>
+<p>They had the same idea that it hurt the philosophy. is called the theory of evolution in modern times, that all is growth, step by step, and this instrument in their hands made it easy for them to harmonize all preced-</p>
+<p>Thus not one of these preceding ideas ing systems.</p>
+<p>The fault of the Buddhistic ideas was was rejected. that they had faculty nor the perception neither the of this continual expansive growth, and for this reason, they never even made an attempt to harmonize their system with the pre-existing steps towards the ideal. They rejected all of them as useless and harmful. You will find this tendency is a most harmful one</p>
+<p>A man gets a new and better idea, and in religion. then he looks back on those he has given up, and forththat they were mischievous and unnecwith decides</p>
+<p>He never thinks that however crude they may essary. appear from his present point of view, they were very it was necessary for him to reach useful to him, that his present state through these ideas, and that every one of us has to grow in a similar fashion, living first in crude ideas, taking benefit from them, and so arriving higher standard.</p>
+<p>oldest theories,</p>
+<p>Dualism, and therefore, the Advaita friendly.</p>
+<p>all had preceded theories that are accepted Advaita, not in a patronizing way, but with the conthey are manifestations viction that truths, same truth</p>
+<p>; and that they have all to rise to the same conclusions that the Advaita has reached. With words of blessing, and not of cursing, are to through which preserved these various steps all humanity had</p>
+<p>Therefore these pass.</p>
+<p>dualistic all</p>
+<p>Vedanta, and systems have been kept intact never rejected or thrown out, and the dualistic conception of an individual soul, limited, yet complete in</p>
+<p>According to this itself, finds a place in the Vedanta. conception the man dies and goes to other worlds, and so forth, and these ideas are also kept in their entirety, of growth behind because with recognition this Advaitist system any one of these theories can be kept its proper place, by understanding that they represent only a partial view of the truth.</p>
+<p>If you regard the universe from a certain point of view from which you can only look at one part, this is the way in which the universe presents itself to the</p>
+<p>From the dualistic standpoint this universe can mind. only be looked upon as a creation of matter or force, can only be looked upon as the play of a certain will, and that will again can only be looked upon as sepa man arate from from universe;</p>
+<p>thus such see himself as composed of a dual standpoint has to of the body and soul, though soul, and nature, this</p>
+<p>Such limited, appears individually complete in itself. a man's of immortality and ideas of the future life would</p>
+<p>These applied phases this soul. thought have been kept in the Vedanta, and it is necessary, therefore, for me to present to you a few of the popular</p>
+<p>According to ideas of dualism.</p>
+<p>this theory we have a body, of course.</p>
+<p>Behind the body there what they call a fine body.</p>
+<p>This fine body is also made up of materials, only very fine.</p>
+<p>It is the receptacle of all our karma, of all our actions</p>
+<p>; the impressions of all actions live there in that fine body, ready to spring up. Every thought that we think, every deed that we do, after a certain time becomes fine, goes into seed form, so to speak; that lives fine body in a potential in the form, and after a time it emerges again and bears its</p>
+<p>These results condition the life of man</p>
+<p>; thus results.</p>
+<p>is not that man his own he has moulded life. bound by any laws excepting those he makes for him-</p>
+<p>Our works, our thoughts, are but our deeds, self.</p>
+<p>in the net which we throw round ourselves threads</p>
+<p>Once we set in motion a certain for good or for evil. power, we have to bear the full consequences is the law of Karma.</p>
+<p>subtle body This</p>
+<p>Behind the jiva, or individual soul of man.</p>
+<p>There are lives the various discussions about form, size, the non-form, of</p>
+<p>According to individual this soul. some it is very small, like an atom</p>
+<p>; according to others is not so that; according to others small very big, and so on.</p>
+<p>This jiva is a part of the universal substance, and is eternal</p>
+<p>; without beginit also ning it is existing as a part of the whole it will exist without end, and is passing through all these forms</p>
+<p>Every in order to manifest its real nature as purity.</p>
+<p>is called an evil action that retards this manifestation</p>
+<p>And every action and every</p>
+<p>; so with thoughts. action thought that helps the jiva to expand, to manifest its</p>
+<p>One theory is common is a good action. real nature, dualists and the most adin India with the crudest non-dualists—that vanced and all possibilities powers of the soul are always in it, and will not come</p>
+<p>They are from any external source.</p>
+<p>soul potential form, and the whole work of life, or lives, is simply directed to manifesting those potentialities. They have also the doctrine of reincarnation, that after this body has been dissolved, the jiva will have another body, and after that has been dissolved it will have another body, and so on, either here or in some other worlds; but this world is given the preference;</p>
+<p>all our puris considered as the best of worlds for</p>
+<p>Other worlds are conceived of as worlds where poses.</p>
+<p>misery, but that very reason there is very for little they argue that there less chance there of thinking</p>
+<p>This world being nicely balanced, of higher things. a good deal of misery, and some happiness, too, the it were, and jiva sometime or other gets awakened, as</p>
+<p>But just as very rich persons thinks of freeing itself.</p>
+<p>world have chance of thinking this least to heaven higher jtva goes things, will have no chance, but only the same position intensified, having a very fine body w^hich thinks of no disease, being without the necessity of eating, or drinking, and</p>
+<p>The jwa goes having desires there, all its fulfilled. with enjoyment after enjoyment, and forgets all its some nature.</p>
+<p>there higher worlds, real are</p>
+<p>Still where, in spite of all these enjoyments, further evolu-</p>
+<p>Some tion dualists conceive of the goal possible. to be reached as the highest heaven, where souls will go and live with God forever.</p>
+<p>They will have beauwill know no more disease or tiful bodies there, and</p>
+<p>They death, or any will have sort of their evil.</p>
+<p>all fulfilled, and live with God forever, and from desires time to time some of them will come back to this earth and take another body to teach human beings the way, and the great teachers of the world have been such. They have been already free, and were living with God in that sphere, but their mercy for suffering humanity here was very great, so they came and incarnated again, and preached unto mankind the way to heaven. Of course we know that the Advaita holds that this cannot be the goal or the ideal; bodilessness must be</p>
+<p>The ideal cannot be finite.</p>
+<p>Anything short the ideal.</p>
+<p>ideal, and there cannot</p>
+<p>Infinite cannot be the of the</p>
+<p>That would be impossible, as body be an infinite body.</p>
+<p>from</p>
+<p>There comes cannot limitation.</p>
+<p>infinite thought, because thought comes from limitation. have to go beyond the body, and beyond thought too,</p>
+<p>And we have also seen the other says the Advaita.</p>
+<p>this freedom is not peculiar</p>
+<p>Advaitist position, that</p>
+<p>We only forget it and to be attained, it already deny</p>
+<p>This perfection not attained,</p>
+<p>This immortality and unchangeablealready exists. ness are not to be attained; they already exist. have them all the time.</p>
+<p>If you dare declare of yourself that you are free you are this moment.</p>
+<p>free,</p>
+<p>Howyou say you are bound, bound you will remain.</p>
+<p>You ever, the dualists and others have these ideas. can take up whichever )^ou like.</p>
+<p>of the Vedanta This highest is very ideal difficult to understand, and people are always quarrelling about it, and that when they greatest get difficulty hold of one set of these ideas they want to deny and</p>
+<p>Take up what you are fight the other sets.</p>
+<p>for, fit let others take up what they are</p>
+<p>If you jjand for.</p>
+<p>fit are desirous of clinging to this little individuality, to limited manhood, you will have to remain this you will have these lower ideals, and be content and of manhood</p>
+<p>If your experience pleased with them. has been very good and nice, retain it as long as you for you know you are the makers of your own like,</p>
+<p>You be men fortunes; none can compel you.</p>
+<p>will</p>
+<p>If you want as long as you like</p>
+<p>; none can deter you.</p>
+<p>But to be angels, you will be angels is the law.</p>
+<p>; that there may be others who do angels not like</p>
+<p>What tell them right have you that they even.</p>
+<p>You may be frightened to lose a hundred must be?</p>
+<p>; there may be others who would not wink a pounds the money</p>
+<p>There world.</p>
+<p>if they bit lost all</p>
+<p>Why do you dare have been such, and are still such.</p>
+<p>You them your standard?</p>
+<p>judge according cling on to your limitations, and these little worldly</p>
+<p>You are welcome. ideas may be your highest ideal. It will be to you as you wish.</p>
+<p>But there are others who have seen the truth, finished this, and cannot all rest in these limitations, who want to rush outside, and whom nothing in this world satisfies.</p>
+<p>The world with a mere mud puddle its enjoyments for them. all Why do you want to bind them down to your ideas? You must get rid of this once for</p>
+<p>Give place to all. every one. I once read a certain story of how some ships were</p>
+<p>South</p>
+<p>Islands, and caught cyclone</p>
+<p>Sea there was a picture in the Illustrated London News. All were wrecked except one, an English vessel which picture showed weathered storm, and those men who were getting drowned standing up on decks and cheering the people who were sailing through that and do storm.* brave not try like drag others down to where you are.</p>
+<p>There is another foolish notion going on—if we are lose our little will be no morality, no hope individuality, there for<sup id="fnref:p277-1"><a class="footnote-ref" href="#fn:p277-1">1</a></sup></p>
+<p>if everybody had been dying for huhumanity.</p>
+<p>God manity every time!</p>
+<p>you, bless all hundred men and women were two country there really wanting to do good to humanity, the millennium</p>
+<p>We know how we are dying would come in five days. for humanity.</p>
+<p>These are tall talks and nothing else.</p>
+<p>that those who But the the world shows history were never thought this individuality little greatest benefactors of the human race, and the more men and women less were themselves think</p>
+<p>One they to do able for others.</p>
+<p>selfishness, clinging on other little enjoyunselfishness, to their ments, and to desire the continuation and repetition of this state of things</p>
+<p>It arises not is utter selfishness. from any desire for truth, its genesis is not kindness for other beings, but in the utter selfishness of the human heart, in this idea of "I will have everything," without caring for any one else.</p>
+<p>This it appears to me.</p>
+<p>is as I would like to see in the world more moral men like some of those grand old prophets and sages of ancient times who would have given up a hundred lives if they could by so doing benefit one</p>
+<p>Talk of little animal! morality and doing good to others</p>
+<p>Silly talk of the present time!</p>
+<p>I would like to see moral men like Gautama Buddha, who did not believe in a personal God, or a personal soul, never questioned, never asked, stood there a perfect agnostic, and yet a man ready to lay down his life for any one, and who worked all his life for the good of all, and thought only of that.</p>
+<p>Well has it been said birth, he was born his biographer, describing his for the good of many, for a blessing to many. never even went to the forest to meditate for his own</p>
+<p>He felt that the world was burning; some salvation.</p>
+<p>Why so much a way one must there find out. misery was the one thought that dominated his whole</p>
+<p>Do you think we are so moral as that? life. The more immoral is the man, the more immoral the more</p>
+<p>That race which race, selfish bound down cruel and the most has been itself</p>
+<p>There has not the most wicked in the whole world. been a religion that has clung on to this dualism more than that founded by the Prophet of Arabia or which so much blood and been to other has shed so cruel is a doctrine that a man</p>
+<p>In the Koran there beings. who does not believe these teachings should be killed</p>
+<p>And the surest way to get is a mercy to kill him to heaven, where there are beautiful houris, and all is by of sense enjoyments, killing these unbesorts</p>
+<p>Think of how much bloodshed there has been lievers. in consequence of such beliefs!</p>
+<p>In the Religion of Christ there was little of crudeness, very little of difference between the pure religion</p>
+<p>You find there the idea of Christ and of the Vedanta. of oneness preached, and Christ also takes up the dualgive them ideas order please people, istic something to take hold of in order to come up to the</p>
+<p>The same prophet who preached "Our highest ideal. Father which</p>
+<p>"I and art heaven,''</p>
+<p>also preached, my Father are one," and the same prophet knew that lies the way to the "I through the Father in heaven and my Father</p>
+<p>There was are one."</p>
+<p>only blessing and love in the religion of Christ, but as soon as crudeit was degraded into something not much ness came, better than the reHgion of the Prophet of Arabia. came out crudeness, this fight for little self, cHnging on to this "I" not only in the passage through this life, but also in the desire to continue it even after</p>
+<p>This they declare is unselfishness;</p>
+<p>is the death.</p>
+<p>this</p>
+<p>Lord help us if this be foundation of morality.</p>
+<p>all, is made the the foundation of morality!</p>
+<p>Selfishness and men and women who foundation morality, ought to know better stand aghast, think all morality</p>
+<p>The watchwill be destroyed, if these little selves go. word of well-being, of moral good,</p>
+<p>I, but is not all</p>
+<p>Who cares whether such a thing thou.</p>
+<p>there heaven or hell, who cares if there be a soul or not, who</p>
+<p>Here if there be an unchangeable or not? cares</p>
+<p>Come out into the world, and full of misery. as Buddha came and struggle to lessen it or die in the</p>
+<p>Forget yourselves attempt.</p>
+<p>is the first lesson to</p>
+<p>; this learned, whether you or an are theist atheist, whether you are an agnostic or a Vedantist, a Christian or a Mohammedan.</p>
+<p>The one lesson obvious to all self and building up of the destruction of the little Real</p>
+<p>Self. Two forces have been working side by side in par-</p>
+<p>The one says "I," the other says "not allel lines. Their manifestation is not only in man but in animals,</p>
+<p>The not only in animals but in the lowest of worms. tigress that plunges her fangs into the red hot blood of a human being, would give up her life to protect</p>
+<p>The most depraved of men, who thinks her young. nothing of taking the his brother men, lives of will perhaps do anything to save his starving wife or his</p>
+<p>Thus throughout these two children.</p>
+<p>creation little forces are working side, where you find the side by</p>
+<p>The one one you find other.</p>
+<p>selfishness,</p>
+<p>The one assumption, other unselfishness.</p>
+<p>The one takes, the other gives other is renunciation.</p>
+<p>From the lowest to the up everything.</p>
+<p>highest, the is the playground of these two forces. whole universe This does not require any demonstration it is obvious all. What right has one section of the community to base the whole work and the universe upon evolution of upon and one competition struggle?</p>
+<p>these two, What right has it to base the whole working of the universe upon and and and passion, quarrel, fight,</p>
+<p>That these exist we do not deny</p>
+<p>; but what struggle ?</p>
+<p>to deny the working of the other right has any one</p>
+<p>Can men deny force?</p>
+<p>"not that this love, this positive power renunciation, only this</p>
+<p>The other is misguided employment of the universe ? same power of love; the power of love brought com-</p>
+<p>The real genesis of the competition was petition also.</p>
+<p>The real genesis of even evil was in unselfishin love.</p>
+<p>The creator of evil is good, and the end ness.</p>
+<p>is also good.</p>
+<p>is only misdirection of the power of good. A man who murders another man is moved to do perhaps, by the love of his own child.</p>
+<p>His love had become limited, and had come down to that one little baby, and been taken oflf from the millions of other people in the universe.</p>
+<p>Yet, limited or unlimited, is the same love. Thus the motive power of the whole universe, whatever way it manifests itself, is that one wonderful thing, unselfishness, renunciation, love, real,</p>
+<p>Therefore the Vedanonly living force in existence.</p>
+<p>insists upon that oneness and not duality. tist insist upon this explanation because we cannot admit</p>
+<p>If we simply hold that by two causes of the universe.</p>
+<p>same wonderful beautiful love limitation unit, appears to be evil or vile, we find the whole universe</p>
+<p>If not, two causes explained by the one force of love. of the universe have to be taken for granted, one good forces—one and two and one other love evil;</p>
+<p>Which is more logical ? hatred.</p>
+<p>Certainly the one. I have been going into things which do not belong cannot long with stand dualists possibly.</p>
+<p>My idea is to show that the the dualists, I am afraid. highest ideal of morality and unselfishness goes hand in hand with the highest metaphysical conception</p>
+<p>; that you your need not lower conception get ethics and morality ; on the other hand, to reach a real basis morality and you must have highest ethics</p>
+<p>Human and philosophical conceptions.</p>
+<p>scientific to human knowledge not antagonistic well-being.</p>
+<p>is knowledge the other hand, alone that will life—in knowledge save us in every department of</p>
+<p>The more we know worship.</p>
+<p>better. Vedantist says, the cause of all that is apparently evil</p>
+<p>The love which of the Unlimited.</p>
+<p>limitation little channels and seems to be gets limited into evil, eventually comes out at the other end and manifests</p>
+<p>And the Vedanta says that the cause of all this God.</p>
+<p>; do not blame any super-apparent evil is in ourselves natural being, neither be hopeless and despondent, nor think w^e are in a place from which we can never escape until some one comes and lends us a helping hand. That cannot be, says the Vedanta; we are like silk-</p>
+<p>We make the thread out of our own worms.</p>
+<p>substance, and cocoon, and course of time spin are bound</p>
+<p>But not that cocoon forever.</p>
+<p>inside. we have to develop spiritual realization and, like the</p>
+<p>This network of karma we butterfly, come out free.</p>
+<p>in our ignorance we have thrown around ourselves;</p>
+<p>if we were bound, and sometimes weep and feel</p>
+<p>But help does not come from without wail for help.</p>
+<p>Cry to all the gods it comes from within ourselves.</p>
+<p>for years, and in the end in the universe.</p>
+<p>I cried found that I was helped; but help came from within. And 1 had to undo what I had done by mistake.</p>
+<p>That</p>
+<p>I had to cut the net which</p>
+<p>I had is the only way.</p>
+<p>the power thrown round myself, and to do this</p>
+<p>Of this I am certain, that not one aspiration, within. well-guided or ill-guided, in my life has been in vain, all my past good and</p>
+<p>I am the resultant of but evil in my</p>
+<p>I have committed many mistakes both.</p>
+<p>life,</p>
+<p>I am sure of but mark you, this, without every one</p>
+<p>I am to-day,</p>
+<p>I would not be what of those mistakes and I am quite satisfied to have made them.</p>
+<p>I do not mean that you are to go home and commit mistakes do not misunderstand me that way.</p>
+<p>But do not mope of some mistakes you have because committed, but know that in the end they will all come out straight. It cannot be otherwise, because goodness is our nature, nature, and our that nature can never be purity</p>
+<p>Our essential nature always remains the destroyed. same.</p>
+<p>What we that what we to understand are this, call mistakes, or evil, we commit because we are weak, and we are weak because we are ignorant.</p>
+<p>I prefer to call them mistakes.</p>
+<p>The word sin, although originally a very good word, has got a certain flavor around</p>
+<p>Who makes us ignorant? it that frightens me.</p>
+<p>We throw our hands before our eyes and ourselves. weep that</p>
+<p>Take the hands off and the light it is dark. exists always self-effulgent nature of the for us, the</p>
+<p>Do you not see what your modern scienhuman soul. tific men say ?</p>
+<p>What is the cause of all this evolution ?</p>
+<p>The animal wants to do something Desire.</p>
+<p>else, but does not find the environment satisfactory, and there-</p>
+<p>Who manufactures? fore manufactures a new body. He himself,</p>
+<p>You have developed from the his will.</p>
+<p>Exercise that will and it will take you lowest amoeba.</p>
+<p>The will higher is almighty.</p>
+<p>is almighty still. you will say, why cannot I do many things ?</p>
+<p>But you</p>
+<p>Look back on are thinking only of your little self. yourselves from the state of the amoeba to the human</p>
+<p>; who made all that ?</p>
+<p>Your own will.</p>
+<p>Can you being</p>
+<p>That deny then almighty?</p>
+<p>which that has made you come up so high can make you go higher</p>
+<p>What we want is character, strengthening this still. will, and not weakening</p>
+<p>I teach you, therefore^ that your nature evil, tell you to go home and in sackcloth and ashes and out because you made weep your certain lives false it will not help you, but will weaken you all the steps more, and shall be showing you the road to more this room were evil than good.</p>
+<p>full of darkness of years and you come for thousands in and begin to weep and wail "Oh, the darkness," will the darkness</p>
+<p>Bring the light in, strike a match and light vanish?</p>
+<p>in a moment.</p>
+<p>So what good it do you comes will all your</p>
+<p>I have done</p>
+<p>I have to think lives *'Oh, evil, made many mistakes?"</p>
+<p>It requires no ghost to tell</p>
+<p>Bring light and the evil goes that!</p>
+<p>real nature, build up yourmoment.</p>
+<p>Strengthen the ever pure, effulgent, resplendent, selves, call that up in every one that you</p>
+<p>I wish that see. every one of us had come that even to such a state when we see the vilest of human beings we could see the real Self within, and instead of condemning, say rise thou who ''Rise, thou art always effulgent one, rise thou birthless and deathless, pure, rise almighty,</p>
+<p>These and manifest your true nature.</p>
+<p>little manifestations do not befit thee."</p>
+<p>This is the highest prayer that the Advaita teaches.</p>
+<p>This is the one prayer, remember our nature, the God Who is always within us, thinking of Him always as the Infinite, the Almighty, the ever good, the ever beneficent, the selfless, bereft of limitations, and because that this all little self, little strong and nature only fearless;</p>
+<p>selfless,</p>
+<p>He who has nothing to desire selfishness comes fear. for himself whom does he fear, what can frighten him ? What fear has death for him ?</p>
+<p>What fear has evil for him ?</p>
+<p>So we must think, if we are Advaitists, that we</p>
+<p>The old Mr., are dead and gone from this moment. Mrs. or Miss So-and-So is gone, mere superstition, and what remains is the ever pure, the ever strong, the the all-knowing—that remains us, and almighty, for</p>
+<p>Who can injure all fear has vanished from us. then</p>
+<p>Thus all weakness has vanished us, the omnipresent? from us, and our only work is to rouse this knowledge</p>
+<p>We see that they too are the in our fellow beings.</p>
+<p>self, only they do not know it; we must same pure teach them, we must help them to rouse up the infinite</p>
+<p>This is what I feel is absolutely necesnature in each. sary over the whole world.</p>
+<p>These doctrines are old, than many mountains</p>
+<p>All older possibly.</p>
+<p>truth</p>
+<p>Truth is nobody's property</p>
+<p>; no race, no indieternal. vidual can lay any claim to truth.</p>
+<p>Truth is the nature</p>
+<p>Who lays any special claim to it?</p>
+<p>But of all souls. it has to be made practical, to be made simple, for the highest truths are simplest m.ust all. made thoroughly simple, so that it may penetrate every pore of human society, that it may become the property of the highest intellects and the commonest minds the child, the woman, and the man at the same time.</p>
+<p>all these bundles of All these ratiocinations of logic, all these theologies and ceremonies, may metaphysics, their own time, but have been good let us try to make things simpler and bring about the golden days when every man is a worshipper, and the Reality every man is the object of worship.</p>
+<p><em>Scan pages 265–286 of the <a href="https://archive.org/details/vedntaphilosop00vive">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p277-1">
+<p>H. M. S. Calliope and the American men-of-war at Samoa.&#160;<a class="footnote-backref" href="#fnref:p277-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="practical-vedanta-3.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 14. PRACTICAL VEDANTA (3)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+14. PRACTICAL VEDANTA (3)
+</div>
+</div>
+</a>
+<a href="vedanta-in-all-its-phases.html" class="md-footer__link md-footer__link--next" aria-label="Next: 16. VEDANTA IN ALL ITS PHASES">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+16. VEDANTA IN ALL ITS PHASES
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

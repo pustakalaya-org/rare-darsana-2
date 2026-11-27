@@ -1,0 +1,581 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-vedntasutrastr03badauoft-text/third-pada-2.html">
+<link rel="prev" href="second-pada-2.html">
+<link rel="next" href="fourth-pada-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e059dc87bc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. THIRD PADA (2) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71-third-pada-2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. THIRD PADA (2)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Vedânta-sutras ... translated by George Thibaut (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIRST ADHYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECOND PADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THIRD PADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FOURTH PADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SECOND ADHYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-pada-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SECOND PADA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. THIRD PADA (2)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="third-pada-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. THIRD PADA (2)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-third-pada-2" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 THIRD PADA (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="fourth-pada-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. FOURTH PADA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THIRD ADHYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-pada-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. SECOND PADA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-pada-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THIRD PADA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-pada-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. FOURTH PADA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. FOURTH ADHYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-pada-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. SECOND PADA (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-pada-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THIRD PADA (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-pada-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. FOURTH PADA (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-quotations.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF QUOTATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-sanskrit-words.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF SANSKRIT WORDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-names-and-subjects.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF NAMES AND SUBJECTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="corrigenda.html" class="md-nav__link">
+<span class="md-ellipsis">
+CORRIGENDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-third-pada-2" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 THIRD PADA (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7-third-pada-2">Chapter 7: THIRD PADA (2)<a class="headerlink" href="#chapter-7-third-pada-2" title="Permanent link">&para;</a></h1>
+<h2 id="71-third-pada-2">7.1 THIRD PADA (2)<a class="headerlink" href="#71-third-pada-2" title="Permanent link">&para;</a></h2>
+<p>532 . VEDANTA-SCTRAS.</p>
+<p>THIRD PADA.</p>
+<p>1. Not Ether; on account of the absence of scriptural statement. We have demonstrated that the Sankhya-system and other systems standing outside the Veda are untenable since they rest on fallacious reasoning and are self-contradictory. In order to prove that our own view is altogether free from all objections of this kind, we shall now explain in detail the mode in which this world, with all its sentient and non-sentient beings, is produced by Brahman, whom we hold to be the general creator. The first doubt here presenting itself is whether Ether be something produced or not. — The Purvapakshin maintains that it is not produced, since there is no scriptural statement to that effect. A scriptural statement may be expected with regard to what is possible ; but what is impossible— as e. g. the origination of a sky-flower or of Ether — cannot possibly be taught by Scripture. For the origination of Ether, which is not made up of parts and is all pervasive, cannot be imagined in any way. For this very reason, i. e. the impossibility of the thing, the A^andogya, in its account of creation, mentions the origination, of fire, water, &amp;c. only (but not of Ether) — ' It thought, may I be many, may I grow forth,' ' It sent forth fire/ and so on. When therefore the Taittiriya, the Atharva/za, and other texts tell us that Ether did originate — ' From that Self sprang Ether ' (Taitt. Up. II, i) ; ' From him is born breath, mind, and all organs of sense, Ether, air, light, water,' &amp;c. (Mu. Up. II, i, 4) — such statements are contrary to sense, and hence refute themselves. — To this the Sutra replies.</p>
+<p>2. But there is. But there is origination of Ether. For Scripture, which is concerned with matters transcending sense perception, is able to establish the truth even of the origination of Ether, although this be not proved by other means of knowledge. And in a matter known from Scripture a contradictory inference, such as that Ether cannot originate because it is without parts, is not of sufficient force. That the non-originatedness of the Self also does not rest on its being without parts will be shown further on. — Here the Purvapakshin raises an objection.</p>
+<p>3. It has a secondary sense, on account of impossibility and of the text.</p>
+<p>It is reasonable to assume that in passages such as 1 From that Self there sprang Ether/ the origination of Ether is not to be taken in its literal sense ; for according to the .Oandogya-text ' it sent forth fire.' Brahman engaged in creation first produces fire, and fire thus having the first place, the text cannot possibly mean to say that Ether also was produced. Moreover, there is another text, viz. ' Vayu and antariksha (i. e. Ether), this is the Immortal/ according to which Ether is immortal, i. e. non-produced. —But how can one and the same word, viz. it ' sprang ' (i. e. originated), be taken in a metaphorical sense with reference to Ether, and in its literal sense with reference to fire, and so on ? — To this the next Sutra replies.</p>
+<p>4. There may be (a double sense) of the one (word), as in the case of the word * Brahman.' Since in the clause ' from that Self there sprang Brahman/ the word ' sprang ' cannot be taken in its literal sense, it may be used there in a secondary sense ; while the same word as connected with the subsequent clauses e from Vayu Agni/ &amp;c., may have its primary sense. This would be analogous to the use of the word Brahman in Mu. Up. I, i. There in the clause 'From him is born that Brahman, name, form, and matter ' (9), the word Brahman is used in a secondary sense, i. e. denotes the Pradhana ; while in the same chapter, in the clause ' Brahman swells by means of brooding ' (8), the same word denotes Brahman in its primary sense. It is true indeed that in this latter case the word ' Brahman ' occurs twice ; while in the Taitt. text the word * sambhuta ' occurs once only, and has to be carried 534 VEDANTA-S^TRAS. over from the first clause into the subsequent ones ; but this makes no difference, for, in the case of such carrying over of a word, no less than in the case of actual repetition, the general denotation of the word is repeated. — The next Sutra refutes this objection.</p>
+<p>5. The non-abandonment of the promissory statement (results) from non-difference. It is not appropriate to assume, from deference to the A"Mndogya-text, a secondary meaning for those other texts also which declare Ether to have originated. For the -O&amp;ndogya itself virtually admits the origination of Ether ; in so far, namely, as the clause ' that by which the non-heard is heard,' Sic., declares that through the knowledge of Brahman everything is known. This declaration is not abandoned, i. e. is adhered to, only if the Ether also is an effect of Brahman and thus non-different from it.</p>
+<p>6. (As follows also) from (other) texts. That Ether is an originated thing follows from other clauses also in the ^TMndogya : ' Being only this was in the beginning, one without a second ' affirms the oneness of everything before creation, and ' In that all this has its Self ' implies that everything is an effect of, and hence non-different from, Brahman. — Nor does the statement as to the creation of fire, ' it sent forth fire/ exclude the creation of Ether. For the first place which there is assigned to fire rests only thereon that no mention is made of the creation of Ether, and this has no force to negative the creation of Ether as positively stated in other texts.</p>
+<p>7. But the division (origination) extends over all effects ; as in ordinary life. The ' but ' has the sense of * and/ As the clause ' In that all this has its Self and similar ones directly state that Ether also is a creation of Brahman, the division, i. e. the origination of Ether from Brahman, is implicitly declared thereby. As in ordinary life. When in ordinary life somebody has said 'all these men are the sons of Devadatta,' it is known that any particulars which may afterwards be given about the descent of some of them are meant to apply to all. — In accordance with this our conclusion we interpret the text * Air and Ether, this is the Immortal,' as asserting only that air and Ether continue to exist for a long time, as the Devas do.</p>
+<p>8. Hereby air is explained. The same argumentation explains the origination of air also. That a special Sutra is devoted to the origination of air — instead of disposing in one Sutra of Ether and air — is for the sake of Sutra 10, which states that ' hence (i. e. from air) there originated fire.'</p>
+<p>9. But there is non-origination of that which is (only) ; on account of impossibility. The * but ' has an affirmative sense. There is non-origination of that which is, i. e. of Brahman only ; of whatever is different from Brahman non-origination cannot possibly be established. This means — the origination of Ether and air has been proved only in order to illustrate a general truth. Only that which is, i. e. Brahman, which is the general cause, cannot originate. Whatever is other than Brahman, i. e. the entire world comprising the Unevolved, the great principle (mahat), ahankara, the tanmatras, the sense-organs, the Ether, the air, and so on, cannot possibly be shown to be non-originated, since its being an effect is proved by the text declaring that everything is known through one thing, and in other ways. — Here terminates the adhikara^a of ' the Ether.'</p>
+<p>10. Fire (is produced) thence, for thus Scripture declares. It has been stated that everything different from Brahman is the effect of Brahman. The doubt now arises whether the more remote effects of Brahman originate, each of them, only from that substance which is their immediately antecedent cause or from Brahman in the form of that substance. — The decision is that they originate from those 536 VEDANTA-sCTRAS. substances only ; for the text ' from air fire ' directly states the origination of fire from air.</p>
+<p>1 1. Water (from fire). Water also originates ' thence,' i. e. from fire ; for so the texts declare ' From fire water ' (Taitt. Up. II, i, i) ; ' that sent forth water' (Kh. Up. VI, 2, 3).</p>
+<p>1 2. Earth (from water). Earth originates from water; for so the texts declare ' From water earth' (Taitt. Up. II, i, r). 'It (water) sent forth food ' (Kh. Up. VI, 2, 3). But how can the word ' food ' denote earth ? — To this the next Sutra replies.</p>
+<p>13. Earth on account of the subject-matter, the colour, and other texts. That the word ' food ' denotes the earth is to be inferred from the fact that the section in which the word occurs has for its subject-matter the creation of the elements ; as everything eatable is a product of the earth, the term denoting the effect is there applied to denote the cause. In the same chapter, where the colour of the elements is mentioned (' The red colour of a flame is the colour of fire, the white one that of water, the black one that of food '), the collocation of words clearly shows that * food ' means something of the same kind as fire and water, viz. the elements of earth. And there are other texts also which treat of the same topic and declare the origination of earth from water, cp. Taitt. Up. II, i., ' from fire sprang water, from water earth.' All this proves that the term ' food ' denotes earth, and that hence earth originates from water.</p>
+<p>Fire and the other substances, the origination of which has been detailed, are mentioned merely as instances, and it must be understood that also other entities, such as the * Mahat,' and so on, originate only from the immediately preceding cause, in agreement with scriptural statements. And texts such as ' From him is born breath, mind, and all organs of sense, ether, air, light, water, and the earth, the support of all' (Mu. Up. II, i, 3); 'From him is born that Brahman, name, form, and food ' (Mu. Up. I, i, 9) ; ' From that Self there sprang ether1 (Taitt. Up. II, r, i) ; 'It (i.e. that which is) sent forth fire' (Kk. Up. VI, 2, 3) — (which seems to teach the direct origination from Brahman of the different elements, and so on) — may be interpreted on the understanding of Brahman being their mediate cause also. — This prima facie view the next Sutra disposes of.</p>
+<p>14. But he ; from the inferential mark supplied by their reflection. The ' but ' indicates the setting aside of the prima facie view raised. Of all effected things, the Mahat, and so on, the highest Person himself, in so far as embodied in the immediately preceding substance, is the direct cause. — How is this known ? — ' From the inferential mark supplied by the reflection of them.' By ' reflection ' the Sutra means the resolve expressed in the recurring phrase, ' May I be many ' ; * That fire thought, may I be many ' ; ' That water thought, may I be many ' (Kh. Up. VI, 2, 3 ; 4). As these texts declare that there was thought — in the form of a resolve of self- multiplication — which thought can belong to a Self only, we conclude that also the Mahat, the ahankara, the Ether, and so on, accomplish the sending forth of their respective effects only after similar thought, and such thought can belong only to the highest Brahman embodied in the Mahat, ahankara, and so on. That the highest Brahman is embodied in all beings and constitutes their Self, is directly stated in the antaryamin-brahma^a, ' He who abiding in the earth ; abiding in water ; abiding in fire,' &amp;c. &amp;c. (Qri. Up. Ill, 7, 3 ff.) ; and likewise in the Subala-Up., 'Whose body is the earth,' &amp;c. &amp;c., up to Whose body is the Unevolved.' — The Purvapakshin had maintained that the creation, from Brahman, of breath, and so on, which is declared in texts such as ' From him are born breath, mind,' &amp;c., may be understood as a mediate creation. This point is taken up by the next Sutra.</p>
+<p>15. But the order of succession (which is stated) in reverse order (of the true one) is possible, (only 538 VEDANTA-SUTRAS. if the origination of all effects is) thence (i.e. from Brahman). The ' but ' has an asseverative sense. The direct origination from Brahman of all effects — which in passages such as the one quoted by the Purvapakshin is stated in a form the reverse of the (true) order of origination according to which the Unevolved, the Mahat, the ahankara, Ether, and so on, succeed each other — is possible only on the supposition of the origination of each effect being really from Brahman itself in the form of a special causal substance. To understand the causality of Brahman as a merely mediate one would be to contradict all those statements of immediate origination. Texts such as the one quoted thus confirm the conclusion that everything originates from Brahman directly.</p>
+<p>1 6, If it be said that knowledge and mind (which are mentioned) between (breath and the elements) (are stated) in order of succession, owing to an inferential mark of this ; we say, not so, on account of non-difference. 'Knowledge' in the Sutra denotes the means of knowledge, i. e. the sense-organs. — An objection is raised against the conclusion arrived at under the preceding Sutra. We cannot, the opponent says, admit the conclusion that the passage from the Mu«&lt;/aka Up. ' from him is born breath, mind,' &amp;c., declares the immediate origination from Brahman of all things, and that hence the passage confirms the view, first suggested by the inferential mark of ' thought ' (see above, Su. 14), that everything springs from Brahman direct. For the purport of the text is to state a certain order of succession, and we hence conclude that all the beings mentioned were successively created. In the second half of the text we recognise the series of ether, air. fire, &amp;c., which is known to us from other texts, and from the fact of their being exhibited in one and the same text we conclude that knowledge and mind — which are mentioned between breath on the one side and the elements on the other — must be viewed as created in that order. The text therefore in no way confirms the direct origination of everything from Brahman. To this the Sutra replies, * Not so, on account of non-difference.' The first words of the text ' from him is born ' connect themselves equally with breath, and knowledge, and mind, and the series of elements beginning with ether ; and the meaning of the whole therefore is to declare that all the entities spring directly from Brahman, not to teach the order of succession in which they are produced. It moreover cannot have the purport of teaching a certain order of succession, because the order stated contradicts the order established by other scriptural passages ; such as the one beginning * the earth is merged in water,' and ending * darkness becomes one.' We hence hold to the conclusion that all effects originate from Brahman only, in so far as embodied in the Unevolved, and so on, and that the terms ' fire ' and so on denote Brahman, which is the Self of all those substances. — But to interpret all these words as denoting Brahman is to set aside their special denotative power as established by etymology ! — To this objection the next Sutra replies.</p>
+<p>17. But that which abides in the things movable and irrimovable, i. e. the terms denoting those things, are non-secondary (i. e. of primary denotative power, viz. with regard to Brahman) ; since (their denotative power) is effected by the being of that (i.e. Brahman). The 'but' sets aside the objection raised. (The prima facie view here is as follows.) As Brahman, which has all things for its modes, is not the object of Perception and the other means of knowledge which give rise to the apprehension of the things only which are Brahman's modes, and as hence, previously to the study of the Vedanta-texts, the idea of that to which the modes belong (i. e. of Brahman) does not arise, and as the knowledge of all words finally denoting Brahman depends on the existence of the idea of that to which the modes belong (i. e. Brahman) ; all the individual words are used in worldly language only separately to denote special things. In other words, as the terms ' fire ' and so on have denotative power with regard to particular things only, their denotative power with regard to Brahman is secondary, indirect only. — Of this view the Sutra disposes by saying ' that which abides in the moving and the non-moving,' &amp;c. The meaning is — the terms which abide in, i. e. are connected with, the different moving and non-moving things, and hence denote those things, possess with regard to Brahman a denotative power which is not 'bhakta,' i.e. secondary or figurative, but primary and direct. ' Why so ? ' Because the denotative power of all words is dependent on the being of Brahman. For this we know from the scriptural passage which tells how names and forms were evolved by Brahman. — Here terminates the adhikara^a of ' fire.'</p>
+<p>1 8. Not the Self, on account of scriptural statement, and on account of the eternity (which results) from them. The Sutras so far have stated that this entire world, from Ether downwards, originates from the highest Brahman. It now becomes a matter for discussion whether the individual soul also originates in the same way or not. — It does so originate, the Purvapakshin maintains. For on this assumption only the scriptural statement as to the cognition of all things through the cognition of one thing holds good, and moreover Scripture declares that before creation everything was one. Moreover, there are texts directly stating that the soul also was produced in the same way as Ether and other created things.<sup id="fnref:p554-1"><a class="footnote-ref" href="#fn:p554-1">1</a></sup> such as ' That art thou ' teach the soul to be of the nature of Brahman, it follows that the soul also is eternal. For if we reasoned in this style we should have to admit also that the Ether and the other elements are eternal, since texts such as ' in that all this has its Self ' and ' all this indeed is Brahman ' intimate them also to be of the nature of Brahman. Hence the individual soul also originates no less than Ether and the rest. — To this the Sutra Replies, ' Not the Self, on account of scriptural statement.' The Self is not produced, since certain texts directly deny its origination; cp. ' the intelligent one is not born nor does he die ' (Ka. Up. I, 2, 18) ; 'There are two unborn ones, one intelligent and strong, the other non-intelligent and weak ' (6Vet. Up. I, 9). And the eternity of the soul is learned from the same texts, cp. ' There is one eternal thinker/ &amp;c. (Ka. Up. II, 5, 13) ; ' Unborn, eternal, everlasting is that ancient one; he is not killed though the body is killed ' (Ka. Up. I, 2V 18). — For these reasons the soul is not produced. But how then about the declaration that through the cognition of one thing everything is known ? — There is no difficulty here, since the soul also is an effect, and since effect and cause are non-different. — But this implies that the soul is an originated thing just like Ether and so on ! — Not so, we reply. By a thing being an effect we mean its being due to a substance passing over into some other state ; and from this point of view the soul also is an effect. There is, however, the difference, that the ' other condition ' which is represented by the soul is of a different kind from that which constitutes non-sentient things, such as Ether and so on. The ' otherness ' on which the soul depends consists in the contraction and expansion of intelligence; while the change on which the origination of Ether and so on depends is a change of essential nature. And change of the latter kind is what we deny of the soul. We have shown that there are three entities of distinct nature, viz. objects of fruition, enjoying subjects, and a Ruler ; that origination and so on which are characteristic of the objects do not belong to the subjects, and that the latter are eternal ; that the characteristic qualities of the objects and 542 VEDANTA-sCTRAS. likewise those of the subjects — viz. liability to pain and suffering — do not belong to the Ruler ; that the latter is eternal, free from all imperfections, omniscient, immediately realising all his purposes, the Lord of the lords of the organs, the highest Lord of all ; and that sentient and non-sentient beings in all their states constitute the body of the Lord while he constitutes their Self. While Brahman thus has for its "modes (prakara) the sentient and non-sentient beings in which it ever is embodied, during certain periods those beings abide in so subtle a condition as to be incapable of receiving designations different from that of Brahman itself; Brahman then is said to be in its causal state. When, on the other hand, its body is constituted by all those beings in their gross state, when they have separate, distinct names and forms, Brahman is said to be in its effected condition. When, now, Brahman passes over from the causal state into the effected state, the aggregate of non-sentient things which in the causal state were destitute of name and form undergoes an essential change of nature — implying the possession of distinct names and so on — so as to become fit to constitute objects of fruition for sentient beings ; the change, on the other hand, which the sentient beings (the souls) undergo on that occasion is nothing more than a certain expansion of intelligence (or consciousness), capacitating them to experience the different rewards or punishments for their previous deeds. The ruling element of the world, i. e. the Lord, finally, who has the sentient and non-sentient beings for his modes, undergoes a change in so far as he is, at alternating periods, embodied in all those beings in their alternating states. The two modes, and he to whom the modes belong, thus undergo a common change in so far as in the case of all of them the causal condition passes over into a different condition. It is with reference to this change undergone by one substance in passing over into a different state that the AVzandogya says that through the knowledge of one thing everything is known, and illustrates this by the case of the lump of clay (knowing which we know all things made of clay). Texts such as ' Pra^-apati sent forth the creatures/ which declare the origination of the soul, really mean only to state that the souls are by turns associated with or dissociated from bodies — the effect of which is that their intelligence is either contracted or expanded. Texts again which deny the origination of the soul and affirm its permanency ({ He is not born and does not die,' &amp;c.) mean to say that the soul does not, like the non-sentient element of creation, undergo changes of essential nature. And finally there are texts the purport of which it is to declare the absence of change of essential nature as well as of alternate expansion and contraction of intelligence — cp. * That is the great unborn Self, undecaying, undying, immortal, Brahman ' (Qri. Up. XI, 4, 25) ; * the eternal thinker,' &amp;c. (Ka. Up. II, 5, 13) ; such texts have for their subject the highest Lord. — All this also explains how Brahman, which is at all times differentiated by the sentient and non-sentient beings that constitute its body, can be said to be one only previous to creation ; the statement is possible because at that time the differentiation of names and forms did not exist. That that which makes the difference between plurality and unity is the presence or absence of differentiation through names and forms, is distinctly declared in the text, ' Now all this was undifferentiated. It became differentiated by form and name ' (Rri. Up. I, 4, 7). — Those also who hold that the individual soul is due to Nescience ; and those who hold it to be due to a real limiting adjunct (upadhi) ; and those who hold that Brahman, whose essential nature is mere Being, assumes by itself the threefold form of enjoying subjects, objects of enjoyment, and supreme Ruler ; can all of them explain the unity which Scripture predicates of Brahman in the pralaya state, only on the basis of the absence of differentiation by names and forms ; for according to them also (there is no absolute unity at any time, but) either the potentiality of Nescience, or the potentiality of the limiting adjunct, or the potentialities of enjoying subjects, objects of enjoyment, and supreme Ruler persist in the pralaya condition also. And, moreover, it is proved by the two Sutras, II, i, 33 ; 35, that the distinction of the several individual souls and the stream of their works are eternal. There is, however, the following difference between those several views. The first-mentioned view implies that Brahman itself is under the illusive influence of beginningless Avidya. According to the second view, the effect of the real and beginningless limiting adjunct is that Brahman itself is in the state of bondage ; for there is no other entity but Brahman and the adjunct. According to the third view, Brahman itself assumes different forms, and itself experiences the various unpleasant consequences of deeds. Nor would it avail to say that that part of Brahman which is the Ruler is not an experiencing subject; for as Brahman is all-knowing it recognises the enjoying subject as non-different from itself, and thus is itself an enjoying subject. — According to our view, on the other hand, Brahman, which has for its body all sentient and non-sentient beings, whether in their subtle or their gross state, is always — in its effected as well as in its causal condition— free from all shadow of imperfection, and a limitless ocean as it were of all exalted qualities. All imperfections, and suffering, and all change belong not to Brahman, but only to the sentient and non-sentient beings which are its modes. This view removes all difficulties. — Here terminates the adhikara;/a of ' the Self.'</p>
+<p>19. For this very reason (the individual soul is) a knower.</p>
+<p>It has been shown that, different therein from Ether and the rest, the soul is not produced. This leads to the consideration of the soul's essential nature. Is that essential nature constituted by mere intelligence as Sugata and Kapila hold ; or is the soul as Ka/zada thinks, essentially non- intelligent, comparable to a stone, while intelligence is merely an adventitious quality of it ; or is it essentially a knowing subject? — The soul is mere intelligence, the Purvapakshin maintains ; for the reason that Scripture declares it to be so. For in the antaryarnin-brahma;/a the clause which in the Madhyandina-text runs as follows, ' he who abides in the Self/ is in the text of the Ka^vas represented by the clause * he who abides in knowledge.' Similarly the text ' knowledge performs the sacrifice and all sacred acts' (Taitt. Up. II, 5, i) shows that it is knowledge only which is the true nature of the active Self. And Smrzti texts convey the same view, as e.g. 'it in reality is of the nature of absolutely spotless intelligence/ A second Purvapakshin denies the truth of this view. If, he says, we assume that the Self's essential nature consists either in mere knowledge or in its being a knowing subject, it follows that as the Self is omnipresent there must be consciousness at all places and at all times. On that doctrine we, further, could not account for the use of the instruments of cognition (i.e. the sense-organs, &amp;c.); nor for the fact that in the states of deep sleep, swoon and so on, the Self although present is not observed to be conscious, while on the other hand consciousness is seen to arise as soon as the conditions of the waking state are realised. We therefore conclude that neither intelligence or consciousness, nor being a knowing agent, constitutes the essence of the soul, but that consciousness is a mere adventitious or occasional attribute. And the omnipresence of the Self must needs be admitted since its effects are perceived everywhere. Nor is there any valid reason for holding that the Self moves to any place; for as it is assumed to be present everywhere the actual accomplishment of effects (at certain places only) may be attributed to the moving of the body only. — Scripture also directly declares that in the state of deep sleep there is no consciousness, ' I do not indeed at the present moment know myself, so as to be able to say " that am I," nor do I know those beings.' Similarly Scripture declares the absence of consciousness in the state of final release, 'when he has departed there is no consciousness ' (Bri. Up. II, 4, 12); where the Self is spoken of as having knowledge for its essential nature, the meaning only is that knowledge constitutes its specific quality, and the expression is therefore not to be urged in its literal sense. Against all this the Sutra declares * for this very reason a knower.' This Self is essentially a knower, a knowing subject; not either mere knowledge or of non-sentient</p>
+<p>[48] N 11 nature. — Why? — ' For this very reason,' i.e. on account of Scripture itself. ' For this reason ' refers back to the * on account of Scripture ' in the preceding Sutra. For in the AVzandogya, where the condition of the released and the non-released soul is described, the text says ' He who knows, let me smell this, he is the Self — with the mind seeing those pleasures he rejoices — the devas who are in the world of Brahman — whose desires are true, whose purposes are true — not remembering the body into which he was born' (Kh. Up. VIII, 12, 4-5; i, 5; 12, 3). And elsewhere ' The seer does not see death ' (Kh. Up. VII, 26, 2). Similarly we read in the Va^asaneyaka, in reply to the question 'Who is that Self?' — 'He who is within the heart, surrounded by the Pra;zas, the person of light, consisting of knowledge ' (Brt. Up. IV, 3,7);* By what should one know the knower ? ' (Bri. Up. IV, 5, 15) ; * That person knows.' And ' for he is the knower, the hearer, the smeller, the taster, the * perceiver, the thinker, the agent — he the person whose Self is knowledge ' ; and 'thus these sixteen parts of that seer' (Pra. Up. IV, 9; VI, 5). To the objection that if being a cognising subject constituted the essential nature of the Self it would follow that as the Self is omnipresent, there would be consciousness always and everywhere, the next Sutra replies.</p>
+<p>20. On account of (its) passing out, moving and returning. The Self is not omnipresent, but on the contrary, of atomic size (a;zu). — How is this known ? — Since Scripture says that it passes out, goes and returns. Its passing out is described in the following passage 'by that light this Self departs, either through the eye, or through the skull, or through other parts of the body ' (Bri. Up. IV, 4, 2). Its going in the following text ' all those who pass away out of this world go to the moon,' and its returning in the text ' from that world he comes again into this world, for action.' All this going, and so on, cannot be reconciled with the soul being present everywhere.</p>
+<p>21. And on account of the latter two (being effected) through the Self. The ' and ' has affirming power. The * passing out ' might somehow be reconciled with a non-moving Self (such as the omnipresent Self would be) if it were taken in the sense of the Self separating from the body ; but for the going and returning no analogous explanation is possible. They, therefore, must be taken as effected by the Self itself (which, then, cannot be omnipresent and non-moving).</p>
+<p>22. If it be said that (the soul) is not atomic, on account of scriptural statement of (what is) not that; we say no, on account of the other one being the topic. The passage ' He who is within the heart, surrounded by the Pra^as, the person consisting of knowledge ' (Brt. Up. IV, 3, 7) introduces as the topic of discussion the personal Self, and further on in the same chapter we read 1 the unborn Self, the great one ' (IV, 4, 22). The personal Self, being expressly called great, cannot, therefore, be atomic ! — Not so, we reply. ' Since the other one is the topic/ In the second text quoted that Self which is other than the personal Self — i.e. the highest Self (pra^a) constitutes the topic. In the beginning of the chapter, indeed, the individual Self is introduced, but later on, between the two texts quoted, the instruction begins to concern itself with the highest Self, 'he by whom there is known the Self of intelligence ' (pratibuddha atma ; IV, 4, 13). It is this latter Self which, in 22, is called great^ not the individual Self.</p>
+<p>23. And on account of the very word, and of measure. Scripture directly applies the word ' anu ' to the individual Self, ' By thought is to be known that atomic Self into which Breath has entered fivefold' (Mu. Up. Ill, i, 9). -By the term ' unmana ' in the Sutra we have to understand measurement by selection of comparative instances.</p>
+<p>N n 2 548 VEDANTA-SUTRAS. Scripture declares the minuteness of the individual Self by reference to things which are like atoms in size, ' The individual soul is to be known as part of the hundredth part of the point of a hair divided a hundred times, and yet it is to be infinite' (6Vet. Up. V, 9) ; 'that lower one is seen of the measure of the point of a goad ' (V, 8). For these reasons also the individual Self must be viewed as atomic. — But this conflicts with the fact that sensation extends over the whole body ! — This objection the next Sutra refutes by means of an analogous instance.</p>
+<p>24. There is no contradiction, as in the case of sandal-ointment. As a drop of sandal-ointment, although applied to one spot of the body only, yet produces a refreshing sensation extending over the whole body ; thus the Self also, although dwelling in one part of the body only, is conscious of sensations taking place in any part of the body.</p>
+<p>25. Should it be said (that this is not so) on account of specialisation of abode ; we say no, on account of the acknowledgment (of a place of the Self), viz. in the heart. There is a difference. The drop of ointment can produce its effect as at any rate it is in contact with a definite part of the body. But we know of no such part in the case of the soul ! — Not so, we reply. Scripture informs us that the Self abides in a definite part of the body, viz. the heart. ' For that Self is in the heart, there are a hundred and one veins/ And in reply to the question 'What is that Self?' the text has ' He who is within the heart, surrounded by the Fracas, the Person of light, consisting of knowledge ' (Brz. Up. IV, 3, 7). — The parallel case of the sandal-ointment is referred to in order to point out that the Self abides in some particular part of the body ; while the ointment is not bound to any special place. — In the next Sutra the Sutrakara proceeds to state how, according to his own view, the Self, although abiding in one spot only, gives rise to effects extending over the whole body.</p>
+<p>26. Or on account of its quality as light.</p>
+<p>The ' or ' is meant to set aside the view previously stated. The Self extends through the whole body by means of its quality, viz. knowledge or consciousness. ' As light.' As the light of things abiding in one place — such as gems, the sun, and so on — is seen to extend to many places, so the consciousness of the Self dwelling in the heart pervades the entire body. That the knowledge of the knowing subject may extend beyond its substrate, as the light of a luminous body does, we have already explained under the first Sutra. — But it has been said that the Self is mere knowledge ; how then can knowledge be said to be a quality — which is something different from the essential nature of a thing ? — This the next Sutra explains.</p>
+<p>27. There is distinction as in the case of smell; and thus Scripture declares. Just as smell, which is perceived as a quality of earth, is distinct from earth ; thus knowledge of which we are conscious as the quality of a knowing subject — which relation expresses itself in judgments such as ' I know ' — is different from the knowing subject. Scriptural texts also prove this relation, as e.g. 'This Person knows.'</p>
+<p>28. On account of the separate statement. Scripture even states quite directly that knowledge is something distinct from the knowing subject, viz. in the passage * For there is not known any intermission of the knowing of the knower ' (Brz. Up. IV, 3, 30). — It has been said that in passages such as * he who abiding in knowledge ' (Brz. Up. Ill, 7, 22); 'Knowledge performs the sacrifice' (Taitt. Up. II, 5, i) ; 'having knowledge for its nature, absolutely free from stain,' Scripture speaks of the Self as being mere knowledge (not a knower). This point the next Sutra elucidates.</p>
+<p>29. But (the Self) is designated as that becauseithas that quality (viz. knowledge) for its essential quality; as in the case of the intelligent (pra^a) Self. The ' but ' discards the objection. Because that quality, viz. the quality of knowledge, is the essential quality, therefore the Self is, in the passages quoted, designated as knowledge. For knowledge constitutes the essential quality of the Self. Similarly, the intelligent highest Self is occasionally called ( Bliss,' because bliss is its essential quality. Compare * If that bliss existed not in the ether ' (Taitt. Up. II, 7, i) ; ' He perceived that bliss is Brahman' (Taitt. Up. Ill, 6, i). That bliss is the essential attribute of Brahman is proved by texts such as ' That is one bliss of Brahman ' ; ' He who knows the bliss of Brahman is afraid of nothing' (Taitt. Up. II, 4, i). — Or else the analogous case to which the Sutra refers may be that of the intelligent Brahman being designated by the term ' knowledge,' in texts such as ' Truth, knowledge, the Infinite is Brahman ' (Taitt. Up. II, i). That knowledge is the essential quality of Brahman is known from passages such as ' together with the intelligent Brahman ' (Taitt. Up. II, i, i) ; 'He who is all-knowing' (Mu. Up. I, i, 9). 30. And there is no objection, since (the quality of knowledge) exists wherever the Self is ; this being observed.</p>
+<p>Since knowledge is an attribute which is met with wherever a Self is, there is no objection to the Self being designated by that attribute. Similarly we observe that special kinds of cows, as e. g. hornless ones, are designated by the term 'cow,' since the quality of possessing the generic character of cows is met with everywhere in connexion with the essential character of such animals with mutilated horns ; since in fact that quality contributes to define their essential character. The ' and ' of the Sutra is meant to suggest a further argument, viz. that to apply to the Self the term ' knowledge ' is suitable for that reason also that like knowledge the Self is self-illuminated. The objection that knowledge or consciousness cannot be an attribute inseparably connected with the essential nature of the Self as there is no consciousness in deep sleep and similar states is taken up in the next Sutra.</p>
+<p>31. Since there may be manifestation of that which exists ; as in the case of virile power and so on. The * but ' is meant to set the raised objection aside. The case may be that while consciousness is present also in deep sleep, and so on, it is manifested in the waking state only ; whence there would be no objection to viewing consciousness as an essential attribute of the Self. ' As in the case of virile power and the like.' Special substances such as the virile element are indeed present in the male child already, but then are not manifest, while later on they manifest themselves with advancing youth ; but all the same the possession of those substances is essential to the male being, not merely adventitious. For to be made up of seven elementary substances (viz. blood, humour, flesh, fat, marrow, bone, and semen) is an essential property of the body. That even in deep sleep and similar states the * I ' shines forth we have explained above. Consciousness is always there, but only in the waking state and in dreams it is observed to relate itself to objects. And that to be a subject of cognition, and so on, are essential attributes of the Self, we have also proved before. The conclusion, therefore, is that to be a knowing subject is the essential character of the Self. And that Self is of atomic size. The text ' when he has departed there is no consciousness ' (samgna. ; Brz. Up. II, 4, 12) does not declare that the released Self has no consciousness ; but only that in the case of that Self there is absent that knowledge (experience) of birth, death, and so on, which in the Sawsara state is caused by the connexion of the Self with the elements — as described in the preceding passage, ' that great being having risen from out these elements again perishes after them/ For the text as to the absence of samgna. after death must be interpreted in harmony with other texts describing the condition of the released soul, such as ' the seeing one does not see death nor illness nor pain ; the seeing one sees everything and obtains everything everywhere' (Kh. Up. VII, 25, 2) ; 'not remembering that body into which he was born — seeing these pleasures with the mind he rejoices ' (VIII, 12, 3 ; 5). The Sutras now proceed to refute the doctrine of the Self being (not a knower) but mere knowledge, and being omnipresent.</p>
+<p>32. There would result permanent consciousness or non-consciousness, or else limitative restriction to either. On the other view, i. e. on the view of the Self being omnipresent and mere knowledge, it would follow either that consciousness and also non-consciousness would permanently take place together everywhere ; or else that there would be definite permanent restriction to either of the two, i. e. either permanent consciousness or permanent non- consciousness. — If the omnipresent Self, consisting of mere knowledge only, were the cause of all that actual consciousness and non- consciousness on the part of Selfs which takes place in the world, it might be conceived either as the cause of both — i. e. consciousness and non-consciousness— and this would mean that there is everywhere and at all times simultaneous consciousness and non-consciousness. If, on the other hand, it were the cause of consciousness only, there would never and nowhere be unconsciousness of anything ; and if it were the cause of non-consciousness only, there would never and nowhere be consciousness of anything. On our view, on the other hand, the actually perceived distribution of consciousness and non-consciousness explains itself, since we hold the Self to abide within bodies only, so that naturally consciousness takes place there only, not anywhere else. — The view, finally (held by the Vaueshikas), of the consciousness of the Self depending on its organs (mind, senses, &amp;c. ; while the omnipresent Self is, apart from those organs, non-sentient, ^a^a), results in the same difficulties as the view criticised above ; for as all the Selfs are omnipresent they are in permanent conjunction with all organs ; and moreover it would follow that the adrzshfes (due to the actions of the different bodies) could not thus be held apart (but would cling to all Selfs, each of which is in contact with all bodies). Here terminates the adhikarawa of * the knower.'</p>
+<p>33. (The soul is) an agent, on account of Scripture (thus) having a purport. It has been shown that the individual Self is a knowing subject and atomic. Now the question arises whether that Self is an agent or, being itself non-active, erroneously ascribes to itself the activity of the non-sentient gu^as. The prima facie answer is that the individual Self is not an agent, since the sacred texts concerned with the Self declare that the Self does not act, while the gu;zas do act. Thus, e. g. in the Ka//zavalli, where the text at first denies of the individual Self all the attributes of Prakrzti, such as being born, ageing and dying (* he is not born, he does not die '), and then also denies that the Self is the agent in acts such as killing and the like, ' If the slayer thinks that he slays, if the slain thinks that he is slain, they both do not understand ; for this one does not slay, nor is that one slain' (II, 18). This means — if one thinks the Self to be the slayer one does not know the Self. And the Lord himself teaches that non-agency is the essential nature of the individual soul, and that it is mere delusion on the Selfs part to ascribe to itself agency. ' By the attributes (gu«a) of Prakrzti, actions are wrought all round.' He who is deluded by self-conceit thinks ' I am the agent ' ; ' when the seer beholds no other agent than the gunas ' ; ' Prakrzti is said to be the cause of all agency of causes and effects, whilst the soul is the cause of all enjoyment of pleasure and pain ' (Bha. Gi. Ill, 27 ; XIV, 19 ; XIII, 20).— The soul, therefore, is an enjoyer only, while all agency belongs to Prakr/ti. — To this the Sutra replies, 'an agent, on account of Scripture thus having a meaning.' The Self only is an agent, not the gu?zas, because thus only Scripture has a meaning. For the scriptural injunctions, such as ' he who desires the heavenly world is to sacrifice,' * He who desires Release is to meditate on Brahman,' and similar ones, enjoin action on him only who will enjoy the fruit 554 VED ANTA-S^TRAS. of the action — whether the heavenly world, or Release, or anything else. If a non-sentient thing were the agent, the injunction would not be addressed to another being (viz. to an intelligent being — to which it actually is addressed). The term '.yastra' (scriptural injunction) moreover comes from jas, to command, and commanding means impelling to action. But scriptural injunctions impel to action through giving rise to a certain conception (in the mind of the being addressed)t, and the non-sentient Pradhana cannot be made to conceive anything. Scripture therefore has a sense only, if we admit that none but the intelligent enjoyer of the fruit of the action is at the same time the agent. Thus the Purva Mimawsa declares 'the fruit of the injunction belongs to the agent' (III, 7, 18). The Purvapakshin had contended that the text * if the slayer thinks, &amp;c.,J proves the Self not to be the agent in the action of slaying ; but what the text really means is only that the Self as being eternal cannot be killed. The text, from Smrzti, which was alleged as proving that the guwas only possess active power, refers to the fact that in all activities lying within the sphere of the sawsara, the activity of the Self is due not to its own nature but to its contact with the different gunas. The activity of the gu^as, therefore, must be viewed not as permanent, but occasional only. In the same sense Smn'ti says * the reason is the connexion of the soul with the guwas, in its births, in good and evil wombs ' (Bha. Gi. XIII, ai). Similarly it is said there (XVIII, 16) that * he who through an untrained understanding looks upon the isolated Self as an agent, that man of perverted mind does not see ' ; the meaning being that, since it appears from a previous passage that the activity of the Self depends on five factors (as enumerated in si. 16), he who views the isolated Self to be an agent has no true insight.</p>
+<p>34. On account of taking and the declaration as to its moving about.</p>
+<p>The text beginning ' And as a great king,' &amp;c., declares that * the Self taking the pra^as moves about in its own body, according to its pleasure' (Bri. Up. II, i, 18), i. e. it teaches that the Self is active in taking to itself the pra^as and moving about in the body.</p>
+<p>35. And on account of the designation (of the Self as the agent) in actions. If not so, there would be change of grammatical expression. Because in the text ' Knowledge performs the sacrifice, it performs all works ' (Taitt. Up. II, 5) the Self is designated as the agent in all worldly and Vedic works, for this reason also the Self must be held to be an agent. And should it be said that the word ' knowledge ' in that text denotes not the Self, but the internal organ or buddhi, we point out that in that case there would be a change of grammatical expression, that is to say, as the buddhi is the instrument of action, the text would exhibit the instrumental case instead of the nominative case ' by knowledge, and so on ' (vi^Vzanena instead of vi^anam).</p>
+<p>36. (There would be) absence of definite rule, as in the case of consciousness. The Sutra points out a difficulty which arises on the view of the Self not being an agent. Sutra 32 has declared that if the Self were all-pervading it would follow that there would be no definite determination with regard to consciousness. Similarly, if the Self were not an agent but all activity belonged to Prakrzti, it would follow that as Prakrzti is a common possession of all souls, all actions would result in enjoyment (experience) on the part of all souls, or else on the part of none ; for as each Self is held to be omnipresent, they are all of them in equal proximity to all parts of the Pradhana. For the same reason it could not be maintained that the distribution of results between the different souls depends on the different internal organs which are joined to the souls ; for if the souls are omnipresent, no soul will be exclusively connected with any particular internal organ.</p>
+<p>37. On account of the inversion of power. If the internal organ were the agent, then — since it is 556 VEDANTA-S^TRAS. impossible that a being other than the agent should be the enjoyer of the fruit of the action — the power of enjoyment also would belong to the internal organ, and would consequently have to be denied of the Self. But if this were so, there would be no longer any proof for the existence of the Self; for they expressly teach that 'the person (i.e. the soul) exists, on account of the fact of enjoyment.'</p>
+<p>38. And on account of the absence of samadhi. If the internal organ were the agent, it would be such even in that final state of meditation, called samadhi, which is the instrument of Release. But that state consists therein that the meditating being realises its difference from Prakrz'ti, and this is a conception which Prakrtti itself (of which the internal organ is only a modification) cannot form.- The Self alone, therefore, is the agent. — But this would imply that the activity of the Self is never at rest! — Of this difficulty the next Sutra disposes.</p>
+<p>39. And as the carpenter, in both ways. The Self, although always provided with the instruments of action, such as the organ of speech, and so on, acts when it wishes to do so, and does not act when it does not wish to do so. Just as a carpenter, although having his axe and other implements ready at hand, works or does not work just as he pleases. — If the internal organ, on the contrary, were essentially active, it would constantly be acting, since as a non-intelligent being it could not be influenced by particular reasons for action, such as the desire for enjoyment. Here terminates the adhikara^a of ' the agent.'</p>
+<p>40. But from the highest, this being declared by Scripture.</p>
+<p>Is the activity of the individual soul independent (free), or does it depend on the highest Self? — It is free; for if it were dependent on the highest Self, the whole body of scriptural injunctions and prohibitions would be unmeaning. For commandments can be addressed to such agents only as are capable of entering on action or refraining from action, according to their own thought and will. This prima facie view is set aside by the Sutra. The activity of the individual soul proceeds from the highest Self as its cause. For Scripture teaches this. ' Entered within, the ruler of creatures, the Self of all' ; ' who dwelling in the Self is different from the Self, whom the Self does not know, whose body the Self is, who rules the Self from within, he is thy Self, the inward ruler, the immortal one.' Smriti teaches the same, ' I dwell within the heart of all; memory and knowledge as well as their loss come from me1 (Bha. Gf. XV, 15); 'The Lord, O Aignna, dwells in the heart of all creatures, whirling, by his mysterious power, all creatures as if mounted on a machine' (Bha. Gi. XVIII, 61). — But this view implies the meaninglessness of all scriptural injunctions and prohibitions! — To this the next Sutra replies.</p>
+<p>41. But with a view to the efforts made (the Lord makes the soul act) on account of the (thus resulting) non-meaninglessness of injunctions and prohibitions and the rest. The inwardly ruling highest Self promotes action in so far as it regards in the case of any action the volitional effort made by the individual soul, and then aids that effort by granting its favour or permission (anumati) ; action is not possible without permission on the part of the highest Self. In this way (i.e. since the action primarily depends on the volitional effort of the soul) injunctions and prohibitions are not devoid of meaning. The ( and the rest ' of the Sutra is meant to suggest the grace and punishments awarded by the Lord. — The case is analogous to that of property of which two men are joint owners. If one of these wishes to transfer that property to a third person he cannot do so without the permission of his partner, but that that permission is given is after all his own doing, and hence the fruit of the action (reward or anything) properly belongs to him only. — That, in the case of evil 558 VEDANTA-SCTRAS. actions, allowance of the action on the part of one able to stop it does not necessarily prove hardheartedness, we have shown above when explaining the Sankhya doctrine. — But there is a scriptural text. — ( He (the Lord) makes him whom he wishes to lead up from these worlds do a good deed, and the same makes him whom he wishes to lead down from these worlds do a bad deed ' (Kau. Up. Ill, 8) — which means that the Lord himself causes men to do good and evil actions, and this does not agree with the partial independence claimed above for the soul.- -The text quoted, we reply, does not apply to all agents, but means that the Lord, wishing to do a favour to those who are resolved on acting so as fully to please the highest Person, engenders in their minds a tendency towards highly virtuous actions, such as are means to attain to him ; while on the other hand, in order to punish those who are resolved on lines of action altogether displeasing to him, he engenders in their minds a delight in such actions as have a downward tendency and are obstacles in the way of the attainment of the Lord. Thus the Lord himself says, 'I am the origin of all, everything proceeds from me ; knowing this the wise worship me with love. To them ever devoted, worshipping me in love, I give that means of wisdom by which they attain to me. In mercy only to them, dwelling in their hearts, do I destroy the darkness born of ignorance, with the brilliant light of knowledge' (Bha. Gi. X, 8; 10-11). And further on the Lord — after having described 'demoniac ' people, in the passus beginning ' they declare the world to be without a Truth, without a resting-place, without a Ruler,' and ending ' malignantly hating me who abides in their own bodies and those of others ' — declares, * These evil and malign haters, most degraded of men, I hurl perpetually into transmigrations and into demoniac wombs ' (XVI, 8-I9). Here terminates the adhikara^a of ' that which depends on the Highest.'</p>
+<p>42. (The soul is) a part, on account of the declarations of difference and otherwise ; some also record (that Brahman is of) the nature of slaves, fishermen, and so on. The Sutras have declared that the individual soul is an agent, and as such dependent on the highest Person. The following question now arises — Is the individual soul absolutely different from Brahman? or is it nothing else than Brahman itself in so far as under the influence of error? or is it Brahman in so far as determined by a limiting adjunct (upadhi) ? or is it a part (amsa.) of Brahman ? — The doubt on this point is due to the disagreement of the scriptural texts. — But this whole matter has already been decided under Su. II, I, 22. — True. But as a difficulty presents itself on the ground of the conflicting nature of the texts — some asserting the difference and some the unity of the individual soul and Brahman — the matter is here more specially decided by its being proved that the soul is a part of Brahman. As long as this decision remains unsettled, the conclusions arrived at under the two Sutras referred to, viz. that the soul is non-different from Brahman and that Brahman is ' additional ' to the soul, are without a proper basis. Let it then first be said that the soul is absolutely different from Brahman, since texts such as c There are two, the one knowing, the other not knowing, both unborn, the one strong, the other weak* (*SVet. Up. I, 9) declare their difference. Texts which maintain the non-difference of a being which is knowing and another which is not knowing, if taken literally, convey a contradiction — as if one were to say, ' Water the ground with fire ' ! — and must therefore be understood in some secondary metaphorical sense. To hold that the individual soul is a part of Brahman does not explain matters ; for by a ' part * we understand that which constitutes part of the extension of something. If, then, the soul occupied part of the extension of Brahman, all its imperfections would belong to Brahman. Nor can the soul be a part of Brahman if we take * part ' to mean a piece (kha;^a) ; for Brahman does not admit of being divided into pieces, and moreover, the difficulties connected with the former interpretation would present themselves here also. That something absolutely different from something else should yet be a part of the latter cannot in fact be proved. Or else let it be said that the soul is Brahman affected by error (bhrama). For this is the teaching of texts such as ' Thou art that ' ; ' this Self is Brahman.' Those texts, on the other hand, which declare the difference of the two merely restate what is already established by perception and the other means of knowledge, and therefore are shown, by those texts the purport of which it is to teach non-duality not established by other means, to lie — like perception and the other means of knowledge themselves — within the sphere of Nescience. Or let it be assumed, in the third place, that the individual soul is Brahman as determined by a beginningless limiting adjunct (upadhi). For it is on this ground that Scripture teaches the Self to be Brahman. And that upadhi must not be said to be a mere erroneous imagination, for on that view the distinction of bondage, release, and so on, would be impossible. Against all these views the Sutra declares that the soul is a part of Brahman ; since there are declarations of difference and also ' otherwise/ i. e. declarations of unity. To the former class belong all those texts which dwell on the distinction of the creator and the creature, the ruler and the ruled, the all-knowing and the ignorant, the independent and the dependent, the pure and the impure, that which is endowed with holy qualities and that which possesses qualities of an opposite kind, the lord and the dependent. To the latter class belong such texts as ' Thou art that ' and * this Self is Brahman.' Some persons even record that Brahman is of the nature of slaves, fishermen, and so on. The Atharvawikas, that is to say, have the following text, ' Brahman are the slaves, Brahman are these fishers,' and so on ; and as Brahman there is said to comprise within itself all individual souls, the passage teaches general non-difference of the Self. In order, then, that texts of both these classes may be taken in their primary, literal sense, we must admit that the individual soul is a part of Brahman. Nor is it a fact that the declarations of difference refer to matters settled by other means of knowledge, such as perception and so on, and on that account are mere reiterations of something established otherwise (in consequence of which they would have no original proving force of their own, and would be sublated by the texts declaring non-duality). For the fact that the soul is created by Brahman, is ruled by it, constitutes its body, is subordinate to it, abides in it, is preserved by it, is absorbed by it, stands to it in the relation of a meditating devotee, and through its grace attains the different ends of man, viz. religious duty, wealth, pleasure and final release — all this and what is effected thereby, viz. the distinction of the soul and Brahman, does not fall within the cognisance of perception and the other means of proof, and hence is not established by something else. It is therefore not true that the texts declaring the creation of the world, and so on, are mere reiterations of differences established by other means of authoritative knowledge, and hence have for their purport to teach things that are false. — [Nor will it do to say that the texts declaring duality teach what indeed is not established by other means of knowledge but is erroneous.] * Brahman conceives the thought of differentiating itself, forms the resolution of becoming many, and accordingly creates the ether and the other elements, enters into them as individual soul, evolves all the different forms and names, takes upon himself all the pleasures and pains which spring from experiencing the infinite multitude of objects thus constituted, abides within and inwardly rules all beings, recognises itself in its ^iva-condition to be one with the universal causal Brahman, and finally accomplishes its release from the sa^sara and the body of sacred doctrine by which this release is effected ' — all this the Veda indeed declares, but its real purport is that all this is only true of a Brahman under the influence of an illusion, and therefore is unreal! — while at the same time Brahman is defined as that the essential nature of which is absolutely pure intelligence ! Truly, if such were the purport of the Veda, what</p>
+<p>[48] o o more would the Veda be than the idle talk of a person out of his mind ! Nor finally is there any good in the theory of the soul being Brahman in so far as determined by a limiting adjunct. For this view also is in conflict with the texts which distinguish Brahman as the ruling and the soul as the ruled principle, and so on. One and the same Devadatta does not become double as it were — a ruler on the one hand and a ruled subject on the other — because he is determined by the house in which he is, or by something else. In order to be able to account for the twofold designations of the soul, we must therefore admit that the soul is a part of Brahman.</p>
+<p>43. And on account of the mantra. ' One part (quarter) of it are all beings, three feet (quarters) of it are the Immortal in heaven' (Kh. Up. Ill, is, 6) — on account of this mantra also the soul must be held to be a part of Brahman. For the word ' foot ' denotes a part. As the individual souls are many the mantra uses the plural form ' all beings.' In the Sutra (42) the word ' part ' is in the singular, with a view to denote the whole class. For the same reason in II, 3, 18 also the word ' atman ' is in the singular. For that the individual Selfs are different from the Lord, and are many and eternal, is declared by texts such as 'He who, eternal and intelligent, fulfils the desires of many who likewise are eternal and intelligent' (Ka. Up. II, 5, 13). Since thus the plurality of the eternal individual Selfs rests on good authority, those who have an insight into the true nature of Selfs will discern without difficulty different characteristics distinguishing the individual Selfs, although all Selfs are alike in so far as having intelligence for their essential nature. Moreover the Sutra II, 3, 48 directly states the plurality of the individual Selfs.</p>
+<p>44. Moreover it is so stated in Smrzti. Smrzti moreover declares the individual soul to be a part of the highest Person, ' An eternal part of myself becomes the individual soul (^iva) in the world of life' (Bha. Gi. XV, 7). — For this reason also the soul must be held to be a part of Brahman. But if the soul is a part of Brahman, all the imperfections of the soul are Brahman's also ! — To this objection the next Sutra replies.</p>
+<p>45. But as in the case of light and so on. Not so is the highest. The 'but' discards the objection. — 'Like light and so on.' The individual soul is a part of the highest Self ; as the light issuing from a luminous thing such as fire or the sun is a part of that body ; or as the generic characteristics of a cow or horse, and the white or black colour of things so coloured, are attributes and hence parts of the things in which those attributes inhere ; or as the body is a part of an embodied being. For by a part we understand that which constitutes one place (de^a) of some thing, and hence a distinguishing attribute (vijeshawa) is a part of the thing distinguished by that attribute. Hence those analysing a thing of that kind discriminate between the distinguishing element or part of it, and the distinguished element or part. Now although the distinguishing attribute and the thing distinguished thereby stand to each other in the relation of part and whole, yet we observe them to differ in essential character. Hence there is no contradiction between the individual and the highest Self — the former of which is a vi^esha^a of the latter — standing to each other in the relation of part and whole, and their being at the same time of essentially different nature. This the Sutra declares c not so is the highest/ i. e. the highest Self is not of the same nature as the individual soul. For as the luminous body is of a nature different from that of its light, thus the highest Self differs from the individual soul which is a part of it. It is this difference of character — due to the individual soul being the distinguishing element and the highest Self being the substance distinguished thereby — to which all those texts refer which declare difference. Those texts, on the other hand, which declare non-difference are</p>
+<p>O o 2 564 VEDANTA-sOTRAS. based on the circumstance that attributes which are incapable of separate existence are ultimately bound to the substance which they distinguish, and hence are fundamentally valid. That in declarations such as ' Thou art that ' and ' this Self is Brahman/ the words thou and Self, no less than the words that and Brahman, denote Brahman in so far as having the individual souls for its body, and that thus the two sets of words denote fundamentally one and the same thing, has been explained previously.</p>
+<p>46. And Smrz'ti texts declare this. That the world and Brahman stand to each other in the relation of part and whole, the former being like the light and the latter like the luminous body, or the former being like the power and the latter like that in which the power inheres, or the former being like the body and the latter like the soul ; this Para^ara also and other Smrzti writers declare, 'As the light of a fire which abides in one place only spreads all around, thus this whole world is the power (jakti) of the highest Brahman.' The ' and ' in the Sutra implies that scriptural texts also (' of whom the Self is the body ' and others) declare that the individual Self is a part of Brahman in so far as it is its body. But if all individual souls are equal in so far as being alike parts of Brahman, alike actuated by Brahman, and alike knowing subjects, what is the reason that, as Scripture teaches, some of them are allowed to read the Veda and act according to its injunctions, while others are excluded therefrom ; and again that some are to see, feel, and so on, while others are excluded from these privileges? — This question is answered by the next Sutra.</p>
+<p>47. Permission and exclusion (result) from connexion with a body ; as in the case of light and so on. Although all souls are essentially of the same nature in so far as they are parts of Brahman, knowing subjects and so on, the permissions and exclusions referred to are possible for the reason that each individual soul is joined to some particular body, pure or impure, whether of a Brahma^a or Kshattriya or VaLrya or Sudra, and so on. ' As in the case of fire and so on.' All fire is of the same kind, and yet one willingly fetches fire from the house of a Brahma^a, while one shuns fire from a place where dead bodies are burnt. And from a Brahma^a one accepts food without any objection, while one refuses food from a low person. 48. And on account of non-connectedness there is no confusion. Although the souls, as being parts of Brahman and so on, are of essentially the same character, they are actually separate, for each of them is of atomic size and resides in a separate body. For this reason there is no confusion or mixing up of the individual spheres of enjoyment and experience. The Sutrakara introduces this reference to an advantage of his own view of things, in order to intimate that the views of the soul being Brahman deluded or else Brahman affected by a limiting adjunct are on their part incapable of explaining how it is that the experiences of the individual Self and the highest Self, and of the several individual Selfs, are not mixed up. But may not, on the view of the soul being Brahman deluded, the distinction of the several spheres of experience be explained by means of the difference of the limiting adjuncts presented by Nescience? — This the next Sutra negatives.</p>
+<p>49. And it is a mere apparent argument. The argumentation by which it is sought to prove that that being whose nature is constituted by absolutely uniform light, i. e. intelligence, is differentiated by limiting adjuncts which presuppose an obscuration of that essential nature, is a mere apparent (fallacious) one. For, as we have shown before, obscuration of the light of that which is nothing but light means destruction of that light. — If we<sup id="fnref:p579-1"><a class="footnote-ref" href="#fn:p579-1">2</a></sup> 566 VEDANTA-SfjTRAS. the Sutra is meant to point out that that doctrine, moreover, is in conflict with texts such as ' thinking himself to be different from the Mover ' (Svet. Up. I, 6) ; ' there are two unborn ones, one a ruler, the other not a ruler ' (I, 9) ; 'of those two one eats the sweet fruit ' (V, 6) ; and others. For even if difference is due to upadhis which are the figment of Nescience, there is no escaping the conclusion that the spheres of experience must be mixed up, since the theory admits that the thing itself with which all the limiting adjuncts connect themselves is one only. But this cannot be urged against the theory of the individual soul being Brahman in so far as determined by real limiting adjuncts ; for on that view we may explain the difference of spheres of experience as due to the beginningless adr/sh/as which are the cause of the difference of the limiting adjuncts ! — To this the next Sutra replies.</p>
+<p>50. On account of the non-determination of the adrzsh/as. As the adrzsh/as also which are the causes of the series of upadhis have for their substrate Brahman itself, there is no reason for their definite allotment (to definite individual souls), and hence again there is no definite separation of the spheres of experience. For the limiting adjuncts as well as the adnshtes cannot by their connexion with Brahman split up Brahman itself which is essentially one.</p>
+<p>51. And it is thus also in the case of purposes and so on.</p>
+<p>For the same reason there can be no definite restriction in the case of purposes and so on which are the causes of the different adrzsh/as. (For they also cannot introduce plurality into Brahman that is fundamentally one.)</p>
+<p>52. Should it be said (that that is possible) owing to the difference of place ; we deny this, on account of (all upadhis) being within (all places).</p>
+<p>Although Brahman is one. only and not to be split by the several limiting adjuncts with which it is connected, yet the separation of the spheres of enjoyment is not impossible since the places of Brahman which are connected with the upadhis are distinct. — This the Sutra negatives on the ground that, as the upadhis move here and there and hence all places enter into connexion with all upadhis, the mixing up of spheres of enjoyment cannot be avoided. And even if the upadhis were connected with different places, the pain connected with some particular place would affect the whole of Brahman which is one only. — The two Sutras II, 3, 32 and 37 have stated an objection against those who, without taking their stand on the Veda, held the view of an all-pervading soul. The Sutras II, 3, 50 and ff., on the other hand, combat the view of those who, while basing their doctrine on the Veda, teach the absolute unity of the Self. — Here terminates the adhikara^a of ' the part/</p>
+<p><em>Scan pages 546–581 of the <a href="https://archive.org/details/vedntasutrastr03badauoft">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p554-1">
+<p>Pra^apati sent forth all creatures ' ; * All these creatures have their root in the True, they abide in the True, they rest on the True' (Kh. Up. VI, 8, 6) ; * From whence these beings are produced' (Taitt. Up. Ill, i, i). As these pas-</p>
+<p>sages declare the origination of the world inclusive of sen-</p>
+<p>tient beings, we conclude that the souls also originate. Nor must this be objected to on the ground that from the fact that Brahman is eternal, and the other fact that texts&#160;<a class="footnote-backref" href="#fnref:p554-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p579-1">
+<p>accept as the reading of the Sutra * abhara/z ' (in plural) the meaning is that the various reasons set forth by the adherents of that doctrine are all of them fallacious. The ' and ' of&#160;<a class="footnote-backref" href="#fnref:p579-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="second-pada-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. SECOND PADA (2)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. SECOND PADA (2)
+</div>
+</div>
+</a>
+<a href="fourth-pada-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. FOURTH PADA (2)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. FOURTH PADA (2)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

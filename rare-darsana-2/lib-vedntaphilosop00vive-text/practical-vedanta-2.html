@@ -1,0 +1,917 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-vedntaphilosop00vive-text/practical-vedanta-2.html">
+<link rel="prev" href="practical-vedanta.html">
+<link rel="next" href="practical-vedanta-3.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e059dc87bc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>13. PRACTICAL VEDANTA (2) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#131-practical-vedanta-2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+13. PRACTICAL VEDANTA (2)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Vedânta philosophy; lectures by the Swâmi Vivekânanda on jnâna yoga (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-song-of-the-sannyasin.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE SONG OF THE SANNYASIN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-necessity-of-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE NECESSITY OF RELIGION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-real-nature-of-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE REAL NATURE OF MAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="maya-and-illusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. MAYA AND ILLUSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="maya-and-the-evolution-of-the-conception-of-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. MAYA AND THE EVOLUTION OF THE CONCEPTION OF GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="maya-and-freedom.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. MAYA AND FREEDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-absolute-and-manifestation.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE ABSOLUTE AND MANIFESTATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="unity-in-diversity.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. UNITY IN DIVERSITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="god-in-everything.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. GOD IN EVERYTHING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="realization.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. REALIZATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-freedom-of-the-soul.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE FREEDOM OF THE SOUL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="practical-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. PRACTICAL VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+13. PRACTICAL VEDANTA (2)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="practical-vedanta-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+13. PRACTICAL VEDANTA (2)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131-practical-vedanta-2" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 PRACTICAL VEDANTA (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="practical-vedanta-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. PRACTICAL VEDANTA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="practical-vedanta-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. PRACTICAL VEDANTA (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedanta-in-all-its-phases.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. VEDANTA IN ALL ITS PHASES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. VEDANTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131-practical-vedanta-2" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 PRACTICAL VEDANTA (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-13-practical-vedanta-2">Chapter 13: PRACTICAL VEDANTA (2)<a class="headerlink" href="#chapter-13-practical-vedanta-2" title="Permanent link">&para;</a></h1>
+<h2 id="131-practical-vedanta-2">13.1 PRACTICAL VEDANTA (2)<a class="headerlink" href="#131-practical-vedanta-2" title="Permanent link">&para;</a></h2>
+<p>I WILL read to you a very ancient story from the</p>
+<p>Upanishad, how Chandogya knowledge came is very crude, but we</p>
+<p>The form boy.</p>
+<p>of the story</p>
+<p>A young boy it contains a principle. shall find that said to his mother, "I am going to study the Vedas. Tell me the name of my father, and my caste."</p>
+<p>The mother was woman, married and</p>
+<p>India not the child of a woman who has not been married is considered an outcast; he for anything, he is not fit unable to be recognized, much less is he competent to</p>
+<p>\: "My child,</p>
+<p>So the poor mother said study the Vedas. I do not know the name of your</p>
+<p>I was family.</p>
+<p>; I had to serve in many places</p>
+<p>; I do not know service who your father is, but my name is Jabala."</p>
+<p>The child went to the college of sages, and there he was asked</p>
+<p>He asked to be taken as a student, the same question. and they in turn asked him: "Say child, what is the name of your father, and what</p>
+<p>The is your caste?" boy repeated what he had heard from mother.</p>
+<p>his</p>
+<p>I asked my mother the question, and this was "Sir,</p>
+<p>Most of the sages were disappointed at her answer." the answer, and did not know what to say, but one of</p>
+<p>222 them stood up and asked the boy to come to him, and</p>
+<p>\: "My boy you have not swerved from the truth said you have not swerved from the path of righteousness, so you are a and is what called a Brahmin, this</p>
+<p>So he kept the boy Brahmin, and I will teach you." with him and educated him; and because he had told</p>
+<p>Satyakama—^the a new name gave him truth, "truth desiring." Now come some of the peculiar methods of ancient</p>
+<p>This teacher gave Satyakama four huneducation. dred lean, weak cows to take care of, and sent him to</p>
+<p>There he went and lived for some time.</p>
+<p>forest. The teacher had told him to come back when there</p>
+<p>So after a few years, were one thousand in the herd.</p>
+<p>telling him Satyakama heard a big bull in the herd "We are a thousand now</p>
+<p>; take us back to your teacher. I will teach you a little of Brahman."</p>
+<p>"Say on, sir,"</p>
+<p>Then the bull said, "The east said Satyakama.</p>
+<p>is a part of the Lord, so is the west, so is the south, so</p>
+<p>The the north.</p>
+<p>four cardinal points are four parts</p>
+<p>You will be taught by the of Brahman.</p>
+<p>Fire fire." was the great symbol in those days, and every student had to procure fire and make offerings.</p>
+<p>So Satyakama came and after performing oblation, and back, his worshipping at the fire, he was it, when sitting near from the fire came a voice, "O Satyakama."</p>
+<p>"Speak</p>
+<p>Perhaps you may remember Lord," said Satyakama. a very similar story in the Old Testament, how Samuel</p>
+<p>"O Satyakama, I am come heard a mysterious voice. to teach you a little of Brahman.</p>
+<p>This earth is a portion of that Brahman.</p>
+<p>The sky and the heaven are a portion of Him.</p>
+<p>The ocean is a part of that Brahman." Then the fire said that a certain bird would teach him</p>
+<p>Satyakama continued on his journey, and something. when he had performed evening there his sacrifice, came a swan who will teach you something said, "I worship, O</p>
+<p>Brahman.</p>
+<p>which you</p>
+<p>This about fire</p>
+<p>The sun is a is a part of that Brahman. Satyakama, part, the moon is a part, the lightning is a part of that</p>
+<p>A bird called Madgu will tell you another Brahman.</p>
+<p>The next evening that bird came, and a similar part." voice was heard by Satyakama, "I will tell you something about Brahman.</p>
+<p>is a part of Brahman,</p>
+<p>Breath is a part, hearing is a part, the mind is a part." sight Then the boy returned to his teacher, and the teacher saw him from a is what he distance, and this said, a knower of Brahman." "Boy, thy shines face like Then the boy asked the teacher to teach him more, and said: "You have known some part of the truth already." Now, from allegories, what apart these bull taught, what fire taught, and what these others taught, we see the tendency of the thought and the direction great idea of which we</p>
+<p>The in which going. here see the germs, is, that all these voices are inside</p>
+<p>As we read on we shall find how ourselves.</p>
+<p>is at last made clear that the voice is here in the heart, and he was student understands time that this all explanation was not corhearing the truth, but his was from interpreting voice rect. external world, while all the time the voice was inside</p>
+<p>The second idea that comes, is that of making him. the knowledge of the Brahman practical.</p>
+<p>It is always possibilities of religion, and we seeking the practical find in reading these stories how is becoming more</p>
+<p>The is shown and more every practical day.</p>
+<p>idea were through everything with which students</p>
+<p>The fire with which they were worshipping familiar.</p>
+<p>is a part of Brahman, was that Brahman.</p>
+<p>This earth and so on. The next story belongs to a disciple of this Satyakama, who went to be taught by him and dwelt near</p>
+<p>Now him</p>
+<p>Satyakama away some went for time. somewhere, and the student became very down-hearted, so that when the teacher's wife came and asked boy why he was not eating, the boy said: 'T am too unhappy eat," and then a voice from the fire he was</p>
+<p>Brahman.</p>
+<p>worshipping, saying:</p>
+<p>''This life</p>
+<p>Know Brahman is the ether, and Brahman is space.</p>
+<p>"I know, is Brahman, Brahman.''</p>
+<p>but that sir, life that He is space and that He is ether I do not know." What</p>
+<p>Then the is meant by ether space.</p>
+<p>infinite fire taught him the duties of the householder.</p>
+<p>"This earth, this food, this fire and this sun, whom you wor-</p>
+<p>He who inhabits these ship, are forms of Brahman.</p>
+<p>He who knows this and meditates is within you all. on Him, sins vanish and he has long life and all his</p>
+<p>He who lives in the cardinal points, becomes happy.</p>
+<p>He who I am He.</p>
+<p>breath, and lives</p>
+<p>I am He." ether, in the heavens, and in the lightning, Here too we see the same idea of practical religion. That which they were worshipping as the fire, the sun, the moon, and so forth, the voice with which they are takes up subject, and it, and familiar, explains it a higher meaning, and that gives is the real practiside of Vedanta.</p>
+<p>It does not destroy the world, cal but it explains it does not destroy the person, but it does not destroy the individuality, but explains showing explains individuality.</p>
+<p>real does not show that this world is vain, and does not says understand what this world exist, but it may not hurt you.</p>
+<p>The voice did not say to that Satyakama fire which he was worshipping that was all wrong, or the sun, or the moon, or the lightning, or anything else, but it showed him that the same spirit which is inside the sun, the moon, the lightning, lire, and the earth, in him, so that everything became transformed, as it were, to the eyes of Satya-</p>
+<p>The kama.</p>
+<p>which was merely material fire fire to make a new in which assumes before oblations,</p>
+<p>The earth has aspect, and becomes the Lord really. become transformed, life has become transformed, the the moon, everything sun, lightning, stars, becomes</p>
+<p>Their transformed, nature deified.</p>
+<p>real</p>
+<p>For we must know known.</p>
+<p>the theme that Vedanta is to see the Lord in everything, to see things in their real nature, not as they appear to be. Then another lesson is taught which is very peculiar.</p>
+<p>He is **He who shines through the eyes is Brahman. the beautiful one, He</p>
+<p>He shines is the shining one.</p>
+<p>these worlds."</p>
+<p>certain peculiar light, all to the pure man commentator says, which comes in the eyes meant here, and light said that when a man such pure, shine light will his eyes, and that light belongs really to the soul within which is the same light which is everywhere. shining in the planets, in the stars, and suns.</p>
+<p>The other thing to you is about that read will some peculiar doctrines of these ancient Upanishads, birth and death and</p>
+<p>Perhaps about will went king you.</p>
+<p>Svetaketu interest him, "Do you Panchdlas, and the king asked there</p>
+<p>Do you know know where people go when they die?</p>
+<p>Do you know why whether they come back or not?</p>
+<p>full, and why this earth does not become it does not</p>
+<p>The boy become empty?"</p>
+<p>did not replied that know</p>
+<p>Then he went to his father and asked him the</p>
+<p>The same</p>
+<p>"I do not know,"</p>
+<p>questions.</p>
+<p>father said,</p>
+<p>The king said and they both returned to the king. this knowledge was never among the it was priests, only among the kings, and that is why the king rules this man served the king for some</p>
+<p>But the world. time, and last the king said he would teach him. *'0 Gautama, that you worship outside fire low</p>
+<p>This very things.</p>
+<p>earth that state itself</p>
+<p>The air</p>
+<p>The night great symbol of its fuel.</p>
+<p>fire.</p>
+<p>The its smoke.</p>
+<p>Its flame is the cardinal points.</p>
+<p>is inhabited by darkness. lower part</p>
+<p>In this fire the gods pour the oblation, the rain out of which comes</p>
+<p>You need not make oblation to that food.</p>
+<p>little fire; the whole world fire, and that this oblation, this</p>
+<p>The gods, and the is continually going on. worship,</p>
+<p>Man, O Gautama, angels, everybody is worshipping.</p>
+<p>We get is the greatest symbol of fire, the body of man. the idea becoming practical once more, the Brahman</p>
+<p>And the one idea that runs through all coming down.</p>
+<p>symbolism these symbolical invented stories that may be good, and but symbols helpful, better exist than any you</p>
+<p>If you want already can invent. invent an image to worship God, a better image still exists, the living man.</p>
+<p>If you want to build a temple to worship God, that may be good, but a better one, a much higher one, exists, the human body. We must remember that the Vedas have two parts,</p>
+<p>By that the ceremonial and the knowledge portions. time ceremonials had become so intricate and multiit was almost hopeless to disentangle them plied that and</p>
+<p>Upanishads ceremonials are almost done away with, but gently, by explaining them.</p>
+<p>they had oblations and times see that old these sacrifices, but here the philosophers come, and they, instead of snatching their symbols from the hands of the ignorant, instead of taking the negative position modern which unfortunately, general find gave them reforms, something take their place. Here</p>
+<p>But here is the symbol of fire, very good.</p>
+<p>What a grand, great symanother symbol, the earth.</p>
+<p>Here is this little temple, but the whole universe bol a man can</p>
+<p>There temple;</p>
+<p>worship anywhere. are the peculiar figures that men draw on the earth, and build altars, but here is the greatest of altars, the living conscious human body, and worship here is far greater than the worship of any dead symbols. We now come</p>
+<p>I do not peculiar doctrine. understand much can make you myself.</p>
+<p>When a something out of will read to you. man who has meditated, and purified himself, and got from knowledge, then goes dies, light, first light to day, from day to the light half of the moon, from that to the six months when the sun goes to the north, from the months to the year, from the year to the sun, from the sun to the moon, from the moon to</p>
+<p>229 lightning, and when he comes to the sphere lightning he meets a person who is not a man, and that person helps him to meet Brahman, to meet God.</p>
+<p>When sages and know- This is the path of the gods.</p>
+<p>die they go that way and they do not ing persons</p>
+<p>What is meant by this month and year and return.</p>
+<p>Each things, no one understands these clearly. all one makes his own meaning, and a good many say it is</p>
+<p>What is meant by going to the world all nonsense.</p>
+<p>this person who the moon, and sun, and comes to help the Soul after it has reached the spheres light, no one knows.</p>
+<p>There has been a peculiar idea among the Hindus that the moon is a state of life, and we will see how life has come from the moon, it has rained from the moon upon this earth.</p>
+<p>Those to knowledge, but have done that have not attained good work in this life, when they die, first go through smoke, then night, then to the dark days, fifteen then the six months when the sun goes to the south, from that they go region of the forefathers, the moon, and then then region of ether, there they become the food of the gods, and are born</p>
+<p>There they live as long as their good works as gods.</p>
+<p>And when the efifect of the good work will permit. has been finished they come back.</p>
+<p>They first become ether, and then air, and then smoke, then mist, then cloud, and then get hold of raindrops, and fall upon the earth, get into food, are eaten up by human beings, and then become their children.</p>
+<p>Those whose works have been very good take birth in very good families, and those whose works have been bad take very bad</p>
+<p>The animals are always dying, and are conbirths.</p>
+<p>That is why this earth tinually coming in this earth. is not full, and not empty. Several ideas we can get also from this, and later on, perhaps, we shall be able to understand it better, and we can speculate a little upon what they mean.</p>
+<p>part, how those who have been The in heaven last clearer perhaps than the are returning, part, first but the whole idea seems to be is no this, that there</p>
+<p>Now some permanent heaven without realizing God. people who have not realized God, but have done good work with the view of enjoying world, this thereof, when they die go through this and results heaven, and they reach they that place, until there are born in the same way as we are here, as children of the gods, and they live there as long as their good</p>
+<p>Out of this comes one basic idea works will permit. of the Vedanta, that everything which has name and form</p>
+<p>This earth is transient, because is transient. has name and form, and so the heavens must be transient, because there also the name and form remain. A heaven which was eternal would be contradictory in earth cannot be eternal; because terms, just has name and form must begin everything that time, and</p>
+<p>These time.</p>
+<p>are time, exist finish settled doctrines with the Vedanta, and the heavens are given up. We have seen in the Samhita how the other idea eternal, much the same as the was that heaven was is prevalent in Europe among Mohammeidea which</p>
+<p>The Mohammedans dans and concretize</p>
+<p>Christians.</p>
+<p>They say is a place where there it a little more. are gardens, beneath which rivers run.</p>
+<p>In the desert of Arabia water is something which is very desirable, so the Mohammedan always conceives his heaven as</p>
+<p>I was born in a country where there full of water.</p>
+<p>six months</p>
+<p>I would every think are rain year. of heaven, I suppose, as a dry place, and so would the</p>
+<p>These heavens in the Samhita por- English people.</p>
+<p>the departed have bodies tion are eternal;</p>
+<p>beautiful forefathers, and are happy and live with ever their fathers, and</p>
+<p>There they meet with their afterwards.</p>
+<p>relatives, and lead very much the same children, and life as here, only much happier.</p>
+<p>All difficulties and obstructions to happiness in this life will vanish, and its good parts and enjoyments will be all left. But however comfortable mankind may consider this, which and something something there truth</p>
+<p>There are cases where truth is not which is comfort.</p>
+<p>Human nature comfortable until we reach the climax.</p>
+<p>doing very goes something, conservative. and once having done that something it hard it finds</p>
+<p>The mind will not allow new thoughts to get out of it. to come, because they give pain.</p>
+<p>in the Upanishads, we So here, see a tremendous departure made.</p>
+<p>declared these heavens, that where men to go and used with ancestors live everything which cannot be permanent, seeing that has nam.e and form must</p>
+<p>If there arc heavens die.</p>
+<p>these heavens must vanish with forms, in course of it may be millions of years, but there must come time a time when they will have to go.</p>
+<p>Another idea by souls must come this time has appeared, that these back to this earth, that these heavens are places where they enjoy the results of their good works, and after they come back these are finished effects into this</p>
+<p>One clear from earth again.</p>
+<p>idea that life this, mankind had a perception of the philosophy of causa-</p>
+<p>Later on we tion even at that early time.</p>
+<p>shall see how our philosophers bring that out in the language of philosophy and logic, but here is almost in the</p>
+<p>One thing you may remark in language of children. reading these books, that all internal perception. If you ask me if this can be practical, my answer is</p>
+<p>You first, and philosophical next. has been practical perceived and can things have been see that these first, and then written.</p>
+<p>This world spoke to realized the early thinkers, birds spoke to them, animals spoke to them, the sun, the moon spoke to them, and bit by and they things got heart realized into bit nature, not by cogitation, not by the force of logic, not by picking the brains of others and making a big is the fashion in modern times, not as book, as</p>
+<p>I do, writings and making a taking up one their but by investigation and lecture;</p>
+<p>patient discovery.</p>
+<p>essential method was practice, and will be Its most</p>
+<p>Religion always always.</p>
+<p>practical will</p>
+<p>There never was or will be any theological science.</p>
+<p>and knowledge religion.</p>
+<p>practice after-first,</p>
+<p>The idea that these souls come back is already wards.</p>
+<p>Those persons who do good work with there.</p>
+<p>is not permaidea of a result, get it, but the result</p>
+<p>There we get the idea of causation very beautinent.</p>
+<p>only commenforward, put that fully effect</p>
+<p>What the cause is, so the effect surate with the cause.</p>
+<p>The cause being effect must be will finite,</p>
+<p>If the cause is eternal the effect can be eternal. finite.</p>
+<p>233 all these causes, doing good work, and but all other and such cannot only things, are causes, finite produce infinite result. We come to the other side of the question, that as there cannot be an eternal heaven, there cannot be an</p>
+<p>I am a hell, on the same grounds.</p>
+<p>Suppose eternal very wicked man.</p>
+<p>Suppose I do evil every minute of</p>
+<p>Still this whole life here, compared this life of mine. to my eternal</p>
+<p>If there be an eternal is nothing.</p>
+<p>life, it will mean that there is an infinite effect punishment</p>
+<p>The infinite effect of my produced by a finite cause. work will be produced by the finite cause of this life, and shall have a finite cause for this infinite result all my which cannot be.</p>
+<p>I do good</p>
+<p>I cannot life it would be making the same have an infinite heaven</p>
+<p>But there is the third course, for those who mistake. have known for those who have truth, realized.</p>
+<p>is the only way to get out, as That it were, beyond of mdya, realize what is, and this veil truth Upanishads indicate what line these are taking, what is meant by realizing the truth. It means neither good recognizing nor bad, but knowing all as coming from the Self</p>
+<p>; self is in every-</p>
+<p>It means denying the universe; closing your thing.</p>
+<p>the Lord in heaven and eyes;</p>
+<p>seeing also;</p>
+<p>hell seeing the Lord in life and in death also.</p>
+<p>This is the line which thought is taking in the passage</p>
+<p>I have just read to you, how this earth is a symbol of itself the Lord, how the sky is said to be the Lord, how the place we</p>
+<p>Everything to be the Lord.</p>
+<p>said fill</p>
+<p>And this is to be seen, realized, not simply Brahman.</p>
+<p>thought can talked about, about.</p>
+<p>see 234 that when the logical consequence soul has realized that everything in this universe, every place full of the Lord, of Brahman;</p>
+<p>it will not mean anything to that soul whether it goes to heaven, or hell, or any-</p>
+<p>It does not mean anything to it whether where.</p>
+<p>it be born again on this earth, or in heaven.</p>
+<p>These have ceased to have any meaning, because for the soul that has realized real nature, every place is the same, its every place is the temple of the Lord, every place has become holy, and the presence of the Lord all that</p>
+<p>Neither good it sees in heaven, or hell, or anywhere. nor nor one bad, neither death;</p>
+<p>only</p>
+<p>Infinite life Brahman exists for that soul. When a man has arrived at that perception according to the Vedanta, he has become free, and, says the Vedanta, that is the only man who is fit to live in this</p>
+<p>The man who sees evil, how</p>
+<p>Others are not. world. can he this world?</p>
+<p>His is a misery;</p>
+<p>live life</p>
+<p>The man who sees dangers is a mass of misery here.</p>
+<p>is a misery; the man who here, his sees death, life</p>
+<p>That man alone can live in this is a misery. his life</p>
+<p>I am life, and world, he alone can say: *T enjoy this life,'' who has seen the truth, and the happy in this</p>
+<p>By the bye,</p>
+<p>I may tell you that truth in everything. the idea of hell does not occur in the Vedas anywhere.</p>
+<p>Purdnas, much It comes with into</p>
+<p>India later. The worst punishment described in the Vedas is coming</p>
+<p>From back here, having another chance on this earth. the very first we see the idea is taking the impersonal</p>
+<p>The ideas of punishment and reward are very turn. material, and they are only consonant with the idea of a human God, a being who loves one and not another.</p>
+<p>235 as we</p>
+<p>Punishment and reward only are just</p>
+<p>They admissible with the existence of such a God. had such a God in the Samhita, and there we find the idea of fear entering, but as soon as we come to the Upanishads the idea of fear vanishes, and the impersonal idea takes its place, and it is naturally the hardest understand, impersonal every thing idea, this</p>
+<p>Man is always clinging on to the person. country. On the other hand the Impersonal God is a Hving</p>
+<p>The difference between God, personal</p>
+<p>Principle. and impersonal is this, that the personal is only a little man, and the impersonal idea is that he is the animal, the angel, and yet something more which the man, we cannot see, because impersonality involves all persum-total personality sonality, all infinitely more universe, and the one besides. fire coming into the world is manifesting itself in so many forms, and yet is infinitely more besides."</p>
+<p>Such is the Impersonal. We want to worship a living God.</p>
+<p>I have seen all my nothing but God</p>
+<p>To see life, nor have you. this chair you first see God, and then the chair, in and through Him.</p>
+<p>is there day and night, saying</p>
+<p>The moment you say "I am" you are knowing</p>
+<p>Where find God shall you go if you existence. cannot see Him in your own hearts, in living beings, in the man working in the street ?</p>
+<p>"Thou art the man, Thou art the woman. Thou art the girl, and Thou art</p>
+<p>Thou art the old man tottering on a stick. the boy. Thou art the young man walking in the pride of his strength."</p>
+<p>exists, a wonderful all that living God, who only</p>
+<p>Fact</p>
+<p>Universe.</p>
+<p>This seems to many to be a very terrible contradiction to</p>
+<p>God, who behind sometraditional lives veil where and whom nobody ever sees.</p>
+<p>The priests only if we follow them, listen to give us an assurance that their admonitions and walk in the way they mark out for us—then when we die, they will give us a passport, and we may happen of God!</p>
+<p>face see What are all these heaven ideas but simply modifications of this nonsenical priestcraft ? Of course the impersonal idea is very destructive; it takes away all trade from the priests, all churches and temples</p>
+<p>If they taught this imperwill vanish.</p>
+<p>occupation would be people sonal idea their</p>
+<p>Yet we have unselfishly, without gone.</p>
+<p>teach so am</p>
+<p>I; who obeys</p>
+<p>You are God and priestcraft.</p>
+<p>Who worships whom? whom?</p>
+<p>You are the highest temple of God;</p>
+<p>I would rather worship you than any</p>
+<p>Why are these people temple or any image or bible.</p>
+<p>They are like fish so contradictory in their thought?</p>
+<p>They say we are hardslipping through our fingers.</p>
+<p>Very good.</p>
+<p>But what is more headed practical men. practical than worshipping here, worshipping you?</p>
+<p>I know you</p>
+<p>The you, and are God.</p>
+<p>you, see feel Mohammedan says there</p>
+<p>The is no Gk)d but Allah.</p>
+<p>God</p>
+<p>It may Vedanta man.</p>
+<p>but says there frighten many of you, but you will understand it by-</p>
+<p>The living God is within you, and yet you and-by. are building churches and temples and believing all</p>
+<p>The only God to worsorts of imaginary nonsense. ship is the human soul, or the human body.</p>
+<p>Of course all animals are temples, but man is the highest, the Taj Mahal of temples.</p>
+<p>If I cannot worship that, no</p>
+<p>The moment Other temple will be of any advantage.</p>
+<p>realized God the temple of every I have sitting human body, the moment</p>
+<p>I stand in reverence before really see God, the moment every human being, and that feeling comes to me, that moment I am free from bondage, everything vanishes, and I am free.</p>
+<p>is practical, the most practical of This all worship. It does not have anything to do with theorizing and</p>
+<p>; yet, if you tell it to most men, it frightens speculation</p>
+<p>They go on theoriz-</p>
+<p>They say them.</p>
+<p>it is not right. ing about ideas their grandfathers told them, and their forefathers six thousand years ago, that a God somesomebody was where heaven</p>
+<p>God.</p>
+<p>that told Since that time we have only theories.</p>
+<p>This is practicality according to them, and our ideas are impractical. Each one must have his way, says the Vedanta, but</p>
+<p>The worship of a god in heaven, and this is the ideal. all these things, are not bad, but they are only steps towards the truth, and not the truth</p>
+<p>They are itself. good and and some wonderful are beautiful, ideas there, but the Vedanta says at every point</p>
+<p>\: *'My friend, Him whom you are worshipping as unknown I worship</p>
+<p>Whom you are worshipping as unknown and as thee. trying to seek throughout the universe. He has been</p>
+<p>You are living through Him. there all the time.</p>
+<p>**Him whom is the eternal witness of the universe." all the Vedas worship, nay, more, He who is always</p>
+<p>T,' He present whole eternal existing, universe exists.</p>
+<p>is the light of the universe. the *r were not in you, you would not see the sun, everything would be a dark mass for you, non-exist-</p>
+<p>He shining, you see the world," ence. One question is generally asked and this, that this may to a tremendous amount of lead difficulty.</p>
+<p>I am God, whatever I do Every one of us will think is good; God can do no</p>
+<p>In the or think evil.</p>
+<p>first even taking danger misinterpretation place, this for granted, can it be proved that on the other side</p>
+<p>They have been worthe same danger does not exist ? shipping a God in heaven separate from them, and of whom they are so much afraid.</p>
+<p>They have come in shaking with fear, and all their life they go on shaking. Has the world been made much</p>
+<p>The same better?</p>
+<p>Those who have question you ask on the other side. understood and worshipped a personal God, and those who have understood and worshipped an impersonal God, on which side have been the great workers of the world ?</p>
+<p>Gigantic workers, gigantic moral powers ?</p>
+<p>How can you expect moral Certainly the impersonal. persons to be developed from fear?</p>
+<p>It can never be. "Where one another, where one hurts another, sees</p>
+<p>When one does not see another, when is Maya. that when one does not hurt everything has another, the Atman, who sees whom, who become perceives whom ?"</p>
+<p>all He, and at the same time.</p>
+<p>all</p>
+<p>Then, and then alone we The soul has become pure.</p>
+<p>is love, and can love come through understand what is in freedom; then comes love. fear?</p>
+<p>Its basis then we understand really begin love world, what is meant by brotherhood and mankind, and not before.</p>
+<p>it is not right to say this will lead to a tremendous amount of evil doing all over the world, as if the other doctrine never lends itself to the works of evil as if it does not deluge this world in blood, as if it does</p>
+<p>My God not tear to pieces and lead to sectarianism.</p>
+<p>it by a free fight. is the greatest God.</p>
+<p>Let us decide That is the outcome of dualism all through the world. Come out into the broad open light of day, come out</p>
+<p>How little narrow can great from paths.. infinite human soul rest content to live and die in small light, everything</p>
+<p>There the universe ruts?</p>
+<p>Try to stretch out your arms the universe ours.</p>
+<p>If you have and embrace the whole universe in love. ever felt that you wanted to do that, you have felt God. You remember sermon passage that Buddha, how he sent a thought of love towards the South, and the North, and the East, and the West, until the whole universe was above and below, filled</p>
+<p>When love, grand and great and with this infinite.</p>
+<p>that means you have true that feeling personality. The whole universe let go these is one Person;</p>
+<p>little</p>
+<p>Give up the small for this infinite enjoyment, things.</p>
+<p>What give up small enjoyments for this infinite bliss.</p>
+<p>And it to have these small bits of bliss? use all yours, for you must remember that the impersonal</p>
+<p>So God is the Personal and the includes the personal.</p>
+<p>So man, the Impersonal the same time.</p>
+<p>infinite, impersonal Man, is manifesting himself as this person. We the infinite have limited ourselves, as it were, into</p>
+<p>The Vedanta says this is the state of things. little bits.</p>
+<p>it will remain, but now It will not vanish, is our-</p>
+<p>We are limiting ourselves by our Karma, and selves. that like a chain round our necks has dragged us into</p>
+<p>Tram-</p>
+<p>Break that chain and be free. this limitation.</p>
+<p>in human ple law under your</p>
+<p>There is no law feet.</p>
+<p>How can there is no destiny, no nature, there fate.</p>
+<p>Freedom is its watchword. be law in infinity?</p>
+<p>Freedom free, and then its nature, birthright.</p>
+<p>its have any amount of Httle personaHties you Hke.</p>
+<p>Then we will play as the actor, as a king comes upon the stage and takes up the role of a beggar, and the actual</p>
+<p>The scene is walking through the beggar streets. the same in both cases, the words are perhaps the same,</p>
+<p>The one enjoys his begbut yet what a difference.</p>
+<p>And gary and the other is suffering misery from</p>
+<p>The one what makes this difference?</p>
+<p>is free and the</p>
+<p>The king knows this beggary is bound.</p>
+<p>is not other true, but that he has assumed it up just for it, taken play, and the beggar thinks that it is his familiar state and he has to bear it whether lie will or not.</p>
+<p>This is</p>
+<p>You and I as long as we have law, so he is miserable. no knowledge of our real nature, are these beggars, jostled about by every force in nature, made slaves by everything crying the world over nature, for all help, and help never comes to us, trying to get help from every quarter, from imaginary fictitious beings,</p>
+<p>Then thinking, this and yet never getting any help. time it will come, and weeping and wailing and hoping, one life is passed and the same play goes on.</p>
+<p>I am Be free</p>
+<p>; hope for nothing from any one else. sure if you all look back upon your lives you will find that you were always vainly trying to get help from others and it never came.</p>
+<p>All the help that has been</p>
+<p>You only had given you was from within yourselves. the fruits of what you yourselves worked for, and yet strangely hoping all the time for help.</p>
+<p>Like the rich man's parlor, always if you watch it you do full, but</p>
+<p>Always the same batch people not there.</p>
+<p>find hoping that they will get something out of these rich are our hoping, men, but they never lives,</p>
+<p>Give up this hoping, hoping, never coming to an end.</p>
+<p>Why should you hope ?</p>
+<p>You hope, says the Vedanta.</p>
+<p>You are the king, the</p>
+<p>What have everything.</p>
+<p>vSelf.</p>
+<p>If the king goes mad, and are you going to hope for ? goes about to find the king in his own country, he will find him because he is the king himself. never may go through every village and city in his own country, seeking in every house, he may weep and wail, but will never find any king because he is the king himself. It is better that we know we are the king and give up</p>
+<p>Thus says theVedanthis fool's search after the king. ta, and knowing that we are the king we become happy</p>
+<p>Give up all these fools' searches, and and contented. then play on in the universe. The whole vision is changed.</p>
+<p>Instead of an eternal prison this world has become a playground.</p>
+<p>Instead of a land of competition it is merely a land of Springtime, where the butterflies are flitting about in mirth. This very world is then heaven, where in the first place</p>
+<p>To the eyes of the bound it was hell.</p>
+<p>is a tremendous place of torment, and to the eyes of the free it is the only world</p>
+<p>Heavens and that these exists.</p>
+<p>all</p>
+<p>This one places are here.</p>
+<p>is the universal life life.</p>
+<p>All the gods are here, the pro- All rebirths are here.</p>
+<p>The gods did not create man after totypes of man. their type, but man created gods.</p>
+<p>And here are the is the Indra, the Karma, and prototypes, here all the</p>
+<p>You have gods of the universe sitting before him.</p>
+<p>little doubles, and you been projecting your are the 242 the only gods to be worshipped. originals, real, is the view of the Vedanta, and this This its practica-</p>
+<p>Because we have become free, we shall not go bility. mad and throw up society and off to die in the fly forest or the cave, we shall remain where we are, only we shall have understood the whole thing.</p>
+<p>The same</p>
+<p>We do phenomena will come, but with new meaning. not know the world yet;</p>
+<p>is only through freedom that we see what is, understand nature.</p>
+<p>its shall see then that this so-called law, or fate, or destiny, occupied only an infinitesimal part of our nature. It was just one side, and on the other side there was freedom all the time, and we have been like the hunted hare putting our faces on the ground, and trying to save ourselves from evil. We have through delusion been trying to forget our nature, and yet we could not it was always forget, calling upon us, and all our search after god or gods, was our external freedom, search after real</p>
+<p>We mistook the</p>
+<p>We thought it was nature.</p>
+<p>voice. from the fire, or from a god, or the sun, or moon, or stars, but at last we have found that it was from our-</p>
+<p>Here is this eternal voice speaking of eternal selves. freedom.</p>
+<p>Its music eternally going</p>
+<p>Part of this music of the soul has become the earth, the law, it was always ours and always will this universe, but</p>
+<p>In one word the ideal of Vedanta is to know man as he really is, and this is the message, that if you cannot worship your brother man, the manifested God, neither can you worship a God who is unmanifested. Do you not remember in the Christian Bible, if you cannot love your own brother whom you have seen. how can you love God whom you have not seen? you cannot see God in the human face divine, how can see Him you in anything in the clouds, or dull, in mere stories of your brain? dead, fictitious will call you religious, from the day you begin to see God in men and women, for then you will understand left cheek to the man what is meant by turning the</p>
+<p>When you see man as who strikes you on the right.</p>
+<p>welcome. God, even everything, will tiger, Everything that comes the Lord but various forms, the Eternal, the Blessed One, our father, and mother, and friend, our own soul playing with us. There is still a higher ideal than calling God Father to call Him Mother.</p>
+<p>; He has</p>
+<p>There are other ideals</p>
+<p>The been called "Friend"</p>
+<p>; still higher "the Beloved."</p>
+<p>see no difference between highest point of all</p>
+<p>You remember lover and</p>
+<p>Persian beloved.</p>
+<p>old story, how a lover came and knocked at the door and was asked, "Who</p>
+<p>He answered, is that."</p>
+<p>A second time he came, and there was no answer. and answered "I am here,** but the door did not open. The third time the lover came, and the voice again asked, "Who is that."</p>
+<p>He replied, "I am thyself, my love," and the door opened.</p>
+<p>So, between God and everything. He ourselves.</p>
+<p>everything. Every man and woman is the palpable blissful living</p>
+<p>Who says God and only God.</p>
+<p>is unknown, who says He is to be searched after ? We have found God eter-</p>
+<p>We have been living in Him eternally.</p>
+<p>Everynally. where He is eternally known, eternally worshipped. A great mistake is often made, that other forms of worship than our own are</p>
+<p>That is one of all errors. 244 the great points not to be forgotten, that those who worship God through ceremonials and forms, however crude we may think them, not are error.</p>
+<p>travel from truth, from lower truth truth</p>
+<p>; evil is less good higher truth.</p>
+<p>Darkness is less light</p>
+<p>This must always be borne in impurity is less purity. mind that we have to see others with eyes of love, with sympathy, knowing that they are but going through the same path that we have</p>
+<p>If you are trod.</p>
+<p>free, you must know are coming up to be that free all sooner or later, and if you are free how do you see the</p>
+<p>If you are really pure how do you see impermanent ?</p>
+<p>We cannot the impure, for what is within is without. see impurity without having it first inside.</p>
+<p>This is one</p>
+<p>I hope that we of the practical sides of Vedanta, and</p>
+<p>The whole of it into our lives.</p>
+<p>all try to carry shall to be practice; but one for this carried into life great point we gain, that we shall work with satisfaction and contentment, instead of discontent and dissatisfaction, for we know Truth is within us, we have is our birthright, and we have only to manifest make it tangible.</p>
+<p>XIV</p>
+<p>Part III</p>
+<p><em>Scan pages 226–248 of the <a href="https://archive.org/details/vedntaphilosop00vive">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="practical-vedanta.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 12. PRACTICAL VEDANTA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+12. PRACTICAL VEDANTA
+</div>
+</div>
+</a>
+<a href="practical-vedanta-3.html" class="md-footer__link md-footer__link--next" aria-label="Next: 14. PRACTICAL VEDANTA (3)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+14. PRACTICAL VEDANTA (3)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
