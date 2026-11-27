@@ -1,0 +1,1292 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-in-ernet-dli-2015-40628-text/sri-ramanuja-s-conception-of-mukti.html">
+<link rel="prev" href="ideals-of-the-ramakrishna-mission.html">
+<link rel="next" href="notes-and-comments.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e059dc87bc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. SRI RAMANUJA'S CONCEPTION OF MUKTI - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-sri-ramanujas-conception-of-mukti" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. SRI RAMANUJA'S CONCEPTION OF MUKTI
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Vedanta Kesari (1926-27) Vol.13 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedanta-kesari.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE VEDANTA KESARI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ideals-of-the-ramakrishna-mission.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. IDEALS OF THE RAMAKRISHNA MISSION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. SRI RAMANUJA'S CONCEPTION OF MUKTI
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="sri-ramanuja-s-conception-of-mukti.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. SRI RAMANUJA'S CONCEPTION OF MUKTI
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-sri-ramanujas-conception-of-mukti" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 SRI RAMANUJA'S CONCEPTION OF MUKTI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-comments.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="reviews-and-notices.html" class="md-nav__link">
+<span class="md-ellipsis">
+REVIEWS AND NOTICES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="news-and-reports.html" class="md-nav__link">
+<span class="md-ellipsis">
+NEWS AND REPORTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="spiritual-talks-with-swami-brahmananda.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SPIRITUAL TALKS WITH SWAMI BRAHMANANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+EDITORIAL NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aesthetics-and-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. AESTHETICS AND RELIGION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="moral-instruction-in-schools.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. MORAL INSTRUCTION IN SCHOOLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ramakrishna-the-god-man-of-modern-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. RAMAKRISHNA THE GOD-MAN OF MODERN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-comments-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="reviews-and-notices-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+REVIEWS AND NOTICES (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="news-and-reports-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+NEWS AND REPORTS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="spiritual-talks-with-swami-brahmananda-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SPIRITUAL TALKS WITH SWAMI BRAHMANANDA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-notes-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+EDITORIAL NOTES (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="concepts-of-godeastern-and-western.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CONCEPTS OF GOD—EASTERN AND WESTERN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-utility-of-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE UTILITY OF RELIGION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="synthesis-of-yoga-in-the-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. SYNTHESIS OF YOGA IN THE GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-story-of-andal.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE STORY OF ANDAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-comments-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="reviews-and-notices-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+REVIEWS AND NOTICES (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="news-and-reports-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+NEWS AND REPORTS (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="spiritual-talks-with-swami-brahmananda-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. SPIRITUAL TALKS WITH SWAMI BRAHMANANDA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-notes-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+EDITORIAL NOTES (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-plan-and-purpose-of-human-evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE PLAN AND PURPOSE OF HUMAN EVOLUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-light-of-asia.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE LIGHT OF ASIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-doctrine-of-experience-as-the-one-self.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE DOCTRINE OF EXPERIENCE AS THE ONE SELF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-comments-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="news-and-reports-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+NEWS AND REPORTS (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="spiritual-talks-with-swami-brahmananda-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. SPIRITUAL TALKS WITH SWAMI BRAHMANANDA (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-notes-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+EDITORIAL NOTES (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-light-of-asia-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE LIGHT OF ASIA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-doctrine-of-experience-as-the-one-self-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE DOCTRINE OF EXPERIENCE AS THE ONE SELF (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-re-valuation-of-patriotic-ideals.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. A RE-VALUATION OF PATRIOTIC IDEALS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adhikaravada.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. ADHIKARAVADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-comments-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="reviews-and-notices-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+REVIEWS AND NOTICES (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="news-and-reports-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+NEWS AND REPORTS (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="spiritual-talks-with-swami-brahmananda-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. SPIRITUAL TALKS WITH SWAMI BRAHMANANDA (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-notes-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+EDITORIAL NOTES (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-place-of-sri-ramakrishna-in-indian-national.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE PLACE OF SRI RAMAKRISHNA IN INDIAN NATIONAL RECONSTRUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-doctrine-of-experience-as-the-one-self-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE DOCTRINE OF EXPERIENCE AS THE ONE SELF (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="religious-basis-of-indian-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. RELIGIOUS BASIS OF INDIAN LIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ascent-and-the-apex-of-values.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. THE ASCENT AND THE APEX OF VALUES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-role-of-philosophy-in-civilisation.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. THE ROLE OF PHILOSOPHY IN CIVILISATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pessimism-and-maya-vada.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. PESSIMISM AND MAYA-VADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mythology-and-ritualism.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. MYTHOLOGY AND RITUALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="keshub-chunder-and-ramakrishna.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. KESHUB CHUNDER AND RAMAKRISHNA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-comments-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="news-and-reports-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+NEWS AND REPORTS (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="spiritual-talks-with-swami-brahmananda-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. SPIRITUAL TALKS WITH SWAMI BRAHMANANDA (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-notes-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+EDITORIAL NOTES (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="essentials-of-hindu-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. ESSENTIALS OF HINDU PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-secret-of-right-activity.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. THE SECRET OF RIGHT ACTIVITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-doctrine-of-experience-as-the-one-self-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. THE DOCTRINE OF EXPERIENCE AS THE ONE SELF (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-comments-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="news-and-reports-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+NEWS AND REPORTS (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="spiritual-talks-of-swami-brahmananda.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. SPIRITUAL TALKS OF SWAMI BRAHMANANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-notes-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+EDITORIAL NOTES (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="god-within.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. GOD WITHIN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-doctrine-of-experience-as-the-one-self-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. THE DOCTRINE OF EXPERIENCE AS THE ONE SELF (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="normal-and-abnormal-mysticism.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. NORMAL AND ABNORMAL MYSTICISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-comments-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS (8)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="news-and-reports-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+NEWS AND REPORTS (8)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="spiritual-talks-of-swami-brahmananda-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. SPIRITUAL TALKS OF SWAMI BRAHMANANDA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-notes-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+EDITORIAL NOTES (8)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="god-within-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. GOD WITHIN (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-doctrine-of-experience-as-the-one-self-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. THE DOCTRINE OF EXPERIENCE AS THE ONE SELF (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-is-our-duty.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. WHAT IS OUR DUTY?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-epistle-of-swami-vimalananda.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. AN EPISTLE OF SWAMI VIMALANANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="in-memoriam.html" class="md-nav__link">
+<span class="md-ellipsis">
+IN MEMORIAM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-comments-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS (9)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-aim-of-education.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. THE AIM OF EDUCATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="reviews-and-notices-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+REVIEWS AND NOTICES (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="news-and-reports-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+NEWS AND REPORTS (9)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="spiritual-talks-of-swami-brahmananda-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. SPIRITUAL TALKS OF SWAMI BRAHMANANDA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-notes-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+EDITORIAL NOTES (9)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="god-within-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. GOD WITHIN (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-doctrine-of-experience-as-the-one-self-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. THE DOCTRINE OF EXPERIENCE AS THE ONE SELF (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="swami-vivekananda-as-a-nation-builder.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. SWAMI VIVEKANANDA AS A NATION BUILDER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="birthday-celebration-of-swami-vivekananda.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIRTHDAY CELEBRATION OF SWAMI VIVEKANANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="news-and-reports-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+NEWS AND REPORTS (10)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="spiritual-talks-of-swami-brahmananda-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. SPIRITUAL TALKS OF SWAMI BRAHMANANDA (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-notes-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+EDITORIAL NOTES (10)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-teachings-of-sri-ramakrishna.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. THE TEACHINGS OF SRI RAMAKRISHNA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-apocalypse-unveiled.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. THE APOCALYPSE UNVEILED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-heart-of-hinduism.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. THE HEART OF HINDUISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="caste-karma-and-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. CASTE, KARMA AND YOGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-comments-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS (10)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="in-memory-of-swami-prakashananda.html" class="md-nav__link">
+<span class="md-ellipsis">
+IN MEMORY OF SWAMI PRAKASHANANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="birthday-celebration-of-bhagavan-sri-ramakrishna.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIRTHDAY CELEBRATION OF BHAGAVAN SRI RAMAKRISHNA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="news-and-reports-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+NEWS AND REPORTS (11)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-sri-ramanujas-conception-of-mukti" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 SRI RAMANUJA'S CONCEPTION OF MUKTI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-sri-ramanujas-conception-of-mukti">Chapter 2: SRI RAMANUJA'S CONCEPTION OF MUKTI<a class="headerlink" href="#chapter-2-sri-ramanujas-conception-of-mukti" title="Permanent link">&para;</a></h1>
+<h2 id="21-sri-ramanujas-conception-of-mukti">2.1 SRI RAMANUJA'S CONCEPTION OF MUKTI<a class="headerlink" href="#21-sri-ramanujas-conception-of-mukti" title="Permanent link">&para;</a></h2>
+<p>hind the Mission and also he, who has shown us how to apply that Ideal practically in our bless us and give us daily lives, light and strength follow footsteps for the their real welfare of India and our own selves.</p>
+<p>SRI RAMANUJA’S CONCEPTION OF MUKT1*</p>
+<p>BY PROF.</p>
+<p>P. N. SRINIVASACHARI, M. A. R AMANUJA deduces his philosophy of ^Modified Monism from the principles of Realism(Sat Khyati), co-ordination (Samanadhikaranam)</p>
+<p>organic unity</p>
+<p>(Sareera-sareeri anti</p>
+<p>Krama Sambandha), Bhakti Prapatti and</p>
+<p>(self-surrender) Mukti insists on</p>
+<p>(progressive lie equal realisation).</p>
+<p>the validity of all Vcdic texts and bases his Siddhanta (doctrines) on the authority of immemorial logical consistency tradition, and</p>
+<p>Every experience, subjective and religious satisfaction.</p>
+<p>is a predication of Reality and not Its contradiction. objective, itself presupposes the co-ordination of Predication different</p>
+<p>The elements involving spiritual and temporal distinctions. Jiva from this point of view becomes a sui generis relation or essential mode of lswara (Aprithaksiddha Viseshana) and beliving tissue of God</p>
+<p>(Sareera-sareeri Sambandha). comes a The realisation of this truth results in an attribute of absolute surrender to His redemptive love and grace and enables the Prapanna to ascend by the luminous levels of celestial regions known as Paramathe transcendental region bliss is no more return to pada (supreme state) from which there the sorrows of Samsara</p>
+<p>Freed from</p>
+<p>(earthly existence). the fictions of flesh, the Jiva becomes Brahmanised and becomes one with Him in place, form, position and experience (Salokya,</p>
+<p>The Sarupya, Samipya and</p>
+<p>Sayujya).</p>
+<p>object this is to determine the content of this experience and the enquiry exact status of the Mukta.</p>
+<p>it a case of absorption or dispersion or coalescing of contents?</p>
+<p>The central idea of Visishtadwaita is the theory of the Absolute as a Personality with the manifold of matter and Jiva</p>
+<p>*A paper read in Madras in</p>
+<p>Universal</p>
+<p>Religious Conference held the January last under the auspices of the Satchidananda Sangha.</p>
+<p>The three thus form an organic unity distinas His mode. guishable but not divisible.</p>
+<p>Chit</p>
+<p>(individual soul), Achit sentient matter) and Iswara are not finished systems external</p>
+<p>The divine impulse throbs and hostile one another. through the finite and imparts substantiality and eternity to</p>
+<p>Mere Chit by itself becomes the mechanical order of the Charvakas and the modern which is devoid of materialists,</p>
+<p>Mere Chit alone lands self-determination and individuality.</p>
+<p>in pan-psychism and subjectivism.</p>
+<p>Iswara as an absolute Brahman devoid of differentiation is a mere pantheistic abstrac-</p>
+<p>Ramanuja avoids these abstractions by his concept of tion. organic unity and thus claims to satisfy the logical needs</p>
+<p>Every Purusha spiritual aspiratiotis.</p>
+<p>(individual soul)</p>
+<p>pulsates with</p>
+<p>Purushottama and activity and the bliss life (Supreme Being) and the knowledge of this truth which is the is enshrined in a symposium known as heart of Visishtadwaita the Arthapanchaka which the the topics)</p>
+<p>defines five</p>
+<p>(lit. three categories and their content and character.</p>
+<p>The Jiva from negatively speaking, different the twenty-four modes of matter and is indivisible, immutable, un-</p>
+<p>The distinction between a Devamanifest and inconceivable. datta born as a man and a Yajnadatta born as an ox is only a fiction of matter and Karma.</p>
+<p>the atom</p>
+<p>Positively stated is not a mere formal the thinking being and is self-posited. unity, an objective of the Absolute, ultimately absorbed and annulled by a self-conscious subject illuminating self as well as the object in which the Aham</p>
+<p>(I) experience of the Atma is distinguished from the attributive intelligence. While the self is monadic in substantiality, its attributes like the light of a lamp expand in its native or Asamsaric state into</p>
+<p>In addition to self-consciousness, the Jiva has the infinity. quality of moral responsibility and</p>
+<p>Experience blissfulness. is always personal and therefore rational, volitional and emo-</p>
+<p>Though encased in the meshes of Karma, it has the tional. capacity to draw and respond to the redemptive freedom of God.</p>
+<p>to the two classes of souls, Bhaktas and</p>
+<p>In addition Muktas (devotees and liberated souls)</p>
+<p>the system mentions a class of cver-free eternals (Nitva-Muktas)</p>
+<p>enjoying a perfection of Paramapada.</p>
+<p>Brahman is the stuff as well as the ground of the cosmos and from His divine nature follows an absolute infinity auspicious qualities of which the most essential are eternity,</p>
+<p>Ever blissful blissfulness and purity. intelligence, infinity,</p>
+<p>Paramapada, He pours in His transcendental</p>
+<p>His state redemptive love into the cosmos with a view to recover it from</p>
+<p>He is the true its career of Karma and sin.</p>
+<p>the true and the eternal of the eternal and His beauteous Form, made of Love itself, manifests live yays, and is a progressive itself descent into the fold of Samsaric sensuality with a view realise Himself in the redemption of the others and the joy of communion.</p>
+<p>Achit unlike Jiva and mutable</p>
+<p>Iswara, unintelligent, and conditioned.</p>
+<p>it can be classified into three</p>
+<p>Like the Jiva</p>
+<p>The</p>
+<p>Prakriti, time and Suddha Satwa. categories, first employed by the Lord in the making of the cosmos and the</p>
+<p>The Samsara-ridden self moulding of the condisouls. tioned by time its eternal form its empirical aspect but in</p>
+<p>When the matter exists in Paramapada as a mode of God. is freed from it becomes Suddha</p>
+<p>(pure) Satwa its mutability and furnishes material for the glorification of God’s</p>
+<p>Nityavibhuti</p>
+<p>(eternal glory).</p>
+<p>Ramanuja’s system seems to emphasise the volitional tribute of Reality, and in defining the difference between the and</p>
+<p>Iswara, atomicity Jiva refers the essence and</p>
+<p>Lordship the character</p>
+<p>Jiva,</p>
+<p>Infinity</p>
+<p>The relation of Brahman manifold of Iswara.</p>
+<p>to the Jivas, which are is conceived of spiritually the alike, analogy of an embodied self functioning through intelligence,</p>
+<p>Thought insists on unity and views will and</p>
+<p>Brahfeeling. man as the immanent source, substance and sum cosmic variety. The volitional element or Vidheyatwa demands a self-conscious personality as the inner ruler of the Jiva controlled by Sri or Laksmi for mercy.</p>
+<p>The aspect brings together the third feeling immanent and the transcendent eminence essence into</p>
+<p>Sesha the organic unity the</p>
+<p>Jiva the</p>
+<p>The Mumukshu realises his ministering to His satisfaction. unworthincss and surrenders himself absolutely to the redemptive love of Sriman Narayana.</p>
+<p>(self-surrender) form</p>
+<p>Bhakti and</p>
+<p>Prapatti a process</p>
+<p>The principle underof building up devotion for the Lord.</p>
+<p>from lying the scheme is the gradual rescue of the Jiva the shackles of Samsara (worldly existence) and sensibility caused by unscrutable Karma, and the growth of exclusive love</p>
+<p>The empirical mode will of “Ahamkara” as God. matter has to be transfigured into the noumenal “Aham” as a is achieved by the practice of “Karma mode of God.</p>
+<p>This Yoga” as a service to the Supreme. This practice develops into Jnana Yoga light and in which the self shines native its</p>
+<p>This bliss for ever in Kaivalya</p>
+<p>(soul realisation) attains state of Mukti is spurned by Ramanuja as a case being</p>
+<p>But true Jnana Yoga stranded in mere subjectivity.</p>
+<p>the full and free devotion or Bhakti</p>
+<p>Lord growth of a the</p>
+<p>The which culminates in the mood of absolute self-surrender. Lord likewise loses Himself in the love of the Prapanna. this way each pines for the other and pours himself into the till at last they become united together in the irresistibiother lity of communion.</p>
+<p>Let us analyse the meaning of this communion in terms of intelligence, feeling and will.</p>
+<p>The cosmic consciousness of the Mukta (freed soul)</p>
+<p>follows from the all-pervasive character of his intelligence freed from the limitations of empiricism.</p>
+<p>In that exalted state is identity of connotation between the Jiva and Brahman there is difference in denotation, and the released soul though there views everything through the eye of God who is his Self. Brahman in the same way in which the is really the Self of the Jiva its embodied and empirical functioning. The is the self in Jiva Aham consciousness therefore connotes Brahman alone is really made to Brahman who and any reference to the Jiva</p>
+<p>The cosmic feelings of Vamadeva is its stuff, source and Self.</p>
+<p>‘I am Manu and the sun’, of Prahlada who said, who said am all things rail beings are in me who am eternal,’and of Nammalwar who referred to his cosmic authorship, can be consistently explained only in terms of Visishta Aikya (inseparability)</p>
+<p>They are instances of and not Szvarupa Aikya</p>
+<p>(indentity). Avibhaga or inseparability and not of complete identity Aikya.</p>
+<p>The consciousness of God-possession or Paramatma Prain western mystic experience which vesa has its parallels tells is a divine thread that holds together the whole us that there</p>
+<p>There is likewise the equality of enjoycongeries of things. ment between the two.</p>
+<p>In the intuitional insight of Brahman, the soul enjoys supreme bliss which cannot be surpassed. The self acquires the eight qualities of Brahman like purity, eternity, blissfulness, etc.Thc ecstatic experience of Alwar throws a flood of light on the nature and value of the creative joy this Brahma Bhava (God-consciousness).</p>
+<p>The Lord of Love rc* j’ects His Heavenly glory, and seized with soul-hunger, invades the centre of the self and tries to swallow up its whole</p>
+<p>The self is likewise tired of its sensuality and thirsts being.</p>
+<p>it may be immersed in immortal bliss. for His touches, so that After a cruel game in which the ecstasy of union altefnates with the hazards of separation, in which the gift of self is answered is united together with God by the grace of God, and the soul in eternal and unsurpassable joy. The released Jiva has a sight of God’s glory and goodness. All moral limitations are tran-</p>
+<p>The spirit is anscended and the unsubstantial fades away. nexed to the super-cosmic world where conations coexist its with fruition, and thought and enjoyment.</p>
+<p>in service is lost The analogy of the river disappearing in the sea and the salt dissolved in water does not refer to the dissolution of person-</p>
+<p>The self name is freed from the limitations of and ality. form and the ethical imperfection caused by them, and attains absolute oneness with Brahman as His mode.</p>
+<p>same</p>
+<p>In the way, the Adwaitic analogy of sleep does not suggest identity; the Jiva then persists in Brahman as its body without the distinctions of name and form caused by Karma which remains in this state as a possibility or substratum.</p>
+<p>Though emotionally and one the Jiva intellectually with Brahman, the •volitional side shows a dualistic tendency. As the eternal Sesha of Iswara, the soul depends absolutely on His will and delights in His service and satisfaction.</p>
+<p>Really speaking God Himself</p>
+<p>Our is the means and the end.</p>
+<p>will and being exist, but they have no value of their own. corrective to Divine Despotism and slave mentality which follows from this position, the system insists on Divinity more as a redemptive and reciprocal love than as mere Lordship. This ideal of Kainkarya or loving service is entirely different from the idea of co-operating with God and of blind submission His will.</p>
+<p>is a case of at-one-ment by self-effacement.</p>
+<p>the way</p>
+<p>This gives a graphic account of in which the Mumukshu abandons</p>
+<p>(seeker after salvation)</p>
+<p>empirical pleasures both here and in Swarga (heaven)</p>
+<p>from resulting Punyakarma (good works)</p>
+<p>as futile and seized with terror at the thought of relentless Karma and Karma-ridden</p>
+<p>Samsara seeks refuge at the feet of the Guru, surrenders himself exclu-</p>
+<p>Lord</p>
+<p>Redeemer and the</p>
+<p>Sriman</p>
+<p>Narayana, sively irresistible and organic thirst and develops an</p>
+<p>Mukti for (emancipation). At the time of Utkramana or journey of the freed soul of the Prapanna, there is a gradual withdrawal of the senses, Manas and Prana into the Jiva and his Antaryamin</p>
+<p>The released soul mounts up through (the indwelling Lord). the Sushumna- to the Brahmarandhra and soars up victoriously to Vaikuntha (the abode of Narayana)</p>
+<p>in glorious light led By Ativahika and greeted by the whole host of Devas like Vayu and Surya and the Nityasuri known as Amanava.</p>
+<p>By plunging into the immortal waters of Vraja he is purified and freed from the limits of Prakriti and</p>
+<p>Vasanas and then</p>
+<p>(desires)</p>
+<p>its reaches the transcendental region of Vaikuntha whose unsur-</p>
+<p>On entering passed glory and bliss is absolutely undefinable.</p>
+<p>till now obs- Vaikuntha, the intelligence of the liberated soul cured by Karma, expands into infinity and becomes merged in</p>
+<p>The bliss of eternal communion or Sayujya. the released soul immediately realises all its spiritual conation with or without a body and without the hazards and hardships of empirical life.</p>
+<p>The disembodied state may be created by God as the case of dreams, but sometimes the soul itself may create a</p>
+<p>The body of Samsara has a name and form suitable body. framed out by Prakriti and conditioned by the laws of Karma.</p>
+<p>thfc radiant forms of Suddha But</p>
+<p>(pure)</p>
+<p>Sattwa arc a free creation out of immaterial matter residing in eternal time. The soul sees the whole of Reality immediately and obtains every-</p>
+<p>It may enter into several bodies at a time thing everywhere. and experience the joys of creation in the light of transits</p>
+<p>It imitates Brahman and attains equality figured vision. enjoyment and intelligence with Ilim but without His power of cosmic creation and control. Hailed by a host of divine damsels and Brahmanised by them, he enters the Aprakrita city and its streets with millions of gardens and is welcomed by the citifinally reaches the ever zens of that spiritual sphere. resplendent Mandapa where the Lord resides on a throne in the glory of a million suns amidst the chief of the eternals</p>
+<p>At last such as Garuda, Adi-sesha and l.akshmi.</p>
+<p>the soul has a sight of the transcendental beauteous form of Sri Narayana with an infinity of auspicious qualities, which baffles description even by Muktas, and is lost in infinite but ever increasfreedom ing deliciousness and</p>
+<p>In the this full bliss. realisation, he devotes himself eternally to the service his Swami (Lord) and ever enjoys the fraternity of free souls.</p>
+<p>This descriptiin of Vaikuntha seems to be a Divine replica of our human world with its sense pleasures and therefore a kind of crass anthropomorphism and theism.</p>
+<p>Is Vai-- kuntha a world in time, space and causality like ours? there sex or sensuality in the content of this Divine Experience? In the description of Sri Vaikuntha Sri Ramanuja tells us that is beyond definition and conception even by Brahma and also beyond the world of causality and Avarana Sapthaka(lit.</p>
+<p>consisting of the five elements,' Ahamkara the seven covering)</p>
+<p>spiritual or temporal and Mahat.</p>
+<p>is no</p>
+<p>Consequently there in Vaikuntha as we understand</p>
+<p>Time and space element exist under the form of eternity and Suddha Satwa or Apraand arc the Divya</p>
+<p>(inmaterial matter)</p>
+<p>(spiritual)</p>
+<p>elekriti ments of a Divine region of which we have no conception.The is composed of this Aprakriti body of an Avatara for instance</p>
+<p>The material which can be neither created nor dissolved.</p>
+<p>is defined as a pure spiritual substance organically related Jiva to the Lord as its body and is Avibhaga and</p>
+<p>(inseparable) Aprithaksiddha Viseshana( essential mode) and is Brahmaniscd for ever in the sense that it is transfigured into Ilis form and immersed in His ineffable bliss like milk and honey, compared to which the bliss of Aiswarya</p>
+<p>(worldly or other-worldly pleasures ),Sukha( enjoyment) and even</p>
+<p>Kaivalya (self-realisation) is as a ripple in an ocean. Unable to describe this state, the Vedanta resorts to symbols and analogies taken from human ex-</p>
+<p>It is worthy of note that while the Adwaitic experience perience. is illustrated by reference to material things like clay, gold, air etc., the Visishtadwaitin appeals to human sea, light, experience of ruler, master, father, mother and husband, and both are</p>
+<p>The Visishtafallacy of literal interpretation. liable to the dwaitist thinks of God chiefly as made of beauty, and love mercy, and naturally clothes his experience in aesthetics, while Adwaita and Dwaita are based primarily on thought and will or metaphysics and is constructed on</p>
+<p>Visishtadwaita ethics. the science of love or aesthetics, and who can say that the one</p>
+<p>Kant thinks inferior to the other aesthetics can that</p>
+<p>At any rate the value mediate between thought and will.</p>
+<p>experience cannot aesthetics religious over-estimated. There is a beauty and love “that never was on sea or land” and the transcendental beauty and bliss of the Lord has irresistable charm for the Mukta-purusha (the liberated soul) who has completely eliminated the values of sense and sensibi-</p>
+<p>Love and beauty can belong only personality and lity.</p>
+<p>The ideas</p>
+<p>Sesha and and personal relations.</p>
+<p>Seshi, Avibhaga and Aprithaksiddha Viscshana form the heart</p>
+<p>I am inclined to think that the Visishtadwaita, and popular conceptions of Narayana and Lakshmi and the experience in Vaikuntha are more literary than philosophical, sensibility</p>
+<p>Alwars who so completeis impossible to think that the comos disdained the values the entire and its pleasures and even the bliss of Kaivalya or self-realisarehabilitate Vaikuntha with these tion would rejected values</p>
+<p>The Sesha in the name of Aprakrita</p>
+<p>(immaterial matter). concept brings out the fact that God is the only source, sustenance and satisfaction of the Jiva and longs for rapturous</p>
+<p>The Lord communion with him in an infinite variety of ways. and the Jiva may utilise Aprakrita or spiritual matter for their enjoyment or they may not.</p>
+<p>Like the Ideas of</p>
+<p>Plato the</p>
+<p>Judged from former is one indivisible spiritual experience. this point of view, the Lord is the inner spirit of all as can be seen from the conception of His body being the’symbol of Chit bird who</p>
+<p>(matter), Garuda (soul) and Achit</p>
+<p>(the celestial carries Narayana)</p>
+<p>for Vedic wisdom and</p>
+<p>Adisesha stands (the first of the eternals) represents Jnana and Bala, Lakshmi and the divine damsels stand for the principle of mercy. Even literally, the idea of the Aprakrita if taken</p>
+<p>(non-material) body and enjoyment has absolutely no analogy to ours.</p>
+<p>5*18</p>
+<p>In this way Ramanuja claims to mediate between extreme</p>
+<p>The monistic texts only deny the bare monism and dualism. manifold and establish Ananyatwa or inseparability as opposed to Aikva or identity and the ultimate similarity of the souls. The Nirguna texts only negate evil and not the being of the</p>
+<p>The dualistic texts do .not refer to separateness but Jiva.</p>
+<p>The only to metaphysical distinctions.</p>
+<p>is not a finite fictiion of the absolute, nor is it an adjective which by degrees gets self-transcended.</p>
+<p>Neither it individuality persisting its</p>
+<p>The conceptions wholeness and afraid of the Absolute. organic unity and redemptive love free the system from the lapses and evils of pantheism on the one hand and anthropomorphism and erotic excesses on the other. Like the Adwaita, it takes away the sense of separateness but retains the being of the Jiva as a distinct thing, and thus resembles Dwaita. Mere philosophy can never solve the problem of Mukti (liberation).</p>
+<p>No system Divinity can never be realised by dialectics. thought has said the last word with regard to cosmic origin. The doctrine of Maya is as much open to moral objections as the theory of Anadi (beginningless) Karma to philosophic and</p>
+<p>Bias is bias, whether it is the anti-intelleclogical objections. tualism of a Bhakta or the anti-emotionalism of a</p>
+<p>Jnanin. According to what a man thinks in this world, so will he be in the next world, and the wealth of spiritual experience cannot be defined by dogmas or labels.</p>
+<p>Sri Ramakrishna says that Saguna</p>
+<p>Brahman and</p>
+<p>Nirguna</p>
+<p>(with</p>
+<p>(without attributes) attributes) Brahman are two aspects of the same Truth and not two levels*, and the manifold ways by which the Lord suit the several supreme moods of the manifests Himself to mystics only reveal the truth of the many-sidedness of spirit-</p>
+<p>According to</p>
+<p>Visishtadwaita even experience.</p>
+<p>the ual eternals in Vaikuntha realise only one aspect of His beauteous</p>
+<p>His</p>
+<p>Every exform and one quality of qualities.</p>
+<p>infinite perience of God refers to God, and is therefore true whether</p>
+<p>There is self-surrender, or service, or self-gift or self-loss. is a very thin boundary line between self-loss and self-negation</p>
+<p>Whether Mi-kti is Salokya, Sarupya, Samipof the Adwaita.</p>
+<p>is no doubt ya, or Sayujya or Aikva, there that for thirst God in every true Mumukshu is equally genuine and that when he attains Mukti there is no more return to the ills of Samsara.</p>
+<p>is the perception of the One in the many</p>
+<p>Visishtadwaita solidarity and and makes for religious toleration.</p>
+<p>social insists not only on the brotherhood of man, but also the equality of all Jivas, sub-human, human and celestial, and de-</p>
+<p>Prapatti or the attitude of lights in spiritual service.</p>
+<p>self-to God who its source and surrender and self self-gift the birthright of every Jiva, human or sub-human, irrespective</p>
+<p>That God is love is seen in the fraternity of caste or colour.</p>
+<p>sorry wc cannot agree with writer on the learned arc fully this inter-</p>
+<p>Ramakrishna certainly says—</p>
+<p>Ramakrishna’* sayings.</p>
+<p>Sri pretation</p>
+<p>Sri<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">1</a></sup></p>
+<p>Every deity accordof Garuda and Adisesha* in Vaikuntha.</p>
+<p><em>Scan pages 29–37 of the <a href="https://archive.org/details/in.ernet.dli.2015.40628">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p37-1">
+<p>God the Absolute and God the Personal</p>
+<p>are the same.”</p>
+<p>But</p>
+<p>is he again who</p>
+<p>declare*—'“The</p>
+<p>Adwaita</p>
+<p>Absolute)</p>
+<p>also</p>
+<p>(realisation</p>
+<p>the</p>
+<p>last</p>
+<p>tfie word</p>
+<p>something</p>
+<p>in Samadhi,</p>
+<p>experience.</p>
+<p>spiritual</p>
+<p>felt</p>
+<p>for</p>
+<p>What transcends mind</p>
+<p>Sri Ramakrishna</p>
+<p>really means can</p>
+<p>and</p>
+<p>speech.”</p>
+<p>from</p>
+<p>Vivekananda</p>
+<p>Swaini</p>
+<p>who. learnt</p>
+<p>the</p>
+<p>teachings</p>
+<p>the</p>
+<p>all disciples, was particularly initiated by the Master into the mysteries of monistic</p>
+<p>the Swamiji Vedanta.</p>
+<p>points</p>
+<p>regard to God—“It began with the Personal,</p>
+<p>clearly</p>
+<p>out,</p>
+<p>there</p>
+<p>are</p>
+<p>steps taken by</p>
+<p>three Indian</p>
+<p>religious thought in</p>
+<p>the</p>
+<p>God.</p>
+<p>It went</p>
+<p>from extra-cosmic</p>
+<p>the</p>
+<p>external</p>
+<p>the</p>
+<p>internal</p>
+<p>cosmic body, God immanent</p>
+<p>and ended</p>
+<p>the</p>
+<p>universe,</p>
+<p>identifying the</p>
+<p>itself with</p>
+<p>soul that God, an&lt;f making one</p>
+<p>soul, a unit, of</p>
+<p>all these</p>
+<p>various</p>
+<p>manifestations</p>
+<p>This</p>
+<p>last word the</p>
+<p>universe.</p>
+<p>is the</p>
+<p>of the Vedas.</p>
+<p>It begins with dualism,</p>
+<p>qualified monism and ends goes through</p>
+<p>in perfect monism.”—Ed., F. K.&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="ideals-of-the-ramakrishna-mission.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. IDEALS OF THE RAMAKRISHNA MISSION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. IDEALS OF THE RAMAKRISHNA MISSION
+</div>
+</div>
+</a>
+<a href="notes-and-comments.html" class="md-footer__link md-footer__link--next" aria-label="Next: NOTES AND COMMENTS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+NOTES AND COMMENTS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
