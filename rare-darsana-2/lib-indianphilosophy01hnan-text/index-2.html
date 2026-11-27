@@ -1,0 +1,939 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-indianphilosophy01hnan-text/index-2.html">
+<link rel="prev" href="notes.html">
+<link rel="next" href="../lib-indianphilosophy01radh-0-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e059dc87bc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INDEX - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#index_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INDEX
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Indian philosophy, Volume 1 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="radhakrishnan-indian-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+RADHAKRISHNAN / INDIAN PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i-the-vedic-period.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PART I / THE VEDIC PERIOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-the-hymns-of-the-rg-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER II / THE HYMNS OF THE RG-VEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-transition-to-the-upanisads.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER III / TRANSITION TO THE UPANISADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-the-philosophy-of-the-upanisads.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER IV / THE PHILOSOPHY OF THE UPANISADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii-the-epic-period.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PART II / THE EPIC PERIOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-materialism.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER V / MATERIALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi-the-pluralistic-realism-of-the-jainas.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VI / THE PLURALISTIC REALISM OF THE JAINAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii-the-ethical-idealism-of-early-buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER VII / THE ETHICAL IDEALISM OF EARLY BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii-epic-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER VIII / EPIC PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix-the-theism-of-the-bhagavadgita.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER IX / THE THEISM OF THE BHAGAVADGITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-buddhism-as-a-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER X / BUDDHISM AS A RELIGION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-the-schools-of-buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XI / THE SCHOOLS OF BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-further-consideration-of-some-problems.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX / FURTHER CONSIDERATION OF SOME PROBLEMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INDEX
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="index-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index_1" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index_1" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="index">INDEX<a class="headerlink" href="#index" title="Permanent link">&para;</a></h1>
+<h2 id="index_1">INDEX<a class="headerlink" href="#index_1" title="Permanent link">&para;</a></h2>
+<p>Bhagavan Das, Babu, his Hindu</p>
+<p>Brahmanas—continued. Social Organisation, 517 n. ; his</p>
+<p>Rg-Veda, 134-5; the Upanisads,</p>
+<p>135 ; and the Yajur Veda, 123 edition of Pranava Vada, 185 n.</p>
+<p>Brahmanaspati, 89, 124 Bhagavat, 491-2 Bhagavata Purana, 287, 327, 490 n.,</p>
+<p>Brahmavaivarta Purana, 490 n.</p>
+<p>Brhadaranyaka Upanisad, 65, 132 n.; 494. 544- 564 n., 565 n.</p>
+<p>Chap. IV, 280, 411 n., 446, 525 n., Bhagavata religion, 78, 87, 478, 484, 489-97, 499-501, 526, 559</p>
+<p>568 n. Bhakti, 108, 233, 486, 514-15, 525,</p>
+<p>Brhaspati, 92, 105, 164 n.</p>
+<p>Brhaspati Sutras, 278 558-65</p>
+<p>British Journal of Psychology, The, PhaktUataka or Buddhasataka, 440, 462</p>
+<p>405</p>
+<p>Buddha, 346-52 and passim Bhamatl, 33 n., 159 n. Bhandarkar, Sir R. G., 11, 198 n.,</p>
+<p>Buddhadeva, 613 n.</p>
+<p>439 n., 493, 500, 524, 624 n. ; his</p>
+<p>Buddhaghosa, 292 n., 345, 402, 408,</p>
+<p>409, 423, 465 ; his Atthasalinl,</p>
+<p>Vaisnavism, 491 n., 518</p>
+<p>346, 353 n., 366 n., 369 n., 399 n., Bharadvaja, 143, 216, 498</p>
+<p>401 n., 402, 440 n. ; his Visud- Bhasa, 481 n. ; his Karyabhara, 524 dhimagga, 346, 373, 374, 383 m, Bhaskara, 30 n., 59</p>
+<p>395 n., 407, 423, 444-5, 587 Bhavanga, 449</p>
+<p>Buddhavamsa, 344 n. Bhavaviveka’s Tarkajvdla, 60</p>
+<p>Buddhism, 8, 27, 40, 42, 52, 55, 57, Bhikkunisamyutta, 366</p>
+<p>59, 67, 107, 109, 138, 141, 161, Bhrgu, 498</p>
+<p>163, 165, 188 n., 195, 214, 241, Bhutatathata, 592, 593, 638, 640-1,</p>
+<p>251, 259, 272, 275-6, 282, 299,</p>
+<p>643</p>
+<p>300, 301, Chap. VII, 483, 484, Bloomfield, 68, 105, 118, 136, 138;</p>
+<p>493, 5i3, Chap. X and XI;</p>
+<p>his Religion of the Veda, 91, 116 evolution of Buddhist thought, Bodhayana, 132 n., 481 n., 524 ; the</p>
+<p>Vrttikara, 531 n.</p>
+<p>342-3</p>
+<p>Buddhism (early), and Bergson, 374- Bodhisattvabhwni, 624 n., 628 Bosanquet, Professor, his Gifford</p>
+<p>5, 377 ; Brahmanism, 607-8, 608-</p>
+<p>Lectures, 337 n. ; his Social and<sup id="fnref:p735-1"><a class="footnote-ref" href="#fn:p735-1">1</a></sup> Buddhism in Translations. See</p>
+<p>Cornford's From Religion to Philo¬ sophy, 248 n.</p>
+<p>Warren</p>
+<p>Cousin, Victor, 55 n. Buddhist Mahayana Texts, 620 Btihler, 291, 481 n. ; his Laws of</p>
+<p>Cowell, 285</p>
+<p>Creation, 99-105, 130, 181-6, 188-9,</p>
+<p>Manu, 518 Burnell's Ordinances of Manu, 516</p>
+<p>330, 516-17 Burnouf, 472</p>
+<p>Cullavagga, 345, 467<sup id="fnref:p736-1"><a class="footnote-ref" href="#fn:p736-1">2</a></sup><sup id="fnref:p736-2"><a class="footnote-ref" href="#fn:p736-2">3</a></sup> Earth, 76-7, 85</p>
+<p>Gomperz's Greek Thinkers, 255-6 Eggeling, 136</p>
+<p>Gospels, 129 n.</p>
+<p>Gough, 139, 177 n., 288 n. ; his Einstein, 627 n.</p>
+<p>Philosophy of the LJpanisads, 140, Eleusinian Creeds, 69 Eliot, George, her Choir Invisible,</p>
+<p>218, 267</p>
+<p>Green, 656; his Prologomena to</p>
+<p>448 n.</p>
+<p>Ethics, 186 n. ; Works, 640 n. Eliot, Sir Charles, his Hinduism and</p>
+<p>Gresham’s law, 119</p>
+<p>Buddhism, 2 Hopkins, 530, 606 ; his Religions of</p>
+<p>Jainism—continued.</p>
+<p>India, 117, 136, 198, 329, 476;</p>
+<p>328 ; ethics, 312, 325-9 ; karma,</p>
+<p>319-20, 324 ; literature, 288-9 I his Great Epic of India, 518 Hugel, Baron Von, his Eternal Life, metaphysics, 314-20, 334-40; nir¬ vana, 332-3 ; psychology, 295-7,</p>
+<p>237-8</p>
+<p>308-11 ; relation to Buddhism, Humboldt, William von, 519 Hume, David, 55, 74 n., 179, 180,</p>
+<p>289-92, 327-8 ; the Nyaya-Vai£esika, 292; the Samkhya, 292-4;<sup id="fnref:p738-1"><a class="footnote-ref" href="#fn:p738-1">4</a></sup></p>
+<p>Leibniz, 200 n., 209, 257, 334, 335, Karl Pearson, 372 Karma, 7, 109, 116, 136, 151, 245-9,</p>
+<p>364, 38i</p>
+<p>Leucippus, 318</p>
+<p>319-20, 324, 327, 329, 354-5, 371*</p>
+<p>457-461, 508-9, 603 ; and free¬</p>
+<p>Lilly’s Many Mansions, 474 n.</p>
+<p>dom, 441-3, 509, 573-4 ; and</p>
+<p>LingaSarira, 254, 505 rebirth, 245-9, 443-6 ; and the¬</p>
+<p>Locke, 155, 156, 395, 619, 667</p>
+<p>Lokayatas, 164, 278, 484 ism, 248-9, 454, 457-461, 509, 560</p>
+<p>Lokottaravada, 161 n., 585 n.<sup id="fnref:p739-1"><a class="footnote-ref" href="#fn:p739-1">5</a></sup><sup id="fnref:p739-2"><a class="footnote-ref" href="#fn:p739-2">6</a></sup> Mahadeva Sastri’s Taittiriya Upani¬</p>
+<p>Materialism, 277-85</p>
+<p>Matthew, St., 114 m sad, 267 Mahdgovinda Suita, 463</p>
+<p>Maudgalya, 210</p>
+<p>Max Muller, 11, 55 n., 66, 90, 100, Mahanardyana Upanisad, 510, 512 n.</p>
+<p>164 n., 177 n., 449, 470, 516; his Mahanidana Sutta, 344 n., 414</p>
+<p>India : What can it teach us? 76 n., Mahdniddesa, 383 n.</p>
+<p>85 n., 88 ; his Sanskrit Literature, Mahanirvana Tantra, 545 n.</p>
+<p>30 n. ; his Six Systems of Indian Mahapaddna Suttanta, 348 n., 351 n.,</p>
+<p>Philosophy, 60 n., 96, 101 n., 116,</p>
+<p>411 n., 414</p>
+<p>164 n, ; his Vedic Hymns, 116 Mahdparinibbana Sutta, 344 n., 351 n.,</p>
+<p>Maya, 7, 34, 38, 40, 48, 102, 103-4,</p>
+<p>434, 436, 440, 443, 461</p>
+<p>184-6, 197, 488, 501, 513, 593-4 M ahasudassana Suttanta, 430 Mahdvagga, 345, 368, 383 n., 384,</p>
+<p>McDougall, Dr., 399 n. ; his Physio¬ logical Psychology, 407 ; his</p>
+<p>410-11, 415 n. Mahavamia, 343-4, 346, 583</p>
+<p>Psychology, 399 n.</p>
+<p>McTaggart, Dr., 43 n. ; his Hegelian Mahdvastu, 585 n.</p>
+<p>Cosmology, 156-7 Mahavibhdsa, 613 n.</p>
+<p>Medhatithi, 516 Mahavira, see Vardhamana Mahayana Buddhism, 276, 449 ; and</p>
+<p>Megasthenes, 492 n., 493</p>
+<p>Merutunga’s Saddarsanavicara, 60, the Bhagavadgita, 591, 596, 598,</p>
+<p>599, 600; Brahmanism, 591, 598,</p>
+<p>289 n.</p>
+<p>604, 606; Hlnayana, 589-92, 600,</p>
+<p>Milinda Panha, 345</p>
+<p>Mills, Dr., 75</p>
+<p>601, 602, 603 ; the Upani?ads, 591,</p>
+<p>Mtmamsa, 24 n., 58, 59, 60, 67 n.,</p>
+<p>599, 602; Yoga, 591; ethics, 600-5;</p>
+<p>literature, 585 n. ; metaphysics,</p>
+<p>276, 560</p>
+<p>593-6, 600; nirvana, 604-5;</p>
+<p>Mlmamsa Sutras, 508 religion, 596-600, 603</p>
+<p>Mitra, 71, 77, 80</p>
+<p>Mitra, Rajendra Lai, 585 n. Mahayanasutralamkara, 638 n.</p>
+<p>Mok§a, 151, 209, 324 Mahayana Sutras, 583, 605, 607, 608,</p>
+<p>Moksadharma, 483 612</p>
+<p>Mookerjee, Sir Asutosh, 12 Maher’s Psychology, 311 n. Mahopanisad, 664 n.</p>
+<p>Morality and Religion, 225-30, 354-5, Maitrayanl Upanisad, 142</p>
+<p>443, 579</p>
+<p>Muir, 285 ; his Original Sanskrit Maitreyl, 143, 213, 223, 239-40</p>
+<p>Texts, 49 n., 78 n., 116, 129 n., Maitri Upanisad, 510, 514 n. Malebranche, 248</p>
+<p>494 n.</p>
+<p>Muirhead, Professor J. H., 12 Mallisena’s Syddvadamanjari, 289 n. Mandukya Upanisad, 142, 143,</p>
+<p>Mundaka Upanisad, 23, 65, Chap. IY, passim, 486 n.</p>
+<p>159 ft., 258 Manibhadra, 314 n.</p>
+<p>Murray, Professor Gilbert, his Bacchce of Euripides, 84 n. ; his Four Mantras, 66, 120, 125, 129, 149 Manu, 100, 126 n., 127 n., 172 n.,</p>
+<p>Stages of Greek Religion, 8, 47 n.,</p>
+<p>200 n., 278, 352, 492 n., 498,<sup id="fnref:p740-1"><a class="footnote-ref" href="#fn:p740-1">7</a></sup> Naiyayikas, 8</p>
+<p>Orphic Creeds, 69 Namarupa, 164, 188 n., 471</p>
+<p>Ouranos, 77 Nammalvar, 497 Nanda, 585 n., 624</p>
+<p>Padmatantra, 496 Narada, 143, 149, 223, 490, 499</p>
+<p>ParicadaH, 33, 547 n. N aradapancaratra, 490 n.</p>
+<p>Pancakarani, 463</p>
+<p>Pancaratra, 276, 486, 490 n., 490 n., Narada Sutras, 560—4 Narayapa, 103, 124, 486, 492, 493,</p>
+<p>Raghavananda, 517 Positivism, 357 Poussin, M., 11, 406, 422 n., 637-8,</p>
+<p>Raghunatha, 59</p>
+<p>640 ; his Way to Nirvana, 292,</p>
+<p>Ragozin, Madame, 116</p>
+<p>Raikva, 143</p>
+<p>426, 444 n., 476 Prabodhacandrodaya, 48, 278, 280,</p>
+<p>Ramacandra Bharati, 440</p>
+<p>Ramanuja, 39, 40, 49, 59, 166-9, 255, 282, 285 Prajapati, 91, 92, 96, 98, 121, 124,</p>
+<p>259, 304, 471, 490, 496, 497, 498,</p>
+<p>533, 548-9, 577, 578, 579,' his</p>
+<p>130, 143, 151-7, 183, 190, 485-6 Rsabha, 287</p>
+<p>Sanatsujatiya, 483 Rta, 78-80, 90, 91, 95, 109-10, 116,</p>
+<p>Sand, George, 347 n.</p>
+<p>^andilya, 143</p>
+<p>244, 248 Rudra, 88, 121, 122, 124, 144, 488,</p>
+<p>Sandilya Sutras, 490 n., 547 n., 558 n.</p>
+<p>Sanjaya, 274</p>
+<p>5ii</p>
+<p>Santideva, 643 n. ; his Bodhicaryava- Ruskin, 81 tara, 355, 456 n., 585 m, 590, Russell, Bertrand, 396</p>
+<p>604 n., 623, 643 n. ; his £iksd- Ruysbrceck, 196 Smith, Vincent, his Asoka, 292 n.,</p>
+<p>Taittiriya Ar any aka. 124, 493 n.</p>
+<p>Taiitiriya Brahmana, 100 n., 129 n.,</p>
+<p>582 n.</p>
+<p>130, 132 n., 493 n., 538 Socrates, 24 n., 359 Sogen, Mr. Yamakami, 11 ; his</p>
+<p>Taittiriya Samkitd, 124, 126 n., 515 n.</p>
+<p>Taittiriya TJpanisad, Chap. IV, passim</p>
+<p>Systems of Buddhistic Thought, 378,</p>
+<p>383 n., 390 n., 616 n., 669</p>
+<p>Takakusu, 612 n., 624 n. Soma, 67, 69, 77, 83-4, 87 n., 107,</p>
+<p>Talmud, 230</p>
+<p>108, 116, 129, 486</p>
+<p>Tantras, 122, 478, 585, 598, 605</p>
+<p>Vaseftha Sutta, 438 n. Upanisads—continued.</p>
+<p>273, 275, 282, 299, 321, 354, 484,</p>
+<p>Vasistha, 132 n.</p>
+<p>485, 492, 493, 505, 508, 510, 514,</p>
+<p>Vaskali, 178</p>
+<p>529, 530. 554. 559, 635, 644, 645;</p>
+<p>Vasubandhu, 613 n., 617, 618 n., 619,</p>
+<p>640 , his Abhidharmakosa, 613 n., and the Bhagavadglta, 522, 525-6,</p>
+<p>53°-i, 536-7, 543, 566, Buddhism,</p>
+<p>623, 624 n.</p>
+<p>Vasudeva, 87 346-7, 360-6,371-2,375-80, 384-9,</p>
+<p>409, 411, 416-17, 427, 429, 435,</p>
+<p>Vasudeva, 486<sup id="fnref:p745-1"><a class="footnote-ref" href="#fn:p745-1">8</a></sup> Vivanhvant, 85</p>
+<p>Yamaka, 345</p>
+<p>Yamunacarya’s Agamaprdmanya, Vivartavada, 140, 641 Vivas vat, 84</p>
+<p>497 n., 498</p>
+<p>Yang, 183 n. Voltaire, 394 n.</p>
+<p>Yaska’s Nirukta, 72 n., 95 n. Vrtra, 87 n. Vyasa, 24 n., 26, 480, 490 n.</p>
+<p>Yasomitra, 613 n., 619 n., 623</p>
+<p>Yima, 85, 114 Vyasasmrti, 527 n.</p>
+<p>Yin, 183 n. Vyuhas, 490-1</p>
+<p>Yoga, 27, 28, 58, 59, 67 n., 116, 142, Waddell, Colonel, 523</p>
+<p>176, 220, 259, 260-3, 276, 427, 484, Wallace, 54 n.</p>
+<p>489, 490, 504, 510-n, 523, 527-9, Warren, 411 ; his Buddhism in</p>
+<p>530, 531 n., 532-3, 569</p>
+<p>Translations, 383 n., 387, 399 n.,</p>
+<p>Yogdcarabhumi &#36;&gt;asira, 624 n.</p>
+<p>406 n., 407, 408, 420 n., 475,</p>
+<p>Yogacaras, 585 n., 612-13, 620, 624-</p>
+<p>43, 647, 653, 657, 662, 667, 668;</p>
+<p>586 n.</p>
+<p>and the Madhyamikas, 625; Weber, 134, 472, 494, 499, 516 ethics, 642 ; literature, 624 n.; Wheeler, Talboys, 523 Whitman, 64, 83, 121-2, 516 metaphysics, 629-32,638-40,641-2,</p>
+<p>645-6 ; nirvana, 642-3 ; theory of Wilford, 478 knowledge, 625-7, 632, 636-3 Williams, Monier, his Indian Wisdom,</p>
+<p>Yogasvarodaya, 664 n.<sup id="fnref:p746-1"><a class="footnote-ref" href="#fn:p746-1">9</a></sup> Comparative Studies in Philosophy Presented in Editorial Board: The Very Rev. W. R.</p>
+<p>Inge, Principal L. P. Jacks, Professor Demy 8vo 25‘y- ne^</p>
+<p>M. Hiriyanna, Professor E. A. Burtt,</p>
+<p>Professor P. T. Raju. Less than a century ago there was no serious eagerness for a shared understanding between East and West. But since then a notable change has taken place. The East has come to realize that for the preservation of its own values Western science must be mastered. The West has come to realize that there are spiritual depths in the Orient which it has not yet plumbed and which will contribute to the inner and outer peace which it has hitherto lacked. This great change is largely due to Sir S. Radhakrishnan’s genius and understanding. This volume of studies in comparative philosophy is presented in honour of this great thinker whose whole life has been devoted to the cause of philosophy and international understanding. It is fitting that they should be concerned with a new line of philosophical activity which, it is hoped, will ultimately result in a systematic and harmonious synthesis of East and West. The contributions include The Problem of World Philosophy (E. A. Burtt), The Spirit of Western Philosophy (Charles A. Moore), From Empiricism to Mysticism (K. J. Spalding), Art Experience (M. Hiriyanna), Reality and Ideality in Indian and Western Idealism (A. C. Mukerji), The Development of Altruism in Confucianism (H. II. Dubs), Science’, Democracy and Islam (Humayan Kabir), The Uni¬ versal in Indian and Western Philosophy (P. T. Raju).</p>
+<p>Printed in Great Britain In these Kamala Lectures delivered in the University of Calcutta in December, 1932, Professor Radhakrishnan discusses the meaning of religion and its application to modern problems of war and peace, family and marriage. He considers Marx’s dialectical materialism and Gandhi’s non-violence and points out that an enduring peace is possible only if the statesmen of the Allied nations adopt the principles of a true religion. The book is invaluable to all students Lge. Cr. 8vo. I2.r. 6d. net of religion and social thought.</p>
+<p>THE BHAGAVADGITA In the re-spiritualization of the world, the Bhagavadgita will have a considerable influence. Professor Radhakrishnan, the greatest living interpreter of Indian thought, and who is equally at home in the European and Asiatic traditions of thought, provides an authoritative and inspiring guide to the meaning and message of the Bhagavadgita. This volume gives us the Sanscrit text, an English translation and an original commentary which may well become a classic on the subject. Cr. 8vo. Ninth Impression gi. 6^. net</p>
+<p>THE HINDU VIEW OF LIFE The matter of these lectures, on the philosophy of Hinduism, was profoundly important and interesting, and they were delivered with a command of the subject matter and a power of exposition which greatly impressed all who heard them. Hinduism, as expounded by Professor Radhakrishnan, may be said to have illustrated the principles of Manchester College on a scale of which those acquainted only with Western Religion have no knowledge. The lectures were as eloquent as they were profound.</p>
+<p>AN IDEALIST VIEW OF LIFE Demy 8vo. Third Impression (Second Edition) 15^. net ‘T consider the book to be one of the most original and significant contributions to modern thought.”—Rabindranath tagore books that matter GEORGE ALLEN &amp; UNWIN LTD</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0747.jpg" alt="Page 747 of the scan: a picture, a plate or a page with little text." loading="lazy" width="893" height="1510">
+<figcaption><strong>Scan page 747.</strong> Page 747 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0748.jpg" alt="Page 748 of the scan: a picture, a plate or a page with little text." loading="lazy" width="893" height="1510">
+<figcaption><strong>Scan page 748.</strong> Page 748 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 735–750 of the <a href="https://archive.org/details/indianphilosophy01hnan">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p735-1">
+<p>; Jainism, 289-92 ; Kant, 467-8;</p>
+<p>the Sarhkhya, 472-3 ; Stoicism, International Ideals, 50 ; his What</p>
+<p>423 ; the Upanisads, 346-7, 360-2, Religion is, 227 Bossuet, 176</p>
+<p>364, 365-6, 37I_2, 375-8o, 384-9,</p>
+<p>409, 411, 416-17, 427, 429, 435, Boyer, 624 n.</p>
+<p>437-9, 443, 446, 450-3, 469-71; Bradley, 37, 42, 43 n., 179, 186, [Skt.] 555 n., 648, 656, 664, 666; his</p>
+<p>and the Vedas, 357, 439-40;</p>
+<p>caste, 437-9 ; causation, 370 ff., Appearance and Reality, 155 n.; his Ethical Studies, 155 n. ; his</p>
+<p>376 ff., 410-17, 463; empiricism,</p>
+<p>612 ; ethics, 357-9, 4I7“4°, 443; Truth and Reality, 206</p>
+<p>God, 453-6; Karma, 371, 419, Brahma, 100, 102, 144, 171, 172, 185, 252, 461, 462, 480, 486, 501, 504,</p>
+<p>440-1 ; and freedom, 441-3; know¬</p>
+<p>ledge and will, 366 ; metaphysics, 516, 562</p>
+<p>367 ff., 380-2, 416-17, 465-9; Brahmajala Sutta, 292 n., 344 n.,</p>
+<p>nirvana, 446-53 ; psychology, 353 n-, 458 n.</p>
+<p>399 ff. ; rebirth, 409, 443-6; Brahman, passim</p>
+<p>religion, 461-2 ; Schools, Chap. Brahmanas, 57, 65, 66, 67, 69, 70, 85,</p>
+<p>XI; self, 366, 382-9, 408, 412-13, 108, 116, 123, 136, 138, 144, 147,</p>
+<p>415-17; suffering, 362-5 ; theory 255 ; caste, 132-3 ; creation, 130; eschatology, 133-6, 249 ; ethics,</p>
+<p>of knowledge, 423-4, 462, 464; 125-8, 131-2; relation to the</p>
+<p>Yoga, 424, 427 Butler, Bishop, 412 Dahlke’s Buddhist Essays, 380, 430, Butler, Samuel, his Luck or Cunning, 435, 452&#160;<a class="footnote-backref" href="#fnref:p735-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p736-1">
+<p>n.</p>
+<p>Darsanas, n, 27, 43-4, 128</p>
+<p>Dasabhumlsvara, 585 n. Cabanis, 280 Caird’s Critical Philosophy of Kant,</p>
+<p>Das Gupta, Professor, his History of</p>
+<p>Indian Philosophy, 12</p>
+<p>58, 469 n. Calderon, 411</p>
+<p>Dayananda Sarasvati, 68</p>
+<p>Degrees of Reality, 199-202, 657 Calvinists, 441 Candrakirti, 415, 604 n., 643 11.,</p>
+<p>Democritus, 257 n., 318, 403</p>
+<p>Descartes, 55, 156, 257, 395, 620</p>
+<p>646</p>
+<p>Deussen, n, 115, 141, 142 n., 163 n., Cariya Pifaka, 344 n.</p>
+<p>177 n., 188-95, 5°4» 5ii» 53° I his Carlyle, 244 n., 412 n. Carpenter, Edward, his Pagan and</p>
+<p>Outlines of Indian Philosophy, 96;</p>
+<p>his Philosophy of the Upanisads,</p>
+<p>Christian Creeds, 192-3 Carvakas, 27, 266, 272, 275-6, 278,</p>
+<p>114, 169-70, 189, 190-1, 193-4.</p>
+<p>224, 230, 267</p>
+<p>283 Caste, m-13, 125-8, 222-3, 328,</p>
+<p>Deva, 72-3, 76</p>
+<p>437-9, 506, 517, 570-1</p>
+<p>Devarddhi, 288</p>
+<p>Devasuri’s Pramananayatattvalokala- Causation, 174-5, 370 ff., 376 ff., 410-</p>
+<p>17, 463, 614-15, 651</p>
+<p>rhkara, 289 n., 296 n. Cave's Redemption, Hindu and</p>
+<p>Devayana, 252-3</p>
+<p>Christian, 147</p>
+<p>DevlsUkta, 487 Chailley's A dministr alive Problems,</p>
+<p>Dhamma Sahgani, 345, 403</p>
+<p>Dhammadinna, 384&#160;<a class="footnote-backref" href="#fnref:p736-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p736-2">
+<p>n.</p>
+<p>Dhammapada, 244 n., 362—3, 364, Chandas, 66</p>
+<p>366 n., 414, 415, 426, 427-8, 432, Chdndogya Upanisad, 29 n., 65, Chap.</p>
+<p>IV, 493, 499, 525 n.</p>
+<p>438, 475, 527 n-, 613 n. Childers, 404, 425 n., 447, 449</p>
+<p>Dharmacakrapravartana Sutra, 344 n., Chrysippus, 74 n.</p>
+<p>350. 420</p>
+<p>Dharmakaya, 585 n., 592, 597, 598, Cleanthes, The Hymn of, 96 Colebrooke, 30 n., 292, 478 ; his</p>
+<p>599, 600, 642, 655</p>
+<p>Miscellaneous Essays, 24 n., 285,</p>
+<p>Dharmaklrti’s Nyayabindu, 622</p>
+<p>291, 516</p>
+<p>Dharmapala, 389 n., 624, 640 Coleridge, 326</p>
+<p>Dharmatrata, 613 n.</p>
+<p>Dharmottara, 619 n., 621 ; his Nya- Comte, 159 Consciousness, modes of, 32-4, 152-3,</p>
+<p>yabindutlka, 621</p>
+<p>Dhorabhadra, 643 n.</p>
+<p>159-63 Contribution to the Study of the Maha-</p>
+<p>Dhyana, 424-5, 427</p>
+<p>bharata, 481 n.</p>
+<p>Dhyanabindu Upanisad, 510 Coomaraswamy’s Gospel of Buddha</p>
+<p>Dignaga, 462 n., 624, 627 n.</p>
+<p>and Buddhism, 401-2, 476, 591-2,</p>
+<p>Divyavadana, 611 n.</p>
+<p>Durga, 487-8</p>
+<p>610</p>
+<p>Dutt, R. C., 494 ; his Ancient Hindu Copernicus, 29 n. Corinthians. 216 n.</p>
+<p>Civilisation, 478 Elphinstone, 478 Guerinot, 291 Gunabhadra’s Atmanubasana, 289 n. Ekantika, 490 n. Gunaprabha, 624 n. Ekayana, 499 Gu&#36;as, 501-4, 511, 517, 518, 523, 529, Ekottaragama, 613 n. Emerson, 180 570 Empedocles, 183 n., 257 n., 275 n. Hackmann’s Buddhism as a Religion, Eos, 81 605 n. Epics, 47, 259, 477-509 Hall, FitzEdward, 527 Eros, 102 n. Hamilton, 621, 644 Eucken, 218 Haoma, 83 Exodus, 556 n. Haraprasada 6astrl, 624 n. Ezekiel, 556 n. Hardy’s Manual of Buddhism, 438 n. Haribhadra’s Saddarsanasamuccaya, Faber, 665 n. 59, 289 n., 313 n., 314 n. Fahian, 584 Farquhar, 52 n. ; his Outline of the Harivam£a, 100, 487 Religious Literature of India, Harrison’s Stages of Grecian Life, 107 n. ; her Prologomena to Greek 112 n. Religion, 253 n. Fawcett, E. Douglas, 103 n. Hartmann, 342 Fichte, 179, 635 Haug, 28 n., 163 n. Francis, St., 252, 436 n. Havell's Aryan Rule in India, 26 Fraser’s Indian Thought, 190 Hebrews, 41 Hegel, 8, 37, 40, 48, 55, 79 n., 157, Galatians, 245 n. 162, 358, 640, 643, 666; his Galen, 257 Logic, 54 Gandavyitha, 585 n. Garbe, Professor, 11, 58, 278, 472, Heine, 454 n. Hemcandra Ray Chauduri, 518 489-90, 494, 499, 522, 524, 527, Henotheism, 90-1 528, 530 Heraclitus, 79, 85 ; his Fragments, Gardner, 253 n. 367 n., 368 n. Gargi, 143, 175, 223 Hibbert Journal, 26 n., 52 Gargyayana, 143, 185 n. Gaudapada, 35 ; his Karikas, 161, Hlnayana Buddhism, 346, 584, 586-9, 607, 608, 612—13 ; ethics, 586—8; 259, 608 metaphysics, 586; relation to Gautama, 24 n., 67, 132 n., 653 n. Mahayana, 589-90 ; religion, 589 Gayatrl, 81, 526 Hiranyagarbha, 92, 100, 116, 171-2, Genesis, 102, 103 511, 516, 517 Gentile, 629 n. Historical method, 9, 56-7 Ghate’s Lectures on the Rg-Veda, 116 Hoemle, 439 Ghosaka, 613 Holmes’s The Creed of Buddha, 47*. Ghosh, Mr. Aurobindo, 69, 70, 613 476 Gitagovinda, 440 Holtzmann, 530 God, 27, 38, 96, 329-32, 453-7. 655 Homeric hymns, 76 Goethe’s Faust, 467 393-4. 446. 667 and the Vedas, 294; sects of Hume, Dr., his Thirteen Principal Jainism, 287-8 ; theology, 329- Upanisads, 139 n., 228, 267&#160;<a class="footnote-backref" href="#fnref:p736-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p738-1">
+<p>; theory of knowledge, 294-308</p>
+<p>Jaini’s Outlines of Jainism, 289 n., Ibsen, 586-7</p>
+<p>298 n., 335, 340 Idealism, monistic, 32 ff.</p>
+<p>Jaivali, 143 Indian Philosophical Review, 267</p>
+<p>James, William, 84, 395, 629 n. ; hia Indian philosophy, chronology, 8-9;</p>
+<p>continuity, 47-9 ; dogmatic</p>
+<p>Principles of Psychology, 395-6</p>
+<p>character, 50-1 ; histories by</p>
+<p>Janaka, 223</p>
+<p>Indians, 59-60; individuality,</p>
+<p>Jataka, 344 n., 393 n., 433</p>
+<p>23-4; nomenclature, 8 ; psy¬</p>
+<p>Jdtakamdla, 585 n., 613 n.</p>
+<p>chological basis, 28; practical</p>
+<p>Jayadeva, 440</p>
+<p>character, 25, 52 ; relation to</p>
+<p>Jayanta, 59</p>
+<p>religion, 25-7 ; spirituality, 24;</p>
+<p>Jehovah, 96</p>
+<p>synthetic vision, 30-2</p>
+<p>Jiva, 314, 321, 323-4. 324-5, 335-40 Indo-Aryans, 66, 85</p>
+<p>Jivanmukta, 241, 576 Indo-Europeans, 74 n., 76</p>
+<p>Jivatman, 185 n.,194-5,204-7,321,335 Indo-Iranians, 71, 75, 76</p>
+<p>Jnanasamkalinl Tantra, 579 n. Indra, Chap. II, passim, 125, 143, 151,</p>
+<p>Job, 213 n.</p>
+<p>John, St., 129 n., 236, 565 n.</p>
+<p>152, 153. 154. 155. 156, 157. !90,</p>
+<p>454. 462, 480, 482, 485, 486, 487</p>
+<p>Jones, Sir William, 24 n., 515</p>
+<p>Journal of the Pali Text Society, Indriyabhdvana Sutta, 424 Inge, 385 n. ; his Philosophy of</p>
+<p>612 n., 615 n.</p>
+<p>Plotinus, 177</p>
+<p>Jowett, 148 n. International Journal of Ethics, 209-</p>
+<p>10, 211-12, 517 n.</p>
+<p>Kabir, 664 n.</p>
+<p>Kaegi’s Rg-Veda, 116 Intuition, 128, 176, 294, 295, 296, 298,</p>
+<p>307-8, 340</p>
+<p>Kaivalya Upanisad, 510, 511, 512 n., Iran, 74</p>
+<p>513 n. Isaiah, 148 n.</p>
+<p>Kakuda Katyayana, 275</p>
+<p>Kalidasa’s Meghaduia, 624 n. ; his Isa Upanisad, 65, 142 n., 143, 173,</p>
+<p>178, 180, 216, 219, 246, 543</p>
+<p>Raghuvarhsa, 524 Isvara, 168-9, 486, 502, 513, 525,</p>
+<p>Kalpas, 513-14</p>
+<p>542-4, 546, 547, 548, 599</p>
+<p>Kanada, 24 n., 202 I-Tsing, 612 n.</p>
+<p>Kaniska, 583, 584, 589, 591, 606, 613, Itivuttaka, 344 n., 451 n.</p>
+<p>624 n.</p>
+<p>Kant, 8, 34, 58, 141, 154, 156, 159, Jabala Brahmana, 498</p>
+<p>179, 180, 189, 364, 369, 377, 381,</p>
+<p>397, 4i8, 630, 635, 638 ; his Jabala Upanisad, 510 Jacobi, 11, 67, 233, 287, 289 n., 291,</p>
+<p>Critique of Pure Reason, 211 ; his</p>
+<p>340, 472, 624 n.</p>
+<p>Metaphysics of Morals, 229 Jaimini, 24 n., 27</p>
+<p>Kanva, 67</p>
+<p>Kapila, 24 n., 162, 472, 504, 511, 528 J ainism, 52, 57, 5911., 6on., 107, 275-6;</p>
+<p>atomic theory, 317-19; caste,</p>
+<p>Karavdavyuha, 585 n. Karma Mimamsa, 529 Lotze, 257 ; his Metaphysics, 156 Katha Upanisad, 33, Chap. IV passim, Lucian, 85 277. 486, 525 n. Lucretius, 355 Kathdvattu, 345, 381, 423, 612 KatyayanI, 213 Macdonell, Professor, 481 n. ; his Katyayaniputra's J nanapr asthdna, Sanskrit Literature, 142 n., 255; 613 n. his Vedic Mythology, 78, 116 ; his Kausitaki Brdhmana, 493 n. Kausitaki Upanisad, 65, Chap. IV, Vedic Reader, 104 n., 116 Mackenzie, Professor J. S., 11, 12, passim&#160;<a class="footnote-backref" href="#fnref:p738-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p739-1">
+<p>id, 139 Kaufilya, 23 Keith, Professor Berriedale, 11, 12,</p>
+<p>MacNicol’s Indian Theism, 248 n.</p>
+<p>Madhava, 48, 52, 619 ; his Sarva-&#160;<a class="footnote-backref" href="#fnref:p739-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p739-2">
+<p>n., 256 n., 530 ; his Sdmkhya</p>
+<p>darsanasamgraha, 48, 278, 281,</p>
+<p>System, 504 n.</p>
+<p>282-3, 285, 340, 488, 614 n., Kena Upanisad, 65, 142, 143, 150,</p>
+<p>619 n., 620, 622, 626, 635, 636,</p>
+<p>174, 178 n., 179, 232 n., 263 n., 487</p>
+<p>641, 642, 663, 669 Kern’s Manual of Buddhism, 472, 476</p>
+<p>Maddhusudana Sarasvati, 4.8. 544, Khagauisana Sutta, 587</p>
+<p>557 ; his Prasthanabheda, 60 Khandaka, 345</p>
+<p>Madhva, 40, 59, 60, 527 n., 531 n., Khuddakapatha, 344 n.</p>
+<p>541, 563 n. Kirste, 481 n.</p>
+<p>Madhyamika Sutras, 583 n., 646-9 Krsna, 87, 276, 331, 480-5, 486, 489,</p>
+<p>Madhyamika system, 259, 390 n., 603,</p>
+<p>493, 494, 495, 496, 497&gt; 5°°, Chap.</p>
+<p>612, 613, 621, 623, 625, 628, 662,</p>
+<p>IX, passim, 599</p>
+<p>667, 668 ; and Advaita Vedanta, Ksanikavada, 314</p>
+<p>668-9 ) the Upanisads, 644-5 ; and Ksapanasdra, 289 n.</p>
+<p>the Yogacara, 644-5, 655-6; Kumarajiva, 643 n., 663</p>
+<p>degrees of reality, 657-660; Kumaralabdha, 619 n.</p>
+<p>ethics, 657, 666—7 ; metaphysics, Kumarila's Slokavarttika, 608, 634,</p>
+<p>646-56 ; mysticism, 656 ; nirva¬</p>
+<p>na, 666 ; psychology, 653-5 I</p>
+<p>659-60 Kundakundacarya’s Pahcastikdyasd-</p>
+<p>theory of knowledge, 645-6, 647-</p>
+<p>ra, Chap. VI, passim</p>
+<p>56, 659, 668 Kutadanta Sutta, 344 n.</p>
+<p>Madhyamika Vrtti, 415 n., 668</p>
+<p>Maeterlinck’s Blue Bird, 448 n. Labdhisara, 289 n.</p>
+<p>Magic, 121, 122 Laksminarsu’s Essence of Buddhism,</p>
+<p>Mahabhdrata, 27, 57, 127 n., 278 n.,</p>
+<p>421</p>
+<p>327, Chap. VIII, passim, 519, 530, Lalitavistara, 351, 355 n-&gt; 3d7» 493 n-»</p>
+<p>541,550-1,571,572.6°9; and the</p>
+<p>584, 585 n., 593, 6oo&gt; 661</p>
+<p>Bhagavadgita, 522-4 ; caste, 506; Lamaism, 427</p>
+<p>cosmology, 501-4; date, 478-9, Lange, 395</p>
+<p>479-81 ; ethics, 505-9; psycho¬ Lahkavatara, 585 n., 594 n., 624 n.,</p>
+<p>logy, 504-5 ; religion, 485, 487,</p>
+<p>627 n., 629 n., 630, 647 n.</p>
+<p>488, 489, 508 ; theory of know¬ Lao Tsu, 79 n.</p>
+<p>ledge, 484-5 Lassen, 499</p>
+<p>VOL. r&#160;<a class="footnote-backref" href="#fnref:p739-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p740-1">
+<p>n., 106</p>
+<p>507 n., 508 n., 515-18, 571; his</p>
+<p>Mysticism, 121, 176-8, 432, 520, 656</p>
+<p>Code, 517-18</p>
+<p>Naciketas, 277, 364, 435 Manyu, 89 Marcus Aurelius, 351 n.</p>
+<p>Nadamuni, 497</p>
+<p>Nagarjuna, 34, 37, 42, 389, 383, Markandeya Parana, 487 Martineau’s Types of Ethical Theory,</p>
+<p>585 n., 598, 603, 604, 619 n., 638,</p>
+<p>641 n., 644 ff.</p>
+<p>418 n. Maruts, 79, 88, 105</p>
+<p>Nagasena, [Skt.] 372, 376, 382, 390-9, M&amp;tariSvan, 82, 94, 96</p>
+<p>406-9, 448, 465, 469 494 ff. Pancasikha, 484, 504 539, 541, 606 Narayaniya, 216, 488, 490, 496, 499 Pandit, 138 n., 506 n. Nariman's Literary History of Sans¬ Panini, 481 n., 493 n., 500 krit Buddhism, 585 n., 623 Pantheism, 202-3, 541-2 Paramartha, 594, 658-9, 664, 668, Nasadiya Hymn, 100-3 Navatattva, 289 n. 638, 657 Nayas, 295, 298-302 Parasara Smrti, 107 Nemicandra’s Dravyasamgraha, 289, Parinama, 140 Chap. VI, passim, 340 Parinibbana Sutta, 350 n. Nettleship, 558 Parinirvana, 428, 447-8 Newman's University Sketches, 217-18 Parjanya, 85 Parmenides, 37, 189 Newton, 23 Nidanakatha, 351 n. ParWanatha, 287 Pascal, 176 Nidanas, 412 Niddesa, 344 n. Paiupata system, 478, 484, 486, 488-9 Nietzsche, 364, 579, 602 Pasupati, 122 Patanjali, 24 n., 162, 427, 486 n., Nigganthas, 291-2 Nilakanfha, 503 500, 504, 523, 528, 531 n., 532, 556 Pater, Walter, his Plato and Platon¬ Nimbarka, 531 n. Niralambanavada, 628, 634 ism, 56 n. Nirguna Brahman, 314, 512, 668 Patisambhidamagga, 344 n. Nirmanakaya, 599, 600 Patfhana, 345, 404 Nirnayasindhu, 609 n. Paul, St., 196, 236, 253 n., 355, 605 Nirukta, 72 n., 95 n. Pauru£isti, 210 Nirvana, 428, 429-30, 446-53, 471, Perkunas, 85 527, 589, 600-5, 642-3, 657 Perry's Philosophical Tendencies,395 n. Nivedita, Sister, 88 n., 479 Personality of God, 97-8 Nrsirhhottaratapaniya, 142 n., 447 n. Pessimism, 49-50, 146-7, 365 Nyasa, 220 Pfleiderer, 68 Nyaya, 24 n., 49, 58, 59, 259, 263, Philosophy, 71, 96-8 276, 281 n., 313, 371, 484, 511, Pictet, 68 529 n., 609, 617, 634 Pippalada, 224 Pitaras, 108 Nyaya Sutra, 616 n., 643 n., 653 n. Nyaya-Vaisesika, 297, 300, 301, 303, Pitryana, 85 n., 252-3 Plato, 7, 8, 22, 23, 24 n., 25, 31, 34, 3i8 35, 37, 52, 55, 79, 169, 189, 344-5, 357, 395, 418, 503 n. ; his Euthy- Oldenberg, 11, 163 n., 196, 376, 452, 624 n. ; his Ancient India, 106, phron, 148 n. ; his Laws, 148 n., 417 ; his Buddha, 221 n., 273-4, 571 ; Phcedo, 157 n., 263 n., 351 n.; Republic, 80; Symposium, 102 n.; 277, 353, 359-6o, 361, 363, 366 n., 369 n., 375, 378, 386, 416, 439, Timceus, 103 n., 157 n., 204 n. 448, 459, 461 ; his Dipavamsa, Plotinus, 8, 37, 154, 554 n., 664 345 n. ; his Vedic Hymns, 116 Pluralism, 40 Plutarch, 96 Orphic Brotherhood, 418 Prajhdpdramitd Sutra, 389, 604 n., Bhdsya on the Gita, 531 n., 541 n., 543 n., 551 ; his Bhdsya on the 645. 663 Vedanta Sutras, 169 n., 304 Prajhapdramitdhrdaya Sutra, 657 n. Prakrti, 36, 82, 102, 105, 185 n., Ramatapaniya, 510, 513 Ramayana, 57, 271, 478, 482-3 259-60, 292, 294, 471, 472, 501-4, 513, 517, 528, 529, 533, 535, 539, Ram Mohun Roy, 68 Ranade, 267 540-1, 543, 544, 547, 548-9, 550-1 Pramdnamimdmsavrtti, 296 n. Rangacarya, 285 Rathitara, 210 Pramanasamuccaya, 62 4 n. Prapatti, 497-8, 514-1 563 Rationalism, 358-9 Prasastapada, 489 Ratnakuta Sutra, 604 Prasna Upanisad, 65, Chap. VI, Ratnamegha, 604 n. Ratnasekhara’s Sambodhasattari, 328 passim Pratardana, 143, 263 Rebirth, 114-16, 133-6, 249-52,276-7, 443-6, 449, 483, 515 Pratisamkhyanirodha, 6i6n., 618, 639 Reid’s Works, 625, 667—8 Pratltyasamutpada, 371, 405, 410-17, Reign of Religion, The, 164 n. 472, 646, 661 Religion and philosophy, 11, 26, 27, Pratt, 478 Pratyayasamgha, 472 Religious consciousness, 230-2, 559, Proceedings of the Aristotelian Society, 385 n. 563-4 Religious Systems of the World, 383, Proverbs, 215 Psalms, 226 n., 236, 244 412 n., 428 n. Psychology, 295-7, 359 ff-, [Skt.] Revelation, 556 n. Rg-Veda, 41 n., 42, 46, 57, Chap. II, 618-9, 653-5 passim, 124, 129, 130, 133 n., 134, Puggalapahnatti, 345, 387 n. 149, 151, 171, 203, 205, 244, 248, Pujyapada, 299 Purana Ka£yapa, 275 273, 487, 493, 515, 516 Puranas, 25, 87, 100, 481 n., 484-5, Rg-Veda Samhita, 67, 96 Rhys Davids, 11, 344, 345, 412 n., 496, 516, 524 451 ; his American Lectures on Pururavas, 108 n. Buddhism, 278 n., 353 n. ; his Purusa, 99, 104, 105, 121, 150, 203, Buddhist India, 356, 475, 582, 259-60, 294, 501-4, 528-9, 547-9, 584 ; his Dialogues of Buddha, 550-1 278, 283 n., 348 n„ 356 n., 380, Purusarthasiddhyupdya, 289 n. 475 ; his Hibbert Lectures on Purusa Sukta, 41, 104-5, m-12, Buddhism, 113 m, 216 n., 361, 129 n., 132 Purva-Mlmamsa, 70, 2S1 n., 572 401 n., 475, 606 Rhys Davids, Mrs., 11, 399, 404, 433, Pusan, 81 446, 452, 475 ; her Buddhism, Pythagoras, 24 n., 255 n. 475 ; her Buddhist Psychology, Questions of Milinda, 345, 346, 366, 384, 403, 408 n. Ripley, 74 n. 381, 390-2, 400, 401, 403, 404, 407, 408 n., 409, 411, 429, 434, 44°- Romans, 355 Roth, 68, 89 n., 163 n. 441 n., 448 475, 587 n. samuccaya, 585 n., 643 n. ^abdapramana, 128-9 SaptabhangT, 294, 302-4 Sacred- Books of the Jains, 289 n. Sarasvati, 89 Sadananda’s Vedantasdra, 280 Sarat Candra Das, 643 n. Saddharmapundarika, 556 n., 585 n., Sarvasiddhantasarasamgraha, 60, 279, 280, 285, 448, 456 n., 621, 623, 598 n., 599 n., 600, 640 628, 630, 636, 645, 651 n., 669, Saivism, 57, 242, 276, 486, 605, 607 Sakalakirti’s T attvarthasaradipika, Sarvastivadins, 378 n., 612, 613, 617, 618, 624 289 n. Saktaism, 89, 484, 486, 487-8 Sarvavanasikas, 612, 662 Satapatha Brahmana, 92 n., 101 n., Samadhiraja, 585 n. 124, 125 n., 126 n., 127 n., 129 n, Sama Veda, 64, 65, 68, 107, 123, 149 130 n., 131, 133 n., 134, 135 n., Samahfiaphala Sutta, 275 n., 292 n., 249, 478, 492-3 344 n- Samantabhadra’s Aptamimdrhsd, 60 Sa-tarudriya, 488 Samkara, 8, 26, 33, 34, 35, 37, 45, Satkaryavada, 204 n., 301 52, 55, 59, 60, 142, 158, 160, 162, Satvata, 490, 492 n. 166-9, 184, 187, 188, 189, 191 n., Satyakamajabala, 143, 222-3, 224 195. i97» I99, 217, 259, 285, 304, Saundarananda, 481 n., 585 n. Sautrantikas, 612-13, 616-17, 625, 34°, 377. 397» 488, 51B 538, 544, 626, 633, 661, 662, 667, 668; 547, 549, 567, 577-8, 579, 608, atomic theory, 622 ; God, 623; 609, 632-4, 635, 639 n., 660, 661, metaphysics, 620 ff. ; self - con¬ 666—8 ; his Bhasya on the Gita, sciousness, 623 ; theory of know¬ 529 n., 531 n., 538-9, 550-B 572, 573—4 ; his Bhasya on the Taittiledge, 620-2, 625-6 rlya Upanisad, 138 n., 172, Savitr, 81, 89 234 n. ; his Bhasya on the Vedanta Sayana, 68, 70, 115, 482 m Sutras, 51 n., 135 n., 169 n., Schelling, 665 205 n., 304 n., 311, 377-8, 397-8, Schlegel, 515 Schopenhauer, 50 n., 189, 191 n., 342, 528 n., 568, 618, 639 n., 669 371, 381, 411 [Skt.] 543 Sarhkhya, 24 n., 26, 27, 37 n., 40, 58, Schrader’s Introduction to Pahcaratra, 60, 82, 104, 116, 142, 163, 182, 496 n. 201, 202, 259-60, 276, 292, 300, Science and philosophy, 555-6 301, 472-3, 484, 489, 490, 501-4, Seal, Dr., 499 509, 5io, 511, 513, 516, 517, 523, Senart, M., 500 Shelley’s Hellas, 368 530, 532 n., 560, 576 Siddhasena Divakara, 299 ; his Nya- Sarhkhya Karikd, 529 n. yavatdra, 289 n., 296 n. Sdmkhyapravacanabhdsya, 472 Sigalovada Sutta, 344 n. Samkhyasdra, 528 n. Samsara, 135, 146-7, 250, 255, 325, ^ilabhadra, 624 n. &amp;iva, 88, 121, 124, 172, 185 n., 462, 451, 514, 537-8, 461, 661, 666 480-1, 482, 485, 487, 488, 504, Samvrti, 594, 638, 656, 658-9, 664, 510, 511, 525, 562, 583, 598 668 Skambha, 121 Sanatkumara, 143, 223 Tao, 79 n. Sophists, 359 Tapas, 99, 121, 215-16, 218 n., 220, Spencer, 664 Spinoza, 37, 456, 555 n., 665 ; his 277, 426 Taranatha’s History of Indian Bud¬ Ethics, 642 n. dhism, 433 n. Sridhara, 59 £ri Harsa, 37, 624 n., 668 Tathdgataguhyaka, 585 n. Sruti, 51, 128 Taylor’s Primitive Culture, 73 n. Stevenson, Mrs., 328 ; her Heart of Telang’s Bhagavadgitd, 518, 523-4, Jainism, 340 580 Tevijja Sutta, 344 n., 432, 436 451, Stevenson, R. L. S., 659 n. Stoics, 24 n., 74, 249, 357 461, 545 n. Stout, Professor, 400 ; his Funda¬ Thales, 24 n. mental Points in the Theory of Theologia Germanica, 415 Knowledge, 388 Theragathd, 344 n., 500 Subandhu, 583 Therigathd, 344 n. Thibaut, 187, 639 n. Subrahmanya Aiyar, Mr. V., 12 Thought, 34, 36-7, 37-9, 42-4, 165, Substance, 312-14, 376-7, 649-51 Suguira’s Hindu Logic as Preserved I73-8i, 305-8, 539 Tilak, 11, 67 ; his Gitdrahasya, 523 n., in China and Japan, 624 n. &amp;uka, 490 n. 565, 580 Tirukkural, 289 n. Suksmasarira, 517, 552 Sunassepa, 107 Tiruvalluvar, 289 n. Sunyavada, 382, 592, 645, 661-2 Tissa, 583 Surahgama Suita, 384 Transactions of the Third International Surya, 69, 80, 81, 84, 85 Congress of Religions, 422 n. Susupti, 160, 172, 258 Trilokasara, 289 n. Sutrakrtahga, 275 n., 312, 328, 338 Trimurti, 480, 485, 517, 562 Suttanipata, 344 n., 475, 527, 587 Tvastr, 89 Suttapitaka, 343, 344, 423, 619 n. Tyi, 76 Suttavibhanga, 345, 420 Tyr, 76 Suvarnaprabhdsa, 585 n. Suzuki, 11 ; his Mahay ana Buddhism, Udana, 344 n., 379-80, 451 Udayana, 49, 59, 660 ; his Kusu- 610 ; his version of The Awakening mangali, 230 n. ; his Atmatattvaof Faith, 593, 594, 595, 596, 598, viveka, 634 n. 624 n. Svetaketu, 143 Uddalaka, 143, 144, 188 n., 201 Svetalvatara Upanisad, 41 n., 142, Uddyotakara, 489 ; his Nyayavartti- 150, 178, 196, 204 n., 257 n., 276, ka, 387 Umasvati's Tattvarthadhigama Sutra, 411 n., 447 n., 486 n., 511-25, 530, 289 n., 292 n., 340, Chap. VI, 532 n. Syadvada, 302-4 passim Upali, 343, 350 Tagore, Rabindranath, 664 n. ; his Upanisads, 8, 25, 27, 37, 40, 42, 47, Sadhahd, 228 5i, 57&gt; 65, 66, 67, 70, 93, 97, 116, J32» I35&gt; r36. Chap. IV, passim. Taine, 394 n. 437-9, 443, 446, 450-3, 469-71; Vasudeva-Krsna, 489-96 the Samkhya, 259-60 ; the Vedas, Vasumitra, 613 n. 143, 145, 149, 169, 266; and the Vata, 88, 144, 171, 204, 485 Yoga, 260-3 ; Atman, 151-63, Vatsyayana, 64m 169-73, 204-7 ; date, 141-2; Vattagamani, 343 degrees of reality, 199-202; Vedanta, 24 n., 58, 59, 60, 137, 140, ethics, 207-30 ; evil, 242-3 ; kar¬ 142, 163, 186, 239, 242, 300, 301, ma, 244-9 ; metaphysics, 145-6, 304, 305, 489, 504, 5io, 511, 516, 150-1, 151-63, 163-73, I94“7» 527-8, 547 n., 633, 664 V edantadeSika’s Pancar atraraksa, 201-3, 208-10 ; Moksa, 236-42; psychology, 256-9 ; rebirth, 249- 497 n-&#160;<a class="footnote-backref" href="#fnref:p740-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p745-1">
+<p>; religion, 230-6; suffering,</p>
+<p>Vedanta Sutras, 45, 97, 135 n., 140, 243-4 ; theory of knowledge, 165,</p>
+<p>142, 162, 488, 491, 496, 497, 498, 173-81</p>
+<p>521 Uparicaravasu, 491</p>
+<p>Vedas, 27, 46, 49, 50, 65-7, 132, 4S4-5, Upayakausalyahrdaya Qdstra, 643 n.</p>
+<p>492, 525, 566-70 Urquhart, Dr., his Upanisads and</p>
+<p>Veddalla Sutta, 384</p>
+<p>Vedic hymns, 52, Chap. II, passim, Life, 235</p>
+<p>132 ; cosmology, 99-105 ; date, Uttarddhyayana, 288</p>
+<p>67; eschatology, 113-16; ethics,</p>
+<p>109 ff. ; metaphysical views, 68- Vacaspati, 59 Vaibhasikas, 381, 612-13, 621, 622,</p>
+<p>7°, [Skt.] 89-99, 105-6 ; religion, 623, 632, 661, 662, 667, 668;</p>
+<p>72, 89-99, 105-9 metaphysics, 614-17 ; nirvana,</p>
+<p>Vibhajjavadins, 464 618 ; psychology, 618-19; re¬</p>
+<p>Vidyabhusan, 60 n., 644 n.</p>
+<p>Vidyananda's Astasdhasri, 60; his ligion, 619 Vaidya, Mr. C. V., 480 n., 494; his</p>
+<p>Jainaslokavarttika, 289 n. Epic India, 518</p>
+<p>Vidyaranya, 142 n. VaiSesika, 24 n., 27, 58, 59, 60, 276,</p>
+<p>Vigrahavyavartani karikd, 643 n. 281 n., 301, 323</p>
+<p>Vijnanabhiksu, 48, 59 Vaisnavism, 57, 78, 81, 87, 242, 331,</p>
+<p>Vijnanamatra Sastra, 389 n. 489, 497, 499, 605, 607</p>
+<p>Vijnanavada, 592, 624, 625, 627, 645 VaiSvanara, 172</p>
+<p>Vimanavatthu, 344 n. Vajasaneyi Samhitd, 124, 125 n.</p>
+<p>Vinaya pifaka, 343, 415, 581 Vajracchedika, 585 n., 604, 607</p>
+<p>Virat, 105, 171-2 Vajradvaja Sutta, 420</p>
+<p>Visistddvaita, 39, 259 Vajrasuci, 585 n.</p>
+<p>Visnu, 79, 81, 87, 124, 144, 172, 185, Vak, 89</p>
+<p>276, 462, 480, 481, 482, 485, 486, Vallabha, 531 n.</p>
+<p>489, 491, 492, 493, 495, 497, 498, Vardhamana, 26, 274, 286-7, 290-2</p>
+<p>500, 504, 509, 510, 525, 546, 562, Varuna, 71, 77, 78, 80, 83, 86, 90,</p>
+<p>583, 598, 607 91, 92, 94, 98, 99, 107, 108, 109,</p>
+<p>Visnu purana, 108, 490 n., 492, 565 no, 115, 116, 131, 143, 454, 485</p>
+<p>Visvakarman, 91-2, 99, 102, 124 Vasala Sutta, 438</p>
+<p>Visvamitra, 526 Vasavadattd, 583</p>
+<p>Viive devah, 90&#160;<a class="footnote-backref" href="#fnref:p745-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p746-1">
+<p>n., 515, 607 Yogatattva Upanisad, 510 Wilson,. 30, 63, 472, 478 Yuan Chwang, 422, 584, 6o6, 624 n., Wordsworth, 79, 94 n., 568</p>
+<p>643 n. Yajnavalkya, 143, 144. 155, 213-14, 239-40, 251, 446 Zarathustra, 256 Yajur Veda, 63, 64, 65, 81, 95 n., Zeno, 24 n. 123-4, 149, 178, 287 Zeus, 40, 76, 86 Yama, 84-5, 94, 114, 115, 252, 277, Zoroastrians, 74 4S5-6&#160;<a class="footnote-backref" href="#fnref:p746-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="notes.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: NOTES">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+NOTES
+</div>
+</div>
+</a>
+<a href="../lib-indianphilosophy01radh-0-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
