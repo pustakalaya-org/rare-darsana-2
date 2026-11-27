@@ -1,0 +1,870 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-in-ernet-dli-2015-43512-text/the-theory-of-illusion-in-dvaita-and-its-relation-to-other.html">
+<link rel="prev" href="the-status-of-appearance-in-sankaras-philosophy.html">
+<link rel="next" href="sree-krishna-tattwa.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e059dc87bc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>18. The theory of illusion in Dvaita and its Relation to other theories of - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#181-the-theory-of-illusion-in-dvaita-and-its-relation-to-other-theories-of" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+18. The theory of illusion in Dvaita and its Relation to other theories of
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">6th Indian Philosophical Congress Part. 1 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sixth-indian-philosophical-congress.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SIXTH INDIAN PHILOSOPHICAL CONGRESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="opening-speech.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. OPENING SPEECH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="presidential-address.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Presidential Address
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="presidential-address-ethics-social-philosophy-section.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Presidential Address (ETHICS & SOCIAL PHILOSOPHY SECTION)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="presidential-address-section-of-indian-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Presidential Address (Section of Indian Philosophy)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="presidential-address-psychology-section.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Presidential Address (Psychology Section)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-the-problem-of-self-in-absolutism.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. A Note on the Problem of Self in Absolutism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="are-there-many-souls.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Are There Many Souls ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appearance.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Appearance
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="logic-and-internal-relations.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Logic and Internal Relations
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-conceptions-of-self-and-god-in-berkeley.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. The conceptions of self and God in Berkeley
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sensa.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Sensa
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-self-and-the-ego.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. The Self and the Ego
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-there-acquaintance-or-simple-apprehension.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Is there ‘Acquaintance’ or ’Simple Apprehension’ ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-influence-of-schopenhauer-s-doctrine-of-intuition-on.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. The Influence of Schopenhauer's Doctrine of Intuition on the Philosophy of Bergson
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-place-of-mind-in-tbe-neo-realistic-theory-of-perception.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. The place of Mind in tbe Neo-Realistic Theory of Perception
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nature-and-value-of-appearance-in-bradleys-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. The nature and value of appearance in Bradley’s Philosophy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-status-of-appearance-in-sankaras-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. The Status of Appearance in Sankara’s Philosophy
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+18. The theory of illusion in Dvaita and its Relation to other theories of
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-theory-of-illusion-in-dvaita-and-its-relation-to-other.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+18. The theory of illusion in Dvaita and its Relation to other theories of
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#181-the-theory-of-illusion-in-dvaita-and-its-relation-to-other-theories-of" class="md-nav__link">
+<span class="md-ellipsis">
+18.1 The theory of illusion in Dvaita and its Relation to other theories of
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="sree-krishna-tattwa.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Sree Krishna Tattwa
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nature-of-pratyaksha-perceptual-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. The nature of (Pratyaksha) Perceptual Knowledge
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="epistemology-of-samkara.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Epistemology of Samkara
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="psychology-of-loneliness.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Psychology of Loneliness
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-study-of-emotion-in-the-light-of-qestalt-theory.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. A Study of Emotion in the Light of Qestalt Theory
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="instinct-and-civilization.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. Instinct and Civilization
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lost-domain-of-ethics.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. The lost domain of Ethics
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-concept-o-freedom.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. The Concept o! Freedom
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-concept-of-social-force.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. The Concept of Social Force
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-methods-of-ethics.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. The methods of Ethics
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-ethical-systems.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. Indian Ethical Systems
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ethics-of-kant-and-the-qita.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. The Ethics of Kant and the Qita
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="freedom.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. Freedom
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="religion-and-human-relations.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. Religion and Human Relations
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-psychological-basis-of-personal-identity.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. The psychological Basis of personal Identity-
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#181-the-theory-of-illusion-in-dvaita-and-its-relation-to-other-theories-of" class="md-nav__link">
+<span class="md-ellipsis">
+18.1 The theory of illusion in Dvaita and its Relation to other theories of
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-18-the-theory-of-illusion-in-dvaita-and-its-relation-to-other-theories-of">Chapter 18: The theory of illusion in Dvaita and its Relation to other theories of<a class="headerlink" href="#chapter-18-the-theory-of-illusion-in-dvaita-and-its-relation-to-other-theories-of" title="Permanent link">&para;</a></h1>
+<h2 id="181-the-theory-of-illusion-in-dvaita-and-its-relation-to-other-theories-of">18.1 The theory of illusion in Dvaita and its Relation to other theories of<a class="headerlink" href="#181-the-theory-of-illusion-in-dvaita-and-its-relation-to-other-theories-of" title="Permanent link">&para;</a></h2>
+<p>to other theories of illusion.</p>
+<p>H. N Rahgavendrachar,</p>
+<p>Nyayasudha based following position Jijnasadhikarana).</p>
+<p>(1) What ia illusion ?</p>
+<p>may understood by nature better illusion considering how is contrasted with right knowledge.</p>
+<p>There typical case is a shell. following illusion.</p>
+<p>mistakes</p>
+<p>Qis mistake person piece for silver.</p>
+<p>the judgment</p>
+<p>Under normal embodied</p>
+<p>“This is silver”.</p>
+<p>the judgment ought have oircumstances</p>
+<p>“This is a</p>
+<p>Owing to some mistake or other he has the judgment shell”.<sup id="fnref:p243-1"><a class="footnote-ref" href="#fn:p243-1">1</a></sup></p>
+<p>Ill apprehended apprehension instance first its something that knowledge not.</p>
+<p>Correob presents and positive existent negative non-existent and wrong knowledge presents positive as non-existent and negative existent.</p>
+<p>may be illustrated</p>
+<p>This of wrong knowledge conception follows—Let take instance for</p>
+<p>"This illusion</p>
+<p>What silver and presented here Bilver”.</p>
+<p>is in fact</p>
+<p>What non-oxUtent but presented existent.</p>
+<p>there only existent but really shell. presentation silver implicitly presented non-this judgment existent.</p>
+<p>since is given existent non-existent and non-existent the as existent the judgment wrong.</p>
+<p>far we know what illusion inquiry our this metaphysical.</p>
+<p>interest that has given interest this divergent views of illusion.</p>
+<p>In order to understand rise what view of have, from problem reality starting have sketch presuppositions illusion, illusion.</p>
+<p>The presuppositions of illusion</p>
+<p>Wrong knowledge</p>
+<p>“This is silver” does not instance for who one has not idea</p>
+<p>(sanukara) occur silver.</p>
+<p>necessary presupposition the idea silver the judgment</p>
+<p>To have an idea of</p>
+<p>"This silver".</p>
+<p>silver previously a right experience not possible unless there is the right exporienco another silver Bilver.</p>
+<p>of the judgment</p>
+<p>"This presupposition silver”.</p>
+<p>sliver0</p>
+<p>"This does not happen</p>
+<p>Further illusion one who has some not perceived quality of the least that similar the quality silver.</p>
+<p>Glittering shell Buch quality those things that quality.</p>
+<p>Both shell and not silver glitter. glitter.</p>
+<p>perceptual judgment have the</p>
+<p>“This possible ailvcc" 112</p>
+<p>Hence without seeing quality of glittering.</p>
+<p>first real glittering is another experience presupposition of the</p>
+<p>"This illusion silver”.</p>
+<p>person who</p>
+<p>Further has not seen the substanoe i.e.,</p>
+<p>'this* part of the object, that has the quality of glittering</p>
+<p>"This the judgment cannot have the illusion silver”. "This is silver” ‘this’ stands for the substance that glitters.</p>
+<p>experience of the substance another right</p>
+<p>‘this*</p>
+<p>"This silver'</p>
+<p>of the presupposition illusion</p>
+<p>Farther</p>
+<p>"This presupposes illusion silver”</p>
+<p>is known non- apprehension though shell as shell some having as a substance cause qualities.</p>
+<p>this may sometimes and somepercipient himself lie sometimes times object in both.</p>
+<p>itself peroipient may be present case the defective eye-sight of the sight normal, that responsible for illusion.</p>
+<p>nothing wrong in there it, then say, gives apprehension of the object right rise other hand is anything there shell. shell though wrong in the then it grasps sight shell it does not grasp substance that glitters shell.</p>
+<p>owing apprehension next stage glitterimpression silver gains proininenoe</p>
+<p>Bince ing, already known silver is a thing that percipient that</p>
+<p>Of course, at might stage, well have this glitters.</p>
+<p>of a same reason.</p>
+<p>Sut the impression because of shell</p>
+<p>The cause of this may be in fact he has not that impression. mere chance or, as is generally put but by Indian thinkers, it may be</p>
+<p>So owing the destiny</p>
+<p>(adfsta of the percipient).</p>
+<p>only a experience substance both shell and prominence that of the impression glitters the judgment</p>
+<p>"This has percipient is stiver '. silver presuppositions of the illusion</p>
+<p>"This silver" are idea and, with experience right silver,</p>
+<p>113 right experience quality of glittering, the right ezperienoo the substance and non-shell apprehension of the given these presupposishell shell, tions illusion</p>
+<p>Similar follows.</p>
+<p>explanation any other illusion.</p>
+<p>The Dvaita theory fundamental illusion other theories all the same</p>
+<p>Taking</p>
+<p>“This is silver" I shall case illusion the Dwita now explain how theory fundaillusion mental</p>
+<p>Miidhyamika starts from the other all theories, that the that given idea silver does illusion</p>
+<p>“ Sunyavada * not and the exist interest concludes from given</p>
+<p>His that all that illusion is unreal.</p>
+<p>this that are given by if some one that things logic knowledge unreal then are unreal.</p>
+<p>previous all clearly showB how of the presupposition analysis illusion and how a faulty presuplogic necessarily this illusion</p>
+<p>Further even poses right experience things.</p>
+<p>real mddhyamilca who admit what that denies has nil given nppears real least in so far illusion</p>
+<p>This is to admit tacitly that illusion continues.</p>
+<p>illusion and presents the non-existent existent the existent non-existent.</p>
+<p>Vijnana Vadin what we sec in illusion is only says that the idea of silver and idea the time being appears this for</p>
+<p>This implies outside entity.</p>
+<p>also clearly Dvaita</p>
+<p>For silver exists only as definition illusion.</p>
+<p>but not</p>
+<p>Nyzya, Vaisesika'a idea outside entity.</p>
+<p>\:—“Tho unreal cannot position follows seen, so the given not</p>
+<p>Idea and thing that unreal.</p>
+<p>illusion other former object arc opposed each the does not cannot be known the appear</p>
+<p>Since the unreal outside.</p>
+<p>But knowledge thing that presented the real.</p>
+<p>appears is not at the place occupied silver that illusion 114 by the shell.</p>
+<p>it follows that it is the silver that is elsewhere, say, in the silver shop, that ib presented by the illusion.** This explanation illusion also clearly implies the truth given</p>
+<p>Dvaita it accepts that definition for elsewhere presented silver that real real</p>
+<p>Prabhakara place thinks that to say that shell. knowledge whose nature give reality presents thing of one another place absurd;</p>
+<p>place</p>
+<p>Yet has account denies fact illusion itself.</p>
+<p>This so-called illusion.</p>
+<p>is his explanation. for least not a single piece knowlcdgo.</p>
+<p>so-called illusion of two knowledge.</p>
+<p>consists pieces illusion is persented and “silver” is remembered. (&lt;this is silver” “this”</p>
+<p>from</p>
+<p>Bub owing each these are different other. something wrong in the porcipienb the difference between them</p>
+<p>Hence there usage that not grasped.</p>
+<p>“this position may bo put is an</p>
+<p>“This illusion.</p>
+<p>briefly os Bilver”</p>
+<p>of knowledge appenr that in illusion different pieces</p>
+<p>This shows that the non different.”</p>
+<p>definition accepted Dvaita works implicitly in this theory.</p>
+<p>\:—Prabhakara</p>
+<p>Advaita view of follows illusion of knowledge right in asserting that every piece without a</p>
+<p>Bub exception has objective counterpart. single his its</p>
+<p>Wh-ju inconsistent with experience. denial illusion over we both theory and contradiction illusion feel</p>
+<p>When</p>
+<p>Let us take</p>
+<p>"This example. practice.</p>
+<p>Bilver*’</p>
+<p>for this is over we have the corrcot knowledge "This is not silver*' and we find that our effort to is a obtain silver failure.</p>
+<p>Now two things that seem to there are illusion fact.</p>
+<p>with each only inconsistent other.</p>
+<p>real that is known and (2) the thing that is known during illusion</p>
+<p>The inconsistency</p>
+<p>For is not here is only apparent.</p>
+<p>real. it suggests a solution and with it ceases solution what illusion is a type of reality which is that appears</p>
+<p>115 produced ab time and when illusion destroyed illusion ceases</p>
+<p>Since exists only so far this reality as there is illusion, this may be prutibhasika called</p>
+<p>(existing so long as its knowledge exists)</p>
+<p>ib from distinguish the type of reality that wo normally experience.</p>
+<p>This theory may put short that illusion grasps the Prativasika as the normal and it is not existent as the normal</p>
+<p>This dearly shows how theory also is based on the this position accepted by Dvaita.</p>
+<p>too much to assume that</p>
+<p>Viai8tadvaita that finds there is a separate type of reality over and above normal of illusionand offers the following explanation</p>
+<p>' Things are</p>
+<p>Similarity cun only explained similar.</p>
+<p>holding that similarity partial identity.</p>
+<p>silver is similar to a shell because there is some element</p>
+<p>But silver shell. Bilvor which is in the shell cannot be used.</p>
+<p>So the knowledge is regarded a3 illusion.</p>
+<p>This from "this is silver”</p>
+<p>only evident how</p>
+<p>Here point view.</p>
+<p>also practical made Visistadvaita makes use of the clear by idea</p>
+<p>Dvaita, in admitting that in illusion the thing that is not practically appears be practically useful useful.</p>
+<p>If the silver did not appear as practically useful then nobody would have tried sound to hold that a thing is in the nor possess</p>
+<p>This not supported things similar to experience. Things are similar because they have similar qualities. must also note that absolute can similarity things never</p>
+<p>Things are similar from be had.</p>
+<p>only point of certain qualities, just as they are dissimilar from certain other points of view.</p>
+<p>Among the Western thinkers the problem of illusion has</p>
+<p>Yet come to receive a examination separate only recently. we can trace some kind of conception from illusion</p>
+<p>When Parmenides very beginning of thought.</p>
+<p>philosophical taught that only being is and it is one and which senses 116 error, he show us a multiplicity of things are the sources implies a kind of the conception of illusion that it is something</p>
+<p>Bame in some which presents that which idea not.</p>
+<p>the moniBtio doctrines down form other runs throughout to our own time.</p>
+<p>It is obvious how conception supports the view advocated by</p>
+<p>Dvaita.</p>
+<p>The realists of various of showing types interest how knowledge has its began study outside counter-part</p>
+<p>We may some of problem take separately.</p>
+<p>illusion views specimens.</p>
+<p>hold their critical realists that consists in ascribing characteristics essences error reality which does possess them.</p>
+<p>Prof. Alexander holds not that in illusion mind squints at things and one thing seen with the characters of something these conceptions else. it is clear how essences or characters that are not real in thing in question are seen as real.</p>
+<p>11 illusions of</p>
+<p>Mr. Russell denies and explains illusion by a reference to the relationship subsisting so-called and objects commonly between the unreal object so-called explanation we may</p>
+<p>Even accepting the believed to be real. note that so cnlleil impossible unless illusion uncommon relation is common mistaken one.</p>
+<p>for common uncommon relation is not real</p>
+<p>Hence the one. it is obvious how this upon explanation based truth that Dvaita has brought to light.</p>
+<p>Ill, Concluding Remarks.</p>
+<p>Metaphysical consequences</p>
+<p>Dvaita theory illusion.</p>
+<p>The Dvaita theory of illusion strongly supports the realistic attitude of Dvaita.</p>
+<p>For in the very expression of the theory there is involved the idea that the knowledge of external impossible without external</p>
+<p>This world is counterpart.</p>
+<p>knowledge.</p>
+<p>For ia obvious in the case of right also illusion somethings external are indispensable, such external things being the thing that is mistaken, its the thing similarity for which it is mistaken and so on. Sree Krishna Tattwa</p>
+<p>Banerjee.</p>
+<p><em>Scan pages 243–249 of the <a href="https://archive.org/details/in.ernet.dli.2015.43512">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p243-1">
+<p>This is silver”,</p>
+<p>place</p>
+<p>"This</p>
+<p>Shell".</p>
+<p>these</p>
+<p>and</p>
+<p>The latter</p>
+<p>former wrong. the</p>
+<p>correct</p>
+<p>the</p>
+<p>latter</p>
+<p>because</p>
+<p>presents</p>
+<p>the correct</p>
+<p>object</p>
+<p>as it is (Yathartha). The</p>
+<p>shell, and</p>
+<p>the knowledge</p>
+<p>that is presented</p>
+<p>is a</p>
+<p>object</p>
+<p>The</p>
+<p>former</p>
+<p>wrong presents</p>
+<p>shell.</p>
+<p>because</p>
+<p>The presents</p>
+<p>the</p>
+<p>objeeb</p>
+<p>given</p>
+<p>nob.</p>
+<p>object</p>
+<p>ifa</p>
+<p>shell and</p>
+<p>and</p>
+<p>nob</p>
+<p>the</p>
+<p>knowlsdge only</p>
+<p>silver</p>
+<p>presents presenting</p>
+<p>silver</p>
+<p>(the shell) as it is not.</p>
+<p>Tho</p>
+<p>two</p>
+<p>kinds</p>
+<p>of judgment,</p>
+<p>righb and</p>
+<p>the</p>
+<p>analysis</p>
+<p>and wrong</p>
+<p>the</p>
+<p>notion</p>
+<p>truth</p>
+<p>Truth</p>
+<p>gives</p>
+<p>error.</p>
+<p>knowledge</p>
+<p>which</p>
+<p>property</p>
+<p>that</p>
+<p>presents</p>
+<p>the</p>
+<p>the</p>
+<p>are of two kinds—</p>
+<p>Objects</p>
+<p>experience objeeb as ib</p>
+<p>The positive and</p>
+<p>objects</p>
+<p>jar</p>
+<p>eta, are</p>
+<p>negative.</p>
+<p>positive and</p>
+<p>the</p>
+<p>absence</p>
+<p>the</p>
+<p>jar</p>
+<p>negative.</p>
+<p>eto.,</p>
+<p>positive thing is apprehended even at the</p>
+<p>instance of</p>
+<p>appre-</p>
+<p>first</p>
+<p>its hension as a thing</p>
+<p>that</p>
+<p>existent.</p>
+<p>negative</p>
+<p>thing&#160;<a class="footnote-backref" href="#fnref:p243-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-status-of-appearance-in-sankaras-philosophy.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 17. The Status of Appearance in Sankara’s Philosophy">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+17. The Status of Appearance in Sankara’s Philosophy
+</div>
+</div>
+</a>
+<a href="sree-krishna-tattwa.html" class="md-footer__link md-footer__link--next" aria-label="Next: 19. Sree Krishna Tattwa">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+19. Sree Krishna Tattwa
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
