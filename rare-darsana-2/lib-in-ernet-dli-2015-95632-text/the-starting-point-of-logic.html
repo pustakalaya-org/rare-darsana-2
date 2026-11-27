@@ -1,0 +1,859 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-in-ernet-dli-2015-95632-text/the-starting-point-of-logic.html">
+<link rel="prev" href="are-hypotheticals-judgments-at-all.html">
+<link rel="next" href="the-source-of-the-knowledge-of-validity.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e059dc87bc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. THE STARTING-POINT OF LOGIC - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-the-starting-point-of-logic" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. THE STARTING-POINT OF LOGIC
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Proceedings Of The Fouth Indian Philosophical Congress ,december 1928 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="opening-address.html" class="md-nav__link">
+<span class="md-ellipsis">
+OPENING ADDRESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="presidential-address.html" class="md-nav__link">
+<span class="md-ellipsis">
+PRESIDENTIAL ADDRESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-problem-of-truth.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE PROBLEM OF TRUTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="philosophic-outlooks-on-the-problem-of-truth.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PHILOSOPHIC OUTLOOKS ON THE PROBLEM OF TRUTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-reality-of-time.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE REALITY OF TIME
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="are-hypotheticals-judgments-at-all.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ARE HYPOTHETICALS JUDGMENTS AT ALL?
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. THE STARTING-POINT OF LOGIC
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-starting-point-of-logic.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. THE STARTING-POINT OF LOGIC
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-the-starting-point-of-logic" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 THE STARTING-POINT OF LOGIC
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-source-of-the-knowledge-of-validity.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE SOURCE OF THE KNOWLEDGE OF VALIDITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-of-indian-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SECTION OF INDIAN PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-role-of-faith-in-vedanta-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE ROLE OF FAITH IN VEDANTA PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jaina-theory-of-space.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE JAINA THEORY OF SPACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="presidential-address-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. PRESIDENTIAL ADDRESS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ontological-argument-and-the-upanishads.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE ONTOLOGICAL ARGUMENT AND THE UPANISHADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-upanishads-in-relation-to-practical-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE UPANISHADS IN RELATION TO PRACTICAL LIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-satkaryyavada-in-visistadvaita-an-improvement-on-that-in.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. IS SATKARYYAVADA IN VISISTADVAITA AN IMPROVEMENT ON THAT IN SANKHYA?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="samkara-s-conception-of-the-absolute.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. SAMKARA'S CONCEPTION OF THE ABSOLUTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-meeting-of-the-east-and-the-west-in-realistic-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE MEETING OF THE EAST AND THE WEST IN REALISTIC PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-problem-of-error-in-american-neo-realism.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE PROBLEM OF ERROR IN AMERICAN NEO-REALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-samkhya-theory-of-reality-and-contemporary-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE SAMKHYA THEORY OF REALITY AND CONTEMPORARY PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-of-philosophy-of-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. SECTION OF PHILOSOPHY OF RELIGION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="presidential-remarks.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. PRESIDENTIAL REMARKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sandilya-s-philosophy-of-devotion.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. SANDILYA'S PHILOSOPHY OF DEVOTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedantism-and-theism.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. VEDANTISM AND THEISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-belief-in-immortality-and-its-implications.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE BELIEF IN IMMORTALITY AND ITS IMPLICATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="does-death-annihilate-personality.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. DOES DEATH ANNIHILATE PERSONALITY?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-unique-experiences-of-saint-manikka-vachagar.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. THE UNIQUE EXPERIENCES OF SAINT MANIKKA VACHAGAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ramanuja-on-moral-responsibility.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. RAMANUJA ON MORAL RESPONSIBILITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="problem-of-comparative-value.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. PROBLEM OF COMPARATIVE VALUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-suggestions-toward-a-new-ethic.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. SOME SUGGESTIONS TOWARD A NEW ETHIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pleasure-as-constitutive-in-judgments-of-value.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. PLEASURE AS CONSTITUTIVE IN JUDGMENTS OF VALUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-new-ethics-of-self-creation.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. THE NEW ETHICS OF SELF-CREATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="presidential-address-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. PRESIDENTIAL ADDRESS (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="psychological-explanation.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. PSYCHOLOGICAL EXPLANATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-psychological-basis-of-the-nirvana.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. THE PSYCHOLOGICAL BASIS OF THE NIRVANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-psychology-of-salvation.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. THE PSYCHOLOGY OF SALVATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="our-psychic-processan-advaitic-interpretation.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. OUR PSYCHIC PROCESS—AN ADVAITIC INTERPRETATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-psychology-is.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. WHAT PSYCHOLOGY IS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-concept-of-unconscious-mental-processes.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. THE CONCEPT OF UNCONSCIOUS MENTAL PROCESSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-doctrine-of-universals.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. THE DOCTRINE OF UNIVERSALS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-concept-of-progress.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. ON THE CONCEPT OF PROGRESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-concept-of-progress.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. THE CONCEPT OF PROGRESS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-the-starting-point-of-logic" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 THE STARTING-POINT OF LOGIC
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-the-starting-point-of-logic">Chapter 5: THE STARTING-POINT OF LOGIC<a class="headerlink" href="#chapter-5-the-starting-point-of-logic" title="Permanent link">&para;</a></h1>
+<h2 id="51-the-starting-point-of-logic">5.1 THE STARTING-POINT OF LOGIC<a class="headerlink" href="#51-the-starting-point-of-logic" title="Permanent link">&para;</a></h2>
+<p>Adharchandra Das, M.A., Profkssor of PHii-osorHY,</p>
+<p>Carmiciuei, Coi-bkoe, Rangpur.</p>
+<p>asked, and it ought to be asked just on is often the tl)reshold of any logical enquiry, what is the starting-point of the science of Logic?</p>
+<p>Borne Logicians begin with some axioms and ]K)stiilates, on the stnmgth</p>
+<p>But their universal acceptance.</p>
+<p>A determinate dispute has ranged round these principles.</p>
+<p>principle, as Prof. K.</p>
+<p>is always disputa-</p>
+<p>0. Bhattacharjee maintains,</p>
+<p>Now quite</p>
+<p>Kundu recent times</p>
+<p>Burendralal</p>
+<p>Piof. ble. M. C. College,</p>
+<p>Prof. Bhattacharjee s</p>
+<p>Sylliet, seeks to controvert.</p>
+<p>is “ deterposition by showing is not true that whatever that</p>
+<p>‘‘ There minate disputable.”* contends necessarily at least one principle, which is determinate, and is yet not disis not necessary that tlu' starting-point of Logic putable; hence must be indeterminate.”!</p>
+<p>‘‘ There is a judgment, of which tlu' content is no other than</p>
+<p>‘ Judgif that judgment the existence of judgment, is that ment is beyond disjiute for the admitted existence exists,’</p>
+<p>itself the reality, with which that judgment becomes its content, (viz., existence of judgment) can agree and thereby become true.’’; So as we see Prof. Kundu suggests that the judgment ” judgment at the same time beyond dispute for is determinate, and exists,”</p>
+<p>‘‘ Judgit is made true by the very act of passing that judgment. ment exist,” then, is no axiom, or postulate; but is really the pre-</p>
+<p>But suppositionless self-validating presupposition of Logic.<sup id="fnref:p102-1"><a class="footnote-ref" href="#fn:p102-1">1</a></sup><sup id="fnref:p102-2"><a class="footnote-ref" href="#fn:p102-2">2</a></sup></p>
+<p>Cannot one dispute the judgment, “ Judgment really the case? exists?”</p>
+<p>It cannot be asserted even with a semblance of truth that philosophical thinkers are unanimous with regard to the sense of judgment, as a sort of mental operation; and one who explains all may the phases of our life, in terms action, dispute</p>
+<p>Prof.</p>
+<p>exists ”</p>
+<p>‘‘ Judgment Kundu’s seemingly irrefragable judgment, and may maintain that there like judgment but only is nothing</p>
+<p>Here I am not considering the truth or otherwise modes of action.</p>
+<p>I am simjdy pointing out of Prof. Kundu’s position.</p>
+<p>that his jxisition cannot being beyond be taken dispute.</p>
+<p>dispute something does not necessarily mean that something</p>
+<p>But is false. it is not so easy to rule out dispute from the domain of Philosophy. In a sense dispute will cling to us, so long as we cling to philoso-</p>
+<p>Philosophy phical thinking.</p>
+<p>after individual product, all and as such is the expression of a personality under the cumulative</p>
+<p>As individuals effect of the cultural atmosphere, he breathes in. are empirically diverse, their expressions must necessarily diverge. But disputation presupjwses one common notion, the notion of self-</p>
+<p>Every philosopher conviction and the principle of contradiction. is convinced that his system of thought, is entitled to the full claim of truth, and dispute arises, when one system contradicts the</p>
+<p>But as there is affinity amongst is dispute, so also there other.</p>
+<p>affinity depends on the affiinity of culture philosophers; and that</p>
+<p>So as long as we are in the domain of speculation, we and spirit. cannot get rid of dispute.</p>
+<p>Further the judgment, ” Judgment exists ”</p>
+<p>is not so simple as Prof. Kundu takes it to be.</p>
+<p>It presupposes at least two things, viz., the notion of judgment as a distinctive phase of our mental</p>
+<p>” When life and the notion of truth, as agreement with reality.</p>
+<p>‘‘ we really we talk of the truth of a judgment,” says Prof. Kundu mean the truth of its content. Now truth means agreement with reality, and to dispute the truth of a judgment, is to deny or doubt the existence of a reality which is in agreement with the content of that judgment, the existence of that judgment, however being ad-<sup id="fnref:p103-1"><a class="footnote-ref" href="#fn:p103-1">3</a></sup><sup id="fnref:p103-2"><a class="footnote-ref" href="#fn:p103-2">4</a></sup></p>
+<p>which exists,”</p>
+<p>the with the content reality agree</p>
+<p>8o the content and the reality, in the does not fall apart from</p>
+<p>” Judgment exists,” case of the judgment, are said to coalesce, thus precluding the possibility of the judgment being falsified, which is made true by the very act of passing that judgment.</p>
+<p>Here we find that Prof. Kundu’s position presupposes the concept</p>
+<p>But the concept of truth is much truth as agreement with reality. debated amongst Logicians.</p>
+<p>it cannot be taken in any of its forms, in order to support the said foundation-stone uncriticised,</p>
+<p>‘‘ Judgment exists ” presupposes of the logical science.</p>
+<p>Further i.e., an ideal content, meaning or referring the notion of judgment, to the act of judging, and when we judge ” Judgment exists,” there is at least the distinction between the act of judging and the content of judgment.</p>
+<p>In Dr. Lloyd Morgan’s phraseology, there the</p>
+<p>” minded.”*</p>
+<p>” minding ”</p>
+<p>What distinction between and</p>
+<p>‘ minding</p>
+<p>’ here minded is the notion of judgment, and is the</p>
+<p>‘‘Judgment</p>
+<p>So the act of asserting exists.”</p>
+<p>content the judgment is not merged in its existence; and the truth of the judgment is not so self-evident, on the contrary truth or othei’wise of the judgment, hinges on the analysis of the notion of judgment. Without determining what beforehand, constitutes the quintessence of judgment, we cannot decide this way or that with regard</p>
+<p>‘‘ Judgment exists.”</p>
+<p>Above to the judgment the judgment all ‘‘ Judgment exists,” owes to abstraction in the Logiits origin</p>
+<p>Ordinary men the common cian’s mind from experience.</p>
+<p>are mental not conscious of their judging activity distinctive is brought to light only by the introspective anaoperation. lysis of our experience by a developed and cultured mind.</p>
+<p>So the</p>
+<p>‘‘ Judgment exists ” presupposes previous prolific fund judgment of experience which involves judgments, for is not credible that</p>
+<p>‘‘ high the notion of judgment descends from heaven along</p>
+<p>‘‘ Judgpriori ” road to a Logician’s brain.</p>
+<p>Hence the judgment</p>
+<p>‘‘ by the very act of ment exists ” cannot be true passing that</p>
+<p>The judgment in order to be true presupposes, judgment.” we have seen, more than one thing and as such, is not entitled the paramount importance Prof. Kundu assigns to<sup id="fnref:p104-1"><a class="footnote-ref" href="#fn:p104-1">5</a></sup><sup id="fnref:p104-2"><a class="footnote-ref" href="#fn:p104-2">6</a></sup></p>
+<p>far we have not clarified the main issue</p>
+<p>Thus with</p>
+<p>III.</p>
+<p>Let us now consider whether we can hit upon which we began. something far more primary and presuppositionless than</p>
+<p>Prof. Kundn’s principle, viz., “ Judgment exists ” which can be taken</p>
+<p>It cannot be shown why as the proper starting-point of Logic. the science of Logic should begin with that particular this</p>
+<p>Ijogic must begin with something without which judgment. cannot begin at all. But the question is, what is that thing without</p>
+<p>Whatever else may be said of our conwhich it cannot begin?</p>
+<p>life, this much we can safely assert that we are essentially scious</p>
+<p>Our conscious life begins, with some mode of knowing beings. knowing, however inchoate it may be.</p>
+<p>But that we are essentially prhm may knowing beings, sound an assumption.</p>
+<p>facie,</p>
+<p>An assumption is something which But what is an assumption?</p>
+<p>An assumption, we begin with only to suit some purpose of oui's. as such, one may proceed with, and another may not only dispute,</p>
+<p>Now let us see whether the “ fact of our but also dispense with. knowing ” smacks of the nature of an assumption.</p>
+<p>Of course, I am not concerned at this stage, with such questions as trouble and the not determine the here, idealists realists. whether the things or objects which the constitute contents knowledge, are merely ideas or images, or independent entities, existing without any regard to our consciousness or knowledge.</p>
+<p>‘ the is beyond do not claim that fact that avc knoAv,’</p>
+<p>dispute.</p>
+<p>A sceptic may argue One is at liberty to dispute this principle. that the much-vaunted “ fact of our knowing ”</p>
+<p>chimera.</p>
+<p>But There exists nothing, nor is there the fact of our knowing. it will sound paradoxical to assert that the dispute of the sceptic merely corroborates my contention.</p>
+<p>The sceptic disputes the fact of our knowing only by overlooking that he, in his dispute, asserts the very act of his disputation; for if he disputes, he at least, apprehends the fact of his disputation and that he disputes.</p>
+<p>So the “ fact of knowing or knowledge,” he may dispute, but he cannot it may seem that I have not yet gained my dispense with.</p>
+<p>Still</p>
+<p>One may argue that the starting-point I propose cannot point. be anything but an assumption; for I begin with it, vwthout</p>
+<p>But it must be remembered that the ” fact of our monstrating it. knqwipg ” does not require demonstration nor is it capable of any is impossible ”</p>
+<p>“ that demonstration.</p>
+<p>as Aristotle puts there should be demonstration everything;</p>
+<p>absolutely there would be infinite regress, so that there would still be no demonstra-</p>
+<p>If we are to demonstrate our conscious tion.”* life and for the</p>
+<p>’ we must fall back on</p>
+<p>‘ fact of our knowing matter of that, the something else outside our conscious life in order to demonstrate</p>
+<p>But is far more difficult to outstep our conscious life than</p>
+<p>One may to dispense with one’s shadow.</p>
+<p>still contend that need not go beyond our consciousness; we must something get</p>
+<p>But in that case we within it to demonstrate our starting-point. must know the demonstrating principle, before we demonstrate the</p>
+<p>Thus we fact of our knowing; and this is really a vicious circle. find that the fact of our knowing is not capable of demonstration.</p>
+<p>that we know</p>
+<p>The rather stands self-demonstrated.</p>
+<p>fact</p>
+<p>Wc are then led given, and if we deny it we cannot begin at all. to out-and-out scepticism which stands on a vacuum.</p>
+<p>Hence the fact of our knowing or knowledge, which I propose as the proper is the most [irimary, involving the least of starting-point of Logic, presupposition.</p>
+<p>Every presupposes science subject-matter.</p>
+<p>its not that wc get the conception of a particular science beforehand, and then seek out the object or objects of its en(]uiry. cannot have conception s(uence of Logic the the priori and then tax our brain to find out its proper concern.</p>
+<p>objective The proper starting-point and for the matter of that the proper</p>
+<p>‘‘ our</p>
+<p>There subject-matter of Logic the given.</p>
+<p>fact</p>
+<p>To deny or doubt is to deny or doubt our consknowing.” cious life—a position which we have examined and have found to self-contradictory and</p>
+<p>There is a peculiarity about suicidal.</p>
+<p>of knowing ” namely the ” fact that self-validating.</p>
+<p>is such a fact as knowledge, and the</p>
+<p>There deny it is to assert</p>
+<p>The human mind seeks to study systematically.</p>
+<p>systematic study of this fact of knowing or knowledge constitutes the proper</p>
+<p>” The fact that we know ”</p>
+<p>is a scope of the science of Logic. determinate principle with an indeterminate depth, to begin with. But the naodes of our knowing are not revealed to us just in<sup id="fnref:p106-1"><a class="footnote-ref" href="#fn:p106-1">7</a></sup><sup id="fnref:p106-2"><a class="footnote-ref" href="#fn:p106-2">8</a></sup></p>
+<p>is, by a systematic and beginning.</p>
+<p>analysis reflection that</p>
+<p>It is incumbent on the science of Logic they are brought to light. to dig up the prima facie indeterminate depth of the fact of our knowing, and to discover the treasures, if there be any.</p>
+<p>Logic is to study the forms and function of knowledge.</p>
+<p>It is traditionally held that Logic is concerned only with functions and</p>
+<p>The analysis of the strucnot with the structures of knowledge. ture of knowledge</p>
+<p>But in the taise oi is relegated to Psychology. knowledge, wc can hardly separate the structure from function, for knowledge is not like a dead bone, but like a living tissue.</p>
+<p>So the analysis of sti’ucture involves the analysis function.</p>
+<p>Logical study will be a “ dynamic analysis and no enumerative classification.”* systematic t)f thought.”</p>
+<p>the says activity Bosanquet,”</p>
+<p>contrast between bodily shajie and vital process</p>
+<p>The form of thought non-existent a living function, and the phases and moments of the function are</p>
+<p>Therefore the Morphology of varieties and elements of this form. knowledge must be construed as not excluding the Physiology of</p>
+<p>The science of intellectual foims includes the science of<sup id="fnref:p107-1"><a class="footnote-ref" href="#fn:p107-1">9</a></sup></p>
+<p>THlL SOtTRCE OF THE KNOWLED(3E OF VALIDITY</p>
+<p>Dhirknduamohan Datta, Patna Oou-rcjr, Patna. logical problem,— “ How</p>
+<p>The object of this short ])aj&gt;er is to discuss briefly the cpisk'uiopiece of knowledge tiie validity of n known.</p>
+<p>There are which about knowledge three</p>
+<p>])roblenis</p>
+<p><em>Scan pages 102–107 of the <a href="https://archive.org/details/in.ernet.dli.2015.95632">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p102-1">
+<p>Place</p>
+<p>read</p>
+<p>beetle</p>
+<p>the</p>
+<p>Logic,</p>
+<p>Prof.</p>
+<p>Bhattacb:irjee,</p>
+<p>Indefinite</p>
+<p>‘the</p>
+<p>Philosophical</p>
+<p>Bociety</p>
+<p>the</p>
+<p>year 1916, Calcutta&#160;<a class="footnote-backref" href="#fnref:p102-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-2">
+<p>The</p>
+<p>f The paper</p>
+<p>Prempposition</p>
+<p>Indian</p>
+<p>Logic,*'</p>
+<p>read</p>
+<p>before</p>
+<p>the</p>
+<p>second</p>
+<p>entitled Philosophical Congress,</p>
+<p>1996,&#160;<a class="footnote-backref" href="#fnref:p102-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-1">
+<p>Judgment</p>
+<p>Now</p>
+<p>judgment,</p>
+<p>the</p>
+<p>jnitted.”*</p>
+<p>in the</p>
+<p>case&#160;<a class="footnote-backref" href="#fnref:p103-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-2">
+<p>fhe Prmippo^itiqn&#160;<a class="footnote-backref" href="#fnref:p103-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-1">
+<p>minding ”&#160;<a class="footnote-backref" href="#fnref:p104-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-2">
+<p>Emergent</p>
+<p>Morgan</p>
+<p>Chap.</p>
+<p>uhos</p>
+<p>Eeoluiion,</p>
+<p>its</p>
+<p>wid'^</p>
+<p>import, but</p>
+<p>judging</p>
+<p>activity does not</p>
+<p>fall outside&#160;<a class="footnote-backref" href="#fnref:p104-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-1">
+<p>the Smith and W. D. Boss, Book V, Chap. IV,&#160;<a class="footnote-backref" href="#fnref:p106-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-2">
+<p>Metaphysics, Ed. by</p>
+<p>1006 a. thought. intellectual life.”t&#160;<a class="footnote-backref" href="#fnref:p106-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-1">
+<p>Dr. Bosanquel</p>
+<p>InifodncllDn,</p>
+<p>Loijic^</p>
+<p>Ibid.&#160;<a class="footnote-backref" href="#fnref:p107-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="are-hypotheticals-judgments-at-all.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. ARE HYPOTHETICALS JUDGMENTS AT ALL?">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. ARE HYPOTHETICALS JUDGMENTS AT ALL?
+</div>
+</div>
+</a>
+<a href="the-source-of-the-knowledge-of-validity.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. THE SOURCE OF THE KNOWLEDGE OF VALIDITY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. THE SOURCE OF THE KNOWLEDGE OF VALIDITY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

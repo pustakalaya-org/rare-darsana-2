@@ -1,0 +1,992 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-in-ernet-dli-2015-503617-text/introduction.html">
+<link rel="prev" href="table-of-contents.html">
+<link rel="next" href="chapter-i.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e059dc87bc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">System Of The Sutras (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-critique-of-the-brahmasutra.html" class="md-nav__link">
+<span class="md-ellipsis">
+A CRITIQUE OF THE BRAHMASUTRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER 2
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER 3
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER 4
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER 5
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER 6
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER 7
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER 8
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER 9
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER 10
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER 11
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER 12
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>I have stated how this volume came to be</p>
+<p>Preface the written. would now say a few words about the System and the Text of the Brahmain the chapters of Parts I and II. sutra, setting aside the technicalities</p>
+<p>I. BADARAYANA’S SYSTEM. I would present here in bare outlines a few salient points of Badarayanas System^a) which, I think, I have rediscovered for the first time i ) Brahman has two aspects,</p>
+<p>(rupavat^ or sdkdra) and the piirn^avidha</p>
+<p>They are both of equal status the a-ptini^.avidha (a-rupavat^ or nirdkCLra)^ and a complete option of choice between the two is given by the Sutrakara to the seeker because both lead directly to the same Mokfa***.</p>
+<p>the Supreme One have their own</p>
+<p>) Both these aspect of attributes. (See (i) under Sec. II of this Introduction).</p>
+<p>The Sutrakara rejects the negative attributes of the Aksara, viz., (iii etc. (emphasised a-hrasvam, a-Jirgham, adohitam, a-sthidam, ananii, etc., too much by S'ankara), for meditation on Brahman**, as not useful also rejects the priyasirastvadi attributes of| Brahman^. (iv) The fundamental aspect apuru^MVidha the</p>
+<p>( PradhUna, miikhya ) aspect^. The Sutrakara explains the relation between the apru^.avidha and the piirti^avidha aspects by saying that the Supreme One is like both ahi (the serpent as such) and kiindala (the coiled serpent)®.</p>
+<p>the name of the (v) The</p>
+<p>Sutrakara calls the apurtdavidha aspect Avyakta^ and the puru^avidha by the name of the Puru§a'^.</p>
+<p>Sutras and (a) For all references to the their interpretations the for auther, see the corresponding portions of Part II and also Part I for details on the latter.</p>
+<p>Bra.Su.III.2.14.</p>
+<p>29,30, and III.3.45 (^iT^</p>
+<p>Bra.Sri.III.3.28</p>
+<p>Bra.Su.III.3.33</p>
+<p>Bra.Su.III.3.14 see also</p>
+<p>5. Vide 1 supra.</p>
+<p>Bra.Su.III.3.12.</p>
+<p>Bra.SU.III.2.27 7. Bra.Su.III.2.23 8. Bra.Su.llI.3.24 the Supreme</p>
+<p>The the pw^avidha</p>
+<p>Prajapatiloka aspect not Karya Brahman*.</p>
+<p>It is an aspect of Karana Brahman; Reality.</p>
+<p>it is not seem Sankara does adding right in the</p>
+<p>‘Prajapatiloka^ S'utrakara’s list of the worlds, and as situated above the Varunaloka'®.</p>
+<p>The Sutrakara mentions three of meditations on kinds</p>
+<p>Brah- (vii) man, two of which lead directly to Moksa, while the third consists of the Mwya</p>
+<p>One of the former two of Brahman meditation on Brahman of ahgas {limbs or parts), not conceived as consisting e. g. Bhuman, Akfara, etc. while in the other Brahman is meditated upon e. g.,.the Vaiswanara conceived as possessing consisting qfangas^'^, limbs.</p>
+<p>here discovered time</p>
+<p>Sutras the that several (viii)</p>
+<p>for first deal with the meditation on the Pranava the only symbol of Brahman^*.<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">1</a></sup></p>
+<p>on Brahman</p>
+<p>The meditation the</p>
+<p>Jnana*®.</p>
+<p>produces called effect</p>
+<p>The identity of the Injunction ApDrva, (the extra-ordinary Principle)^*.</p>
+<p>etc. in all the Vedantas proves that all of them teach the same [fiodand) Brahman.</p>
+<p>There is Scriptural Unanimity</p>
+<p>{ ehavdkyata ) of the Karniakancja (xiv) and the Juanakanc^a of the S'ruti in so for as both Karman and Juana are are laid down<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">2</a></sup></p>
+<p>body</p>
+<p>Mukti immediately leaving or at a particular period the and Karman has performed</p>
+<p>Mukti.</p>
+<p>prescribed after</p>
+<p>Jfiana for Hence the Sutrakara describes the movements, the residence, the work, advanced seeker who and the functions, of an has carried out the all means of Moksa, but has not yet got perfection, but goes on reincarnating on this the state of an almost matured earth liberated seeker, spiritual progress.^®</p>
+<p>There is no Jivan-mukti can be no</p>
+<p>Mukti unless because there (xix' the jvianin reaches {upasampadyate) the Supreme One</p>
+<p>Only those who seek jMokSa istadikcirins and the not the persue and proceed on the Devayana Path, and, from the ignorant) ment they start persuing this Path (dsrtynpakramdt), every time they leave components of the subtle body unite the gross body they do so after the together in a regular order® ^</p>
+<p>The Sutrakara explains the SVuti saying “His prdnas do not depart”,</p>
+<p>The way.®* body by interpreting very strange it in a subtle the jfianin who the Supreme reaches Brahman seems then to with unite mukta and to be Light dissolved because only there, the soul of the becomes manifest after his union with and merger into Brahman.'*®</p>
+<p>(xxi) The reachqig [upasampatti) of Brahman by the jfianin is explained the Mukta Atman from by the Sutrakara as "non-separation {qvibhaga) of</p>
+<p>Thus he enjoys all objects in company of Brahman the Supreme One.®^ which even then appears to the mukta soul to be two-fold, viz,, puru^avidha and also at the same time a-piir{^avidha; and the mukta eternally enjoys in</p>
+<p>When the Sutrakara Its company, either with a body or without a body gives option as regards the mukta possessing a body or not, he seems to imply that when the mukta feels the the Purufa and enjoys presence of in His company, he does so with a body; and when he feels the presence of the Avyakta</p>
+<p>Its company, and enjoys in he does so without a body. He compares the Enjoyment in company with the puru^avidha aspect with</p>
+<p>Bra.Sn.III.4.52</p>
+<p>Bra.S.lV.1.1-12. 30. Bra.Su.IV. 1.13-19. 31. Bra Sri.lV.2.1-7,8-11, 15-21.<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">3</a></sup> the enjoyment in the waking state and the Enjoyment in company with apurtt^avidha aspect of the Supreme Being with that in the dream state.*® (xxii) The form of the liberated one is free from all entanglements of worldly transactions and relations, such as the relationship of father and sinner and sinless, criminal and righteous, the caste-system, son, the airama-sy stem, the different religions and schools of philosophy, even the followers of the Vedas and the non-followers, etc®^. One of the arguments the liberated one is beyond any for this statement form is that the</p>
+<p>(vikaravartin) because the SVuti mentions the permanence modification of that form’*. Another argument is that the only common characteristic between the mukta-state and'.the state in this jagat is that of enjoyment*''. In one Sutra the author of the Brahmasutra refutes the "lokdpatti'' do^a on Brahman a characteristic common</p>
+<p>( Enjoyment even though {samanya</p>
+<p>It and to our world^“.</p>
+<p>I have it appears, as</p>
+<p>Also, already noticed above in (vi)</p>
+<p>Badarayana is an that acc.</p>
+<p>the</p>
+<p>Prajapatiloka aspect of the Karana Brahman, i.e., it is the piiruSavidha Brahman. S'ankara right in asking us to add is not</p>
+<p>Prajapatiloka to the lokas list as situated above the Varunaloka^*.</p>
+<p>I have summed up in a somewhat popular way the more In the above important points in the System of</p>
+<p>Brahmasutra redisthe author of the</p>
+<p>There are many more found out and stated by me in the covered by me. respective chapters of this book and in the notes in Part l. The respective interpretations of the Sutras from which t?ie above information has been gathered have been fully given in Part I along with the relevant arguments, and have been summarised in detail in the chapters of this Part in their proper place- II. BADARAYANA’S INTERPRETATION OF THE UPANISADS.</p>
+<p>The above discovery of the System of the Brahmasutra throws light on Badarayana’s interpretation of a number of Upanisadic S^rutis.</p>
+<p>I have collected them from Part I and also stated their meanings as they appear to me to have been understood by Badarayana, in chapter ^ of this book. 37. Bra.Su.IV.4.17 ( 38. Bra.Su.IV.4.19 mPhTTf).</p>
+<p>which must refer between 39. Bra.Su.IV.4.21 the</p>
+<p>(IV.4.2) and</p>
+<p>Bra.SU.III.3.51 41. Vide (vi.)</p>
+<p>supra.</p>
+<p>briefly present only some of them just to I shall here very illustrate the importance of the problem.</p>
+<p>(l) The most important point for the Vedanta Philothe history of as discovered from sophy, noteworthy the Brahmasutra, is the fact that Bsdarayana interprets only a few SVutis, viz, the S'rutis discussed by him dealing with aspect,^ ^</p>
+<p>S'rutis only the</p>
+<p>Bra.Su.I.l, a-piin^^avidha</p>
+<p>( on Brahman ) discussed by him while, the S^rutis and the thoughts Bra.Su.1.2 and 3 deal, according to him, with both the apuru^avidha and the</p>
+<p>“These aspects simultaneously.</p>
+<p>S'rutis distinguish the pnru?avidha the purn^avidlia and the puru^avidha with attributes of with apurn^avidha those of the apuru^avidha; and hence there is an “interchange ofthe attributes" of the two aspects in the Scripture”^*.</p>
+<p>In Bra.Su.1.2 and 3 he has -interpreted the S'rutis under consideration as those of the PuruSa, but in Bra. Su III.3.38-39 he says that the same S'rutis may also be taken as the S'rutis of the Avyakta, the impersonal aspect of Brahman.* (ii) The S'rutis of apanipddo javano cogita oppositorum, e.g.</p>
+<p>grahita, pasyaly acak^yUh sa srunoty akarnah* ® and similar Smrtis, e.g., sarvendriyagunabhdsatn sarvendriyavivarjitamf^ are understood by B^arayana as proving that ptiru^avidha and a-purti^avidha,*'^ that Brah- Brahman is simultaneously both man has to aspects, but there are not two Brahmans (higher and lower)*®, of equal status®, both the aspects are also that the liberated that soul is in the state of nonseparation with Brahman having thesetwo aspects-’"''</p>
+<p>Badarayana mentioning the ( iii ) According the</p>
+<p>S'rutis negative thoughts known the “thoughts of</p>
+<p>Akgara”, e.g., asthulam, ananu, the</p>
+<p>( emphasised too much by S'ankara adirgham, alohitam, ahrasvam, etc. deny only the rupa or akara of Brahman. He says that these thoughts the Aksara are not to be collected (avarodha) because they are not useful for meditation on Brahman®*.</p>
+<p>Bra.Su.III.3.11 43. Bra.Su.III.3-37 44. Bra.Su.III.3.38-39.</p>
+<p>-a =ar?raiTri^vq:)</p>
+<p>46. Bha.Gt.XIII. 45. S've.Upa.</p>
+<p>and Bra.Su.III.2.17. 47. Bra.Su.III.2.13 48. Bra.SuIII.2.36 (?r*nsrqJTf^vng[). 49. Bra.Su.III.2.27 50. See Bra.Su.IV.4.4,10-12 and 13-14.</p>
+<p>and 14 (Hp:«rrilP4 51. Bra.Su.III.3.13</p>
+<p>); Bra,Su. (iv ) The Katha Upani^ad S'ruti which mentions the Puru^a as higher than than the</p>
+<p>Avyakta, aspect as</p>
+<p>“higher”</p>
+<p>the the fniru^avidha which was so interpreted by an of Brahman aspect a-puru^avidha Opponent is set aside by Badarayana (v) The Mandfikya Upani^ad was interpreted by an Opponent as holding that Brahman is pnru^avidha in Its states (sthdnas) of waking and dreaming {jcigarttasthcina and svapnasthdna</p>
+<p>It is apuruiavidha in Its state of while</p>
+<p>( sidiupta-sthdna and turiydvasthd ). dreamless sleep and in the fourth state The Opponent</p>
+<p>S^rutis mentioning the Purufa and also interpreted other i. e.. Brahman the Supreme One {para, His attributes as dealing with Itself) in Its waking and dreaming states {sth~ind) and S'rutis mentioning the Supreme One in Its the Avyakta and</p>
+<p>Its attributes as dealing with state of dreamless sleep and in the ttirtyavastha. The Opponent taking the Mandukya Upa. as his authority thus explained the two-fold attributes and S'rutis (of rupavat and arupavat aspects) of the Supreme One ‘by referring them to Its four states’ {sthdnatah). The S'utrakara rejects this view with the help of the Chandogya Upani§ad which he interprets rightly as meaning that Brahman is both Avyakta and Purusa {nirdkdra and sdkdra) in all states because Prajapati teaches Indra that Brahman is the same in all the states'^^.</p>
+<p>the Bhagavad-</p>
+<p>) Badarayana interprets the sukld and kr^nd gatis of</p>
+<p>Brahmajuanins who ai»e rejects them as gita as dealing with yogins</p>
+<p>It may also be noted here that Badarayana being smarta only.</p>
+<p>rejects the Yoga of the Gita as means to Mok§a®*, because he identifies the Prakrti with Brahman and the Yoga of of the Gll5 the Gita traces all</p>
+<p>Itself*®;</p>
+<p>asks man actions to the Prakrti and to return them to</p>
+<p>This</p>
+<p>Prakrti. identity of the Prakrti with Brahman leads to Smrtyanavakcts'a^ ® (no scope for the GitaSmrti); and hence naturally the Yoga, (Disinterested Action) of</p>
+<p>I have already shown has to be rejected. the Gita, elsewhere the that Smrti Pada of the Brahmasutra gives Badarayana’s interpretation of those</p>
+<p>Bra.Su.III.2.31-37.</p>
+<p>and Bra.Su.Iir.2.12</p>
+<p>Bra.Su,III.2.1.1</p>
+<p>Jf sEsiTiinrsrq 54. Bra.Su.II.1.3 (t^iT qw</p>
+<p>Adhikarana</p>
+<p>Bra.Su.I.4.23</p>
+<p>This</p>
+<p>1.4.24-27.</p>
+<p>means</p>
+<p>; "And Prakrti of the S'va.Upa. and the Gita is Brahmlin</p>
+<p>Itself because 56. Bra.Su,II.l.l is closely connected with Bra Su.I.4.23-27. principles and views</p>
+<p>Gita which are not the found in the</p>
+<p>Principal Upanisads Kdarayana’s interpretations of other S'rutis, discovered by me, ate collected in Chapter ^ of this book, III. VEDANTA SCHOOLS KNOWN TO BADARAYANA.</p>
+<p>those who differed It will be easily imagined that front Badarayana as regards the interpretation of the several S'rutis and Smrtis had their own views as to the nature of Brahman, the two aspects of the Supreme One, the means</p>
+<p>Mok^a, and other problems of their characteristics, the</p>
+<p>There is no doubt that among the Vedanta</p>
+<p>Philosophy.</p>
+<p>Opponents of Badarayana in his own days there were many philosophical schools and many philosophers besides whose names those</p>
+<p>( Kar^najini,</p>
+<p>Badari, mentioned by Kas'akrtsna, Jaimini, etc. ) are</p>
+<p>Badarayana.</p>
+<p>Their names are not stated in the Bra.SQ., but their views are certainly mentioned and refuted by Badarayana. Some of these we have already mentioned above</p>
+<p>SVutis. We shall in presenting the Purvapaksa-interpretation of several here add only some of the more important Purvapaksas.</p>
+<p>One of Opponents</p>
+<p>School objected to bringing all the Vedantas under ONE System, viz., that of Badarayana.</p>
+<p>It held that every^ Vedanta or Upanisad was self-sufficient. In fact it argued that there were as a many independent Vedanta ( or rather philosophical ) schools, were as there Upanifads (Bra.Su.III. 3 . 1 - 5 ).</p>
+<p>(ii) One S rauta Vedanta School wanted to interpret the Purvaksnda ( Samhita and Brahmana ) in the light of the Uttarakanda by extending the Apurva of the latter to the former also, simply on the ground that the two Kandas are linked up together {sambandhai). Badarayana admitted the but emphasised connection of the two Kandas, the speciality</p>
+<p>{viie^a) of each Kan4a and said that he would not</p>
+<p>Brahmasutra even collect in his given in the Piirvakanda, belong to Brahman, such attributes as clearly</p>
+<p>He also argued that the Purvakanda did not e.g., samhhrti and dyuvydpti^^.</p>
+<p>attributes ( other than sambhrli and dyuvydpti ) as are mention such other mentioned in the Purusa Vidya of the Upanisads.</p>
+<p>(iii) Jaimini was the leader of the Opposition which sought to intera manner such was</p>
+<p>Uttarakancia pret the that subordinate</p>
+<p>According to him the knowledge of Brahman was the Purvakanda. merely qf the nature of a thought {pardmaria, dfSti only</p>
+<p>); the greatness Brahman was mere stuti “mere praise", and the stories and dialogues about 67. Vide my Paper on "Smrti” in the Brahmasutra in JHQ, 1936.<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">4</a></sup> Brahman were meant ceremony the called</p>
+<p>Pariplava.</p>
+<p>for sacrificial Badariyana has refuted all these arguments and established his view that the knowledge of Brahman is ‘an act to be performed' 'anu^theya' and that</p>
+<p>Uttarakanda for Brahman and that is Vidhi there in the only,®® the knowledge of Brahman produces its own Apurva.</p>
+<p>that the knowledge of Brahman was subordi-</p>
+<p>(iv) Jaimini also held nate to Action ( Karmasesa ).</p>
+<p>Badarayana held that Mok^a ( Purufartha ) would result from the Jfiana of Brahman helped by Karmaii co-operating with that Jfiana.</p>
+<p>(v) There were three Vedantin Oppositions, all of which have been</p>
+<p>One held (a) that Puru^a refuted by Badarayana.</p>
+<p>different from the Avyakta, on account</p>
+<p>Badarayana prakarana sahda, admitted a difference between the two only on the ground of “two different names of the same</p>
+<p>Avyakta which</p>
+<p>Brahman,®'</p>
+<p>Puru?a, are like the two names of same serpent serpent the ahi</p>
+<p>(the viz., such) and kundala (the coiled serpent).*® asserted and maintained</p>
+<p>Badarayana even though said that claim the Avyakta</p>
+<p>“stronger</p>
+<p>( has stronger or a-purViavidha mention recognition ) than the Purufa, “because a majority of the S^rutis</p>
+<p>(b) that Brahman the a-pnru^avidha,^* and is a-rupavat only in the sense that it is "fundamentally ariipavat''^'’</p>
+<p>(viii) The view that the</p>
+<p>Brahmajnanin not depart of the from the body is a Purvapaksa in the Brahmasutra, as already noted.®*</p>
+<p>These are some of the very important Purvapaksas discovered in my</p>
+<p>We may also note that there study of the Brahmasutra (Vide chapter l). was no Opposition on many occassions which would have been serious enough in the days as S'ahkara and other</p>
+<p>Badarayana</p>
+<p>Thus,</p>
+<p>Acaryas. does not mention any</p>
+<p>(a) when he sets aside the</p>
+<p>“thoughts opposition or attributes of Aksara that they are saying iasthulam, ananu,</p>
+<p>(c) when he teaches his view regarding “not useful</p>
+<p>’for meditation”,®* that there is an Interchange of the the interpretation of the S^ruti, viz., two aspects of Brahman, Attributes in these STutis”’® of the when he rejects priy'siarastvadi on a</p>
+<p>Perhaps in the logical ground.*' days of Badarayana the correct interpretations of the Upani^ads and the doctrines among Gita and the exact knowledge of the difference of the Oldest Prose Upanisads, particularly the Chandogya and the Brhadaranyaka Upa. and</p>
+<p>Upani?ads, the</p>
+<p>(b) the Earlier Metrical particularly the Katha and the -Mandukya Upanisads and</p>
+<p>(c) the Bhagavadglta, were not yet forgotten by the philosophers.</p>
+<p>IMPORTANCE OF BRAHMASUTRA</p>
+<p>III.</p>
+<p>of Bra Su III.2. 1 1 - IV</p>
+<p>The most important part out which from all in my the above information re. the Brahmasutra has been derived opinion Brahmasutra III. 3</p>
+<p>(a) S"ankara’s own</p>
+<p>Bhasya this Pada remarks this</p>
+<p>(111-3).</p>
+<p>of some</p>
+<p>Pada</p>
+<p>Sutra* interpreted (b) the strange topics this S'ankara, (c) S'aAkara’s free additions of words not warranted by the words of the Sutras, all these make us doubt the accuracy of this portion of the</p>
+<p>The critical method has amply S'adkara</p>
+<p>Bhasya.</p>
+<p>application the shown that S'ankara had the correct tradition neither of the Meaning nor</p>
+<p>This Pada as interpreted by me contains of the Text of this Pada.</p>
+<p>the</p>
+<p>Bia.Su.ni.3.44-62.</p>
+<p>Bra.Su.IV.2.12-13.</p>
+<p>Bva.Su.III.2.14.</p>
+<p>Bra.Su.III.3.33 which refers to Bra.SQ.III.3.l2-16</p>
+<p>Bra.Su.irL3.37, 38-89.</p>
+<p>Bra.Su.III.3.12.</p>
+<p>established by</p>
+<p>Vedanta most important statements the</p>
+<p>Doctrine</p>
+<p>Ample illustrations of alt this have been Badarayana.</p>
+<p>given</p>
+<p>Above all, the regular sequence of the topics of</p>
+<p>Sutras the sixtysix offered by me will speak for of this Pada</p>
+<p>(III. 3) as per the interpretation</p>
+<p>This Pada gives a continuous account of the</p>
+<p>Brahman, itself.</p>
+<p>tneditation item by item, in its sixtysix Sutras, the total number of such items being</p>
+<p>I have shown this by comparing the eighteen.</p>
+<p>suggested interpretation by me, Sutra by Sutra, with that of S'ankaracarya (chapter 9).</p>
+<p>Bra.su.III.3 is called Gunopasamhara Pada, and, the Pada</p>
+<p>Jaiminisutra like the bearing the same name, it must contain a of Minor</p>
+<p>Details</p>
+<p>“collection (gunas)” (about the meditation on Brahman) and not “the mutual transfer the Vidyas in two more of the attributes of</p>
+<p>Upanisads’’</p>
+<p>understood by the Acaryas.</p>
+<p>THE CRITICAL APPROACH.</p>
+<p>The above conclusions the System of Badarayana and the regarding Interpretation of S^rutis and the Importance of Bra.Su.III.3, have all been discovered studying of the Brahmasutra substantial part has now come to known to what according ( III.2.I1-IV )</p>
+<p>the modern historical, critical, comparative, scientific method of interpretafew Words say here regarding shall application to the tion.</p>
+<p>its Brahmasutra and regarding the method of S'ankaracarya.</p>
+<p>(A) By studying the relation between a Sutra and its the nature a number visayavCLkya wherever such a visayavokya exists, the correct</p>
+<p>Bra. Su. Ill and IV have been in the case visayavakyas of the</p>
+<p>Sutras</p>
+<p>An effort has been made to find whether the Sutrakara discovered.</p>
+<p>out refers in the Brahmasutra to the Brahmasutra itself.</p>
+<p>is found out that to some tad uktam Sutras always refer</p>
+<p>Sutras, and not to the preceding</p>
+<p>Jaiminisutras, the Puranas, etc., as taken by some of the Upanisads, the bahuvrihi compounds, (Inandddayh also found Acaryas.</p>
+<p>the that</p>
+<p>Bra. Su.</p>
+<p>), sotyadayah, dyatanddibhyah<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">5</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">6</a></sup> numbsr of the Sutras.</p>
+<p>Above all, the context must be adhered strictly</p>
+<p>Ample these and several other</p>
+<p>“rules” of critical illustrations interpretation will be found in Chapter</p>
+<p>The above critical method has been applied also to the Text of the Brahmasutra to reconstruct its Sutra Patha and Adhikara^a Patha.</p>
+<p>Text a study of the particles hi, tathahi, tu and ca, has fixing the</p>
+<p>A Sutra with hi as giving an proved very useful.</p>
+<p>argument in support of a preceding statement can be an independent</p>
+<p>Sutra .and can begin an Adhikarana only if it has in it a “ statement</p>
+<p>( Pratijna );</p>
+<p>otherwise must belong the same Ahikarana which preceding the</p>
+<p>Sutra</p>
+<p>Thus a number of Sutras with hi, which are the first Sutras or belongs. the only of an Adhikarana in the S'aiikara Patha, become the last</p>
+<p>Sutra Sutra preceding</p>
+<p>Adhikaratu.<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">7</a></sup></p>
+<p>CONCEPTION OF BRAHMAN</p>
+<p>MEDITATION ON IT Before we begin the not out of subject proper, will</p>
+<p>Badarayana draw our the place to attention position philosophy. From</p>
+<p>Vedanta days the the the history predecessors, whose</p>
+<p>S'ankaracarya, perhaps even his</p>
+<p>Brahmasutra has views been regarded quotes, the one of the three Canons (Prasthanas) of the Vedanta School and it has been commented upon by the various</p>
+<p>Acaryas as such who have tried to make out from it a system consistent with the principal Upanisads and the Bhagavadgita and, one may add, with their own individual sects of the Vedanta School.</p>
+<p>But, in it is not now necessary to prove the light of modern scholarship, that Badarayana be looked upon as an Acarya should the Vedanta School, and his work as a record of the doctrine of his sect of the Vedanta</p>
+<p>It was the aim of Badarayana</p>
+<p>School.</p>
+<p>Scripture consisting of certain Upanisads and the interpret the Bhagavadgita which he refers to as authority and to evolve out</p>
+<p>The of the same a system of Vedanta as conceived by him.</p>
+<p>of them subsequent Acaryas also have each tried not only offer a system founded upon the Upanisads and the Bhagavadgita but they have also it by interpreting the Bratried to support their own way. Though Badarayana has not writhmasutra in ten a hhasya on any Vedantasutra, he should be regarded only as an Acarya because his Sutras were originally meant to be only a bhasya on the Upanisads and the Bhagavadgita, which were the only Canons known to him.</p>
+<p>It should have been possible and permissible for Sahkaraefirya and the succeeding Acaryas to</p>
+<p><em>Scan pages 20–32 of the <a href="https://archive.org/details/in.ernet.dli.2015.503617">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p21-1">
+<p>change</p>
+<p>The Sutrakara discusses parinama,</p>
+<p>vrddhi, increment, and hrusa,</p>
+<p>six states of an entity {s.adbhdva-</p>
+<p>decrement,</p>
+<p>three out of the</p>
+<p>He says vikardh) mentioned</p>
+<p>Brahman.</p>
+<p>Yaska,</p>
+<p>with</p>
+<p>reference</p>
+<p>of Brahman</p>
+<p>Brahman</p>
+<p>the</p>
+<p>kdrya that</p>
+<p>the</p>
+<p>effect,</p>
+<p>krti,</p>
+<p>Itself. Brahman appears</p>
+<p>to evolve, and to decrease or</p>
+<p>to grow,</p>
+<p>increase or decay, according as Brahman conceals Itself in</p>
+<p>Its effect-forms respectively to a lesser and a greater degree'*,</p>
+<p>taking purti^avidha and aptiruSa-</p>
+<p>In the above consideration and in</p>
+<p>[Skt.] Supreme One Badarayana</p>
+<p>seems to be</p>
+<p>as the two aspects of vidha influenced by Yaska, the author of the Nirukta.</p>
+<p>The</p>
+<p>of Brahman (as</p>
+<p>Sutrakara mentions the</p>
+<p>Grace</p>
+<p>( anugraha</p>
+<p>on two</p>
+<p>seems to</p>
+<p>[Skt.] piiruiavidha or as a-puru^avidha</p>
+<p>also mean that the Lord Himself gives the fruit of Moksa out of His [Skt.]</p>
+<p>The fruit in the form of</p>
+<p>liberation comes to the seeker from the (xii) Supreme One; and that fruit is nothing else but the Supreme One Itself”.</p>
+<p>The JSana</p>
+<p>( the act of the knowing ) of Brahman is something to (xiii) be performed {anu^theya). and there is a Vidhi (Injunction) laying down</p>
+<p>10. Vida S'd. Bhasya Bra.Su.IV.3.3. 9. Bra.Su.IV.3.7-16.</p>
+<p>Bra.Su.lll.3.60 12. Bra.Su.lll.3.56 (3TSfr^5r«Rg ^</p>
+<p>Bra.Su.lII.3.25-27, IV.1.4-5, IV.3.16.</p>
+<p>Bra.su.lll.2.20 (lf«9T?lW^f5rJTf^l»fr«IIci:.</p>
+<p>Bra.SQ.III.4.38</p>
+<p>IV.2.17</p>
+<p>Bra.Su.III.2.38</p>
+<p>Bra.Su.III.2.41&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>to be permormed</p>
+<p>by the</p>
+<p>both anustheya,</p>
+<p>respective Injunctions^ and both produce their respective Apurvas.</p>
+<p>Brahman is not the</p>
+<p>knowledge</p>
+<p>topic of</p>
+<p>the</p>
+<p>in the Purvakaiicja; only the Upanisads teach Brahman^</p>
+<p>In achieving Moksa Karman [Skt.]</p>
+<p>with Jfiana which is (xvi) the primary means of Moksa, says Badarayana. Jaimini holds the reverse</p>
+<p>other means of</p>
+<p>Both of them</p>
+<p>hold</p>
+<p>[Skt.] view.</p>
+<p>that all</p>
+<p>stated</p>
+<p>in the</p>
+<p>(to Karman, acc. to Jaimini and to Juana, acc. Upanisads are subsidiary</p>
+<p>The S^utrakara to Badarayana</p>
+<p>rejects or rather refutes the Disinterested Action (Yoga) which the Gita declares to be the means to [Skt.]</p>
+<p>{tnumuHn) may belong</p>
+<p>to any</p>
+<p>The</p>
+<p>seeker</p>
+<p>stage of (xvii)</p>
+<p>life^^’.</p>
+<p>and two</p>
+<p>yajna^dana^tapas</p>
+<p>the duties</p>
+<p>actions</p>
+<p>one’s</p>
+<p>sets dsrama must be</p>
+<p>performed by every seeker.</p>
+<p>But</p>
+<p>a# householder-seeker must also perform</p>
+<p>jSana, such</p>
+<p>set of</p>
+<p>actions</p>
+<p>helpful</p>
+<p>to the</p>
+<p>a third</p>
+<p>The</p>
+<p>must also perform</p>
+<p>grhastha-miimnk^,u as silence, {:mauna</p>
+<p>etc.</p>
+<p>his</p>
+<p>jnanai but</p>
+<p>order worldly</p>
+<p>not</p>
+<p>help</p>
+<p>that there</p>
+<p>duties,</p>
+<p>to what</p>
+<p>been</p>
+<p>begun</p>
+<p>has</p>
+<p>already</p>
+<p>obstruction</p>
+<p>him'*</p>
+<p>[aprastutapratibandheY’^</p>
+<p>may</p>
+<p>have</p>
+<p>performed both</p>
+<p>(which</p>
+<p>mimiiksu</p>
+<p>Jfiana</p>
+<p>the (xviii)</p>
+<p>Karman</p>
+<p>and Sutrakara</p>
+<p>understands</p>
+<p>very</p>
+<p>this</p>
+<p>'^anu^theyd""</p>
+<p>would surely get the fruit birth, but even so there is no fixed rule that he</p>
+<p>Bra.Su.III.4. 18-20</p>
+<p>Bra.Su.lII.4.19).</p>
+<p>Bra.Su.III,3.18 20. Bra.Su.III.3.1</p>
+<p>Bra.Su.III.4.24 (^^^r</p>
+<p>Bra.Su.III.3. 20-23, and 34.</p>
+<p>Bra.Su.III.4.33 24. Bra.Su.III.4.1-2</p>
+<p>Bra.Su.III.4.2) 25. Bra.Su.II.1.3</p>
+<p>\:—Bra.Su.III.4.48.) 26. Bra.SuIII.4.</p>
+<p>(f»c^5T&lt;7r4Pq</p>
+<p>Bra.Su.III.4.47-51, Bra.</p>
+<p>SU.III.4.39-46.&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>Bra.sn.lV.2.12</p>
+<p>interprets</p>
+<p>which</p>
+<p>in the</p>
+<p>is the reading</p>
+<p>ligiit of aiuir:</p>
+<p>sfiorr ij&gt; anotiior S akha and which he construes to mean that fTfiTs do not go out of him but they go along with him, Br^.Su.IV.4. 34. Bra.Su.IV.4.4. 36. Bra.Su.IV.4.10,</p>
+<p>36. Bra.Su.IV.4.13-14.</p>
+<p>13-14.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>Bra.SuIII.3.20-23. Probably this very Purvapaksa argued that the Puru^a is higher than the [Skt.] All the arguments are from Katha Upanigad. the have already noticed this above According Badarayana two names "Purufa” and “Avyakta” the same only Brahman, are neither the Purufa nor the Avyakta can be higher than the other.** He also gives other arguments. (vi) Another Oppositional Vedanta School, probably, the Mandukya Upanifad is important specially in so far as it takes the ultimate reality to be Purusa (or sdkard) only (Vide II. v above). (vii) The third Purvapaksa did not admit the Purusa at said all. that the Purusa was a mere mental image projected on the Avyakta and that its conception was subject to Perhaps Badari might lokapatti do^.a. He took the PuruSa or Prajapati as a have been the leader of this view. Karya of the [Skt.] Bfidarayana has refuted this view and said that the PuruSa Vidya is Brahma Vidya; that it is taught in the S'ruti which the strongest proof; that there is no lokapatti even though bhoga is a feature common to the attainment of the Purusa and that of the Thus, an lokas. between the Purusa and the Avyakta of a choice was option {vikalpa) Bra Su.III.3.9-lO. Bra.Su.III.4.18-26. Bia.Su.III.3.6-8. Bra.SQ.III.3.8 which refers to Bra.Su.III. 2.27-30. Bra.Su.III.2.26 and III.3.31. Bra.SU.III.2.27.30 and Bra.Sa.IV.3.7 III.2.21-37.&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>{ Bra.Su.III. 3-38-39</p>
+<p>) refer to ( III.3.11</p>
+<p>&amp;so some</p>
+<p>bahuvrihi compounds&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>. 2 , znd l.i respectively,</p>
+<p>other</p>
+<p>a comparison</p>
+<p>words</p>
+<p>of important Similarly,</p>
+<p>( pradhdna, sthdna, etc study of synonyms ( pradhdna and mukhya; arupavat,</p>
+<p>and suk^ma;</p>
+<p>avyakta,</p>
+<p>), a comparison</p>
+<p>( e. g. ekasydm in III.3.2 and s'dkhdsti</p>
+<p>expressions etc.</p>
+<p>( e. g. arupavat in III.2.14 and riipa in III.3 55. etc.), a contrast of terms</p>
+<p>)&gt; a study of the exact context of words (like atah,</p>
+<p>pUrva,</p>
+<p>thd, asya, 1.2.23</p>
+<p>have been anya, anyatra, anyathd, itara, ime, etc.</p>
+<p>), the use of api-9.</p>
+<p>these very helpful in recovering what may be</p>
+<p>Meaning</p>
+<p>Lost</p>
+<p>of a</p>
+<p>called</p>
+<p>the&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>Tti“</p>
+<p>the</p>
+<p>rejection of a</p>
+<p>the</p>
+<p>signifies Purvapak^a</p>
+<p>which the lu</p>
+<p>stated</p>
+<p>implied</p>
+<p>preceding</p>
+<p>Sutra occurs.</p>
+<p>has</p>
+<p>been found out that several Sutras with tu which are the first or only Sutras of an Adhikarana in the S'ankara Patha, belong to the preceding Adhikarana.</p>
+<p>use of ca is more frequent than that</p>
+<p>the hi and tu, the help derived from</p>
+<p>of the interpretation and the</p>
+<p>the</p>
+<p>study textual significance of</p>
+<p>is numerically the greatest.</p>
+<p>It is found out that</p>
+<p>new several</p>
+<p>which</p>
+<p>Sutras</p>
+<p>with</p>
+<p>S'ankara</p>
+<p>takes</p>
+<p>beginning Adhikarana, do not really do so, that there are several cases where a Sutra with</p>
+<p>in the S'ankara P^itha, followed by a Sutra without ca which also belongs to the same Adhikarana,</p>
+<p>must</p>
+<p>a new</p>
+<p>begin</p>
+<p>that the</p>
+<p>latter Adhikarana.</p>
+<p>There are some other rules</p>
+<p>about</p>
+<p>the</p>
+<p>significance</p>
+<p>of ca in settling the Text of the Brahmasutra,</p>
+<p>Among other tests</p>
+<p>Patha I may mention</p>
+<p>for fixing the Adhikarana what should be called</p>
+<p>hetusutras, which are</p>
+<p>with hi or</p>
+<p>like</p>
+<p>the</p>
+<p>Sutras</p>
+<p>Thus when a Sutra</p>
+<p>argument {hetu) in</p>
+<p>gives only tathahi.</p>
+<p>the abla-</p>
+<p>beginning a new Adhikarana.</p>
+<p>it cannot be taken as</p>
+<p>By a reverse five, process</p>
+<p>Sutra which would</p>
+<p>have, tried to</p>
+<p>fix the nature of</p>
+<p>begin a new Adhikarana.</p>
+<p>from S’ankara’s view</p>
+<p>I have thus</p>
+<p>in several</p>
+<p>differed cases.</p>
+<p>While trying to fix the Adhikarana</p>
+<p>I had twelve occasions to</p>
+<p>Patha suggest a change</p>
+<p>in the very reading in</p>
+<p>the Sutra Patha (vide Bra.SD III. 2.34 ,35;III 3-38,39.42,43.44.45.62,63;IV.i. 17, 18), in about 227 Sutras.</p>
+<p>have stated the reasons for these changes in their proper places.</p>
+<p>If We apply these tests</p>
+<p>and for their</p>
+<p>for the</p>
+<p>readings</p>
+<p>Sutras</p>
+<p>of the groupings into Adhikaranas we have the same number of Sutras (vlz.,227)</p>
+<p>but the number of Adhikarana as S'afikara in Bra Su.III.2.11 to rV.4.22;&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="table-of-contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: TABLE OF CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+TABLE OF CONTENTS
+</div>
+</div>
+</a>
+<a href="chapter-i.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. CHAPTER I">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. CHAPTER I
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
