@@ -1,0 +1,1240 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-wg935-text/devadatta.html">
+<link rel="prev" href="reflection.html">
+<link rel="next" href="vessantara.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e059dc87bc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>39. DEVADATTA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#391-devadatta" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+39. DEVADATTA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1890 -The Sacred Books Of East Vol 35 Of 50 Buddhishm The Questions Of King Milinda Part 1 Of 2 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-questions-of-king-milinda-book.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE QUESTIONS OF KING MILINDA. BOOK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-city-of-sagala.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE CITY OF SAGALA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brahman-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. BRAHMAN KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhist-education.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. BUDDHIST EDUCATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nagasena-s-punishment.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. NAGASENA S PUNISHMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nagasena-s-conversion.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. NAGASENA S CONVERSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nagasena-gains.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. NAGASENA GAINS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nagasena.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. NAGASENA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="individuality.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. INDIVIDUALITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="good-conduct.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. GOOD CONDUCT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="faith.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. FAITH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mindfulness.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. MINDFULNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="assurance-of-salvation.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ASSURANCE OF SALVATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="intelligence-and-wisdom.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. INTELLIGENCE AND WISDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="suicide.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. SUICIDE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. KARMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="time.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. TIME
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="causation.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CAUSATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-soul.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE SOUL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sensation-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. SENSATION AND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conditions.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CONDITIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nirvana.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. NIRVANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-buddha.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE BUDDHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="memory.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. MEMORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="memory-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. MEMORY (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="soul.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. SOUL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="departure.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. DEPARTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dilemmas.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. DILEMMAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="secret-doctrine.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. SECRET DOCTRINE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-model-teacher.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. THE MODEL TEACHER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gifts.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. GIFTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="honours-paid-to-the-buddha.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. HONOURS PAID TO THE BUDDHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="trees.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. TREES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sariputta.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. SARIPUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-giant-bambu.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. THE GIANT BAMBU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thinking-powers.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. THINKING POWERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-buddhas.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. THE BUDDHAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="reflection.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. REFLECTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+39. DEVADATTA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="devadatta.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+39. DEVADATTA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#391-devadatta" class="md-nav__link">
+<span class="md-ellipsis">
+39.1 DEVADATTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="vessantara.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. VESSANTARA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vessantara-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. VESSANTARA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vessantara-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. VESSANTARA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vessantara-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. VESSANTARA (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="king.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. KING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="king-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. KING (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="duration-of-the-faith.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. DURATION OF THE FAITH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="duration-of-the-faith-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. DURATION OF THE FAITH (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="duration-of-the-faith-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. DURATION OF THE FAITH (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. KARMA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. KARMA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. KARMA (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="meditation.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. MEDITATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-three-months.html" class="md-nav__link">
+<span class="md-ellipsis">
+53. THE THREE MONTHS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-three-months-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+54. THE THREE MONTHS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abolition-of-regulations.html" class="md-nav__link">
+<span class="md-ellipsis">
+55. ABOLITION OF REGULATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="esoteric-teaching.html" class="md-nav__link">
+<span class="md-ellipsis">
+56. ESOTERIC TEACHING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fear-of-death.html" class="md-nav__link">
+<span class="md-ellipsis">
+57. THE FEAR OF DEATH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fear-of-death-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+58. THE FEAR OF DEATH (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fear-of-death-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+59. THE FEAR OF DEATH (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pirit.html" class="md-nav__link">
+<span class="md-ellipsis">
+60. PIRIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mara.html" class="md-nav__link">
+<span class="md-ellipsis">
+61. MARA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mara-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+62. MARA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mara-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+63. MARA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddha-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+64. BUDDHA AND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="schism.html" class="md-nav__link">
+<span class="md-ellipsis">
+65. SCHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-dharma.html" class="md-nav__link">
+<span class="md-ellipsis">
+66. THE DHARMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-dharma-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+67. THE DHARMA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-dharma-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+68. THE DHARMA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preaching.html" class="md-nav__link">
+<span class="md-ellipsis">
+69. PREACHING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-foolish-fellow.html" class="md-nav__link">
+<span class="md-ellipsis">
+70. THE FOOLISH FELLOW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-talking-tree.html" class="md-nav__link">
+<span class="md-ellipsis">
+71. THE TALKING TREE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-buddha-s-last.html" class="md-nav__link">
+<span class="md-ellipsis">
+72. THE BUDDHA S LAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-buddha-s-last-illness.html" class="md-nav__link">
+<span class="md-ellipsis">
+73. the buddha's last illness
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adoration-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+74. ADORATION OF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-splinter-of-rock.html" class="md-nav__link">
+<span class="md-ellipsis">
+75. THE SPLINTER OF ROCK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-samaiwl.html" class="md-nav__link">
+<span class="md-ellipsis">
+76. THE SAMAiWL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="exultation.html" class="md-nav__link">
+<span class="md-ellipsis">
+77. EXULTATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kindness-and-punishment.html" class="md-nav__link">
+<span class="md-ellipsis">
+78. KINDNESS AND PUNISHMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dismissal.html" class="md-nav__link">
+<span class="md-ellipsis">
+79. DISMISSAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="murder-of-moggallana.html" class="md-nav__link">
+<span class="md-ellipsis">
+80. MURDER OF MOGGALLANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="murder-of-moggallana-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+81. MURDER OF MOGGALLANA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="esoteric-doctrine.html" class="md-nav__link">
+<span class="md-ellipsis">
+82. ESOTERIC DOCTRINE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="esoteric-doctrine-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+83. ESOTERIC DOCTRINE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="falsehood.html" class="md-nav__link">
+<span class="md-ellipsis">
+84. FALSEHOOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bodisat.html" class="md-nav__link">
+<span class="md-ellipsis">
+85. THE BODISAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="suicide-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+86. SUICIDE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="suicide-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+87. SUICIDE (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="suicide-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+88. SUICIDE (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="love.html" class="md-nav__link">
+<span class="md-ellipsis">
+89. love
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="love-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+90. LOVE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="devadatta-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+91. DEVADATTA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="devadatta-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+92. DEVADATTA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="devadatta-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+93. DEVADATTA (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="devadatta-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+94. DEVADATTA (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="devadatta-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+95. DEVADATTA (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="devadatta-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+96. DEVADATTA (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="women.html" class="md-nav__link">
+<span class="md-ellipsis">
+97. WOMEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="arahats.html" class="md-nav__link">
+<span class="md-ellipsis">
+98. ARAHATS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="arahats-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+99. ARAHATS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="omniscience.html" class="md-nav__link">
+<span class="md-ellipsis">
+100. OMNISCIENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-devadatta-in-the-6atakas.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX. DEVADATTA IN THE 6ATAKAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="addenda-et-corrigenda.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDENDA ET CORRIGENDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-proper-names.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF PROPER NAMES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-proper-names-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF PROPER NAMES (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-subjects.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF SUBJECTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-subjects-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF SUBJECTS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#391-devadatta" class="md-nav__link">
+<span class="md-ellipsis">
+39.1 DEVADATTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-39-devadatta">Chapter 39: DEVADATTA<a class="headerlink" href="#chapter-39-devadatta" title="Permanent link">&para;</a></h1>
+<h2 id="391-devadatta">39.1 DEVADATTA<a class="headerlink" href="#391-devadatta" title="Permanent link">&para;</a></h2>
+<p>; so by whatsoever method an increase in the virtue of living things can be brought about, by that method does he contribute to their good.</p>
+<p>If Devadatta, O king, had not entered the Order, then as a layman he would have laid up much Karma leading to states of woe, and so passing for hundreds of thousands of Kalpas from torment to misery, and from another, he would have one of perdition state</p>
+<p>It was knowing that, that in suffered constant pain. his mercy, the Blessed One admitted Devadatta to</p>
+<p>It was at the thought that by renouncthe Order. ing the world according to His doctrine Devadatta' sorrow would become his mercy, he finite that, adopted that means of making his heavy sorrow light.</p>
+<p>* As a man of influence, O king, by the power of his wealth or reputation or prosperity or birth, when a grievous penalty has been imposed by the king on some or relative of his, would get friend it made light by the ability arising from the trust reposed in him</p>
+<p>; [110] just so did the Blessed One, by admitting him to the Order, and by the efficacy of the influence of righteousness and meditation and wisdom and emancipation of heart, make light the heavy sorrow of Devadatta, who would have had to suffer many hundreds of thousands of Kalpas. As a clever physician and surgeon, O king, would make light by the aid of a powerful a grievous sickness medicinal drug, just so did the Blessed One, in his right means knowledge admit of the end, Devadatta to the Order and thus make his grievous pain light by the aid of the medicine of the Dhamma,</p>
+<p>Was then, O king, strong by the power of mercy 1 Karu»#abalopatthaddha.</p>
+<p>Compare i, verse</p>
+<p>(Jataka, vol. 267, and Sutta Vibhanga I, 1 66</p>
+<p>Blessed One guilty of any wrong that he the turned Devadatta from being a man of much sorrow into being a man of less sorrow ? 6 No indeed,</p>
+<p>He committed no wrong, not</p>
+<p>Sir. even in the smallest degree 1/ ' Then accept this, great king, to the full as the</p>
+<p>Blessed One admitted Devafor which the reason datta to the Order.'</p>
+<p>' Hear another and further reason, O king, for the Blessed One's having admitted Devadatta.</p>
+<p>Suppose men were to seize and hurry before the king</p>
+<p>" This some wicked robber, saying is the wicked</p>
+<p>Inflict upon him such punishrobber, your Majesty.</p>
+<p>! " And thereupon the king were ment as you think fit</p>
+<p>" Take this robber then, my men, to say to them outside the town, and there on the place of execu-</p>
+<p>And they in obedience to his tion cut. off his -head." orders were to take that man accordingly towards the</p>
+<p>And some man who was high place of execution.</p>
+<p>king, and of great reputation and in office near the wealth and property, whose word was held of weight 2 and whose was influence should great, see him. And he were to have pity on him, and were to say to those men</p>
+<p>What good will</p>
+<p>" Stay, good fellows.</p>
+<p>off his head do to you ?</p>
+<p>Save him cutting alive, and cut off only a hand or a foot.</p>
+<p>I will speak on</p>
+<p>And they at the word of his behalf to the king."</p>
+<p>Now would influential person were to do that the officer who had acted so towards him have been a benefactor to that robber ?'<sup id="fnref:p221-1"><a class="footnote-ref" href="#fn:p221-1">1</a></sup><sup id="fnref:p221-2"><a class="footnote-ref" href="#fn:p221-2">2</a></sup></p>
+<p>167 IV, I, 32. ' He would have saved his life, Sir.</p>
+<p>And having done that, what would he not have done ? ' But would he have done no wrong on account of the pain the man suffered [111] when his hand or foot was cut off ? ' The his own</p>
+<p>Sir, was pain the thief suffered,</p>
+<p>But the man who saved his life did him no fault. harm/ it in his mercy that the 'Just so, great king, was Blessed One admitted</p>
+<p>Devadatta, with the knowledge that by that his sorrow would be mitigated/</p>
+<p>' And</p>
+<p>Devadatta's sorrow, O king, was miti-</p>
+<p>For Devadatta at the moment of his death gated.</p>
+<p>in Him took refuge for the rest of his existences when he said " In him, who of the best is far the best 1</p>
+<p>The god of gods, the guide of gods and men,</p>
+<p>Who see'th</p>
+<p>Of goodness,— all, and bears the hundred marks</p>
+<p>'tis in him</p>
+<p>I refuge take</p>
+<p>I may have to live."</p>
+<p>Through all the lives that</p>
+<p>' If you divide this Kalpa, O king, into six parts, it was at the end of the first part that Devadatta</p>
+<p>After he has suffered created schism in the Order.</p>
+<p>in purgatory he will be released, and the other five a Pa^eka-Buddha 3 under the name will become of A///£issara/ * Great</p>
+<p>Nagasena, by the the gift bestowed, Blessed One on Devadatta.</p>
+<p>In that the Tathagata</p>
+<p>'— the f is the best of these eight eight being those</p>
+<p>Literally, walking in the Excellent Way, the four magga-samangino and the four phala-samahgino.</p>
+<p>See Puggala Pa##atti VIII,<sup id="fnref:p222-1"><a class="footnote-ref" href="#fn:p222-1">3</a></sup><sup id="fnref:p222-2"><a class="footnote-ref" href="#fn:p222-2">4</a></sup> 1 68 has caused him to attain to the state of a Pa^eka- Buddha, what has he not done for him ?</p>
+<p>Devadatta, O ' But inasmuch having king, made a schism in the Order, suffers pain in purgatory, has not therefore the Blessed One done him wrong?'</p>
+<p>is Devadatta s own</p>
+<p>That</p>
+<p>; and fault</p>
+<p>Sir.</p>
+<p>Blessed One who the mitigated suffering has his done him no harm/ ' Then this, O accept king, the the full reason for the Blessed One admitting Devadatta to the Order.</p>
+<p>reason, O</p>
+<p>' Hear another and further king, for his having done so.</p>
+<p>[112] Suppose in treating a wound full of matter and blood, in whose grievous hollow the weapon which caused it remained, which stank of putrid flesh, and was made worse by the pain that varied with constantly changing symptoms, by in temperature, and by the union of the variations three humours,—windy, bilious, and phlegmatic — an able physician and surgeon were to anoint it with a rough, sharp, bitter, stinging ointment, to the end</p>
+<p>And when that the inflammation should be allayed. the inflammation had gone down, and the wound had become sweet, suppose he were then to cut into</p>
+<p>And when it with a lancet, and burn it with caustic. he had cauterised it, suppose he were prescribe alkaline wash, and anoint it with some drug to the end that the wound might heal up, and the sick man recover his health—now tell me, O king, would it be out of cruelty that the surgeon thus smeared with ointment, and cut with the lancet, and cauterised<sup id="fnref:p223-1"><a class="footnote-ref" href="#fn:p223-1">5</a></sup></p>
+<p>1 69 IV, i, 34.</p>
+<p>stick of caustic, and administered a with the salty wash ?</p>
+<p>* Certainly not, Sir it would be with kindness intent on the mans heart, and that he his weal, would do all those things/</p>
+<p>* And the feelings of pain produced by his efforts to heal—would not the surgeon be guilty of any wrong in respect of them ?' ' How so ?</p>
+<p>Acting with kind intent and for the man's weal, how could he therein incur a wrong ? It is of heavenly bliss rather that that kindly surgeon would be worthy/ * Just so, great king, was in his mercy that the Blessed One admitted</p>
+<p>Devadatta, the end release him from pain/ reason, O king,</p>
+<p>' Hear another and further why the Blessed One did</p>
+<p>Suppose a man had</p>
+<p>And another man with been pierced by a thorn. kindly intent and for his good were to cut round the place with another sharp thorn or with a lancet, and while, were the blood flowing the extract that</p>
+<p>Now would it be that he thorn.</p>
+<p>out cruelty acted so ? * Certainly</p>
+<p>For he acted with kindly not,</p>
+<p>Sir.</p>
+<p>And intent, and for the man's good.</p>
+<p>if he had not done so the man might have died, or might have suffered such that he would have been nigh pain to death/ ' Just even so, great king, was it of his mercy that the Tathagata admitted Devadatta, to the end release him of his</p>
+<p>If he had not done pain. [113] Devadatta would have torment suffered purgatory through a succession of existences, through hundreds of thousands of Kalpas/ I70</p>
+<p>1, 35. ' Yes, Nagasena, the Tathagata turned Devadatta, who was being carried down with the flood, with his head against the stream</p>
+<p>; he again pointed out the road to Devadatta when he was lost in the jungle he gave a firm foothold to Devadatta when he was falling down the precipice</p>
+<p>\: he restored</p>
+<p>Devadatta to peace when he was swallowed up of desolation. But the reason and the meaning of these things could no one have pointed out, Ncigasena, unless he were wise as you</p>
+<p>[Here ends the dilemma about Devadatta.]</p>
+<p>[vessantara's earthquake.]</p>
+<p>* Venerable N&amp;gasena, the Blessed One said</p>
+<p>" There are these eight causes, O Bhikkhus, thus mighty earthquake proximate remote, for This is an statement, a statement which inclusive leaves no room for anything to be supplemented, a to which no gloss can be added.</p>
+<p>There statement can be no ninth reason for an earthquake.</p>
+<p>If there were, the Blessed One would have mentioned is because there is no other, that he left it unnoticed. But we find another, and a ninth reason, when we are told that on Vessantara's giving his mighty largesse the earth shook seven times 2</p>
+<p>If, Nagasena, there are eight causes for an earthquake, then what we hear of the earthquake at Vessantara's largesse false. And if that is true, then the statement as to the eight<sup id="fnref:p225-1"><a class="footnote-ref" href="#fn:p225-1">6</a></sup><sup id="fnref:p225-2"><a class="footnote-ref" href="#fn:p225-2">7</a></sup><sup id="fnref:p225-3"><a class="footnote-ref" href="#fn:p225-3">8</a></sup></p>
+<p><em>Scan pages 220–225 of the <a href="https://archive.org/details/wg935">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p221-1">
+<p>Gadduhanam</p>
+<p>It is the Sanskrit dadrughna.&#160;<a class="footnote-backref" href="#fnref:p221-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p221-2">
+<p>Adeyya-va£ano.</p>
+<p>See my</p>
+<p>.ffullavagga VI,</p>
+<p>8, and</p>
+<p>note,</p>
+<p>12, and Pa^a Gati Dipana, 98. also Puggala Pa##atti III,&#160;<a class="footnote-backref" href="#fnref:p221-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p222-1">
+<p>The</p>
+<p>in Mr.</p>
+<p>paragraph</p>
+<p>here not found</p>
+<p>Sinhalese</p>
+<p>inserts</p>
+<p>Trenckner's</p>
+<p>text.&#160;<a class="footnote-backref" href="#fnref:p222-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p222-2">
+<p>See above, p. 158.&#160;<a class="footnote-backref" href="#fnref:p222-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p223-1">
+<p>The interpretation of some of the medical terms in</p>
+<p>this paragraph is very uncertain.</p>
+<p>See pp. 134, 252, 3Q4 of the text.&#160;<a class="footnote-backref" href="#fnref:p223-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p225-1">
+<p>From the Book of the Great Decease, III, 13, translated at p. 45 of my&#160;<a class="footnote-backref" href="#fnref:p225-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p225-2">
+<p>Buddhist Suttas/ vol. xi in this series.&#160;<a class="footnote-backref" href="#fnref:p225-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p225-3">
+<p>See the Vessantara Gataka, and compare Gataka I, p. 74.&#160;<a class="footnote-backref" href="#fnref:p225-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="reflection.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 38. REFLECTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+38. REFLECTION
+</div>
+</div>
+</a>
+<a href="vessantara.html" class="md-footer__link md-footer__link--next" aria-label="Next: 40. VESSANTARA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+40. VESSANTARA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

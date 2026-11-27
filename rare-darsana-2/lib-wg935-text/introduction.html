@@ -1,0 +1,2306 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-wg935-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="the-questions-of-king-milinda-book.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e059dc87bc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1890 -The Sacred Books Of East Vol 35 Of 50 Buddhishm The Questions Of King Milinda Part 1 Of 2 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-questions-of-king-milinda-book.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE QUESTIONS OF KING MILINDA. BOOK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-city-of-sagala.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE CITY OF SAGALA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brahman-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. BRAHMAN KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhist-education.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. BUDDHIST EDUCATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nagasena-s-punishment.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. NAGASENA S PUNISHMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nagasena-s-conversion.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. NAGASENA S CONVERSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nagasena-gains.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. NAGASENA GAINS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nagasena.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. NAGASENA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="individuality.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. INDIVIDUALITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="good-conduct.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. GOOD CONDUCT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="faith.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. FAITH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mindfulness.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. MINDFULNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="assurance-of-salvation.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ASSURANCE OF SALVATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="intelligence-and-wisdom.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. INTELLIGENCE AND WISDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="suicide.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. SUICIDE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. KARMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="time.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. TIME
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="causation.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CAUSATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-soul.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE SOUL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sensation-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. SENSATION AND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conditions.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CONDITIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nirvana.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. NIRVANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-buddha.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE BUDDHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="memory.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. MEMORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="memory-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. MEMORY (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="soul.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. SOUL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="departure.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. DEPARTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dilemmas.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. DILEMMAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="secret-doctrine.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. SECRET DOCTRINE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-model-teacher.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. THE MODEL TEACHER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gifts.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. GIFTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="honours-paid-to-the-buddha.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. HONOURS PAID TO THE BUDDHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="trees.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. TREES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sariputta.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. SARIPUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-giant-bambu.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. THE GIANT BAMBU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thinking-powers.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. THINKING POWERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-buddhas.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. THE BUDDHAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="reflection.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. REFLECTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="devadatta.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. DEVADATTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vessantara.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. VESSANTARA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vessantara-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. VESSANTARA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vessantara-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. VESSANTARA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vessantara-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. VESSANTARA (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="king.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. KING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="king-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. KING (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="duration-of-the-faith.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. DURATION OF THE FAITH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="duration-of-the-faith-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. DURATION OF THE FAITH (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="duration-of-the-faith-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. DURATION OF THE FAITH (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. KARMA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. KARMA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. KARMA (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="meditation.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. MEDITATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-three-months.html" class="md-nav__link">
+<span class="md-ellipsis">
+53. THE THREE MONTHS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-three-months-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+54. THE THREE MONTHS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abolition-of-regulations.html" class="md-nav__link">
+<span class="md-ellipsis">
+55. ABOLITION OF REGULATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="esoteric-teaching.html" class="md-nav__link">
+<span class="md-ellipsis">
+56. ESOTERIC TEACHING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fear-of-death.html" class="md-nav__link">
+<span class="md-ellipsis">
+57. THE FEAR OF DEATH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fear-of-death-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+58. THE FEAR OF DEATH (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fear-of-death-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+59. THE FEAR OF DEATH (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pirit.html" class="md-nav__link">
+<span class="md-ellipsis">
+60. PIRIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mara.html" class="md-nav__link">
+<span class="md-ellipsis">
+61. MARA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mara-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+62. MARA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mara-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+63. MARA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddha-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+64. BUDDHA AND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="schism.html" class="md-nav__link">
+<span class="md-ellipsis">
+65. SCHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-dharma.html" class="md-nav__link">
+<span class="md-ellipsis">
+66. THE DHARMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-dharma-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+67. THE DHARMA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-dharma-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+68. THE DHARMA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preaching.html" class="md-nav__link">
+<span class="md-ellipsis">
+69. PREACHING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-foolish-fellow.html" class="md-nav__link">
+<span class="md-ellipsis">
+70. THE FOOLISH FELLOW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-talking-tree.html" class="md-nav__link">
+<span class="md-ellipsis">
+71. THE TALKING TREE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-buddha-s-last.html" class="md-nav__link">
+<span class="md-ellipsis">
+72. THE BUDDHA S LAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-buddha-s-last-illness.html" class="md-nav__link">
+<span class="md-ellipsis">
+73. the buddha's last illness
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adoration-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+74. ADORATION OF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-splinter-of-rock.html" class="md-nav__link">
+<span class="md-ellipsis">
+75. THE SPLINTER OF ROCK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-samaiwl.html" class="md-nav__link">
+<span class="md-ellipsis">
+76. THE SAMAiWL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="exultation.html" class="md-nav__link">
+<span class="md-ellipsis">
+77. EXULTATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kindness-and-punishment.html" class="md-nav__link">
+<span class="md-ellipsis">
+78. KINDNESS AND PUNISHMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dismissal.html" class="md-nav__link">
+<span class="md-ellipsis">
+79. DISMISSAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="murder-of-moggallana.html" class="md-nav__link">
+<span class="md-ellipsis">
+80. MURDER OF MOGGALLANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="murder-of-moggallana-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+81. MURDER OF MOGGALLANA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="esoteric-doctrine.html" class="md-nav__link">
+<span class="md-ellipsis">
+82. ESOTERIC DOCTRINE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="esoteric-doctrine-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+83. ESOTERIC DOCTRINE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="falsehood.html" class="md-nav__link">
+<span class="md-ellipsis">
+84. FALSEHOOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bodisat.html" class="md-nav__link">
+<span class="md-ellipsis">
+85. THE BODISAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="suicide-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+86. SUICIDE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="suicide-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+87. SUICIDE (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="suicide-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+88. SUICIDE (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="love.html" class="md-nav__link">
+<span class="md-ellipsis">
+89. love
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="love-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+90. LOVE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="devadatta-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+91. DEVADATTA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="devadatta-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+92. DEVADATTA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="devadatta-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+93. DEVADATTA (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="devadatta-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+94. DEVADATTA (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="devadatta-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+95. DEVADATTA (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="devadatta-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+96. DEVADATTA (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="women.html" class="md-nav__link">
+<span class="md-ellipsis">
+97. WOMEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="arahats.html" class="md-nav__link">
+<span class="md-ellipsis">
+98. ARAHATS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="arahats-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+99. ARAHATS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="omniscience.html" class="md-nav__link">
+<span class="md-ellipsis">
+100. OMNISCIENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-devadatta-in-the-6atakas.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX. DEVADATTA IN THE 6ATAKAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="addenda-et-corrigenda.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDENDA ET CORRIGENDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-proper-names.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF PROPER NAMES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-proper-names-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF PROPER NAMES (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-subjects.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF SUBJECTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-subjects-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF SUBJECTS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>The work of which a translation for the is here, first to the English reading public, has had a time, presented strange and interesting history.</p>
+<p>Written in Northern India, little after the beginning of the Christian era, and at or a either in Sanskrit itself or in some North Indian Prakrit, has been entirely lost in the land of its origin, and (so far as is at present known)</p>
+<p>in any of the homes is not extant of the various sects and schools of the Buddhists, except only in Ceylon, and in those countries which have derived their Buddhism from</p>
+<p>Ceylon.</p>
+<p>General true that Cunningham says 1 that the name of Milinda</p>
+<p>' is still famous in all Buddhist countries.'</p>
+<p>But he is here drawing a very wide conclusion from</p>
+<p>For in note isolated his fact. he refers only to Hardy, who is good evidence for Ceylon, but who does not even say that the</p>
+<p>' Milinda ' was known elsewhere.</p>
+<p>there, and Preserved at a very translated early date its southern home, a book of it has become, in into Pali, standard authority, is put into the hands of those who have begun to doubt the cardinal points of Buddhist doctrine, has been long a popular work</p>
+<p>P&amp;li form, has been its into Sinhalese, and occupies a unique translated position, second only to the Pali Pi/akas (and perhaps also to the celebrated work of Buddhaghosa, the</p>
+<p>'Path of Purity From</p>
+<p>Ceylon been it has form, transferred,</p>
+<p>Pali its to both Burma and</p>
+<p>Siam, and in those countries also it has been commented on (if enjoys so high a repute, that</p>
+<p>It is not merely the only work composed not translated). among the Northern</p>
+<p>Buddhists which regarded with reverence by orthodox the</p>
+<p>Buddhists the southern l Ancient Geography of India/ p. 186.</p>
+<p>1 In his Xll one which schools the only has survived all</p>
+<p>And amongst them.</p>
+<p>is the only prose work composed would from ancient which the</p>
+<p>India considered, modern point of view, as a successful work of art. The external evidence for these statements is, at present, both very slight and, for the most part, late.</p>
+<p>There appeared at Colombo in the year of Buddha 3420 (1877 A.D.) a volume of 650 pages, large 8vo.—the most considerable in point of size as yet issued from the Sinhalese press—entitled MlLlNDA PRA6WAYA.</p>
+<p>It was published at the expense of five Buddhist gentlemen whose names deserve to be here</p>
+<p>They are Karolis Piris, Abraham Liwera, Luis recorded. Mendis, Nandis Mendis Amara-sekara, and Charlis Arnolis Mendis Wijaya-ratna Amara-sekara.</p>
+<p>is stated the preface that the account of the celebrated discussion held between Milinda and Nagasena, about 500 years after the death of the Buddha, was translated into the Magadht language by</p>
+<p>;—that that Pali ver-</p>
+<p>' (purwa/£arin wis in) ' teachers of old sion was translated into Sinhalese, at the instance and under the patronage of King Kirtti 5ri Ra^a-si^ha, who came to the throne of Ceylon in the year of Buddha 2290 (1747 A.D.), by a member of the Buddhist Order named Hina^i-kumbure Sumangala, a lineal successor, in the line teacher and pupil (anuHshya), of the celebrated Woeliwi/a Sara^ankara, who had been appointed Sa^ghaof the Order—that book, ra^a, chief</p>
+<p>'this priceless unsurpassable as a means either for learning the Buddhist doctrine, or for growth in the knowledge of it, or for the suppression of erroneous opinions/ had become corrupt by frequent copying—that, at the instigation of the well-known scholar Moho//i-watte Gunananda, these five had had the texts corrected and restored by several learned Bhikkhus (kipa namak lawa), and had had indices and a glossary added, and now published the thus revised and improved edition. The Sinhalese translation, thus introduced to us, follows the Pali throughout, except that it here and there adds, in the way of gloss, extracts from one or other of the numerous Pi^aka texts referred to, and also that it starts with a pro-</p>
+<p>Xlll the Buddha when into the mouth phecy, put his death-bed, that this discussion would take place about 500 years after his death, and that at the inserts further, in my note on p. 3 of the present version, point indicated an account of how the Sinhalese translator came to write</p>
+<p>His own account of the matter adds to the his version. details given above that he wrote the work at the Uposatha Arama of the Maha Wihara near vSri-wardhana-pura, 'a place famous for the possession of a temple celebrated Tooth containing</p>
+<p>Relic, and a monastery the which had been the residence of Woe liwi/aSara^ankar a,</p>
+<p>Sa/^gha-ra^a, and scholars and comthe of the famous</p>
+<p>Darami/i-pola</p>
+<p>Dhamma-rakkhita mentators and Madhurasato/a Dhammakkhandha.' As Kirtti vSYi Ra^a-si^ha reigned</p>
+<p>, this would till 1781 x only prove that our Pali work was extant in Ceylon in its present form, and there regarded as of great antiquity and</p>
+<p>And high authority, towards the close of the last century. no other mention of the work has, as yet, been discovered in any older Sinhalese author.</p>
+<p>But in the present deplorable state of our ignorance of the varied and ancient literature of Ceylon, the argument ex silentio would be simply of no</p>
+<p>Now that the Ceylon Government have introduced value. into the Legislative Council a bill for the utilisation, in the interests of education, of the endowments of the Buddhist monasteries, it may be hoped that the value of the books written in those monasteries will not be forgotten, and that a sufficient yearly sum will be put aside for the editing and publication of a literature of such great historical value 2 At present we can only deplore the impossibility of tracing history of the 'Questions of Milinda' the other works written by the scholarly natives of its southern home. That it will be mentioned in those works there can be<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">1</a></sup><sup id="fnref:p16-2"><a class="footnote-ref" href="#fn:p16-2">2</a></sup> XIV</p>
+<p>For the great Indian writer, who long but doubt.</p>
+<p>little ago found beautiful and peaceful that island the best is already known to scope for his industrious scholarship, have mentioned the book no less than four times his in such a manner that we may commentaries; and that fairly hope to find other references to it when his writings shall have been more completely published.</p>
+<p>In his commentary on the Book of the Great Decease, VI, 3, Buddhaghosa refers to the quotation of that passage made in the between</p>
+<p>Milinda and</p>
+<p>Nagasena, conversation translated</p>
+<p>And again, in his commentary on the below, at IV,</p>
+<p>2, 1</p>
+<p>3, 12) he quotes the words of a Amba///£a Sutta (D. Ill, conversation between Milinda and Nagasena on the subject</p>
+<p>The actual words he is there discussing.</p>
+<p>uses (they will be found at pp. 375, 276 of the edition ofthe Sumangala Vilasini, edited for the Pali Text Society by Professor Carpenter and myself) are not the same as those of our author at the corresponding passage of Mr. Trenckner's text (pp.</p>
+<p>; IV, 3, 11), but they are the same in substance. 168, 169 The above two references in Buddhaghosa to our author were pointed out by myself.</p>
+<p>Dr. Morris has pointed out two others, and in each of those also Buddhaghosa is found</p>
+<p>The to quote words differing from Mr. Trenckner's text. former two was mentioned these the letter 'Academy' of the 12th November, 1881.</p>
+<p>In the Mano-</p>
+<p>Pura^f, his commentary on the Anguttara, on the ratha passage marked in Dr. Morris's edition as</p>
+<p>I, 5? 8, Buddhaghosa says</p>
+<p>Milinda-r^d dhamma- 'Imasmi^ pan'</p>
+<p>atthe kathika-Nagasenatthera^ pukkM: "Bhante Nagaekasmim akk/iarakkhane sena, pavattita-^ittasawkhara sa£e rupino assa kiva maha-rasi bhaveyyati?"' And he then gives the answer:—'Va has at an am kho maha-ra^a vihinaw addka-kiilan ka v&amp;ha vihi ka. tumb&amp; ekakkkar&amp;kkhane sattammanani dve<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">3</a></sup> pavattitassa ^ittassa sankham pi na upenti kalam pi na upenti kala-bhagam pi na upentiti.' This passage of the Milinda, referred to by Buddhaghosa, will be found on p. 103 of Mr. Trenckner's edition, trans-</p>
+<p>But the question lated below is not found at IV, there at all, and the answer, though much the same in the published text, still in the concluding words.</p>
+<p>differs Trenckner marks the passage in his text as corrupt, and it may that Buddhaghosa has preserved for us an well be older and better reading. The passage quoted</p>
+<p>Morris other the 'Academy'</p>
+<p>of the nth January, 188 1)</p>
+<p>is from the Papaya Sudani, Buddhaghosa's unedited Commentary still is in the comment on the on the Magghima. Nikaya. Brahmayu</p>
+<p>Suttanta, and is not accessible elsewhere</p>
+<p>With reference, oddly I give this passage also in full here. enough, to the same passage referred to above</p>
+<p>168, 169 of the text, translated below at IV, 3, n) Buddhaghosa there says 'Vuttaw eta^</p>
+<p>Nagasenattherena</p>
+<p>Milinda- XdLnna, pu^/^ena: "Na mahara^a Bhagava guyha^ dasseti kka.ya.rn Bhagavd dassetiti."' In this case, as in the other quotation of the same passage, the words quoted are not quite the same as those in the published text, and on the other hand they given agree with, though they are much shorter than, the words as given in the Sumahgala Vilasini. It would be premature to attempt to arrive at the reason between</p>
+<p>Buddhaghosa's and this difference citations</p>
+<p>It may be</p>
+<p>Trenckner's edition the text.</p>
+<p>that Buddhaghosa consciously summarising, that he quoting roughly from memory, or that he is himself translating or summarising from the original work, or that he quoting from another Pali version, or that he is quoting from another recension of the text of the existing</p>
+<p>Pali</p>
+<p>We must have the version.</p>
+<p>full text of all his references<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">4</a></sup> Buddhaghosa wrote his great works, that is about 430 A.D., he had before him a book giving the conversations between</p>
+<p>And more than that.</p>
+<p>He intro- Milinda and Nagasena.</p>
+<p>the Amba^a his comment above to on duces referred Sutta by saying, after simply quoting the words of the<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">5</a></sup><sup id="fnref:p19-2"><a class="footnote-ref" href="#fn:p19-2">6</a></sup><sup id="fnref:p19-3"><a class="footnote-ref" href="#fn:p19-3">7</a></sup><sup id="fnref:p19-4"><a class="footnote-ref" href="#fn:p19-4">8</a></sup><sup id="fnref:p19-5"><a class="footnote-ref" href="#fn:p19-5">9</a></sup></p>
+<p>And there exists in the library Introduction to his edition. of Trinity College, Cambridge, a complete MS., in excellent condition, in the Siamese-Pali character 1</p>
+<p>, while there are numerous fragments in the Paris Bibliotheque Nationale of or more MSS.</p>
+<p>the same Kambojan one of the text, character used in Siam for the writing of Pali texts 2 It may be noticed here that there are seven MSS. of the character known in the Ceylon text written exist</p>
+<p>Two of them (one a very ancient one) are in the Europe. Copenhagen University Library, two in the Bibliotheque</p>
+<p>, one in the Cambridge University Library 3</p>
+<p>, and Nationale 2 two</p>
+<p>Office Library 4</p>
+<p>Three only df these in the India seven have been used by Mr. Trenckner for his very able and accurate edition of the text, published in 1880. That all the external evidence present available. What can be the book inferred from is about itself</p>
+<p>It consists of the discussion of a number of points follows. of Buddhist doctrine treated in the form of conversations between King Milinda and Nagasena the Elder (Thera). It must be plain to every reader of the following pages that</p>
+<p>What we have before us these are not real conversations.</p>
+<p>didactic aim historical romance, though the is really an</p>
+<p>Men of straw, often very skilfully overshadows the story.</p>
+<p>for the purpose, not so much of put together, are set up knocking them down again, as of elucidating some points</p>
+<p>The belief while doing psychological ethical</p>
+<p>The questions king himself plays a very subordinate part.</p>
+<p>But his mouth. raised, or dilemmas stated, are put into the solutions, to give opportunity for which the questions or dilemmas are invented, are the really important part of the work, and these are put into the mouth of Nagasena. The dialogues introduced by a carefully constructed are<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">10</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">11</a></sup><sup id="fnref:p20-3"><a class="footnote-ref" href="#fn:p20-3">12</a></sup><sup id="fnref:p20-4"><a class="footnote-ref" href="#fn:p20-4">13</a></sup><sup id="fnref:p20-5"><a class="footnote-ref" href="#fn:p20-5">14</a></sup> preliminary story, in which the reader's interest in them is</p>
+<p>And the aroused by anticipation.</p>
+<p>ability of this part of the work</p>
+<p>For in spite of the facts that is very great.</p>
+<p>all the praise lavished therein upon both Milinda and Nagasena reality only praise of the book itself, and that the reader knows this very it almost yet well, will find escape from impossible the eloquent influence of the words in which importance and dignity are lent the occasion of their meeting</p>
+<p>; and of the charm and skill with which the whole fiction is maintained. The question then arises whether the personages were any more real than the conversations.</p>
+<p>Milinda is supposed to be the Menander, who appears in the list of the Greek kings of Baktria, since he is described in the book as being a king of the Yonakas reigning at Sagala (the Euthydemia of the Greeks), and there is no other name in the list which comes so near to Milinda.</p>
+<p>This identification of the two names is certainly correct.</p>
+<p>For whether it was our author who deliberately made the change in adapting the Greek name to the Indian dialect in which he wrote, or whether the change is due to a natural phonetic decay, the same</p>
+<p>Indraorlndaisa not causes will have been of influence. uncommon termination of Indian names, and meaning king is so appropriate to a king, that a foreign king's name endin -ander would inevitably come almost to end ing</p>
+<p>Then the sequence of the liquids of m-n-n would -inda.</p>
+<p>in some way by tend in an dialect to be</p>
+<p>Indian altered dissimilation, and Mr. Trenckner adduces seven instances<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">15</a></sup><sup id="fnref:p21-2"><a class="footnote-ref" href="#fn:p21-2">16</a></sup><sup id="fnref:p21-3"><a class="footnote-ref" href="#fn:p21-3">17</a></sup><sup id="fnref:p21-4"><a class="footnote-ref" href="#fn:p21-4">18</a></sup></p>
+<p>Melinda, and Mil may from the tongue than well have seemed as appropriate a commencement for a Milakkha's name as -inda for the ending of a king's name. Men-ander became Mil-inda. It may be added here that other Greek names are mentioned by our author—Devamantiya at</p>
+<p>I, 43, and the same officer, together with Anantakaya, Mankura, and</p>
+<p>Sabba-</p>
+<p>There is a similar effort in these other Pali dinna, at II, 3. forms of Greek words to make them give some approach to</p>
+<p>\: but in each case the new a meaning in the Indian dialect forms remain as really unintelligible to an Indian as Mil-inda</p>
+<p>Thus Deva-mantiya, which may be formed on would be.</p>
+<p>sight, Indian enough.</p>
+<p>But Demetrios, looks, at first only mean meant of the anything, could</p>
+<p>'counsellor</p>
+<p>And so also both Ananta and Kaya gods/ are</p>
+<p>Indian mean</p>
+<p>But the compound</p>
+<p>Ananta-kaya would words.</p>
+<p>is absurd as the name of 'having an infinite body,' which</p>
+<p>It may possibly be made up to represent Ana courtier.</p>
+<p>What Mankura and</p>
+<p>Sabbadinna (called simply tiochos. Dinna at p. 87) may be supposed to be intended for</p>
+<p>But difficult to say 1 of Milinda with the identification Menander is as certain as that of iTandagutta with Sandrokottos.</p>
+<p>us, in the Greek or Roman Very is told writers, little about any of the Greek kings of Baktria.</p>
+<p>It is a significant is precisely of Menander-Milinda that they tell fact that it us most, though this most is unfortunately not much.</p>
+<p>, mentions Menander as one his Geography 2 Strabo, in of the two Baktrian kings who were instrumental in spreading the Greek dominion furthest to the East</p>
+<p>India.</p>
+<p>into He crossed the Hypanis (that is the Sutlej) and penetrated as far as the Isamos (probably the Jumna). Then in the title of the lost forty-first book of Justin's<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">19</a></sup><sup id="fnref:p22-2"><a class="footnote-ref" href="#fn:p22-2">20</a></sup><sup id="fnref:p22-3"><a class="footnote-ref" href="#fn:p22-3">21</a></sup><sup id="fnref:p22-4"><a class="footnote-ref" href="#fn:p22-4">22</a></sup> He was, he says, as a ruler noted for justice, and enjoyed such popularity with his subjects, that upon his death, which took place in camp, diverse cities contended for the posses-</p>
+<p>The dispute was only adjusted by the sion of his ashes.</p>
+<p>cities agreeing that the relics should representatives of the be divided amongst them, and that they should severally erect monuments (ixvrjfxela, no doubt dagabas or sthupas) to his memory. This last statement is very curious as being precisely</p>
+<p>' Book of the Great Deanalogous to the statement in the cease V as to what occurred after the death of the Buddha</p>
+<p>But it would be very hazardous to draw any conhimself. clusion from this coincidence. The only remaining ancient evidence about Menanderis said by our author himself), is Milinda (apart from what</p>
+<p>And, as is usually the case, the evidence of that of coins. the coins will be found to confirm, but to add very little to, what is otherwise known. As many as twenty-two 2 different coins have been discovered, some of them in very considerable numbers, bearing the name, and eight of them the effigy, of Menander, They have been found over a very wide extent of country, as Kabul, as far east as Mathura, and one of far west</p>
+<p>Curiously enough we them as far north as Kashmir.</p>
+<p>find a confirmation of this wide currency of Menander-Milinda's coins in the work of the anonymous author of the<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">23</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">24</a></sup><sup id="fnref:p23-3"><a class="footnote-ref" href="#fn:p23-3">25</a></sup><sup id="fnref:p23-4"><a class="footnote-ref" href="#fn:p23-4">26</a></sup><sup id="fnref:p23-5"><a class="footnote-ref" href="#fn:p23-5">27</a></sup></p>
+<p>XXI was as long his power was</p>
+<p>All the extensive.</p>
+<p>coins in Greek have a legend letters on one side, and a correletters on the other sponding legend in Ariano-p&amp;li side.</p>
+<p>twenty-one out of the twenty-two, the inscriptions, according to the latest interpretations from a comparison of the best examples, are respectively,</p>
+<p>Basileos s6teros Menandrou and</p>
+<p>Maharagasa tradatasa Menandrasa 1</p>
+<p>But when he Wilson last word read 2 the</p>
+<p>Minadasa. wrote, in 1840, the alphabet was neither so well known as it is now, nor had such good examples come to hand. that though the Mi- is plain enough on several coins, it is almost certainly a mere mistake for Me, from which it only differs by the centre vowel stroke being slightly prolonged. Fifteen of the coins have a figure of Pallas either on one side or the other. A</p>
+<p>' victory,' a horse jumping, a dolphin, a two-humped head</p>
+<p>(perhaps of a camel, an god), boar, a wheel, and a palm branch are elephant goad, each found on one side or the other of one of the coins elephant, an owl, and a bull's head and an each occur</p>
+<p>These are all the emblems or figures on the coins. twice. None of them are distinctively Buddhist, though the wheel might be claimed as the Buddhist wheel, and the palm branch elephant would be place on</p>
+<p>Buddhist and the quite</p>
+<p>It may be said, therefore, that the bulk of the coins coins.</p>
+<p>; and that though two are clearly pagan, and not Buddhist or three are doubtful, even they are probably not Buddhist. One coin, however, a very rare one, differs, its inscription, from all the rest that have the legend.</p>
+<p>It has on one side</p>
+<p>Basileos dikaiou Menandrou, and on the other,</p>
+<p>Maharagasa dharmikasa 3 Menandrasa.<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">28</a></sup><sup id="fnref:p24-2"><a class="footnote-ref" href="#fn:p24-2">29</a></sup><sup id="fnref:p24-3"><a class="footnote-ref" href="#fn:p24-3">30</a></sup><sup id="fnref:p24-4"><a class="footnote-ref" href="#fn:p24-4">31</a></sup><sup id="fnref:p24-5"><a class="footnote-ref" href="#fn:p24-5">32</a></sup><sup id="fnref:p24-6"><a class="footnote-ref" href="#fn:p24-6">33</a></sup> XX11 Is any reference intended here to the Buddhist Dharma distinct from the ordinary righteousness of kings?</p>
+<p>The is one of those with the think coin figure not. Pallas on the side which bears the Greek legend, and five others of the Baktrian Greek kings use a similar legend on</p>
+<p>These are Agathocles, Heliokles, Archebios, their coins. Strato, and Zoilos.</p>
+<p>There is also another coin in the series the word Dharma into which with a legend enters, but certainty—that which has not yet been deciphered with bearing in the Greek legend the name of Sy-Hermaios, and supposed to have been struck by Kadphises</p>
+<p>If there anything Buddhist this coin of Menander's, then the is much simpler to others also must be Buddhist.</p>
+<p>But dharmikasa the word of the word take the sense in the corresponding Greek legend, and used translate</p>
+<p>' the Righteous/ or, better still,</p>
+<p>' the Just.'</p>
+<p>Only it simply when we call to mind how frequent in the Pali texts is the description of the ideal king (whether Buddhist or not) as dhammiko dhamma-ra^a, cannot refuse see the connection between this phrase and the legend of the coins, and to note how at least six of the Greek kings, one of whom is Menander, are sufficiently desirous to meet the</p>
+<p>' Righteousfix upon views of their Buddhist subjects</p>
+<p>' as the characteristic by which they wish</p>
+<p>' Justice ness</p>
+<p>The use of this epithet is very probably the to be known. foundation the tradition preserved</p>
+<p>Plutarch, that Menander was, as a noted and for justice;</p>
+<p>ruler, certainly evidence of the Buddhist influences by which he was</p>
+<p>But is no surrounded.</p>
+<p>evidence that all actually became a Buddhist. To sum up.—Menander-Milinda was one of those Greek kings who</p>
+<p>Greek dominion carried</p>
+<p>Baktria the</p>
+<p>He was certainly one founded by Alexander the Great. of the most important, probably the most important, of those</p>
+<p>Greek arms kings.</p>
+<p>the carried further into India than any of his predecessors had done, and everything confirms the view given by our author at</p>
+<p>I, 9 of his justice and his power, of his ability and his wealth. must have reigned for a considerable time in the latter</p>
+<p>XX1U part of the second century B.C., probably from about 140 to about 115, or even no B.C. 1</p>
+<p>His fame extended, as did that of no other Baktrian king, to the West, and he is the only Baktrian Greek king who has been remembered</p>
+<p>Our author makes him say, incidentally 2</p>
+<p>, that he India. was born at Kalasi in Alasanda (= Alexandria), a name given</p>
+<p>And, as was referred to an island presumably in the Indus. to above, Plutarch has preserved the tradition that he died in camp, in a campaign against the Indians in the valley of the Ganges.</p>
+<p>interesting to point this connection, that out, the town (gama) of Kalasi has not been found mentioned</p>
+<p>Now among the very numerous elsewhere.</p>
+<p>coins of the is one, and only one, giving Baktrian kings there in the legend, not the name of a king, but the name of a city,</p>
+<p>As this coin was struck about 180 B.C. the city of Karisi. by Eukratides, who was probably the first of these kings obtain a settlement on the banks of the</p>
+<p>Indus, the two names, one form possible that the</p>
+<p>Pali more used by our probably the form of the dialect author), the other and the local form, are identical that the coin was struck in commemoration of the fact of the Greeks having reached the Indus.</p>
+<p>If that be so, then the name Alasanda that they gave</p>
+<p>(Alexandria)</p>
+<p>the island on which the town was built, and not to the town to show that the town was not founded by itself, seems them, but was already an important place when they took it.]</p>
+<p>When our author says Beyond conjecture.</p>
+<p>this all</p>
+<p>, he may be</p>
+<p>Milinda was</p>
+<p>Buddhism 3 that converted either relating an actual tradition, or he may be inventing his own</p>
+<p>There inherently impurposes.</p>
+<p>nothing for</p>
+<p>We know that possible, or even improbable, in the story. all the Baktrians, kings and people alike, eventually became<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">34</a></sup><sup id="fnref:p26-2"><a class="footnote-ref" href="#fn:p26-2">35</a></sup><sup id="fnref:p26-3"><a class="footnote-ref" href="#fn:p26-3">36</a></sup> XXIV</p>
+<p>But the passage occurs in a part of the book Buddhist. which is open to much doubt. We have to place against it the negative evidence that none of Menander's coins show</p>
+<p>And the passage in any decisive signs of his conversion.</p>
+<p>goes much</p>
+<p>It says that he afterwards question further. gave up the kingdom to his son, and having entered the</p>
+<p>The Sinhalese Buddhist Order, attained to Arahatship. MSS. add a marginal note to the effect that the whole of this its context was derived from a MS. brought passage with</p>
+<p>Mr. Trenckner is therefore of opinion 1 that it from Siam.</p>
+<p>That may be belongs to a spurious supplement.</p>
+<p>of the our spite that quite author's fact style, and forms an</p>
+<p>But the book.</p>
+<p>appropriate close incredible that an author of the so evident literary skill the work throughout should have book closed his middle any the paragraph, without liberately</p>
+<p>The Siamese MS. may closing words to round off.</p>
+<p>all have preserved the reading of older and better after MSS.</p>
+<p>than</p>
+<p>Ceylon, and those the the leaf last book may have been</p>
+<p>There must have been lost there. some in the manner of the paragraph if not conclusion, in some other words which we may under discussion, then be able</p>
+<p>But not even our author trace.</p>
+<p>actually wrote that Menander did become a Bhikkhu and an Arahat, is very poor evidence of the fact, unless he not only that intended what he states to be taken quite literally, but also wrote soon after the events he thus deliberately records. Now the that we has been above opinion expressed have to deal with a book of didactic ethics and religious controversy cast into the form of historical romance.</p>
+<p>If this is correct no one would be more astonished than the author himself at the inconsistency of modern critics if they took statements au grand serieux, while they his historical made light of his ethical arguments.</p>
+<p>It is true that he would scarcely have been guilty of anything that seemed grossly improbable, at the time when he wrote, to the readers whom</p>
+<p>But if, as is most probable, he wrote in Northhe addressed.<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">37</a></sup></p>
+<p>the memory of the</p>
+<p>India when Western actual facts Menander's reign was fading away— that is, some generations after his death—he may well have converted him to Buddhism, as the most fitting close to the discussion he records, without intending at all to convey thereby any real historical event. This brings us to the next point of our argument. We have seen that the work must have been written some considerable time before Buddhaghosa, and after the</p>
+<p>Can of Menander.</p>
+<p>be determined with death date its</p>
+<p>The story of Nagasena introgreater accuracy than this ?</p>
+<p>teachers Roha^a, duces</p>
+<p>So/mttara, his father his</p>
+<p>Dhammaand Assagutta the</p>
+<p>Vattaniya hermitage, rakkhita of the Asoka Arama near Pafeliputta, and there also mention of a teacher named Ayupala dwelling at</p>
+<p>None the Sankheyya hermitage near</p>
+<p>Sagala.</p>
+<p>these persons and none of these places are read of elsewhere in</p>
+<p>For any</p>
+<p>Buddhist text, whether</p>
+<p>Sanskrit the</p>
+<p>Pali. A^vagupta referred in passing at p. 351 of the Divyain common (except the name) with vadana has nothing our Assagutta, the Roha^a of Anguttara, III, 66, is quite distinct from our Roha/za, and there is not the slightest reason for supposing Nagasena to be another form of the name Nagar^u^a, found in both the Chinese and Tibetan</p>
+<p>The famous literatures *, and in the Jain Buddhist lists 2 Buddhist scholar so called was the reputed founder of the Mahayana school of Buddhism.</p>
+<p>Our Nagasena represents is any connection throughout the older teaching.</p>
+<p>If there all between the two names, Nagasena must have been</p>
+<p>Nagar^u/za, and not with invented as a the contrast to least idea of identifying two men whose doctrines are so</p>
+<p>Even were there any reason to believe radically opposed. this to be the case, it would not help us much, for the date<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">38</a></sup><sup id="fnref:p28-2"><a class="footnote-ref" href="#fn:p28-2">39</a></sup><sup id="fnref:p28-3"><a class="footnote-ref" href="#fn:p28-3">40</a></sup><sup id="fnref:p28-4"><a class="footnote-ref" href="#fn:p28-4">41</a></sup> XXVI of Nagarg*u/za is quite as much open to dispute as that of</p>
+<p>' Questions of MilindaV the author of the of a Naga- I ought mention here that an opinion is,. according to Burnouf 2 sena</p>
+<p>, discussed at length in the and that Schiefner 3 quotes Abhidharma Ko.ra Vyakhya from a Tibetan work, the statement</p>
+<p>Bu-ston, the that schism took place under a Thera Nagasena 137 years after</p>
+<p>It would be very the Buddha's death.</p>
+<p>if the interesting</p>
+<p>And were former our</p>
+<p>Nagasena.</p>
+<p>if Schiefner 's restoration of the name found in his Tibetan authority be correct, and itself be the authority possibly trustworthy, the fading memory of that Nagasena which induced our author to adopt the name as that of the principal interloi Questions of Milinda.' cutor in his of Leiden—who Finally, Professor Kern, believes that Buddha is the sun, and most of his principal disciples stars also not only that our Nagasena is an historical believes person, but also that there never was a Buddhist cleric of that name and that Nagasena is simply</p>
+<p>Pata/zg*ali, the author of the Yoga philosophy, under another name. this is not a joke, it is a strange piece of credulity. The only reason alleged in support of it is that Pata^ali has the epithets of Nage^a and of Pha^in.</p>
+<p>That he was a Hindu who believed in the soul-theory of the current aniall the opinions put</p>
+<p>Nagasena's creed, while into mistic mouth are those of a thorough-going Buddhist and non-individualist, is to count as nothing against this chance similarity, not of names, but of the name on one side with an epi-</p>
+<p>To identify John Stuart Mill with Dean thet on the other. Milman would be sober sense compared with this proposal.<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">42</a></sup><sup id="fnref:p29-2"><a class="footnote-ref" href="#fn:p29-2">43</a></sup><sup id="fnref:p29-3"><a class="footnote-ref" href="#fn:p29-3">44</a></sup><sup id="fnref:p29-4"><a class="footnote-ref" href="#fn:p29-4">45</a></sup><sup id="fnref:p29-5"><a class="footnote-ref" href="#fn:p29-5">46</a></sup><sup id="fnref:p29-6"><a class="footnote-ref" href="#fn:p29-6">47</a></sup><sup id="fnref:p29-7"><a class="footnote-ref" href="#fn:p29-7">48</a></sup></p>
+<p>XXV11 But is deliberately put forward to support an accusation of having against the</p>
+<p>Buddhists falsely appropriated</p>
+<p>Any mud, every famous man themselves</p>
+<p>India 1 would seem, is good enough to pelt the Buddhists with. Yet who all, who</p>
+<p>' appropriareally makes the it, after tion/ the Buddhists or Professor Kern himself? It would seem, therefore, that most of our author's person and place names are probably inventions of his own 2 But is quite different with the books quoted by our</p>
+<p>In several passages he has evidently in his mind author.</p>
+<p>So far certain Pali texts which deal with similar matters. as yet ascertained the texts thus silently referred to, either in the present volume the subsequent untranslated portion of the book, are as follows</p>
+<p>Page of this volume.</p>
+<p>Digha Nikaya II,</p>
+<p>Katha Vatthu</p>
+<p>Ahguttara I, 15, 4-7.</p>
+<p>Digha Nikaya II, 17.</p>
+<p>XVII.</p>
+<p>Mahavagga I, 1, 1.</p>
+<p>Various (see my note).</p>
+<p>129</p>
+<p>^ullavagga IX,</p>
+<p>132 iTullavagga VII, 1, 27.</p>
+<p>163</p>
+<p>170</p>
+<p>Vessantara Gataka.</p>
+<p>179</p>
+<p>Sivi</p>
+<p>(jrataka.</p>
+<p>Maxima Nikaya LXIII.</p>
+<p>204<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">49</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">50</a></sup><sup id="fnref:p30-3"><a class="footnote-ref" href="#fn:p30-3">51</a></sup><sup id="fnref:p30-4"><a class="footnote-ref" href="#fn:p30-4">52</a></sup> XXV111 Page of this volume. 212</p>
+<p>Gataka (No. 69).</p>
+<p>Sutta Vibhahga (Par. 4). 256</p>
+<p>.A'&amp;tuma Sutta (No. 67). 257 iTullavagga IX, 259</p>
+<p>Mahavagga II, 16, 264</p>
+<p>Dhamma-^akka-pavattana Sutta. 275</p>
+<p>Ahguttara II, 277</p>
+<p>The 540th 6rataka. 283</p>
+<p>Amba Gataka (No. 474). 285</p>
+<p>Dummedha Gataka (No. 122). 285 286</p>
+<p>Tittira Gataka (No. 438). 286</p>
+<p>Khantivada Gataka (No. 313).</p>
+<p>^ula-Nandiya Gataka (No. 222). 287</p>
+<p>Ta^^a-sukara G&amp;taka (No. 492). 287 288</p>
+<p>Kariya-pi/aka II, 6. 288</p>
+<p>Silava-naga 6r&amp;taka (No. 72). 288</p>
+<p>Sabba-da/^a &lt;2ataka (No. 241).</p>
+<p>Apa##aka Gataka (No. 1). 289</p>
+<p>Nigrodha-miga (xataka (No. 12). 289</p>
+<p>Nigrodha G&amp;taka (No. 445). 29O</p>
+<p>MaM-paduma Gataka (No. 472). 29O</p>
+<p>Maha-patapa &lt;2ataka (No. 358). 29O</p>
+<p>Ummagga Gataka (No. 546). 294</p>
+<p>.ATullavagga VII, 298</p>
+<p>3, 11.</p>
+<p>Ahguttara IV, 13. 302 Page of the Pali Text. 220</p>
+<p>Gataka, No. 310 (vol.</p>
+<p>iii, p. 32).</p>
+<p>Sutta Nip&amp;ta I, 4. 231</p>
+<p>G&amp;taka (vol. 236 256 iv, p. 232, line 20).</p>
+<p>(vol.</p>
+<p>Vessantara Gataka. 277</p>
+<p>£ataka (vol. 289 i, p. 57).</p>
+<p>G&amp;taka (Nos. 258, 541, 494, and 243). 291</p>
+<p>Mag^ima Nikaya, No. 75 (p. 502). In several other passages he refers to a</p>
+<p>Pali book, or a is much</p>
+<p>Pali book, by name.</p>
+<p>more</p>
+<p>This chapter in a silent, and sometimes for our purposes than the valuable</p>
+<p>So far as is yet ascerdoubtful, references in the last list. tained, these references are as follows Page of this volume. Vinaya, Sutta, Abhidhamma. The Suttantas. The Abhidhamma. Dhamma Sa;#gam. Vibhahga. Dhatu Katha. Puggala Pa##atti. Katha Vatthu. Yamaka. Pa//Mna. The Abhidhamma Pi/aka. The Abhidhamma. The Abhidhamma. The three Pi/akas. Maha Samaya Suttanta (No. 20 in the Digha). Maha Mahgala Suttanta (Sutta Nipata II, Sama-kitta-pariyaya Suttanta (unknown). Rahulovada Suttanta (No. 147 in the MsggJnma). Parabhava Suttanta (Sutta Nipata I, 6). The three Pi/akas. Sazrcyutta Nikaya</p>
+<p>(the words quoted are the</p>
+<p>Sutta Nipata). The Abhidhamma. 71,88 The ninefold Scriptures. 137 Moliya Sivaka chapter of the Sawyutta. 195 Ratana Sutta (in the Sutta Nipata II, 1). 213 Khandha Paritta; (not traced). 213 Mora Paritta (Gataka, Nos. 159, 491). 213 Dha^agga Paritta (in the Gataka Book). 213 A/ana/iya Paritta (in the Digha Nikaya). 213 Ahgulimala Paritta (not traced). 213 The P&amp;timokkha. 232 264-267 Patimokkha, Vinaya Pi/aka. Page of the Pali Text Dhamma-dayada Sutta of the Ma^-^ima</p>
+<p>Nikaya 241 i, p. 13).</p>
+<p>(vol. Sa/rcyutta Nikaya (vol. 242 i, p. 67). DakkhM Vibhahga the Magg^ima</p>
+<p>Nikaya 258</p>
+<p>(No. 142). 28l JSTariya Pi/aka G. 53. Page of the Pali Text, Navafigazrc Buddha-va£ana#z. 341 The Gataka Book. 34i The Digha Nikaya. 34i The Magg-^ima Nikaya. 34i The Sa^yutta Nikaya. 342 The Khuddaka Nikaya. 342 The three Pi/akas. 348 Maha Rahulovada (in the Mag^ima, No. 147). 349 Maha Mahgala Suttanta (in the Sutta Nipata II, 4). 349 Sama-^itta Pariy&amp;ya (not traced). 349 Parabhava Suttanta (in the Sutta Nipata 349 Purabheda Suttanta (Sutta Nipata IV, 10). 349 Kalaha-vivada Suttanta (Sutta Nipata IV, 11). 349 Kulz. Vyuha Suttanta (Sutta Nipata IV, 12). 349 Mah&amp; Vyuha Suttanta (Sutta Nipata IV, 13). 349 Tuva/aka Suttanta (Sutta Nipata IV, 14). 349 Sariputta Suttanta (Sutta Nipata IV, 16). 349 35o Maha-samaya Suttanta (in the Digha, No. 20). 35o Sakkha-pa^ha Suttanta (Digha, No. 21). 35o Tiroku^/a Suttanta (in the Khuddaka Pa/&#36;a, No. 7). Ratana Suttanta (in the Sutta Nipata II, 350 The Abhidhamma. 35o Ekuttara Nikaya (=Anguttara I, 13, 7). 362 Dhaniya-sutta of the Sutta Nipata 369 Kummupama 37i</p>
+<p>Suttanta of the</p>
+<p>Sa^yutta Nikaya</p>
+<p>(not yet printed). Vidhura Pu#/zaka Gataka. 372 Sa&amp;£a Sawyutta of the Sawyutta Nikaya (not yet 377 printed). Dhammapada (verse 327). 378 Sa^yutta (55, 379 Sutasoma Gataka (No. 537). 381 Ka^ha Gataka (No. 440, vol. 384 iv, p. 10). 385 Sutta Nipata (I, 12, 389 Sa/rayutta Nikaya. Ekuttara Nikaya (=Ahguttara X, 5, 8). 392 Lomaha^sana Pariyaya. 396 Sa^yutta Nikaya (III, 399</p>
+<p>5, 6, vol.</p>
+<p>i, p. 73).</p>
+<p>(XVI, 1, 401</p>
+<p>3, vol.</p>
+<p>ii, p. 194). -ffakkavaka Gataka (No. 451, vol. 402 iv, p. 71). ^ulla Narada Gataka (not traced). 403 Page of the</p>
+<p>Pali Text.</p>
+<p>Sa/rayutta Nikaya (not traced).</p>
+<p>403</p>
+<p>Lakkha/za Suttanta of the Digha Nikaya (No. 30).</p>
+<p>405</p>
+<p>406</p>
+<p>Bhalla/iya (rataka (No. 504, vol. iv, p. 439).</p>
+<p>408</p>
+<p>Digha</p>
+<p>Nikaya</p>
+<p>Parinibbana-suttanta the</p>
+<p>XVI, 5, 24).</p>
+<p>Dhammapada (verse 32).</p>
+<p>408</p>
+<p>Sa/rcyutta Nikaya (XIV, 16, vol.</p>
+<p>409 ii, p. 158).</p>
+<p>Sutta Nipata (II, 6, 10).</p>
+<p>411</p>
+<p>4i4</p>
+<p>(III,n,43). Lastly, our author quotes a large number of passages from the Pi/aka texts, which he introduces (without naming any book) by the formulas<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">53</a></sup><sup id="fnref:p34-2"><a class="footnote-ref" href="#fn:p34-2">54</a></sup><sup id="fnref:p34-3"><a class="footnote-ref" href="#fn:p34-3">55</a></sup><sup id="fnref:p34-4"><a class="footnote-ref" href="#fn:p34-4">56</a></sup><sup id="fnref:p34-5"><a class="footnote-ref" href="#fn:p34-5">57</a></sup> Not traced. You. i, 67, p. 196. You. 1, 67, p. 196. Digha Nikaya XIV, 3, 60. IV, 1,71, p. 199.</p>
+<p>XIV, 3, 63. IV, 1,71, p. 199. Not traced. I, p. 202. Digha Nikaya XIV, I, p. 202.</p>
+<p>XIV, 2, 4, p. 204.</p>
+<p>2, 32. Dhammapada 129. 2, 6, p. 206. Not traced. 6, p. 206. Dhammapada 127, IV, 2, 15, p. 213. Not traced. You. IV, 2, 20, p. 214. You. IV, 2, 20, p. 214. You. IV, 2, 27, p. 224. Digha Nikaya XIV, IV, 2, 29, p. 225.</p>
+<p>2, 32. Not traced. IV, 2, 29, p. 225. You. IV, 2,31, p. 227. You. IV, 2, 31, p. 227. Various (see note). p. 229. You. Agga##a Sutta (Digha). IV, 3, 1, p. 229. You. Not traced. IV, 3, 5, P. 234- You. IV, 3, 61 p- 234. Sariputta. IV, 3, 15, p. 238. Paragika I,</p>
+<p>5, 11. IV, 3,15, p. 238. Gataka III, 24. IV, 3, 19, p. 241. (rataka IV, 210. IV, 3, 19, p. 241. The Theras. Digha Nikaya XIV, 4, 23. IV, 3, 21, p. 242.</p>
+<p>XIV,. 4, 57. IV, 3, 21, p. 243. Not traced. IV, 3, 24, p. 246. Maha-parinibbana</p>
+<p>Sutta IV, 3, 24, p. 246. XVI,</p>
+<p>5, 24). You. Not traced. IV, 3, 27, p. 248. You. jSullavagga VII, IV, 3, 27, p. 248.</p>
+<p>3, 9. IV, 3, 3i&gt; P- 2 5L Not traced. IV, 3,31, p. 251. Brahma^ala Sutta (D. 1, 1, IV, 3&gt; 33&gt; P- 2 53- Sela Sutta (SN. Ill, IV, 3, 33&gt; P- 253- The 521st IV, 3, 35, P- 254-</p>
+<p>(jrataka. Dhaniya Sutta (SN. I, IV, 3, 38, p. 257- Anguttara I, 14, IV, 4, 1, p. 261. Ahguttara III, 124. IV, 4, 4, p. 264. Patimokkha (Pa£. 1). IV, 4, 9, p. 268. Not traced. IV, 4, 11, p. 270. IV, 4, 11, p. 271. IV, 4&gt; I3»P- Sutta Vibhanga (Par. 3, 5, 13). 2! 73- Not traced. IV, 4, 13, p. 2J 73- IV, 4, 16, p. Ahguttara XI, and 2 79the 169th (zataka. The 540th IV, 4, 16, p. You. 2580.</p>
+<p>(jrataka. IV, 4&gt; *7&gt;P- You. Not traced. 2&gt;8 3 The 536th £ataka. IV, 4, 42, p. 2594- IV, 4, 44, p. Not traced. 2597. IV, 4 ? 46, p. 301 You. The Pali Text Muni Sutta (SN. P. 211,1. 6. 211, .ffulkvagga VI, 1. 8. Dhammapada 168. 213, 1. 6. Mag^ima Nikaya 77. 2i3»l- '7. Not traced. 215, 1. 10. 215, 1. 12. Ahguttara I, Sa^yutta Nikaya XXI. 217, Not traced. 217, 219, 1. 14. 2i 9 ,l. Gataka (No. 433). It is said. 221, 1. 20. .Oaddanta Gataka (vol.v, p. 4 9). Not traced. 221, 1. 24. It is said. Maxima Nikaya (No. 87). 223, 223, 1. 18. It is said. Sela Sutta (SN. Ill, 225,</p>
+<p>7, 33). Sutta Nipatal, 4, 6= 111, 4, 26. 228, Kapi 6rataka (vol. 230, iii, p. 354). Not traced. You. 232, 232, 1. 10. You. MaggMma, I, p. 1 7 7 = Vinaya I, 235, Maxima (No. 86). 235, 236, 1. 27. Ahguttara I,</p>
+<p>15, 10. Magg^ima Nikaya (No. 142). 240, 1. 3. Not traced. 242, 1. 17. Sariputta. 1. 26. Sa^yutta Nikaya 44. 242, Sa^yutta 6, 14 (vol. 245, i, p. 157) == Thera-gatha 256, 7=Divyavadana, p. 300. Not traced. You. 253, You. 255, 262. You. 323- The Pali Text. p - 333-</p>
+<p>Dhammapada 54-56 (taken in part from Anguttara III, 79).</p>
+<p>Sa/rcyutta XX, 366, 1. 6.</p>
+<p>Thera-gatha 985. Sariputta. 366,</p>
+<p>Not traced (see S. XII, 63, 367, Maha Ka^/^ayana.</p>
+<p>Thera-gatha 501. 1. 19. 367, 368,</p>
+<p>Sa/rayutta 46,</p>
+<p>Not traced. 368, 1. 6. Sariputta. -ffulla Panthaka. 368, 1. 20.</p>
+<p>Sutta Nipata I,</p>
+<p>2, 12. 369, 1. 5. The Theras who</p>
+<p>Not traced. 1. 22. 369, held the Synod (at Rag-agaha). Sariputta.</p>
+<p>Not traced. 370,1. 11. Upasena. 1. 14.</p>
+<p>Thera-gatha 577. 371, 1. 28. 371,</p>
+<p>Sazrcyutta</p>
+<p>I, 17, 2</p>
+<p>(vol. Rahula.</p>
+<p>Not traced. 372,1. 12.</p>
+<p>£ataka (No. 545). 37 2, 1- 2 3- Sariputta.</p>
+<p>Not traced. 1- 13- 373, Sariputta. 374, Sariputta. 1. 16. 374,</p>
+<p>Maxima (vol. 375, i, p. 33). Anuruddha.</p>
+<p>Not traced. 376, 1. 3- Rahula. 376, I.17.</p>
+<p>Sawyutta 55, 1. i4- 377, Sariputta.</p>
+<p>Not traced. 378, 378,1.17.</p>
+<p>Maha-parinibbdna</p>
+<p>Sutta</p>
+<p>XVI,</p>
+<p>Dhammapada 327. 379&gt; 1- 14-</p>
+<p>Sa/rcyutta 55, 379,</p>
+<p>Not traced. 380, Sariputta.</p>
+<p>Sutasoma 381,</p>
+<p>(jrataka (No. 537). Sister Subhaddd.</p>
+<p>Not traced. 383,</p>
+<p>Ka^ha (zataka (vol. 384, 1. 4iv, p. 10).</p>
+<p>(?) Mag^ima Nikaya (No. 62). 385, 1. 28.</p>
+<p>Sutta Nipata I, 12, 385,</p>
+<p>Dhammapada 81. 1. 12. 386,</p>
+<p>Dhammapada 404</p>
+<p>(from SN. 386,</p>
+<p>9, 35).</p>
+<p>Not traced. 386, 1. 26. Subhuti.</p>
+<p>Dhammapada 28. 387, Sister Subhadda.</p>
+<p>Not traced. 387,</p>
+<p>Magg^ima Nikaya (vol.i,p. 4 2 4). 388, The Pali Text.</p>
+<p>Sa^yutta Nikaya XVI, P. 389,</p>
+<p>Not traced. Vangisa. 390,1. 17. Subhuti. 391,</p>
+<p>Dhammapada 350. 1. 21. 391,</p>
+<p>Ahguttara X, 392,</p>
+<p>5, 8. 1. 3-</p>
+<p>Not traced. 1. 10. 392, Vangisa. 393, 1. 3- I- 2 5- 393, Upasena. 394, Upasena. 1- 16. 394, 1. 28. Sariputta. 394, Maha Kassapa. 395, Upasena.</p>
+<p>Thera-gathsi 580. 1. 22. 395,</p>
+<p>Ma^-^ima Nikaya (vol. i, p. 74). 396, 1. 3-</p>
+<p>Not traced. 1. 20. Sariputta. 396, Sariputta. 397, Pi/zdola. 398,</p>
+<p>Sawyutta Nikaya III, 5, 6 (vol. 1. 16. 399, h P- 73).</p>
+<p>XVI,</p>
+<p>Sa^yutta</p>
+<p>Nikaya 401, 1. 10.</p>
+<p>ii, p. 194).</p>
+<p>(vol.</p>
+<p>^akkavaka (rataka (vol. iv, p. 402, 1. 8.</p>
+<p>; not in III, 520). Brahma.</p>
+<p>Sawyutta Nikaya VI, 2,4 (vol. i, 402, 1. 26.</p>
+<p>p. i54= Thera-gatha, 142).</p>
+<p>-ffulla-n&amp;rada</p>
+<p>(rataka</p>
+<p>(vol. 403, 1. 13p. 223).</p>
+<p>Sa/rcyutta Nikaya (vol. iii,p. 125). 1. 27. 403,</p>
+<p>Not traced. Findola. 404, 1. 12.</p>
+<p>Digha Nikaya XXX. 405, Anuruddha.</p>
+<p>Not traced. 405, 1. 22.</p>
+<p>Thera-gatha 982, Sariputta. 407, Anuruddha.</p>
+<p>Not traced. 1. 20. 407,</p>
+<p>Digha Nikaya XVI, 408,</p>
+<p>5, 24.</p>
+<p>Dhammapada 32. 408, 1. 22.</p>
+<p>Sa^yutta Nikaya XIV, 16 (= 409,1. 17.</p>
+<p>Thera-gatM 148, 266).</p>
+<p>Not traced Sariputta. 410, 1. 8. Sariputta. 411, 1. 9.</p>
+<p>Sutta Nipata II, 6, 10. 411, 1. 29.<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">58</a></sup> The Pali Text.</p>
+<p>Not traced. P. 412,</p>
+<p>Mogharag-a.</p>
+<p>1. 21. 4I3,L 6.</p>
+<p>Rahula.</p>
+<p>Sutta Nip&amp;ta (not traced *). 414,1.</p>
+<p>III,n,43. 414,</p>
+<p>Not tracec1. 415, 416,</p>
+<p>Sariputta.</p>
+<p>Upali. 416,</p>
+<p>1. 29. 417,</p>
+<p>Moggallana. 418, 419,</p>
+<p>1. 11.</p>
+<p>Sariputta. Now the</p>
+<p>Pi/akas</p>
+<p>&lt;:onsist of the following twenty-</p>
+<p>Pali nine books</p>
+<p>No. of printed</p>
+<p>Title.</p>
+<p>pages 8vo. i. The Sutta Vibhanga</p>
+<p>617* 2. The Khandhakas</p>
+<p>668* a. Mahavagga</p>
+<p>The Vinaya</p>
+<p>360</p>
+<p>308</p>
+<p>Pitaka.</p>
+<p>iTullavagga, 3. The Parivara</p>
+<p>226*</p>
+<p>Total ....</p>
+<p>1511*^ 4. The Digha Nikaya</p>
+<p>75o</p>
+<p>The Sutta 5. The Mag^ima Nikaya</p>
+<p>1000</p>
+<p>Pitaka. 6. The Sawyutta Nikaya</p>
+<p>1250</p>
+<p>(The four great 7. The Ahguttara Nikaya</p>
+<p>1500</p>
+<p>Nikayas.)</p>
+<p>4500</p>
+<p>Total 8. The Khuddaka Pa/^a 9. The Dhammapadas 10. The Udanas .... 11. The Iti-vuttakas</p>
+<p>100*</p>
+<p>The Khuddaka 12. The Sutta Nipata</p>
+<p>200*</p>
+<p>Nikaya. 13. The Vimana Vatthu</p>
+<p>(The repeaters 14. The Peta Vatthu</p>
+<p>Digha add the 15. The Thera-Gatha</p>
+<p>100* these to the Sut- 16. The Theri-Gatha</p>
+<p>The ta Pi/aka. 17. The 6ratakas repeaters of the 18. The Niddesa ....</p>
+<p>Mag^ima add</p>
+<p>300 19. The Pa/isambhida themtotheAbhi-</p>
+<p>400 dhamma Pi/aka.) 20. The Apadanas</p>
+<p>400 21. The Buddha Vahsa 22. The J£any&amp; Pi/aka</p>
+<p>2000</p>
+<p>Total<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">59</a></sup></p>
+<p>XXXVll 2 3- The Dhamma Sahgam</p>
+<p>260* 24- The Vibhanga</p>
+<p>325 25. The Katha Vatthu</p>
+<p>440 26. The Puggala Pa#/zatti v. The Abhidhamma 27. The Dhatu Katha</p>
+<p>100 28. The Yamakas</p>
+<p>400</p>
+<p>PlTAKA. 29. The Pa/Mna</p>
+<p>600</p>
+<p>Total Abhidhamma</p>
+<p>2200</p>
+<p>10,211 This shows the total extent of the three Pi/akas to be to be printed, by about</p>
+<p>1 o,ooo pages</p>
+<p>8vo.</p>
+<p>printed, the* Pali Text</p>
+<p>Society 1</p>
+<p>If our</p>
+<p>English the</p>
+<p>Bible, to be printed in the same older authorised version, were manner and type and on the same size of page, it would</p>
+<p>So that the Buddhist</p>
+<p>5&gt;000 Pages - occupy about</p>
+<p>Bible repetitions (some of which are very frequent, without its and others very long), would only occupy about double the</p>
+<p>This would not have been a space of the English</p>
+<p>Bible. literature too large to be familiarly known to our author. What is the conclusion which can fairly be drawn, from a comparison of the list with those preceding it, as last books now held, by knowledge those his living Buddhists, to be canonical ? The answer to this question will be of some importance for another reason beyond the help will afford towards</p>
+<p>' Questions the date of the original of Milinda.' settling is well known, Asoka, in the only one of his edicts, addressed specially to the members of the Buddhist Order of mendicants, selects seven portions of the Buddhist Scriptures, which he mentions by name, and expresses his desire that not only the brethren and sisters of the Order, but also the laity, should constantly learn by heart and reflect</p>
+<p>Now not one of the seven titles which upon those seven.</p>
+<p>is identical with any of the twenty-nine occur in the edict</p>
+<p>Whereupon certain Indianists have rejoiced in the last list. at being able to score a point, as they think, against these<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">60</a></sup> XXXVIU unbrahmanical Buddhists, and have jumped to the conclusion that the Buddhist canon must be late and spurious and that the Buddhism of Asoka's time must have been very different from the Buddhism of the Pali Pi/akas.</p>
+<p>That would be much the same as if a Japanese scholar, at a time when he knew little or nothing of Christianity, except the names of the books in the Bible, were to have found an open letter of Constantine's in which he urges both the clergy the Word of God and laity to look upon only their authority, and to constantly repeat and earnestly meditate upon the Psalm of the Shepherd, the words of Lemuel, the Prophecy of the Servant of the Lord, the Sermon on the Mount, the Exaltation of Charity, the Question of Nicodemus, and the story of the Prodigal Son— and that our should jump Oriental the conclusion the critic that canonical books of the could not have been</p>
+<p>Christians known in the time of Constantine, and that the</p>
+<p>Christianity of Constantine was really quite different from, and much more simple than the Christianity of the Bible. a matter of fact the existence of such a letter would prove very little, either way, as to the date of the books in the Bible as we now have them.</p>
+<p>If our Japanese scholar were to discover afterwards a Christian work, even much later than the time of Constantine, in which the canonical books</p>
+<p>Christians were both of the quoted and to, he referred would have much surer ground for a sounder historical</p>
+<p>And he would possibly come to criticism.</p>
+<p>see that the seven portions selected for special honour and commendation were not intended as an exhaustive list even of re-passages, much markable for an exhaustive less list that the number seven was merely canonical books, but chosen deference to the sacred character attaching to that number in the sacred literature. Such a book is, as we have seen, is our</p>
+<p>Milinda. later than the canonical books of the Pali Pi/akas, and on the other hand, not only older than the great commentaries, but the only book, outside the canon, regarded in them as an authority which may be</p>
+<p>And implicitly followed. venture to think that the most simple working hypothesis</p>
+<p>XXXIX by which to explain the numerous and varied references it makes, as shown and quotations in the preceding lists, from the Pi/akas as a whole, and from the various books</p>
+<p>Pali Pi/akas were known, in them, contained is that the in their entirety, and very nearly, if not quite, as we now</p>
+<p>For have them, our author.</p>
+<p>out twenty-nine of the books of the Pi/akas, we find lists of works referred in the to by him the three Pi/akas as a whole, the Vinaya Pi/aka its component books as a whole, and except the all Parivara (which was composed in Ceylon), the Sutta Pi/aka and each of the four great Nikayas, the Abhidhamma Picomponent books, and and each /aka seven the its Khuddaka Nikaya as a whole and several of its separate</p>
+<p>And when we further recollect the very large numbooks. ber of quotations appearing in my lists as not yet traced in</p>
+<p>Pi/akas, we see the necessity of being very chary the drawing any argument ex silentio with respect to those books not occurring in the lists. To sum up.— It may be said generally that while the Sutta Vibhanga and</p>
+<p>Khandhakas, the the four great Nikayas, and the Abhidhamma were certainly known to our author, he very likely had no knowledge of the Pariit remains to be seen how far his knowledge of</p>
+<p>; and vara the Khuddaka Nikaya, which he happens to mention once 1</p>
+<p>At present it is as a whole by name, did actually extend. only clear that he knew the Khuddaka Pa//£a, the Dhammapada collection of sacred verses, the Sutta Nipata, the Thera and and</p>
+<p>Kariya the</p>
+<p>Gatakas, the</p>
+<p>Theri-gath&amp;,</p>
+<p>I hope to return to this question in the Introduc- Pi/aka. tion to my second volume, only pointing out here that the doubtful books (those concerning which our author is apsilent) would occupy about two thousand pages parently octavo, out of the ten thousand of which the three Pi/akas and that those two thousand would, if printed, consist pages belong, for the most part, precisely to that part, of the Pi/akas which have not yet been edited, so that there they may very likely, after all, be quoted in one or other</p>
+<p>Page 342 of the printed text.</p>
+<p>' in my</p>
+<p>' not traced of the numerous quotations entered as lists 1 Such being the extent, so far as can at present be shown, of our author's knowledge of the three Pi/akas, the question arises as to the degree and accuracy of his knowledge. the great majority of cases quotations his references entirely agree with the readings shown by our texts.</p>
+<p>But</p>
+<p>And few are both there are a exceptions.</p>
+<p>these teresting and instructive, it will be advisable to point them out in detail. The reference to the Avi£i Hell as being outside the earth, if not at variance with, is at least an addition to the teaching of the Pitekas as to cosmogony 2</p>
+<p>But there some reason to believe that the passage may be an interpolation, and the is not only doubtful but difference itself also of no particular importance. The description of the contents of the Puggala Pa^atti</p>
+<p>The given</p>
+<p>I, 26, does not really agree with the text. book, in its first section, sets out six different sorts of dis-</p>
+<p>One paragraph only is devoted crimination or distinction.</p>
+<p>first five discriminations, and the author or to each of the authors then proceed, the the book, to deal rest</p>
+<p>Our author gives with the details of the last of the six. the six as the divisions of the book itself. But</p>
+<p>I think is clear that so far as the description is due, not to any difference between inaccurate, the error it and that which we now possess, but the text as he had stress upon the simply to our author laying too great a opening paragraphs of the book. In the reference to the Buddha's first sermon, the Founof the Kingdom dation of Righteousness</p>
+<p>38), our c eighteen ko/is of Brahma gods, and an author says that innumerable company of other gods, to compreattained<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">61</a></sup><sup id="fnref:p43-2"><a class="footnote-ref" href="#fn:p43-2">62</a></sup></p>
+<p>xli</p>
+<p>There is no statement of the kind hension of the truth.' in the Pi^aka account of this event (see my translation in ' Buddhist Suttas,' pp. 146-155).</p>
+<p>But it is not inconsistent is doubtless added from some edifying</p>
+<p>Pali, and with the commentary. There difference of reading between the lines put is a</p>
+<p>Sariputta's mouth, at</p>
+<p>2, 4, and those ascribed into Sariputta in the Thera Gatha (1003, 1003).</p>
+<p>If the Milinda reading is not found in some hitherto unpublished passage, we have here a real case of divergence. Perhaps the most important apparent variation between our author and the Pi/aka texts is the statement put by the mouth of the Buddha, that a him, into deliberate lie is one of the offences called Para^"ika, that is,</p>
+<p>Now in the old Canon involving exclusion from the Order. Law there are only four Para^ika offences—breach of chastity, theft, murder, and a false claim to extraordinary spiritual powers (see my translation i, pp. 1-5 of the 'Vinaya in vol. Texts ')</p>
+<p>and falsehood placed distinctly under quite another category, that of the Pa^ittiyas, offences requiring repentance (see p. 32 of the same translation).</p>
+<p>If our author was a member of the Order, as he almost certainly was, it would seem almost incredible that he should make an error in a matter of such common knowledge, and of such vital importance, as the number and nature of the Para^ikas. And the immediate context, he indeed, the refers Pa^ittiya rule, though not in the exact words used in the text</p>
+<p>I think that he must have known very of the Patimokkha. well what he was talking about. And that a passage, not yet traced, will be found in the unpublished parts of the Pi/akas, is made in which the Buddha to say m that falsehood is a Para^ika—just as a</p>
+<p>Christian might maintain that falsein the Ten Commandments, and yet be hood is forbidden perfectly aware of the exact phraseology of the Ten Words. In IV, 4,</p>
+<p>2,6, our author identifies the learned pig in the</p>
+<p>He differs here Ta^Ma-sukara Gataka with the Bodisat. from the Gataka Commentary, in which the</p>
+<p>Bodisat identified with the tree-god, who acts as a kind of Greek</p>
+<p>And the summaries chorus in the in IV, 4, 38 of story. xlii Ruru Cataka, and in IV, 4, 30 of the Sabba-da/^a Cataka,</p>
+<p>But do not exactly agree with Professor Fausboll's text 1 the commentary is not the text is well known that</p>
+<p>; and it there are numerous such light variations in the different expansions of the verses, which latter alone form the actual text.</p>
+<p>4, 44 we find our author giving a version of a In IV, well-known incident in the Buddhist Gospel story different from the oldest version of</p>
+<p>This is in the Pi/aka texts. another instance of an expansion of the original adopted from some unknown commentator, and does not argue an ignorance of the text as we have I have noticed in the untranslated portion of our author, four or five cases of readings apparently different from the</p>
+<p>These I hope to deal with in my Pi/aka texts he refers to.</p>
+<p>I may</p>
+<p>But that two next volume.</p>
+<p>here notice stanzas, text, and said on p. 413 to be 'in given on p. 414 of the the Sutta Nipata,' are not found</p>
+<p>Professor</p>
+<p>Fausboll's</p>
+<p>; and we have there, in all probability, edition of that work</p>
+<p>But the in the another case of real divergence.</p>
+<p>reading Milinda may possibly be found to be incorrect. The general result of this comparison, when we remember the very large number of passages quoted, will be held, I trust, to confirm the conclusion reached above, that our author knew the Pi/akas practically as we now have them, that is as they have been handed down in Ceylon. Outside the Pi/akas there are unfortunately no references</p>
+<p>But there are several references to counto actual books. tries and persons which are of importance, in as much as they show a knowledge in our author of places or occur-</p>
+<p>It will be most rences not mentioned in the sacred books. convenient to arrange these passages first in an alphabetical list, and then to make a few remarks on the conclusions the</p>
+<p>They are as follows list suggests.</p>
+<p>Name.</p>
+<p>Page of the Pali Text.</p>
+<p>.29, 30.</p>
+<p>Anantakaya (Yonako)</p>
+<p>82,327,331,359.</p>
+<p>Alasando (dipo)</p>
+<p>.121.</p>
+<p>Asoka (dhamma-ra^a)<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">63</a></sup></p>
+<p>xliii</p>
+<p>Name.</p>
+<p>Page of the Pali Text. Asokarama (near Patna) Assagutta (ay asm a) Ayupala (ayasm a) IJha(nadi) Kalasi (gamo) Kasmira (ra/Maw)</p>
+<p>82, 327, 33 1 - Kola-pa//ana (seaport)</p>
+<p>359- Gandhara (ra/Maw)</p>
+<p>327 ? 33 1 - ^andagutto (ra^-a)</p>
+<p>292.</p>
+<p>(? China)</p>
+<p>121,327,331,359. jff'ina</p>
+<p>(? =Karko/a) Takkola</p>
+<p>359- Tissatthera (lekha^ariyo) Devamantiya (Yonako)</p>
+<p>22-24, 29, Dhamma-rakkhita (ayasma) Nikumba (ra/Ma;^)</p>
+<p>327- Bindumati (ga/zika)</p>
+<ol>
+<li>
+<p>Bhaddasala (senapati-putto</p>
+</li>
+<li>
+<p>Bharuka^Ma (men of)</p>
+</li>
+</ol>
+<p>331- Mahkura (Yonako)</p>
+<p>29. 3°- Madhura (nigamo)</p>
+<p>33i- YonaM (the tribe)</p>
+<p>20, 68. Rakkhita-tala (in the Himalayas) Roha^a (ayasma) Vanga (Bengal)</p>
+<p>359- Vattaniya (senasana/^)</p>
+<p>10, 12, 14-16. Vi^amba-vatthu (senasana^ Vilata (ra//^a#z)<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">64</a></sup> xliv</p>
+<p>The island Alasanda in the Indus, and the the sea coast. town of Kalasi situated in that island, have been discussed</p>
+<p>The</p>
+<p>Sakas and Yavanas, Ganabove.</p>
+<p>country of the dhara, Kashmir, Bharuka^^a, Surat, and Madhura, explain</p>
+<p>Nikumba and Vilata were probably themselves.</p>
+<p>the same neighbourhood, but these names have not been met with elsewhere, and I can suggest no identification of them. The places on the sea coast, to which a merchant ship could sail, mentioned on p. 359, are mostly well known.</p>
+<p>Kolapattana must, I think, be some place on the Koromandel coast, and Suva^^a-bhumi be meant for the seaboard of Burma and Siam.</p>
+<p>The author* mentions no places in the interior south of the Ganges. At four places he gives lists of famous</p>
+<p>In three rivers.</p>
+<p>list of five—Ganga, out of the four he simply repeats the Yamuna, A^iravati, Sarabhu, and Mahi—so often enume-</p>
+<p>Pi/akas 1 passage rated together the the fourth (p. 114) he adds five others—the Sindhu, the Sarassati, the</p>
+<p>Vitaz/zsa, and</p>
+<p>Of these the iTandabhaga. Vetravati, the</p>
+<p>Professor Eduard Muller first two are well known. the suggests 2 that the Vitawsa is the same as the Vitasta (the modern</p>
+<p>The Hydaspes</p>
+<p>Greeks and of the the</p>
+<p>Bihat).</p>
+<p>is one of the principal affluents of the Jumna Vetravati rises in the North-West Himalayas, and the TTandrabhaga and to as the Asikni of the is not unfrequently referred Vedas, the Akesines of the Greek geographers, the modern Kinab 3 The list is meagre enough. An ethical treatise is scarcely the place to look for much geographical or historical mat-</p>
+<p>But our author concealed unless deliberately his ter.</p>
+<p>made the remarks he put knowledge, and the into all mouth of Nagasena what correspond with teacher that expected to have known, the whole might fairly be list to the conclusion that the points definite writer the far North-West of 'Questions of Milinda'</p>
+<p>resided in the<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">65</a></sup><sup id="fnref:p47-2"><a class="footnote-ref" href="#fn:p47-2">66</a></sup></p>
+<p>And this is confirmed by the India, or in the Panjab itself. great improbability of any memory of Menander having survived elsewhere, and more especially in Ceylon, where we should naturally look for our author's residence if he did not live in the region thus suggested. As my space</p>
+<p>I postpone next is here limited, to the volume the discussion as to how far the knowledge displayed by our with which he the conditions of society author, shows himself acquainted, and the religious beliefs he gives will only say utterance to, afford evidence of his date. here that on all these points his work shows clear signs of</p>
+<p>And being later than the Pi/aka the present texts. state of our knowledge, or rather of our ignorance, of Pali, there is very little to be drawn from the language used by</p>
+<p>In the first place we do not know our author.</p>
+<p>for certain whether we have the before us, or a translation original</p>
+<p>And from the Sanskrit or from some Northern dialect.</p>
+<p>the case, we have a translation, it would is probably if, as difficult to say whether any peculiarity we may be very it is really due to the translator, or to the find in original</p>
+<p>No doubt a translator, finding author.</p>
+<p>original a his word not existing in Pali, but formed according to rules of derivation obtaining in Pali, would coin the corresponding</p>
+<p>And in doing so he might very likely be led Pali form. into mistake, if his original were Prakrit, by misunderstanding the derivation of the Prakrit word before him.</p>
+<p>Childers in comparing Buddhist Sanskrit with Pali, has pointed out several cases where such mistakes have occurred, and has supposed in every case the Sanskrit translator misthat</p>
+<p>As I have suggested understood a Pali word before him elsewhere is, to say the quite as likely that the least, Sanskrit Buddhist texts are often founded on older works,</p>
+<p>And it may be in some other in Pali, but not</p>
+<p>Prakrit possible hereafter to form some opinion as to what that dialect was which the Sanskrit writers must have had be-<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">67</a></sup><sup id="fnref:p48-2"><a class="footnote-ref" href="#fn:p48-2">68</a></sup><sup id="fnref:p48-3"><a class="footnote-ref" href="#fn:p48-3">69</a></sup> xlvi fore them, to lead them into the particular blunders they</p>
+<p>In the same way an argument may be drawn have made. from the words found exclusively in Milinda as to the dialect which he spoke, and in which he probably wrote. A list of the words our author uses, and not found the Pi/akas, can only be tentative, as we have not as yet the whole of the Pi/aka texts in</p>
+<p>But it will be print.</p>
+<p>useful, even now, to give the following imperfect list of such as I have noted in my copy of Childers'<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">70</a></sup><sup id="fnref:p49-2"><a class="footnote-ref" href="#fn:p49-2">71</a></sup><sup id="fnref:p49-3"><a class="footnote-ref" href="#fn:p49-3">72</a></sup></p>
+<p>Name.</p>
+<p>Page of the Pali Text.</p>
+<p>Note. Lakanaka</p>
+<p>Anchor.</p>
+<p>377 LaMaka</p>
+<p>Epithet of the Nikayas.</p>
+<p>137,242, 256, 362 Langhako</p>
+<p>3 4, 19^33!</p>
+<p>Tumbler. Lekhaniyo</p>
+<p>Sharp (of medicine).</p>
+<p>172 Ma^kata</p>
+<p>Done by me.<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">73</a></sup><sup id="fnref:p50-2"><a class="footnote-ref" href="#fn:p50-2">74</a></sup><sup id="fnref:p50-3"><a class="footnote-ref" href="#fn:p50-3">75</a></sup><sup id="fnref:p50-4"><a class="footnote-ref" href="#fn:p50-4">76</a></sup><sup id="fnref:p50-5"><a class="footnote-ref" href="#fn:p50-5">77</a></sup> xlviii This list might be considerably extended if words were included which differ from those used in the Pi/akas only by the addition of well-known suffixes or prefixes—such, as viparivattati, p. 117, only found as for instance, in the Tela Ka/aha Gatha, verse</p>
+<p>But yet elsewhere such words are really only a further utilisation of the existing resources of the language, and would afford little or no ground for argument as to the time and place at which our author wrote.</p>
+<p>I have thought best, therefore, to omit them, at least at present. If we turn from isolated words to the evidence of style it will be acknowledged by every reader that the Milinda has a marked style of its own, different alike from the formal exactness of most of the Pi/aka texts, and from the later manner of any other Pali or Sanskrit-Buddhist authors as is no doubt the charm of its style which yet published. has been one of the principal reasons for the great popu-</p>
+<p>Even a reader who takes no interest in larity of the book.</p>
+<p>raised, or in the method in which the the points that are questions are discussed, will be able, trust, to see, even veil of a lame and wooden through the dark translation,</p>
+<p>And to a devout what the merits of the original must be. Buddhist, in whose eyes the book he was reading offered a correct solution of the most serious difficulties in religion, of the deepest problems of life,—to whose whole intellectual training and sympathies the way in which the puzzles are appealed,—to such a reader put, and exactly solved, so both the easy grace of the opening dialogue, as of a ship sailing in calm waters, and the real eloquence of occasional passages, more especially of the perorations by which the solutions are sometimes closed, must have been a continual<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">78</a></sup></p>
+<p>xllX whose Karma we inherit.</p>
+<p>But in ancient Indian literature all comthere are only two or three works which can</p>
+<p>It ought not to seem odd that these also are pare with that is, that they come from the same Buddhist and Pali</p>
+<p>And while the Digha Nikaya may be held school. excel it in stately dignity, the Visuddhi Magga in sustained in varied humour, the palm power, and the Gataka book will probably be the 'Questions eventually given<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">79</a></sup> THE QUESTIONS KING</p>
+<p>MILINDA.</p>
+<p>THE QUESTIONS</p>
+<p>KING</p>
+<p>MILINDA. Reverence the</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0053.jpg" alt="Page 53 of the scan: a picture, a plate or a page with little text." loading="lazy" width="593" height="946">
+<figcaption><strong>Scan page 53.</strong> Page 53 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0054.jpg" alt="Page 54 of the scan: a picture, a plate or a page with little text." loading="lazy" width="593" height="946">
+<figcaption><strong>Scan page 54.</strong> Page 54 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0055.jpg" alt="Page 55 of the scan: a picture, a plate or a page with little text." loading="lazy" width="593" height="946">
+<figcaption><strong>Scan page 55.</strong> Page 55 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 14–55 of the <a href="https://archive.org/details/wg935">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p16-1">
+<p>See Tumour's Mahavansa, p. lxviii.&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-2">
+<p>I believe that none of the many vernacular literatures of India can compare for a moment with the Sinhalese, whether judged from the point of view of</p>
+<p>And yet a few literary excellence, variety of contents, age, or historical value. hundreds a year for ten years would probably suffice, on the system followed by the Pali Text Society, for the editing and publication of the whole.&#160;<a class="footnote-backref" href="#fnref:p16-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>This was already pointed out in a note to my translation of the text commented on</p>
+<p>(' Buddhist Suttas,' vol. xi of the Sacred Books of the East, p. 112).&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>Questions</p>
+<p>of Milinda'</p>
+<p>before we</p>
+<p>the</p>
+<p>before try to choose between these, and possibly other, alternative</p>
+<p>What</p>
+<p>that when explanations.</p>
+<p>present</p>
+<p>certain&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>What would be the use of any one text he is explaining else saying anything on</p>
+<p>For Nagasena, the Elder,</p>
+<p>this?</p>
+<p>in reply to Milinda, the king 1 himself said</p>
+<p>as follows and he then quotes Nagasena, and adds not a word of his</p>
+<p>It follows that the greatest of all Buddhist writers own. known</p>
+<p>name</p>
+<p>'Questions</p>
+<p>regarded</p>
+<p>the Milinda' as a work of so great authority that an opinion put by its author into the mouth of Nagasena should be</p>
+<p>And this is not only the only book, outtaken as decisive. side the Pali Pi/akas, which Buddhaghosa defers to in this way, it is the only book, except the previous commentaries,</p>
+<p>is known even to</p>
+<p>But, on the which he</p>
+<p>refer to</p>
+<p>all. other hand, he says nothing in these passages to throw any further light on the date, or any light on the authorship, of the work</p>
+<p>to which he</p>
+<p>distinguished, even</p>
+<p>assigns unique, a position.</p>
+<p>is known about our 'Questions of</p>
+<p>far as to what</p>
+<p>The work also Milinda*</p>
+<p>in Ceylon.</p>
+<p>exists, certainly in Pali, and probably in translations into the local</p>
+<p>dialects, in Burma and</p>
+<p>For Mr. Trenckner mentions</p>
+<p>Siam.</p>
+<p>(Introduction, p. iv) a copy in the Burmese character of the Pali text sent to him by Dr. Rost, there is another copy in that character in the Colombo Museum 2</p>
+<p>, and Mr. J. G. Scott, of the Burmese Civil Service, has sent to England a Burmese Nissaya of the Milinda</p>
+<p>(a kind of translation, giving the Pali text, word for word, followed by the interpretation of</p>
+<p>A manuscript of the Pali text, those words in Burmese 8 brought from Siam, is referred to in the Sinhalese [Skt.] in the marginal note quoted by Mr. Trenckner at p. vi of the&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-2">
+<p>Kim ettha a^#ena vattabbaw? Vuttam etaw Nagasenattheren' eva Milinda-raMa pu/Mena .... (Sumarigala Vilasini, loc. cit.).&#160;<a class="footnote-backref" href="#fnref:p19-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-3">
+<p>See p. 51 of the 'Journal of the Pali Text Society&#160;<a class="footnote-backref" href="#fnref:p19-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-4">
+<p>for 1882.&#160;<a class="footnote-backref" href="#fnref:p19-4" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-5">
+<p>This Nissaya</p>
+<p>is now in the possession of his brother, the Bursar John's College, Cambridge.&#160;<a class="footnote-backref" href="#fnref:p19-5" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>By the kindness of the Master and Fellows of the College I have been allowed to collate this MS. in London.&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>See&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-3">
+<p>Journal of the Pali Text Society* for 1882, p. 35.&#160;<a class="footnote-backref" href="#fnref:p20-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-4">
+<p>See 'Journal of the Pali Text Society* for 1883, p. 146.&#160;<a class="footnote-backref" href="#fnref:p20-4" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-5">
+<p>See 'Journal of the Pali Text Society* for 1882, p. 119.&#160;<a class="footnote-backref" href="#fnref:p20-5" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>taking the place of n, or n of 1, in similar in Pali of</p>
+<p>circumstances 1</p>
+<p>first E There remains only the change of the</p>
+<p>in Men-</p>
+<p>Now in the Indian part of the inscription, on ander to undoubted</p>
+<p>coins of Menander, the oldest authorities read Minanda as the king's name 2</p>
+<p>, and though that interpretation has now, on the authority of better specimens, been</p>
+<p>is no doubt that Milinda runs more easily given up, there&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-2">
+<p>Pali Miscellany,' part i, p. 55.&#160;<a class="footnote-backref" href="#fnref:p21-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-3">
+<p>For instance, Wilson in his&#160;<a class="footnote-backref" href="#fnref:p21-3" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-4">
+<p>Ariana Antiqua,' p. 283.&#160;<a class="footnote-backref" href="#fnref:p21-4" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>Indian work, Menander and Apollodotus are mentioned as kings.'</p>
+<p>of Menander.</p>
+<p>us an anecdote</p>
+<p>Plutarch 3 Finally,</p>
+<p>tells&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-2">
+<p>Compare Mr. Trenckner's note at p. 70 of the&#160;<a class="footnote-backref" href="#fnref:p22-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-3">
+<p>Pali Miscellany.'&#160;<a class="footnote-backref" href="#fnref:p22-3" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-4">
+<p>De Repub. Ger., p. 821.</p>
+<p>Edit. Muller, xi,&#160;<a class="footnote-backref" href="#fnref:p22-4" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>Periplus Maris</p>
+<p>says 3</p>
+<p>that Menander's</p>
+<p>Erythraei.'</p>
+<p>coins, gether with those of Apollodotos, were current, many years after his death, at Barygaza, the modern Baroach, on the coast of Gujarat. The portrait on the coins</p>
+<p>is very characteristic, with a long face and an intelligent</p>
+<p>expression, and</p>
+<p>is sometimes that of a young man, and at other times that of a very</p>
+<p>It may old man.</p>
+<p>that</p>
+<p>reign</p>
+<p>inferred</p>
+<p>therefore</p>
+<p>his&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>Mahaparinibbana Suttanta VI, 58-62, translated in my&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-3">
+<p>Buddhist Suttas' (vol. xi of the Sacred Books of the East), pp. 133-135.&#160;<a class="footnote-backref" href="#fnref:p23-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-4">
+<p>This number would be greatly increased if the differences of the monograms were allowed for.&#160;<a class="footnote-backref" href="#fnref:p23-4" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-5">
+<p>Chapter 47 of Muller's edition.&#160;<a class="footnote-backref" href="#fnref:p23-5" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>See Alfred Von Sallet,&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-2">
+<p>Die Nachfolger Alexander's des Grossen in Baktrien&#160;<a class="footnote-backref" href="#fnref:p24-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-3">
+<p>Catalogue of the und Indien,' Berlin, 1879; and Professor Percy Gardiner's Coins of the Greek and Scythic Kings of Baktria and India/ London, 1886.&#160;<a class="footnote-backref" href="#fnref:p24-3" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-4">
+<p>In his&#160;<a class="footnote-backref" href="#fnref:p24-4" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-5">
+<p>Ariana Antiqua,' p. 283, London, 1841.&#160;<a class="footnote-backref" href="#fnref:p24-5" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-6">
+<p>The</p>
+<p>after the dh, though</p>
+<p>little doubtful and</p>
+<p>is a</p>
+<p>is written,</p>
+<p>if at</p>
+<p>all, intended to be pronounced before the m.&#160;<a class="footnote-backref" href="#fnref:p24-6" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>See</p>
+<p>chronological</p>
+<p>in the Introduction</p>
+<p>Professor Gardner's</p>
+<p>the</p>
+<p>table work, quoted below.&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-2">
+<p>See the translation below of III,</p>
+<p>7, 5.&#160;<a class="footnote-backref" href="#fnref:p26-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-3">
+<p>See p. 420 of the Pali text.&#160;<a class="footnote-backref" href="#fnref:p26-3" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>Introduction/ pp. v, vi.&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>See the passages quoted by Dr. Wenzel in the&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-2">
+<p>Journal of the Pali Text Society' for 1886, pp. 1-4.&#160;<a class="footnote-backref" href="#fnref:p28-2" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-3">
+<p>See</p>
+<p>Professor Weber&#160;<a class="footnote-backref" href="#fnref:p28-3" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-4">
+<p>Handschriftenverzeichniss</p>
+<p>der</p>
+<p>koniglichen</p>
+<p>in the Bibliothek in Berlin/ vol. v, part 2, p. 365.&#160;<a class="footnote-backref" href="#fnref:p28-4" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>Compare on</p>
+<p>cit., with Dr. Burgess</p>
+<p>this point Dr. Wenzel, loc.</p>
+<p>in the 'Archaeological Reports for Southern India,' vol.</p>
+<p>i, pp. 5-9.</p>
+<p>Dr. Burgess thinks the most probable date of his death is about 200 A. d. The identification of Nagar^u^a and Nagasena was made independently by-&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-2">
+<p>Journal of the Bombay Branch ofthe Royal Asiatic Society Major Bird in the for October, 1844 (who was followed by the Rev. R. Spence Hardy at</p>
+<p>p. 517&#160;<a class="footnote-backref" href="#fnref:p29-2" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-3">
+<p>Manual of Buddhism,' published</p>
+<p>in i860), and by Benfey in his article of his&#160;<a class="footnote-backref" href="#fnref:p29-3" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-4">
+<p>Indien ' in Ersch and Gruber's Encyclopedia (who was followed by Burnouf at&#160;<a class="footnote-backref" href="#fnref:p29-4" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-5">
+<p>Introduction,' &amp;c, published in 1844). p. 570 of his&#160;<a class="footnote-backref" href="#fnref:p29-5" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-6">
+<p>Loc. cit.&#160;<a class="footnote-backref" href="#fnref:p29-6" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-7">
+<p>Note to his translation of Taranatha, p. 298.&#160;<a class="footnote-backref" href="#fnref:p29-7" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>Kern's&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>Buddhismus&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-3">
+<p>(the German translation), vol.</p>
+<p>ii, p. 443.&#160;<a class="footnote-backref" href="#fnref:p30-3" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-4">
+<p>As these pages were passing through the press I have found Assagutta of</p>
+<p>chapter of the Saddhamma the Vattaniya hermitage, mentioned</p>
+<p>the</p>
+<p>last Sa/ragaha, which is passing through the press for the Pali Text Society.</p>
+<p>But this is taken no doubt from the Milinda, and is not an independent reference to</p>
+<p>(The Saddhamma Sawgaha was any such teacher as an</p>
+<p>historical</p>
+<p>person. written by Dhamma-kitti in Ceylon, probably in the twelfth century.)&#160;<a class="footnote-backref" href="#fnref:p30-4" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>It was</p>
+<p>said by the Blessed&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-2">
+<p>or, 'It is said by you' (you in the plural, you members One;&#160;<a class="footnote-backref" href="#fnref:p34-2" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-3">
+<p>It was said by so and so&#160;<a class="footnote-backref" href="#fnref:p34-3" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-4">
+<p>(naming some of the Order);</p>
+<p>A great many of these particular member of the Order). quotations have already been traced, either by Mr. Trenck-</p>
+<p>Occasionally words thus attributed, by our ner or myself.</p>
+<p>to the Buddha, author,</p>
+<p>in the Pi/akas,</p>
+<p>are,</p>
+<p>attributed some one else. Such passages are distinguished in the follow-</p>
+<p>list by an asterisk added to the letter B, which marks ing those of them</p>
+<p>attributed by our author</p>
+<p>to the Buddha. The women quoted are distinguished by the title&#160;<a class="footnote-backref" href="#fnref:p34-4" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-5">
+<p>Sister/</p>
+<p>Sister Va^ira.</p>
+<p>Saffzyutta Nikaya V, 10, 6. II, I,</p>
+<p>I, p. 45.</p>
+<p>VII,</p>
+<p>i&gt; 9&gt; P- 53-</p>
+<p>Not traced. II, 1, 9, p. 54.</p>
+<p>1, 11, p. 57-</p>
+<p>Sa/rcyutta Nikaya XXI, 5. II, 1, 13, p. 61.</p>
+<p>Not traced.</p>
+<p>2, 4, p. 69.</p>
+<p>Magg^ima Nikaya XXI. II, 3,</p>
+<p>1, p. 79.</p>
+<p>XVIII.</p>
+<p>2, p. 80. II, 3,</p>
+<p>Sa^yutta Nikaya II,</p>
+<p>3, P- 101. Ill, 4,</p>
+<p>Anguttara III, 35, 4. Ill, 4, 4, p. 104.</p>
+<p>Not traced.</p>
+<p>1, p. 114. Ill, 6,</p>
+<p>Sariputta.</p>
+<p>1, 10, p. 145.</p>
+<p>Digha Nikaya XIV,</p>
+<p>1, 13, p. 150.</p>
+<p>XIV, IV, 1, 35, P-i7o-</p>
+<p>3, 13.</p>
+<p>Not traced. IV, 1,42, p. 179.</p>
+<p>In the Sutta. IV, i,55, P- l8 5-</p>
+<p>.ffullavagga X, 1, 6.</p>
+<p>Digha Nikaya XIV, 5, 62.</p>
+<p>1, 55, p. 186.&#160;<a class="footnote-backref" href="#fnref:p34-5" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>That is, not in the Pi^akas.</p>
+<p>The stanza is found in the commentary on the Dhammapada (Fausboll, p. 147), and also in Buddhaghosa's Papaya Sudani (see Trenckner's note)—each time with a variation at the close of the verse.&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>Mr. Trenckner gives no reference, and I have searched through the Sutta Nipata, which has no index, in vain.&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>This estimate excludes the space occupied by notes.</p>
+<p>The books marked with an asterisk in the foregoing list have already been printed.&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>About half of the canonical books, besides a considerable number of the uncanonical works, have already been edited in the last few years, chiefly owing to the Pali Text Society's labours.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-2">
+<p>See the passages quoted in my note at p. 9.&#160;<a class="footnote-backref" href="#fnref:p43-2" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>See my notes to the passages quoted.&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>2 7 ? 33i-</p>
+<p>Saka-yavana (the countries of)</p>
+<p>327. 33i-</p>
+<p>Sankheyya (p a r i v e n a m)</p>
+<p>19, 22.</p>
+<p>Sabbadinna or Dinna (Yonako)</p>
+<p>29&gt; 56.</p>
+<p>Sagala (nagara^)</p>
+<p>1,3, 5, 14, 22.</p>
+<p>359, men of, 331.</p>
+<p>Sura///£a (nigamo)</p>
+<p>(? Burma)</p>
+<p>Suva^a-bhumi</p>
+<p>359-</p>
+<p>Somittara (brahma^o) It will be noticed that the only names of persons, besides those occurring in the story itself, are, in one passage, Asoka and Bindumati the courtesan, and in another ATandragupta and Bhaddasala who fought against him.</p>
+<p>Of places, besides those in the story, we have a considerable number of names referring to the Panjab, and adjacent countries; and besides these the names only of a few places or countries on } See pp. 70, 87, 380 of the Pali text. &lt; Journal of the Pali Text Society/ 1888, p. 87.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>See Lassen,&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-2">
+<p>Indische Alterthumskunde/ vol.</p>
+<p>i, p. 43</p>
+<p>(first edition, p. 55 of the second edition), and the passages there quoted.&#160;<a class="footnote-backref" href="#fnref:p47-2" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>See the articles in his&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-2">
+<p>Pali Dictionary/ referred to under note 3, p. xi of the Introduction.&#160;<a class="footnote-backref" href="#fnref:p48-2" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-3">
+<p>See the note on pp. 178, 179 of my 'Buddhist Suttas.*&#160;<a class="footnote-backref" href="#fnref:p48-3" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>Dictionary.' Word. Page of the Pali Text.</p>
+<p>Note. A/aka</p>
+<p>418</p>
+<p>See 'Journal/ 1886, p. 158. Anekawsikata</p>
+<p>P-I23. Azz&amp;pako</p>
+<p>Peon, officer.</p>
+<p>147 Anika/Ma</p>
+<p>Sentinel.</p>
+<p>234 Anughayati</p>
+<p>Trace by smell.</p>
+<p>343</p>
+<p>Turn towards. Anuparivattati 204, 253, 307 Antobhaviko&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-2">
+<p>Journal,' 1886, p. 124. Avapana</p>
+<p>279</p>
+<p>P- 157-</p>
+<p>A caste so called. Asipasa</p>
+<p>191 Anupeseti</p>
+<p>Send after.</p>
+<p>3i&gt;3&lt;5 Asadaniya^</p>
+<p>205</p>
+<p>Injury. A/ona</p>
+<p>191</p>
+<p>Professional beggars. Ayuhito</p>
+<p>181</p>
+<p>Busy. Ayuhako</p>
+<p>Busy.</p>
+<p>207 f Bhaddiputta 2</p>
+<p>191&#160;<a class="footnote-backref" href="#fnref:p49-2" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-3">
+<p>A caste so called. I Bha/Ziputta</p>
+<p>133 Bhavatiha</p>
+<p>Introducing verses. 92, 93, 342</p>
+<p>A kind of gem. j&amp;andakanta</p>
+<p>118 jSavaka</p>
+<p>156, 200</p>
+<p>Wretch.</p>
+<p>To blow. Dhamadhamayati</p>
+<p>117</p>
+<p>On the one true path. Ekaniko</p>
+<p>402 Ghanika"</p>
+<p>191</p>
+<p>Musicians.</p>
+<p>A sick man, a patient. Gilanako</p>
+<p>Is made afraid of sin. Hiriyati</p>
+<p>171 Issatthako</p>
+<p>419</p>
+<p>Archer. £alupika</p>
+<p>Leech.</p>
+<p>407 Kali-devata</p>
+<p>Worshippers of Kali.</p>
+<p>191 KaAimika</p>
+<p>Reminding.</p>
+<p>78, 79 Kummiga</p>
+<p>Animal.</p>
+<p>346 Hina/i-kumbure (p. 252) reads ananayo. The Sinhalese has bhaddiputrayo. 384 Churn. Manthayati 173 A caste so called. Ma^ibhaddd 191 Na//Myiko (?) Farmer. 201 Mr^a, The weapon so called. 105 Niyyamaka 194,376 Pilot. Okassa 210 Rudely. A caste so called. Pabbat&amp; 191 Pakkhanno 144, 390 Lost, fallen. Parimag^aka Touchers of. 343 112 Parimutti Release. Marked over. Parira/zgita Parisa^ha 198 Subtle. 118 Pariyoga 1 Cauldron. To be secluded. i39 Pa/isalliyati Chignon. Pa/isisaka A bird so called. PewahiM 402 See my note to p. 28. Pi/aka&#160;<a class="footnote-backref" href="#fnref:p49-3" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>8, &amp;c.</p>
+<p>Compound (a medicine). Pitfzsati Ratani 2</p>
+<p>Cubit. Sa^ika</p>
+<p>226</p>
+<p>True. Samayiko</p>
+<p>Learned in doctrine. Supana</p>
+<p>Dog.</p>
+<p>147&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-2">
+<p>Pali Mis- TatfzyatM</p>
+<p>See Trenckner's</p>
+<p>cellany/ p. 55.</p>
+<p>Gong. Th&amp;la</p>
+<p>Who knows the Pi/akas. Tipe/ako U^^adeti</p>
+<p>Perfume the body.&#160;<a class="footnote-backref" href="#fnref:p50-2" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-3">
+<p>41 (see 315) XJhana</p>
+<p>Synthesis.</p>
+<p>Revoke. Ukkalati</p>
+<p>143 Uparama</p>
+<p>41,44</p>
+<p>Cessation. Vi^gudharo</p>
+<p>153, 200</p>
+<p>Magician.</p>
+<p>See my note on p. 68. Yogava^are</p>
+<p>43, 400 and foil. Yogin</p>
+<p>2, 400 foil.</p>
+<p>Ascetic.&#160;<a class="footnote-backref" href="#fnref:p50-3" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-4">
+<p>This word has been found</p>
+<p>in the Pi/akas</p>
+<p>(e. g. Ma^gvfcima I, 480) in the sense of * practice.'&#160;<a class="footnote-backref" href="#fnref:p50-4" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-5">
+<p>The Pi/aka form is rat ana.&#160;<a class="footnote-backref" href="#fnref:p50-5" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>Questions of Milinda</p>
+<p>I venture to think that the feast.</p>
+<p>; and is undoubtedly the master-piece of Indian prose</p>
+<p>is the best book of its</p>
+<p>class, from a literary point of deed view, that had then been produced in any country.</p>
+<p>Limits of space prevent the</p>
+<p>discussion</p>
+<p>of this</p>
+<p>proposition,</p>
+<p>last however interesting: and</p>
+<p>it would</p>
+<p>be, no doubt,</p>
+<p>difficult to prove that anything from India was better than the corresponding thing produced by our noble selves, or by those&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>as a work of art. Milinda I am aware that</p>
+<p>this conclusion</p>
+<p>is entirely at variance with the often repeated depreciation of Buddhist literature. But the fact is that this depreciation rests upon ignorance,</p>
+<p>As a critical judgment and</p>
+<p>is supported by prejudice.</p>
+<p>publication and</p>
+<p>of those will not</p>
+<p>survive the</p>
+<p>translation</p>
+<p>Some great Buddhist works which</p>
+<p>it overlooks or ignores.</p>
+<p>the Brahmin Sanskrit scholars, familiar with</p>
+<p>estimate of</p>
+<p>Indian, and matters</p>
+<p>filled with a very rational and proper admiration for the many fine qualities which the old Brahmins possessed, may find it hard to recognise the merits of sectarian works written in dialects which violate their most</p>
+<p>But the historical student of the cherished laws of speech. evolution of thought, and of the</p>
+<p>rise of literature in</p>
+<p>India, will more and more look upon the question as a whole, and will estimate at its right value all Indian work, irrespective of dialect or creed.</p>
+<p>T. W. RHYS [Skt.]</p>
+<p>Temple,</p>
+<p>August, 1889.&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="the-questions-of-king-milinda-book.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. THE QUESTIONS OF KING MILINDA. BOOK">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. THE QUESTIONS OF KING MILINDA. BOOK
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
