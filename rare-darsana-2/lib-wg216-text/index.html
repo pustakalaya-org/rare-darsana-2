@@ -1,0 +1,1542 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-wg216-text/index.html">
+<link rel="prev" href="../lib-wg210-text/chapter-xv.html">
+<link rel="next" href="a-note-on-this-edition.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e059dc87bc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Overview and preface - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#contents" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1861 -Panini -His Place In Sanskrit Literature (machine-read text)</span></li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="index.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#contents" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#about-this-book" class="md-nav__link">
+<span class="md-ellipsis">
+About this book
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="panini-his-place-in-sanskrit-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+PANINI: HIS PLACE IN SANSKRIT LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kanda-sutragrantha.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. KANDA.—SUTRA—GRANTHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="origin-of-the-sutra-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ORIGIN OF THE SUTRA LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="written-accents-indispensable-for-panini-s-terminology.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. WRITTEN ACCENTS INDISPENSABLE FOR PANINI'S TERMINOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-cattle-marked-with-numerals.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. HINDU CATTLE MARKED WITH NUMERALS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedas-preserved-in-writing-at-panini-s-time.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE VEDAS PRESERVED IN WRITING AT PANINI'S TIME
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rishi-a-seer-of-vaidik-hymns.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. RISHI, A SEER OF VAIDIK HYMNS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="meaning-of-the-word-rishi-in-some-hymns.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. MEANING OF THE WORD RISHI IN SOME HYMNS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="muller-s-historical-divisions.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. MULLER'S HISTORICAL DIVISIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="muller-s-silence-weber-s-doubts.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. MULLER'S SILENCE.—WEBER'S DOUBTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-anushtubh-sloka-no-chronological-criterion.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE ANUSHTUBH-SLOKA NO CHRONOLOGICAL CRITERION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bhraja-slokas-a-work-of-katyayana.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE BHRAJA-SLOKAS, A WORK OF KATYAYANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="muller-on-the-date-of-katyayana-and-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. MULLER ON THE DATE OF KATYAYANA AND PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="inconclusiveness-of-muller-s-arguments.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. INCONCLUSIVENESS OF MULLER'S ARGUMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dr-bohtlingk-on-the-date-of-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. DR. BOHTLINGK ON THE DATE OF PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="uncertainty-of-panini-s-date.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. UNCERTAINTY OF PANINI'S DATE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-literature-mentioned-in-the-mahabhashya.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE LITERATURE MENTIONED IN THE MAHABHASHYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="authors-of-varttikas-before-patanjali.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. AUTHORS OF VARTTIKAS BEFORE PATANJALI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-varttikas-of-patanjali.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE VARTTIKAS OF PATANJALI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karikas-belonging-to-different-authors.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. KARIKAS BELONGING TO DIFFERENT AUTHORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="authors-of-the-uncommented-karikas.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. AUTHORS OF THE UNCOMMENTED KARIKAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="patanjali-author-of-uncommented-karikas.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. PATANJALI, AUTHOR OF UNCOMMENTED KARIKAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="authors-of-the-commented-karikas.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. AUTHORS OF THE COMMENTED KARIKAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="method-of-patanjali-s-great-commentary.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. METHOD OF PATANJALI'S GREAT COMMENTARY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="authors-of-karikas-with-imperfect-comment.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. AUTHORS OF KARIKAS WITH IMPERFECT COMMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="paribhashas-mentioned-by-patanjali.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. PARIBHASHAS MENTIONED BY PATANJALI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jnapaka-nyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. JNAPAKA.—NYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="collections-of-paribhashas.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. COLLECTIONS OF PARIBHASHAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="paribhashas-of-patanjali.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. PARIBHASHAS OF PATANJALI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-oldest-paribhashas-anterior-to-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. THE OLDEST PARIBHASHAS ANTERIOR TO PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="meaning-of-jnapaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. MEANING OF JNAPAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="relation-between-jnapaka-and-paribhasha.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. RELATION BETWEEN JNAPAKA AND PARIBHASHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="paninikatyayanapatanjali.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. PANINI—KATYAYANA—PATANJALI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-varttikas-of-katyayana.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. THE VARTTIKAS OF KATYAYANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mahabhashya-of-patanjali.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. THE MAHABHASHYA OF PATANJALI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronological-relation-between-panini-and-katyayana.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. CHRONOLOGICAL RELATION BETWEEN PANINI AND KATYAYANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="india-ekatara-vangmaya-t-wangmaya-vishkiravikira.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. INDIA.—EKATARA.—VANGMAYA.—T-WANGMAYA.—VISHKIRA—VIKIRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vishkira-vikira-ascharya-bhakshya-bhojya.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. VISHKIRA.—VIKIRA.—ASCHARYA.—BHAKSHYA.—BHOJYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="obsolete-words-in-panini-arantaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. OBSOLETE WORDS IN PANINI.—ARANTAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vajasaneyi-samhita-satapatha-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. VAJASANEYI-SAMHITA.—SATAPATHA-BRAHMANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="old-brahmanas-weber-s-gloss-on-a-varttika-to-iv-3-105.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. OLD BRAHMANAS.—WEBER'S GLOSS ON A VARTTIKA TO IV. 3, 105
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="weber-s-gloss-on-a-varttika-to-iv-3-105.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. WEBER'S GLOSS ON A VARTTIKA TO IV. 3, 105
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-real-varttika-to-iv-3-105.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. THE REAL VARTTIKA TO IV. 3, 105
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-real-meaning-of-the-varttika-to-iv-3-105.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. THE REAL MEANING OF THE VARTTIKA TO IV. 3, 105
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="modern-brahmana-and-kalpa-works.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. MODERN BRAHMANA- AND KALPA-WORKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="upanishads-unknown-to-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. UPANISHADS UNKNOWN TO PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atharvaveda-unknown-to-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. ATHARVAVEDA UNKNOWN TO PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="panini-s-view-of-the-date-of-certain-vaidik-hymns.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. PANINI'S VIEW OF THE DATE OF CERTAIN VAIDIK HYMNS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mimansa-and-vedanta-unknown-to-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. MIMANSA AND VEDANTA UNKNOWN TO PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sankhya-and-yoga-unknown-to-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. SANKHYA AND YOGA UNKNOWN TO PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nyaya-unknown-to-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. NYAYA UNKNOWN TO PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vaiseshika-unknown-to-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. VAISESHIKA UNKNOWN TO PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nyaya-and-vaiseshika-unknown-to-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. NYAYA AND VAISESHIKA UNKNOWN TO PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-unnadi-sutras.html" class="md-nav__link">
+<span class="md-ellipsis">
+53. CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-SUTRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-unnadi-sutras-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+54. CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-SUTRAS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="technical-terms-in-panini-s-grammar.html" class="md-nav__link">
+<span class="md-ellipsis">
+55. TECHNICAL TERMS IN PANINI'S GRAMMAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-unnadi-sutras-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+56. CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-SUTRAS (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="patanjali-on-the-technical-terms-of-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+57. PATANJALI ON THE TECHNICAL TERMS OF PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="original-terms-in-panini-s-grammar.html" class="md-nav__link">
+<span class="md-ellipsis">
+58. ORIGINAL TERMS IN PANINI'S GRAMMAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="terms-used-by-panini-and-the-unnadi-sutras.html" class="md-nav__link">
+<span class="md-ellipsis">
+59. TERMS USED BY PANINI AND THE UNNADI-SUTRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-unnadi-sutras-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+60. CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-SUTRAS (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-unnadi-list.html" class="md-nav__link">
+<span class="md-ellipsis">
+61. CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-LIST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-unnadi-list-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+62. CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-LIST (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="panini-s-view-of-unnadi-words.html" class="md-nav__link">
+<span class="md-ellipsis">
+63. PANINI'S VIEW OF UNNADI WORDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-unnadi-list-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+64. CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-LIST (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-unnadi-list-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+65. CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-LIST (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="anubandhas-of-older-grammarians.html" class="md-nav__link">
+<span class="md-ellipsis">
+66. ANUBANDHAS OF OLDER GRAMMARIANS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="panini-author-of-the-dhatupatha.html" class="md-nav__link">
+<span class="md-ellipsis">
+67. PANINI, AUTHOR OF THE DHATUPATHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-pratisakhyas.html" class="md-nav__link">
+<span class="md-ellipsis">
+68. CHRONOL. RELATION BETWEEN PANINI AND THE PRATISAKHYAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="professor-roth-on-the-age-of-the-pratisakhyas.html" class="md-nav__link">
+<span class="md-ellipsis">
+69. PROFESSOR ROTH ON THE AGE OF THE PRATISAKHYAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="professor-weber-on-the-age-of-the-vajasaneyi-pratisakhya.html" class="md-nav__link">
+<span class="md-ellipsis">
+70. PROFESSOR WEBER ON THE AGE OF THE VAJASANEYI-PRATISAKHYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="professor-weber-on-the-age-of-the-vajasaneyi-pratisakhya-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+71. PROFESSOR WEBER ON THE AGE OF THE VAJASANEYI-PRATISAKHYA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="professor-weber-s-fantastical-story-of-the-letter-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+72. PROFESSOR WEBER'S FANTASTICAL STORY OF THE LETTER A
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-pratisakhyas-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+73. CHRONOL. RELATION BETWEEN PANINI AND THE PRATISAKHYAS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="katyayana-split-into-two-by-professor-weber.html" class="md-nav__link">
+<span class="md-ellipsis">
+74. KATYAYANA SPLIT INTO TWO BY PROFESSOR WEBER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="difference-between-panini-s-grammar-and-the-pratisakhyas.html" class="md-nav__link">
+<span class="md-ellipsis">
+75. DIFFERENCE BETWEEN PANINI'S GRAMMAR AND THE PRATISAKHYAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-pratisakhyas-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+76. CHRONOL. RELATION BETWEEN PANINI AND THE PRATISAKHYAS (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-pratisakhyas-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+77. CHRONOL. RELATION BETWEEN PANINI AND THE PRATISAKHYAS (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="criticisms-of-the-vajasaneyi-pratisakhya-on-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+78. CRITICISMS OF THE VAJASANEYI-PRATISAKHYA ON PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-pratisakhyas-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+79. CHRONOL. RELATION BETWEEN PANINI AND THE PRATISAKHYAS (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="katyayana-s-pratisakhya-anterior-to-his-varttikas.html" class="md-nav__link">
+<span class="md-ellipsis">
+80. KATYAYANA'S PRATISAKHYA ANTERIOR TO HIS VARTTIKAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-historical-argument.html" class="md-nav__link">
+<span class="md-ellipsis">
+81. THE HISTORICAL ARGUMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-pratisakhyas-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+82. CHRONOL. RELATION BETWEEN PANINI AND THE PRATISAKHYAS (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vyadi-author-of-the-sangraha.html" class="md-nav__link">
+<span class="md-ellipsis">
+83. VYADI, AUTHOR OF THE SANGRAHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="panini-anterior-to-vyadi-and-the-pratisakhyas.html" class="md-nav__link">
+<span class="md-ellipsis">
+84. PANINI ANTERIOR TO VYADI AND THE PRATISAKHYAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="muller-s-view-of-the-age-of-the-phitsutras.html" class="md-nav__link">
+<span class="md-ellipsis">
+85. MULLER'S VIEW OF THE AGE OF THE PHITSUTRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="analogy-between-the-phitsutras-and-the-pratisakhyas.html" class="md-nav__link">
+<span class="md-ellipsis">
+86. ANALOGY BETWEEN THE PHITSUTRAS AND THE PRATISAKHYAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-phitsutras-posterior-to-the-grammar-of-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+87. THE PHITSUTRAS POSTERIOR TO THE GRAMMAR OF PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronological-relation-between-panini-and-yaska.html" class="md-nav__link">
+<span class="md-ellipsis">
+88. CHRONOLOGICAL RELATION BETWEEN PANINI AND YASKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="katyayana-and-the-discussion-of-the-naikayikas.html" class="md-nav__link">
+<span class="md-ellipsis">
+89. KATYAYANA AND THE DISCUSSION OF THE NAIKAYIKAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronological-relation-between-panini-and-yaska-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+90. CHRONOLOGICAL RELATION BETWEEN PANINI AND YASKA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yaska-on-the-prepositions.html" class="md-nav__link">
+<span class="md-ellipsis">
+91. YASKA ON THE PREPOSITIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronological-relation-between-panini-and-yaska-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+92. CHRONOLOGICAL RELATION BETWEEN PANINI AND YASKA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sakyamuni-not-mentioned-by-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+93. SAKYAMUNI NOT MENTIONED BY PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nirvana-panini-anterior-to-buddha.html" class="md-nav__link">
+<span class="md-ellipsis">
+94. NIRVANA.—PANINI ANTERIOR TO BUDDHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="date-of-the-mahabhashya.html" class="md-nav__link">
+<span class="md-ellipsis">
+95. DATE OF THE MAHABHASHYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="patanjali-on-the-mauryas.html" class="md-nav__link">
+<span class="md-ellipsis">
+96. PATANJALI ON THE MAURYAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="muller-s-view-of-the-date-of-buddha-s-death.html" class="md-nav__link">
+<span class="md-ellipsis">
+97. MULLER'S VIEW OF THE DATE OF BUDDHA'S DEATH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="date-of-the-mahabhashya-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+98. DATE OF THE MAHABHASHYA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="patanjali-wrote-between-140-and-100-b-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+99. PATANJALI WROTE BETWEEN 140 AND 100 B.C.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="patanjali-belonging-to-the-east-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+100. PATANJALI BELONGING TO THE EAST OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhartrhari-on-the-early-history-of-the-mahabhashya.html" class="md-nav__link">
+<span class="md-ellipsis">
+101. BHARTRHARI ON THE EARLY HISTORY OF THE MAHABHASHYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bearing-of-the-investigation-on-the-study-of-sanskrit.html" class="md-nav__link">
+<span class="md-ellipsis">
+102. BEARING OF THE INVESTIGATION ON THE STUDY OF SANSKRIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="traditional-and-grammatical-element-of-hindu-commentaries.html" class="md-nav__link">
+<span class="md-ellipsis">
+103. TRADITIONAL AND GRAMMATICAL ELEMENT OF HINDU COMMENTARIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sanskrit-word-book-of-the-russian-imperial-academy.html" class="md-nav__link">
+<span class="md-ellipsis">
+104. SANSKRIT WORD-BOOK OF THE RUSSIAN IMPERIAL ACADEMY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-present-critical-position-of-sanskrit-philology.html" class="md-nav__link">
+<span class="md-ellipsis">
+105. THE PRESENT CRITICAL POSITION OF SANSKRIT PHILOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dicta-and-critical-principles-of-professor-roth.html" class="md-nav__link">
+<span class="md-ellipsis">
+106. DICTA AND CRITICAL PRINCIPLES OF PROFESSOR ROTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sanskrit-language-under-dr-bohtlingk-s-treatment.html" class="md-nav__link">
+<span class="md-ellipsis">
+107. THE SANSKRIT LANGUAGE UNDER DR. BOHTLINGK'S TREATMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-champions-of-the-worderbuch-professor-kuhn.html" class="md-nav__link">
+<span class="md-ellipsis">
+108. THE CHAMPIONS OF THE WORDERBUCH.—PROFESSOR KUHN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-champions-of-the-worderbuch-professor-weber.html" class="md-nav__link">
+<span class="md-ellipsis">
+109. THE CHAMPIONS OF THE WORDERBUCH.—PROFESSOR WEBER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-champions-of-the-worderbuch-the-climax.html" class="md-nav__link">
+<span class="md-ellipsis">
+110. THE CHAMPIONS OF THE WORDERBUCH.—THE CLIMAX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hidden-reasons-of-the-editor-of-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+111. THE HIDDEN REASONS OF THE "EDITOR" OF PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+112. CONCLUSION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#contents" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#about-this-book" class="md-nav__link">
+<span class="md-ellipsis">
+About this book
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<div class="pk-book" data-vol="lib-wg216-text" markdown="0">
+<div class="pk-book-cover"><a class="vol-card pk-book-open" href="kanda-sutragrantha.html" style="--cv-bg:#800000;--cv-accent:#DAA520;--cv-fg:#FCF8E8;--cv-n:16;--cv-rot:32deg;--cv-x:22%;--cv-y:65%" aria-label="Start reading 1861 -Panini -His Place In Sanskrit Literature (machine-read text)"><span class="book-cover cv-classic"><span class="cv-art" aria-hidden="true"></span><span class="cv-series">Rare Texts: Darśana II</span><span class="cv-rule"></span><span class="vol-title">1861 -Panini -His Place In Sanskrit Literature (machine-read text)</span><span class="vol-sub"></span><span class="cv-author">Theodor Goldstucker</span></span></a></div>
+<div class="pk-book-info">
+<p class="pk-book-kicker"><span>Rare Texts: Darśana II</span></p>
+<h1 class="pk-book-title"><span class="bjp-sr"></span>1861 -Panini -His Place In Sanskrit Literature (machine-read text)</h1>
+<p class="pk-book-by">Theodor Goldstucker</p>
+<p class="pk-book-tags"><span class="pk-badge lv-advanced">Advanced</span><span class="pk-badge">Rare book</span><a class="pk-chip" href="../../subjects/iks-darsana.html"><svg class="pk-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9.5a6 6 0 0 1 12 0V15a6 6 0 0 1-12 0zM6 5.5l2.6 2.4M18 5.5l-2.6 2.4M11.2 14.4l.8 1 .8-1"/><circle cx="9.4" cy="11.2" r="1.9"/><circle cx="14.6" cy="11.2" r="1.9"/></svg><span class="pk-chip-cat">Indian Knowledge Systems &rsaquo;</span> Darśana (Philosophy)</a><a class="pk-chip" href="../../subjects/philosophy.html"><svg class="pk-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9.5a6 6 0 0 1 12 0V15a6 6 0 0 1-12 0zM6 5.5l2.6 2.4M18 5.5l-2.6 2.4M11.2 14.4l.8 1 .8-1"/><circle cx="9.4" cy="11.2" r="1.9"/><circle cx="14.6" cy="11.2" r="1.9"/></svg><span class="pk-chip-cat">Philosophy &amp; Religion &rsaquo;</span> Philosophy</a></p><div class="pk-book-actions"><a class="pk-btn pk-btn-primary pk-read" href="kanda-sutragrantha.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7c-1.6-1.3-3.9-2-8-2v13c4.1 0 6.4.7 8 2 1.6-1.3 3.9-2 8-2V5c-4.1 0-6.4.7-8 2zM12 7v13"/></svg><span>Start reading</span></a>
+<div class="bjp-offline" data-vol="lib-wg216-text"></div></div>
+<p class="pk-book-facts"><span>112 chapters</span></p>
+</div>
+</div>
+<h2 id="contents">Contents<a class="headerlink" href="#contents" title="Permanent link">&para;</a></h2>
+<nav class="vol-contents" data-vol="lib-wg216-text" aria-label="Contents of this book" markdown="0">
+<p class="toc-group">Front matter</p>
+<ul class="vol-toc vol-toc-full">
+<li class="vc-ch vc-leaf"><a href="index.html#about-this-book">About this book</a></li>
+<li class="vc-ch"><details><summary><a href="a-note-on-this-edition.html">A Note on This Edition</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="a-note-on-this-edition.html#a-note-on-this-edition_1">A note on this edition</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="title-pages-and-contents.html">Title Pages and Contents</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="title-pages-and-contents.html#title-pages-and-contents_1">Title Pages and Contents</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="panini-his-place-in-sanskrit-literature.html">PANINI: HIS PLACE IN SANSKRIT LITERATURE</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="panini-his-place-in-sanskrit-literature.html#panini-his-place-in-sanskrit-literature_1">PANINI: HIS PLACE IN SANSKRIT LITERATURE</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="table-of-contents.html">TABLE OF CONTENTS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="table-of-contents.html#table-of-contents_1">TABLE OF CONTENTS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="errata.html">ERRATA</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="errata.html#errata_1">ERRATA</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="introduction.html">INTRODUCTION</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="introduction.html#introduction_1">INTRODUCTION</a></li>
+</ul></details></li>
+</ul>
+<p class="toc-group">Chapters</p>
+<ul class="vol-toc vol-toc-full">
+<li class="vc-ch"><details><summary><a href="kanda-sutragrantha.html">Chapter 1: KANDA.—SUTRA—GRANTHA</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="kanda-sutragrantha.html#11-kandasutragrantha"><span class="vc-n">1.1</span> KANDA.—SUTRA—GRANTHA</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="origin-of-the-sutra-literature.html">Chapter 2: ORIGIN OF THE SUTRA LITERATURE</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="origin-of-the-sutra-literature.html#21-origin-of-the-sutra-literature"><span class="vc-n">2.1</span> ORIGIN OF THE SUTRA LITERATURE</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="written-accents-indispensable-for-panini-s-terminology.html">Chapter 3: WRITTEN ACCENTS INDISPENSABLE FOR PANINI&#x27;S TERMINOLOGY</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="written-accents-indispensable-for-panini-s-terminology.html#31-written-accents-indispensable-for-paninis-terminology"><span class="vc-n">3.1</span> WRITTEN ACCENTS INDISPENSABLE FOR PANINI&#x27;S TERMINOLOGY</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="hindu-cattle-marked-with-numerals.html">Chapter 4: HINDU CATTLE MARKED WITH NUMERALS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="hindu-cattle-marked-with-numerals.html#41-hindu-cattle-marked-with-numerals"><span class="vc-n">4.1</span> HINDU CATTLE MARKED WITH NUMERALS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="the-vedas-preserved-in-writing-at-panini-s-time.html">Chapter 5: THE VEDAS PRESERVED IN WRITING AT PANINI&#x27;S TIME</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="the-vedas-preserved-in-writing-at-panini-s-time.html#51-the-vedas-preserved-in-writing-at-paninis-time"><span class="vc-n">5.1</span> THE VEDAS PRESERVED IN WRITING AT PANINI&#x27;S TIME</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="rishi-a-seer-of-vaidik-hymns.html">Chapter 6: RISHI, A SEER OF VAIDIK HYMNS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="rishi-a-seer-of-vaidik-hymns.html#61-rishi-a-seer-of-vaidik-hymns"><span class="vc-n">6.1</span> RISHI, A SEER OF VAIDIK HYMNS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="meaning-of-the-word-rishi-in-some-hymns.html">Chapter 7: MEANING OF THE WORD RISHI IN SOME HYMNS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="meaning-of-the-word-rishi-in-some-hymns.html#71-meaning-of-the-word-rishi-in-some-hymns"><span class="vc-n">7.1</span> MEANING OF THE WORD RISHI IN SOME HYMNS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="muller-s-historical-divisions.html">Chapter 8: MULLER&#x27;S HISTORICAL DIVISIONS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="muller-s-historical-divisions.html#81-mullers-historical-divisions"><span class="vc-n">8.1</span> MULLER&#x27;S HISTORICAL DIVISIONS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="muller-s-silence-weber-s-doubts.html">Chapter 9: MULLER&#x27;S SILENCE.—WEBER&#x27;S DOUBTS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="muller-s-silence-weber-s-doubts.html#91-mullers-silencewebers-doubts"><span class="vc-n">9.1</span> MULLER&#x27;S SILENCE.—WEBER&#x27;S DOUBTS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="the-anushtubh-sloka-no-chronological-criterion.html">Chapter 10: THE ANUSHTUBH-SLOKA NO CHRONOLOGICAL CRITERION</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="the-anushtubh-sloka-no-chronological-criterion.html#101-the-anushtubh-sloka-no-chronological-criterion"><span class="vc-n">10.1</span> THE ANUSHTUBH-SLOKA NO CHRONOLOGICAL CRITERION</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="the-bhraja-slokas-a-work-of-katyayana.html">Chapter 11: THE BHRAJA-SLOKAS, A WORK OF KATYAYANA</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="the-bhraja-slokas-a-work-of-katyayana.html#111-the-bhraja-slokas-a-work-of-katyayana"><span class="vc-n">11.1</span> THE BHRAJA-SLOKAS, A WORK OF KATYAYANA</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="muller-on-the-date-of-katyayana-and-panini.html">Chapter 12: MULLER ON THE DATE OF KATYAYANA AND PANINI</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="muller-on-the-date-of-katyayana-and-panini.html#121-muller-on-the-date-of-katyayana-and-panini"><span class="vc-n">12.1</span> MULLER ON THE DATE OF KATYAYANA AND PANINI</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="inconclusiveness-of-muller-s-arguments.html">Chapter 13: INCONCLUSIVENESS OF MULLER&#x27;S ARGUMENTS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="inconclusiveness-of-muller-s-arguments.html#131-inconclusiveness-of-mullers-arguments"><span class="vc-n">13.1</span> INCONCLUSIVENESS OF MULLER&#x27;S ARGUMENTS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="dr-bohtlingk-on-the-date-of-panini.html">Chapter 14: DR. BOHTLINGK ON THE DATE OF PANINI</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="dr-bohtlingk-on-the-date-of-panini.html#141-dr-bohtlingk-on-the-date-of-panini"><span class="vc-n">14.1</span> DR. BOHTLINGK ON THE DATE OF PANINI</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="uncertainty-of-panini-s-date.html">Chapter 15: UNCERTAINTY OF PANINI&#x27;S DATE</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="uncertainty-of-panini-s-date.html#151-uncertainty-of-paninis-date"><span class="vc-n">15.1</span> UNCERTAINTY OF PANINI&#x27;S DATE</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="the-literature-mentioned-in-the-mahabhashya.html">Chapter 16: THE LITERATURE MENTIONED IN THE MAHABHASHYA</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="the-literature-mentioned-in-the-mahabhashya.html#161-the-literature-mentioned-in-the-mahabhashya"><span class="vc-n">16.1</span> THE LITERATURE MENTIONED IN THE MAHABHASHYA</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="authors-of-varttikas-before-patanjali.html">Chapter 17: AUTHORS OF VARTTIKAS BEFORE PATANJALI</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="authors-of-varttikas-before-patanjali.html#171-authors-of-varttikas-before-patanjali"><span class="vc-n">17.1</span> AUTHORS OF VARTTIKAS BEFORE PATANJALI</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="the-varttikas-of-patanjali.html">Chapter 18: THE VARTTIKAS OF PATANJALI</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="the-varttikas-of-patanjali.html#181-the-varttikas-of-patanjali"><span class="vc-n">18.1</span> THE VARTTIKAS OF PATANJALI</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="karikas-belonging-to-different-authors.html">Chapter 19: KARIKAS BELONGING TO DIFFERENT AUTHORS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="karikas-belonging-to-different-authors.html#191-karikas-belonging-to-different-authors"><span class="vc-n">19.1</span> KARIKAS BELONGING TO DIFFERENT AUTHORS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="authors-of-the-uncommented-karikas.html">Chapter 20: AUTHORS OF THE UNCOMMENTED KARIKAS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="authors-of-the-uncommented-karikas.html#201-authors-of-the-uncommented-karikas"><span class="vc-n">20.1</span> AUTHORS OF THE UNCOMMENTED KARIKAS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="patanjali-author-of-uncommented-karikas.html">Chapter 21: PATANJALI, AUTHOR OF UNCOMMENTED KARIKAS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="patanjali-author-of-uncommented-karikas.html#211-patanjali-author-of-uncommented-karikas"><span class="vc-n">21.1</span> PATANJALI, AUTHOR OF UNCOMMENTED KARIKAS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="authors-of-the-commented-karikas.html">Chapter 22: AUTHORS OF THE COMMENTED KARIKAS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="authors-of-the-commented-karikas.html#221-authors-of-the-commented-karikas"><span class="vc-n">22.1</span> AUTHORS OF THE COMMENTED KARIKAS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="method-of-patanjali-s-great-commentary.html">Chapter 23: METHOD OF PATANJALI&#x27;S GREAT COMMENTARY</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="method-of-patanjali-s-great-commentary.html#231-method-of-patanjalis-great-commentary"><span class="vc-n">23.1</span> METHOD OF PATANJALI&#x27;S GREAT COMMENTARY</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="authors-of-karikas-with-imperfect-comment.html">Chapter 24: AUTHORS OF KARIKAS WITH IMPERFECT COMMENT</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="authors-of-karikas-with-imperfect-comment.html#241-authors-of-karikas-with-imperfect-comment"><span class="vc-n">24.1</span> AUTHORS OF KARIKAS WITH IMPERFECT COMMENT</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="paribhashas-mentioned-by-patanjali.html">Chapter 25: PARIBHASHAS MENTIONED BY PATANJALI</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="paribhashas-mentioned-by-patanjali.html#251-paribhashas-mentioned-by-patanjali"><span class="vc-n">25.1</span> PARIBHASHAS MENTIONED BY PATANJALI</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="jnapaka-nyaya.html">Chapter 26: JNAPAKA.—NYAYA</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="jnapaka-nyaya.html#261-jnapakanyaya"><span class="vc-n">26.1</span> JNAPAKA.—NYAYA</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="collections-of-paribhashas.html">Chapter 27: COLLECTIONS OF PARIBHASHAS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="collections-of-paribhashas.html#271-collections-of-paribhashas"><span class="vc-n">27.1</span> COLLECTIONS OF PARIBHASHAS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="paribhashas-of-patanjali.html">Chapter 28: PARIBHASHAS OF PATANJALI</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="paribhashas-of-patanjali.html#281-paribhashas-of-patanjali"><span class="vc-n">28.1</span> PARIBHASHAS OF PATANJALI</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="the-oldest-paribhashas-anterior-to-panini.html">Chapter 29: THE OLDEST PARIBHASHAS ANTERIOR TO PANINI</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="the-oldest-paribhashas-anterior-to-panini.html#291-the-oldest-paribhashas-anterior-to-panini"><span class="vc-n">29.1</span> THE OLDEST PARIBHASHAS ANTERIOR TO PANINI</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="meaning-of-jnapaka.html">Chapter 30: MEANING OF JNAPAKA</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="meaning-of-jnapaka.html#301-meaning-of-jnapaka"><span class="vc-n">30.1</span> MEANING OF JNAPAKA</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="relation-between-jnapaka-and-paribhasha.html">Chapter 31: RELATION BETWEEN JNAPAKA AND PARIBHASHA</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="relation-between-jnapaka-and-paribhasha.html#311-relation-between-jnapaka-and-paribhasha"><span class="vc-n">31.1</span> RELATION BETWEEN JNAPAKA AND PARIBHASHA</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="paninikatyayanapatanjali.html">Chapter 32: PANINI—KATYAYANA—PATANJALI</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="paninikatyayanapatanjali.html#321-paninikatyayanapatanjali"><span class="vc-n">32.1</span> PANINI—KATYAYANA—PATANJALI</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="the-varttikas-of-katyayana.html">Chapter 33: THE VARTTIKAS OF KATYAYANA</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="the-varttikas-of-katyayana.html#331-the-varttikas-of-katyayana"><span class="vc-n">33.1</span> THE VARTTIKAS OF KATYAYANA</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="the-mahabhashya-of-patanjali.html">Chapter 34: THE MAHABHASHYA OF PATANJALI</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="the-mahabhashya-of-patanjali.html#341-the-mahabhashya-of-patanjali"><span class="vc-n">34.1</span> THE MAHABHASHYA OF PATANJALI</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="chronological-relation-between-panini-and-katyayana.html">Chapter 35: CHRONOLOGICAL RELATION BETWEEN PANINI AND KATYAYANA</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="chronological-relation-between-panini-and-katyayana.html#351-chronological-relation-between-panini-and-katyayana"><span class="vc-n">35.1</span> CHRONOLOGICAL RELATION BETWEEN PANINI AND KATYAYANA</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="india-ekatara-vangmaya-t-wangmaya-vishkiravikira.html">Chapter 36: INDIA.—EKATARA.—VANGMAYA.—T-WANGMAYA.—VISHKIRA—VIKIRA</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="india-ekatara-vangmaya-t-wangmaya-vishkiravikira.html#361-indiaekataravangmayat-wangmayavishkiravikira"><span class="vc-n">36.1</span> INDIA.—EKATARA.—VANGMAYA.—T-WANGMAYA.—VISHKIRA—VIKIRA</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="vishkira-vikira-ascharya-bhakshya-bhojya.html">Chapter 37: VISHKIRA.—VIKIRA.—ASCHARYA.—BHAKSHYA.—BHOJYA</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="vishkira-vikira-ascharya-bhakshya-bhojya.html#371-vishkiravikiraascharyabhakshyabhojya"><span class="vc-n">37.1</span> VISHKIRA.—VIKIRA.—ASCHARYA.—BHAKSHYA.—BHOJYA</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="obsolete-words-in-panini-arantaka.html">Chapter 38: OBSOLETE WORDS IN PANINI.—ARANTAKA</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="obsolete-words-in-panini-arantaka.html#381-obsolete-words-in-paniniarantaka"><span class="vc-n">38.1</span> OBSOLETE WORDS IN PANINI.—ARANTAKA</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="vajasaneyi-samhita-satapatha-brahmana.html">Chapter 39: VAJASANEYI-SAMHITA.—SATAPATHA-BRAHMANA</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="vajasaneyi-samhita-satapatha-brahmana.html#391-vajasaneyi-samhitasatapatha-brahmana"><span class="vc-n">39.1</span> VAJASANEYI-SAMHITA.—SATAPATHA-BRAHMANA</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="old-brahmanas-weber-s-gloss-on-a-varttika-to-iv-3-105.html">Chapter 40: OLD BRAHMANAS.—WEBER&#x27;S GLOSS ON A VARTTIKA TO IV. 3, 105</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="old-brahmanas-weber-s-gloss-on-a-varttika-to-iv-3-105.html#401-old-brahmanaswebers-gloss-on-a-varttika-to-iv-3-105"><span class="vc-n">40.1</span> OLD BRAHMANAS.—WEBER&#x27;S GLOSS ON A VARTTIKA TO IV. 3, 105</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="weber-s-gloss-on-a-varttika-to-iv-3-105.html">Chapter 41: WEBER&#x27;S GLOSS ON A VARTTIKA TO IV. 3, 105</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="weber-s-gloss-on-a-varttika-to-iv-3-105.html#411-webers-gloss-on-a-varttika-to-iv-3-105"><span class="vc-n">41.1</span> WEBER&#x27;S GLOSS ON A VARTTIKA TO IV. 3, 105</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="the-real-varttika-to-iv-3-105.html">Chapter 42: THE REAL VARTTIKA TO IV. 3, 105</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="the-real-varttika-to-iv-3-105.html#421-the-real-varttika-to-iv-3-105"><span class="vc-n">42.1</span> THE REAL VARTTIKA TO IV. 3, 105</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="the-real-meaning-of-the-varttika-to-iv-3-105.html">Chapter 43: THE REAL MEANING OF THE VARTTIKA TO IV. 3, 105</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="the-real-meaning-of-the-varttika-to-iv-3-105.html#431-the-real-meaning-of-the-varttika-to-iv-3-105"><span class="vc-n">43.1</span> THE REAL MEANING OF THE VARTTIKA TO IV. 3, 105</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="modern-brahmana-and-kalpa-works.html">Chapter 44: MODERN BRAHMANA- AND KALPA-WORKS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="modern-brahmana-and-kalpa-works.html#441-modern-brahmana-and-kalpa-works"><span class="vc-n">44.1</span> MODERN BRAHMANA- AND KALPA-WORKS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="upanishads-unknown-to-panini.html">Chapter 45: UPANISHADS UNKNOWN TO PANINI</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="upanishads-unknown-to-panini.html#451-upanishads-unknown-to-panini"><span class="vc-n">45.1</span> UPANISHADS UNKNOWN TO PANINI</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="atharvaveda-unknown-to-panini.html">Chapter 46: ATHARVAVEDA UNKNOWN TO PANINI</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="atharvaveda-unknown-to-panini.html#461-atharvaveda-unknown-to-panini"><span class="vc-n">46.1</span> ATHARVAVEDA UNKNOWN TO PANINI</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="panini-s-view-of-the-date-of-certain-vaidik-hymns.html">Chapter 47: PANINI&#x27;S VIEW OF THE DATE OF CERTAIN VAIDIK HYMNS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="panini-s-view-of-the-date-of-certain-vaidik-hymns.html#471-paninis-view-of-the-date-of-certain-vaidik-hymns"><span class="vc-n">47.1</span> PANINI&#x27;S VIEW OF THE DATE OF CERTAIN VAIDIK HYMNS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="mimansa-and-vedanta-unknown-to-panini.html">Chapter 48: MIMANSA AND VEDANTA UNKNOWN TO PANINI</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="mimansa-and-vedanta-unknown-to-panini.html#481-mimansa-and-vedanta-unknown-to-panini"><span class="vc-n">48.1</span> MIMANSA AND VEDANTA UNKNOWN TO PANINI</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="sankhya-and-yoga-unknown-to-panini.html">Chapter 49: SANKHYA AND YOGA UNKNOWN TO PANINI</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="sankhya-and-yoga-unknown-to-panini.html#491-sankhya-and-yoga-unknown-to-panini"><span class="vc-n">49.1</span> SANKHYA AND YOGA UNKNOWN TO PANINI</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="nyaya-unknown-to-panini.html">Chapter 50: NYAYA UNKNOWN TO PANINI</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="nyaya-unknown-to-panini.html#501-nyaya-unknown-to-panini"><span class="vc-n">50.1</span> NYAYA UNKNOWN TO PANINI</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="vaiseshika-unknown-to-panini.html">Chapter 51: VAISESHIKA UNKNOWN TO PANINI</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="vaiseshika-unknown-to-panini.html#511-vaiseshika-unknown-to-panini"><span class="vc-n">51.1</span> VAISESHIKA UNKNOWN TO PANINI</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="nyaya-and-vaiseshika-unknown-to-panini.html">Chapter 52: NYAYA AND VAISESHIKA UNKNOWN TO PANINI</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="nyaya-and-vaiseshika-unknown-to-panini.html#521-nyaya-and-vaiseshika-unknown-to-panini"><span class="vc-n">52.1</span> NYAYA AND VAISESHIKA UNKNOWN TO PANINI</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="chronol-relation-between-panini-and-the-unnadi-sutras.html">Chapter 53: CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-SUTRAS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="chronol-relation-between-panini-and-the-unnadi-sutras.html#531-chronol-relation-between-panini-and-the-unnadi-sutras"><span class="vc-n">53.1</span> CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-SUTRAS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="chronol-relation-between-panini-and-the-unnadi-sutras-2.html">Chapter 54: CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-SUTRAS (2)</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="chronol-relation-between-panini-and-the-unnadi-sutras-2.html#541-chronol-relation-between-panini-and-the-unnadi-sutras-2"><span class="vc-n">54.1</span> CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-SUTRAS (2)</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="technical-terms-in-panini-s-grammar.html">Chapter 55: TECHNICAL TERMS IN PANINI&#x27;S GRAMMAR</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="technical-terms-in-panini-s-grammar.html#551-technical-terms-in-paninis-grammar"><span class="vc-n">55.1</span> TECHNICAL TERMS IN PANINI&#x27;S GRAMMAR</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="chronol-relation-between-panini-and-the-unnadi-sutras-3.html">Chapter 56: CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-SUTRAS (3)</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="chronol-relation-between-panini-and-the-unnadi-sutras-3.html#561-chronol-relation-between-panini-and-the-unnadi-sutras-3"><span class="vc-n">56.1</span> CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-SUTRAS (3)</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="patanjali-on-the-technical-terms-of-panini.html">Chapter 57: PATANJALI ON THE TECHNICAL TERMS OF PANINI</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="patanjali-on-the-technical-terms-of-panini.html#571-patanjali-on-the-technical-terms-of-panini"><span class="vc-n">57.1</span> PATANJALI ON THE TECHNICAL TERMS OF PANINI</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="original-terms-in-panini-s-grammar.html">Chapter 58: ORIGINAL TERMS IN PANINI&#x27;S GRAMMAR</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="original-terms-in-panini-s-grammar.html#581-original-terms-in-paninis-grammar"><span class="vc-n">58.1</span> ORIGINAL TERMS IN PANINI&#x27;S GRAMMAR</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="terms-used-by-panini-and-the-unnadi-sutras.html">Chapter 59: TERMS USED BY PANINI AND THE UNNADI-SUTRAS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="terms-used-by-panini-and-the-unnadi-sutras.html#591-terms-used-by-panini-and-the-unnadi-sutras"><span class="vc-n">59.1</span> TERMS USED BY PANINI AND THE UNNADI-SUTRAS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="chronol-relation-between-panini-and-the-unnadi-sutras-4.html">Chapter 60: CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-SUTRAS (4)</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="chronol-relation-between-panini-and-the-unnadi-sutras-4.html#601-chronol-relation-between-panini-and-the-unnadi-sutras-4"><span class="vc-n">60.1</span> CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-SUTRAS (4)</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="chronol-relation-between-panini-and-the-unnadi-list.html">Chapter 61: CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-LIST</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="chronol-relation-between-panini-and-the-unnadi-list.html#611-chronol-relation-between-panini-and-the-unnadi-list"><span class="vc-n">61.1</span> CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-LIST</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="chronol-relation-between-panini-and-the-unnadi-list-2.html">Chapter 62: CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-LIST (2)</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="chronol-relation-between-panini-and-the-unnadi-list-2.html#621-chronol-relation-between-panini-and-the-unnadi-list-2"><span class="vc-n">62.1</span> CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-LIST (2)</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="panini-s-view-of-unnadi-words.html">Chapter 63: PANINI&#x27;S VIEW OF UNNADI WORDS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="panini-s-view-of-unnadi-words.html#631-paninis-view-of-unnadi-words"><span class="vc-n">63.1</span> PANINI&#x27;S VIEW OF UNNADI WORDS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="chronol-relation-between-panini-and-the-unnadi-list-3.html">Chapter 64: CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-LIST (3)</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="chronol-relation-between-panini-and-the-unnadi-list-3.html#641-chronol-relation-between-panini-and-the-unnadi-list-3"><span class="vc-n">64.1</span> CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-LIST (3)</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="chronol-relation-between-panini-and-the-unnadi-list-4.html">Chapter 65: CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-LIST (4)</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="chronol-relation-between-panini-and-the-unnadi-list-4.html#651-chronol-relation-between-panini-and-the-unnadi-list-4"><span class="vc-n">65.1</span> CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-LIST (4)</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="anubandhas-of-older-grammarians.html">Chapter 66: ANUBANDHAS OF OLDER GRAMMARIANS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="anubandhas-of-older-grammarians.html#661-anubandhas-of-older-grammarians"><span class="vc-n">66.1</span> ANUBANDHAS OF OLDER GRAMMARIANS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="panini-author-of-the-dhatupatha.html">Chapter 67: PANINI, AUTHOR OF THE DHATUPATHA</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="panini-author-of-the-dhatupatha.html#671-panini-author-of-the-dhatupatha"><span class="vc-n">67.1</span> PANINI, AUTHOR OF THE DHATUPATHA</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="chronol-relation-between-panini-and-the-pratisakhyas.html">Chapter 68: CHRONOL. RELATION BETWEEN PANINI AND THE PRATISAKHYAS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="chronol-relation-between-panini-and-the-pratisakhyas.html#681-chronol-relation-between-panini-and-the-pratisakhyas"><span class="vc-n">68.1</span> CHRONOL. RELATION BETWEEN PANINI AND THE PRATISAKHYAS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="professor-roth-on-the-age-of-the-pratisakhyas.html">Chapter 69: PROFESSOR ROTH ON THE AGE OF THE PRATISAKHYAS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="professor-roth-on-the-age-of-the-pratisakhyas.html#691-professor-roth-on-the-age-of-the-pratisakhyas"><span class="vc-n">69.1</span> PROFESSOR ROTH ON THE AGE OF THE PRATISAKHYAS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="professor-weber-on-the-age-of-the-vajasaneyi-pratisakhya.html">Chapter 70: PROFESSOR WEBER ON THE AGE OF THE VAJASANEYI-PRATISAKHYA</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="professor-weber-on-the-age-of-the-vajasaneyi-pratisakhya.html#701-professor-weber-on-the-age-of-the-vajasaneyi-pratisakhya"><span class="vc-n">70.1</span> PROFESSOR WEBER ON THE AGE OF THE VAJASANEYI-PRATISAKHYA</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="professor-weber-on-the-age-of-the-vajasaneyi-pratisakhya-2.html">Chapter 71: PROFESSOR WEBER ON THE AGE OF THE VAJASANEYI-PRATISAKHYA (2)</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="professor-weber-on-the-age-of-the-vajasaneyi-pratisakhya-2.html#711-professor-weber-on-the-age-of-the-vajasaneyi-pratisakhya-2"><span class="vc-n">71.1</span> PROFESSOR WEBER ON THE AGE OF THE VAJASANEYI-PRATISAKHYA (2)</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="professor-weber-s-fantastical-story-of-the-letter-a.html">Chapter 72: PROFESSOR WEBER&#x27;S FANTASTICAL STORY OF THE LETTER A</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="professor-weber-s-fantastical-story-of-the-letter-a.html#721-professor-webers-fantastical-story-of-the-letter-a"><span class="vc-n">72.1</span> PROFESSOR WEBER&#x27;S FANTASTICAL STORY OF THE LETTER A</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="chronol-relation-between-panini-and-the-pratisakhyas-2.html">Chapter 73: CHRONOL. RELATION BETWEEN PANINI AND THE PRATISAKHYAS (2)</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="chronol-relation-between-panini-and-the-pratisakhyas-2.html#731-chronol-relation-between-panini-and-the-pratisakhyas-2"><span class="vc-n">73.1</span> CHRONOL. RELATION BETWEEN PANINI AND THE PRATISAKHYAS (2)</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="katyayana-split-into-two-by-professor-weber.html">Chapter 74: KATYAYANA SPLIT INTO TWO BY PROFESSOR WEBER</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="katyayana-split-into-two-by-professor-weber.html#741-katyayana-split-into-two-by-professor-weber"><span class="vc-n">74.1</span> KATYAYANA SPLIT INTO TWO BY PROFESSOR WEBER</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="difference-between-panini-s-grammar-and-the-pratisakhyas.html">Chapter 75: DIFFERENCE BETWEEN PANINI&#x27;S GRAMMAR AND THE PRATISAKHYAS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="difference-between-panini-s-grammar-and-the-pratisakhyas.html#751-difference-between-paninis-grammar-and-the-pratisakhyas"><span class="vc-n">75.1</span> DIFFERENCE BETWEEN PANINI&#x27;S GRAMMAR AND THE PRATISAKHYAS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="chronol-relation-between-panini-and-the-pratisakhyas-3.html">Chapter 76: CHRONOL. RELATION BETWEEN PANINI AND THE PRATISAKHYAS (3)</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="chronol-relation-between-panini-and-the-pratisakhyas-3.html#761-chronol-relation-between-panini-and-the-pratisakhyas-3"><span class="vc-n">76.1</span> CHRONOL. RELATION BETWEEN PANINI AND THE PRATISAKHYAS (3)</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="chronol-relation-between-panini-and-the-pratisakhyas-4.html">Chapter 77: CHRONOL. RELATION BETWEEN PANINI AND THE PRATISAKHYAS (4)</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="chronol-relation-between-panini-and-the-pratisakhyas-4.html#771-chronol-relation-between-panini-and-the-pratisakhyas-4"><span class="vc-n">77.1</span> CHRONOL. RELATION BETWEEN PANINI AND THE PRATISAKHYAS (4)</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="criticisms-of-the-vajasaneyi-pratisakhya-on-panini.html">Chapter 78: CRITICISMS OF THE VAJASANEYI-PRATISAKHYA ON PANINI</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="criticisms-of-the-vajasaneyi-pratisakhya-on-panini.html#781-criticisms-of-the-vajasaneyi-pratisakhya-on-panini"><span class="vc-n">78.1</span> CRITICISMS OF THE VAJASANEYI-PRATISAKHYA ON PANINI</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="chronol-relation-between-panini-and-the-pratisakhyas-5.html">Chapter 79: CHRONOL. RELATION BETWEEN PANINI AND THE PRATISAKHYAS (5)</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="chronol-relation-between-panini-and-the-pratisakhyas-5.html#791-chronol-relation-between-panini-and-the-pratisakhyas-5"><span class="vc-n">79.1</span> CHRONOL. RELATION BETWEEN PANINI AND THE PRATISAKHYAS (5)</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="katyayana-s-pratisakhya-anterior-to-his-varttikas.html">Chapter 80: KATYAYANA&#x27;S PRATISAKHYA ANTERIOR TO HIS VARTTIKAS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="katyayana-s-pratisakhya-anterior-to-his-varttikas.html#801-katyayanas-pratisakhya-anterior-to-his-varttikas"><span class="vc-n">80.1</span> KATYAYANA&#x27;S PRATISAKHYA ANTERIOR TO HIS VARTTIKAS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="the-historical-argument.html">Chapter 81: THE HISTORICAL ARGUMENT</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="the-historical-argument.html#811-the-historical-argument"><span class="vc-n">81.1</span> THE HISTORICAL ARGUMENT</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="chronol-relation-between-panini-and-the-pratisakhyas-6.html">Chapter 82: CHRONOL. RELATION BETWEEN PANINI AND THE PRATISAKHYAS (6)</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="chronol-relation-between-panini-and-the-pratisakhyas-6.html#821-chronol-relation-between-panini-and-the-pratisakhyas-6"><span class="vc-n">82.1</span> CHRONOL. RELATION BETWEEN PANINI AND THE PRATISAKHYAS (6)</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="vyadi-author-of-the-sangraha.html">Chapter 83: VYADI, AUTHOR OF THE SANGRAHA</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="vyadi-author-of-the-sangraha.html#831-vyadi-author-of-the-sangraha"><span class="vc-n">83.1</span> VYADI, AUTHOR OF THE SANGRAHA</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="panini-anterior-to-vyadi-and-the-pratisakhyas.html">Chapter 84: PANINI ANTERIOR TO VYADI AND THE PRATISAKHYAS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="panini-anterior-to-vyadi-and-the-pratisakhyas.html#841-panini-anterior-to-vyadi-and-the-pratisakhyas"><span class="vc-n">84.1</span> PANINI ANTERIOR TO VYADI AND THE PRATISAKHYAS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="muller-s-view-of-the-age-of-the-phitsutras.html">Chapter 85: MULLER&#x27;S VIEW OF THE AGE OF THE PHITSUTRAS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="muller-s-view-of-the-age-of-the-phitsutras.html#851-mullers-view-of-the-age-of-the-phitsutras"><span class="vc-n">85.1</span> MULLER&#x27;S VIEW OF THE AGE OF THE PHITSUTRAS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="analogy-between-the-phitsutras-and-the-pratisakhyas.html">Chapter 86: ANALOGY BETWEEN THE PHITSUTRAS AND THE PRATISAKHYAS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="analogy-between-the-phitsutras-and-the-pratisakhyas.html#861-analogy-between-the-phitsutras-and-the-pratisakhyas"><span class="vc-n">86.1</span> ANALOGY BETWEEN THE PHITSUTRAS AND THE PRATISAKHYAS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="the-phitsutras-posterior-to-the-grammar-of-panini.html">Chapter 87: THE PHITSUTRAS POSTERIOR TO THE GRAMMAR OF PANINI</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="the-phitsutras-posterior-to-the-grammar-of-panini.html#871-the-phitsutras-posterior-to-the-grammar-of-panini"><span class="vc-n">87.1</span> THE PHITSUTRAS POSTERIOR TO THE GRAMMAR OF PANINI</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="chronological-relation-between-panini-and-yaska.html">Chapter 88: CHRONOLOGICAL RELATION BETWEEN PANINI AND YASKA</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="chronological-relation-between-panini-and-yaska.html#881-chronological-relation-between-panini-and-yaska"><span class="vc-n">88.1</span> CHRONOLOGICAL RELATION BETWEEN PANINI AND YASKA</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="katyayana-and-the-discussion-of-the-naikayikas.html">Chapter 89: KATYAYANA AND THE DISCUSSION OF THE NAIKAYIKAS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="katyayana-and-the-discussion-of-the-naikayikas.html#891-katyayana-and-the-discussion-of-the-naikayikas"><span class="vc-n">89.1</span> KATYAYANA AND THE DISCUSSION OF THE NAIKAYIKAS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="chronological-relation-between-panini-and-yaska-2.html">Chapter 90: CHRONOLOGICAL RELATION BETWEEN PANINI AND YASKA (2)</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="chronological-relation-between-panini-and-yaska-2.html#901-chronological-relation-between-panini-and-yaska-2"><span class="vc-n">90.1</span> CHRONOLOGICAL RELATION BETWEEN PANINI AND YASKA (2)</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="yaska-on-the-prepositions.html">Chapter 91: YASKA ON THE PREPOSITIONS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="yaska-on-the-prepositions.html#911-yaska-on-the-prepositions"><span class="vc-n">91.1</span> YASKA ON THE PREPOSITIONS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="chronological-relation-between-panini-and-yaska-3.html">Chapter 92: CHRONOLOGICAL RELATION BETWEEN PANINI AND YASKA (3)</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="chronological-relation-between-panini-and-yaska-3.html#921-chronological-relation-between-panini-and-yaska-3"><span class="vc-n">92.1</span> CHRONOLOGICAL RELATION BETWEEN PANINI AND YASKA (3)</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="sakyamuni-not-mentioned-by-panini.html">Chapter 93: SAKYAMUNI NOT MENTIONED BY PANINI</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="sakyamuni-not-mentioned-by-panini.html#931-sakyamuni-not-mentioned-by-panini"><span class="vc-n">93.1</span> SAKYAMUNI NOT MENTIONED BY PANINI</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="nirvana-panini-anterior-to-buddha.html">Chapter 94: NIRVANA.—PANINI ANTERIOR TO BUDDHA</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="nirvana-panini-anterior-to-buddha.html#941-nirvanapanini-anterior-to-buddha"><span class="vc-n">94.1</span> NIRVANA.—PANINI ANTERIOR TO BUDDHA</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="date-of-the-mahabhashya.html">Chapter 95: DATE OF THE MAHABHASHYA</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="date-of-the-mahabhashya.html#951-date-of-the-mahabhashya"><span class="vc-n">95.1</span> DATE OF THE MAHABHASHYA</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="patanjali-on-the-mauryas.html">Chapter 96: PATANJALI ON THE MAURYAS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="patanjali-on-the-mauryas.html#961-patanjali-on-the-mauryas"><span class="vc-n">96.1</span> PATANJALI ON THE MAURYAS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="muller-s-view-of-the-date-of-buddha-s-death.html">Chapter 97: MULLER&#x27;S VIEW OF THE DATE OF BUDDHA&#x27;S DEATH</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="muller-s-view-of-the-date-of-buddha-s-death.html#971-mullers-view-of-the-date-of-buddhas-death"><span class="vc-n">97.1</span> MULLER&#x27;S VIEW OF THE DATE OF BUDDHA&#x27;S DEATH</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="date-of-the-mahabhashya-2.html">Chapter 98: DATE OF THE MAHABHASHYA (2)</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="date-of-the-mahabhashya-2.html#981-date-of-the-mahabhashya-2"><span class="vc-n">98.1</span> DATE OF THE MAHABHASHYA (2)</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="patanjali-wrote-between-140-and-100-b-c.html">Chapter 99: PATANJALI WROTE BETWEEN 140 AND 100 B.C.</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="patanjali-wrote-between-140-and-100-b-c.html#991-patanjali-wrote-between-140-and-100-bc"><span class="vc-n">99.1</span> PATANJALI WROTE BETWEEN 140 AND 100 B.C.</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="patanjali-belonging-to-the-east-of-india.html">Chapter 100: PATANJALI BELONGING TO THE EAST OF INDIA</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="patanjali-belonging-to-the-east-of-india.html#1001-patanjali-belonging-to-the-east-of-india"><span class="vc-n">100.1</span> PATANJALI BELONGING TO THE EAST OF INDIA</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="bhartrhari-on-the-early-history-of-the-mahabhashya.html">Chapter 101: BHARTRHARI ON THE EARLY HISTORY OF THE MAHABHASHYA</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="bhartrhari-on-the-early-history-of-the-mahabhashya.html#1011-bhartrhari-on-the-early-history-of-the-mahabhashya"><span class="vc-n">101.1</span> BHARTRHARI ON THE EARLY HISTORY OF THE MAHABHASHYA</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="bearing-of-the-investigation-on-the-study-of-sanskrit.html">Chapter 102: BEARING OF THE INVESTIGATION ON THE STUDY OF SANSKRIT</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="bearing-of-the-investigation-on-the-study-of-sanskrit.html#1021-bearing-of-the-investigation-on-the-study-of-sanskrit"><span class="vc-n">102.1</span> BEARING OF THE INVESTIGATION ON THE STUDY OF SANSKRIT</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="traditional-and-grammatical-element-of-hindu-commentaries.html">Chapter 103: TRADITIONAL AND GRAMMATICAL ELEMENT OF HINDU COMMENTARIES</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="traditional-and-grammatical-element-of-hindu-commentaries.html#1031-traditional-and-grammatical-element-of-hindu-commentaries"><span class="vc-n">103.1</span> TRADITIONAL AND GRAMMATICAL ELEMENT OF HINDU COMMENTARIES</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="sanskrit-word-book-of-the-russian-imperial-academy.html">Chapter 104: SANSKRIT WORD-BOOK OF THE RUSSIAN IMPERIAL ACADEMY</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="sanskrit-word-book-of-the-russian-imperial-academy.html#1041-sanskrit-word-book-of-the-russian-imperial-academy"><span class="vc-n">104.1</span> SANSKRIT WORD-BOOK OF THE RUSSIAN IMPERIAL ACADEMY</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="the-present-critical-position-of-sanskrit-philology.html">Chapter 105: THE PRESENT CRITICAL POSITION OF SANSKRIT PHILOLOGY</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="the-present-critical-position-of-sanskrit-philology.html#1051-the-present-critical-position-of-sanskrit-philology"><span class="vc-n">105.1</span> THE PRESENT CRITICAL POSITION OF SANSKRIT PHILOLOGY</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="dicta-and-critical-principles-of-professor-roth.html">Chapter 106: DICTA AND CRITICAL PRINCIPLES OF PROFESSOR ROTH</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="dicta-and-critical-principles-of-professor-roth.html#1061-dicta-and-critical-principles-of-professor-roth"><span class="vc-n">106.1</span> DICTA AND CRITICAL PRINCIPLES OF PROFESSOR ROTH</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="the-sanskrit-language-under-dr-bohtlingk-s-treatment.html">Chapter 107: THE SANSKRIT LANGUAGE UNDER DR. BOHTLINGK&#x27;S TREATMENT</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="the-sanskrit-language-under-dr-bohtlingk-s-treatment.html#1071-the-sanskrit-language-under-dr-bohtlingks-treatment"><span class="vc-n">107.1</span> THE SANSKRIT LANGUAGE UNDER DR. BOHTLINGK&#x27;S TREATMENT</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="the-champions-of-the-worderbuch-professor-kuhn.html">Chapter 108: THE CHAMPIONS OF THE WORDERBUCH.—PROFESSOR KUHN</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="the-champions-of-the-worderbuch-professor-kuhn.html#1081-the-champions-of-the-worderbuchprofessor-kuhn"><span class="vc-n">108.1</span> THE CHAMPIONS OF THE WORDERBUCH.—PROFESSOR KUHN</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="the-champions-of-the-worderbuch-professor-weber.html">Chapter 109: THE CHAMPIONS OF THE WORDERBUCH.—PROFESSOR WEBER</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="the-champions-of-the-worderbuch-professor-weber.html#1091-the-champions-of-the-worderbuchprofessor-weber"><span class="vc-n">109.1</span> THE CHAMPIONS OF THE WORDERBUCH.—PROFESSOR WEBER</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="the-champions-of-the-worderbuch-the-climax.html">Chapter 110: THE CHAMPIONS OF THE WORDERBUCH.—THE CLIMAX</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="the-champions-of-the-worderbuch-the-climax.html#1101-the-champions-of-the-worderbuchthe-climax"><span class="vc-n">110.1</span> THE CHAMPIONS OF THE WORDERBUCH.—THE CLIMAX</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="the-hidden-reasons-of-the-editor-of-panini.html">Chapter 111: THE HIDDEN REASONS OF THE &quot;EDITOR&quot; OF PANINI</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="the-hidden-reasons-of-the-editor-of-panini.html#1111-the-hidden-reasons-of-the-editor-of-panini"><span class="vc-n">111.1</span> THE HIDDEN REASONS OF THE &quot;EDITOR&quot; OF PANINI</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="conclusion.html">Chapter 112: CONCLUSION</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="conclusion.html#1121-conclusion"><span class="vc-n">112.1</span> CONCLUSION</a></li>
+</ul></details></li>
+</ul>
+</nav>
+<h2 id="about-this-book">About this book<a class="headerlink" href="#about-this-book" title="Permanent link">&para;</a></h2>
+<p>1861 -Panini -His Place In Sanskrit Literature, 1861: the machine-read text of the scanned book, complete, with its pictures and plates as images. Text read by machine (OCR) from every page of the scan (hosted by the Internet Archive, item wg216) and set as a book; it has not been proofread and contains recognition errors. Nothing is left out: pages with little text are shown as images of the scan.</p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="../lib-wg210-text/chapter-xv.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 14. CHAPTER XV.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+14. CHAPTER XV.
+</div>
+</div>
+</a>
+<a href="a-note-on-this-edition.html" class="md-footer__link md-footer__link--next" aria-label="Next: A Note on This Edition">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+A Note on This Edition
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

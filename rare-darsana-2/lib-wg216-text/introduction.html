@@ -1,0 +1,1735 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-wg216-text/introduction.html">
+<link rel="prev" href="errata.html">
+<link rel="next" href="kanda-sutragrantha.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e059dc87bc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1861 -Panini -His Place In Sanskrit Literature (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="panini-his-place-in-sanskrit-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+PANINI: HIS PLACE IN SANSKRIT LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="kanda-sutragrantha.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. KANDA.—SUTRA—GRANTHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="origin-of-the-sutra-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ORIGIN OF THE SUTRA LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="written-accents-indispensable-for-panini-s-terminology.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. WRITTEN ACCENTS INDISPENSABLE FOR PANINI'S TERMINOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-cattle-marked-with-numerals.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. HINDU CATTLE MARKED WITH NUMERALS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedas-preserved-in-writing-at-panini-s-time.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE VEDAS PRESERVED IN WRITING AT PANINI'S TIME
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rishi-a-seer-of-vaidik-hymns.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. RISHI, A SEER OF VAIDIK HYMNS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="meaning-of-the-word-rishi-in-some-hymns.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. MEANING OF THE WORD RISHI IN SOME HYMNS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="muller-s-historical-divisions.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. MULLER'S HISTORICAL DIVISIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="muller-s-silence-weber-s-doubts.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. MULLER'S SILENCE.—WEBER'S DOUBTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-anushtubh-sloka-no-chronological-criterion.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE ANUSHTUBH-SLOKA NO CHRONOLOGICAL CRITERION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bhraja-slokas-a-work-of-katyayana.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE BHRAJA-SLOKAS, A WORK OF KATYAYANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="muller-on-the-date-of-katyayana-and-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. MULLER ON THE DATE OF KATYAYANA AND PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="inconclusiveness-of-muller-s-arguments.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. INCONCLUSIVENESS OF MULLER'S ARGUMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dr-bohtlingk-on-the-date-of-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. DR. BOHTLINGK ON THE DATE OF PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="uncertainty-of-panini-s-date.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. UNCERTAINTY OF PANINI'S DATE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-literature-mentioned-in-the-mahabhashya.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE LITERATURE MENTIONED IN THE MAHABHASHYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="authors-of-varttikas-before-patanjali.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. AUTHORS OF VARTTIKAS BEFORE PATANJALI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-varttikas-of-patanjali.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE VARTTIKAS OF PATANJALI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karikas-belonging-to-different-authors.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. KARIKAS BELONGING TO DIFFERENT AUTHORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="authors-of-the-uncommented-karikas.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. AUTHORS OF THE UNCOMMENTED KARIKAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="patanjali-author-of-uncommented-karikas.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. PATANJALI, AUTHOR OF UNCOMMENTED KARIKAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="authors-of-the-commented-karikas.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. AUTHORS OF THE COMMENTED KARIKAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="method-of-patanjali-s-great-commentary.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. METHOD OF PATANJALI'S GREAT COMMENTARY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="authors-of-karikas-with-imperfect-comment.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. AUTHORS OF KARIKAS WITH IMPERFECT COMMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="paribhashas-mentioned-by-patanjali.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. PARIBHASHAS MENTIONED BY PATANJALI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jnapaka-nyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. JNAPAKA.—NYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="collections-of-paribhashas.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. COLLECTIONS OF PARIBHASHAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="paribhashas-of-patanjali.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. PARIBHASHAS OF PATANJALI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-oldest-paribhashas-anterior-to-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. THE OLDEST PARIBHASHAS ANTERIOR TO PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="meaning-of-jnapaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. MEANING OF JNAPAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="relation-between-jnapaka-and-paribhasha.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. RELATION BETWEEN JNAPAKA AND PARIBHASHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="paninikatyayanapatanjali.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. PANINI—KATYAYANA—PATANJALI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-varttikas-of-katyayana.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. THE VARTTIKAS OF KATYAYANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mahabhashya-of-patanjali.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. THE MAHABHASHYA OF PATANJALI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronological-relation-between-panini-and-katyayana.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. CHRONOLOGICAL RELATION BETWEEN PANINI AND KATYAYANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="india-ekatara-vangmaya-t-wangmaya-vishkiravikira.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. INDIA.—EKATARA.—VANGMAYA.—T-WANGMAYA.—VISHKIRA—VIKIRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vishkira-vikira-ascharya-bhakshya-bhojya.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. VISHKIRA.—VIKIRA.—ASCHARYA.—BHAKSHYA.—BHOJYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="obsolete-words-in-panini-arantaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. OBSOLETE WORDS IN PANINI.—ARANTAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vajasaneyi-samhita-satapatha-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. VAJASANEYI-SAMHITA.—SATAPATHA-BRAHMANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="old-brahmanas-weber-s-gloss-on-a-varttika-to-iv-3-105.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. OLD BRAHMANAS.—WEBER'S GLOSS ON A VARTTIKA TO IV. 3, 105
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="weber-s-gloss-on-a-varttika-to-iv-3-105.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. WEBER'S GLOSS ON A VARTTIKA TO IV. 3, 105
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-real-varttika-to-iv-3-105.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. THE REAL VARTTIKA TO IV. 3, 105
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-real-meaning-of-the-varttika-to-iv-3-105.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. THE REAL MEANING OF THE VARTTIKA TO IV. 3, 105
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="modern-brahmana-and-kalpa-works.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. MODERN BRAHMANA- AND KALPA-WORKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="upanishads-unknown-to-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. UPANISHADS UNKNOWN TO PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atharvaveda-unknown-to-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. ATHARVAVEDA UNKNOWN TO PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="panini-s-view-of-the-date-of-certain-vaidik-hymns.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. PANINI'S VIEW OF THE DATE OF CERTAIN VAIDIK HYMNS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mimansa-and-vedanta-unknown-to-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. MIMANSA AND VEDANTA UNKNOWN TO PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sankhya-and-yoga-unknown-to-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. SANKHYA AND YOGA UNKNOWN TO PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nyaya-unknown-to-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. NYAYA UNKNOWN TO PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vaiseshika-unknown-to-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. VAISESHIKA UNKNOWN TO PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nyaya-and-vaiseshika-unknown-to-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. NYAYA AND VAISESHIKA UNKNOWN TO PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-unnadi-sutras.html" class="md-nav__link">
+<span class="md-ellipsis">
+53. CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-SUTRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-unnadi-sutras-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+54. CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-SUTRAS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="technical-terms-in-panini-s-grammar.html" class="md-nav__link">
+<span class="md-ellipsis">
+55. TECHNICAL TERMS IN PANINI'S GRAMMAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-unnadi-sutras-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+56. CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-SUTRAS (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="patanjali-on-the-technical-terms-of-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+57. PATANJALI ON THE TECHNICAL TERMS OF PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="original-terms-in-panini-s-grammar.html" class="md-nav__link">
+<span class="md-ellipsis">
+58. ORIGINAL TERMS IN PANINI'S GRAMMAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="terms-used-by-panini-and-the-unnadi-sutras.html" class="md-nav__link">
+<span class="md-ellipsis">
+59. TERMS USED BY PANINI AND THE UNNADI-SUTRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-unnadi-sutras-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+60. CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-SUTRAS (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-unnadi-list.html" class="md-nav__link">
+<span class="md-ellipsis">
+61. CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-LIST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-unnadi-list-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+62. CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-LIST (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="panini-s-view-of-unnadi-words.html" class="md-nav__link">
+<span class="md-ellipsis">
+63. PANINI'S VIEW OF UNNADI WORDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-unnadi-list-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+64. CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-LIST (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-unnadi-list-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+65. CHRONOL. RELATION BETWEEN PANINI AND THE UNNADI-LIST (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="anubandhas-of-older-grammarians.html" class="md-nav__link">
+<span class="md-ellipsis">
+66. ANUBANDHAS OF OLDER GRAMMARIANS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="panini-author-of-the-dhatupatha.html" class="md-nav__link">
+<span class="md-ellipsis">
+67. PANINI, AUTHOR OF THE DHATUPATHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-pratisakhyas.html" class="md-nav__link">
+<span class="md-ellipsis">
+68. CHRONOL. RELATION BETWEEN PANINI AND THE PRATISAKHYAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="professor-roth-on-the-age-of-the-pratisakhyas.html" class="md-nav__link">
+<span class="md-ellipsis">
+69. PROFESSOR ROTH ON THE AGE OF THE PRATISAKHYAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="professor-weber-on-the-age-of-the-vajasaneyi-pratisakhya.html" class="md-nav__link">
+<span class="md-ellipsis">
+70. PROFESSOR WEBER ON THE AGE OF THE VAJASANEYI-PRATISAKHYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="professor-weber-on-the-age-of-the-vajasaneyi-pratisakhya-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+71. PROFESSOR WEBER ON THE AGE OF THE VAJASANEYI-PRATISAKHYA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="professor-weber-s-fantastical-story-of-the-letter-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+72. PROFESSOR WEBER'S FANTASTICAL STORY OF THE LETTER A
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-pratisakhyas-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+73. CHRONOL. RELATION BETWEEN PANINI AND THE PRATISAKHYAS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="katyayana-split-into-two-by-professor-weber.html" class="md-nav__link">
+<span class="md-ellipsis">
+74. KATYAYANA SPLIT INTO TWO BY PROFESSOR WEBER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="difference-between-panini-s-grammar-and-the-pratisakhyas.html" class="md-nav__link">
+<span class="md-ellipsis">
+75. DIFFERENCE BETWEEN PANINI'S GRAMMAR AND THE PRATISAKHYAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-pratisakhyas-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+76. CHRONOL. RELATION BETWEEN PANINI AND THE PRATISAKHYAS (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-pratisakhyas-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+77. CHRONOL. RELATION BETWEEN PANINI AND THE PRATISAKHYAS (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="criticisms-of-the-vajasaneyi-pratisakhya-on-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+78. CRITICISMS OF THE VAJASANEYI-PRATISAKHYA ON PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-pratisakhyas-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+79. CHRONOL. RELATION BETWEEN PANINI AND THE PRATISAKHYAS (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="katyayana-s-pratisakhya-anterior-to-his-varttikas.html" class="md-nav__link">
+<span class="md-ellipsis">
+80. KATYAYANA'S PRATISAKHYA ANTERIOR TO HIS VARTTIKAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-historical-argument.html" class="md-nav__link">
+<span class="md-ellipsis">
+81. THE HISTORICAL ARGUMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronol-relation-between-panini-and-the-pratisakhyas-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+82. CHRONOL. RELATION BETWEEN PANINI AND THE PRATISAKHYAS (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vyadi-author-of-the-sangraha.html" class="md-nav__link">
+<span class="md-ellipsis">
+83. VYADI, AUTHOR OF THE SANGRAHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="panini-anterior-to-vyadi-and-the-pratisakhyas.html" class="md-nav__link">
+<span class="md-ellipsis">
+84. PANINI ANTERIOR TO VYADI AND THE PRATISAKHYAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="muller-s-view-of-the-age-of-the-phitsutras.html" class="md-nav__link">
+<span class="md-ellipsis">
+85. MULLER'S VIEW OF THE AGE OF THE PHITSUTRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="analogy-between-the-phitsutras-and-the-pratisakhyas.html" class="md-nav__link">
+<span class="md-ellipsis">
+86. ANALOGY BETWEEN THE PHITSUTRAS AND THE PRATISAKHYAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-phitsutras-posterior-to-the-grammar-of-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+87. THE PHITSUTRAS POSTERIOR TO THE GRAMMAR OF PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronological-relation-between-panini-and-yaska.html" class="md-nav__link">
+<span class="md-ellipsis">
+88. CHRONOLOGICAL RELATION BETWEEN PANINI AND YASKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="katyayana-and-the-discussion-of-the-naikayikas.html" class="md-nav__link">
+<span class="md-ellipsis">
+89. KATYAYANA AND THE DISCUSSION OF THE NAIKAYIKAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronological-relation-between-panini-and-yaska-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+90. CHRONOLOGICAL RELATION BETWEEN PANINI AND YASKA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yaska-on-the-prepositions.html" class="md-nav__link">
+<span class="md-ellipsis">
+91. YASKA ON THE PREPOSITIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronological-relation-between-panini-and-yaska-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+92. CHRONOLOGICAL RELATION BETWEEN PANINI AND YASKA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sakyamuni-not-mentioned-by-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+93. SAKYAMUNI NOT MENTIONED BY PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nirvana-panini-anterior-to-buddha.html" class="md-nav__link">
+<span class="md-ellipsis">
+94. NIRVANA.—PANINI ANTERIOR TO BUDDHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="date-of-the-mahabhashya.html" class="md-nav__link">
+<span class="md-ellipsis">
+95. DATE OF THE MAHABHASHYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="patanjali-on-the-mauryas.html" class="md-nav__link">
+<span class="md-ellipsis">
+96. PATANJALI ON THE MAURYAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="muller-s-view-of-the-date-of-buddha-s-death.html" class="md-nav__link">
+<span class="md-ellipsis">
+97. MULLER'S VIEW OF THE DATE OF BUDDHA'S DEATH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="date-of-the-mahabhashya-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+98. DATE OF THE MAHABHASHYA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="patanjali-wrote-between-140-and-100-b-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+99. PATANJALI WROTE BETWEEN 140 AND 100 B.C.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="patanjali-belonging-to-the-east-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+100. PATANJALI BELONGING TO THE EAST OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhartrhari-on-the-early-history-of-the-mahabhashya.html" class="md-nav__link">
+<span class="md-ellipsis">
+101. BHARTRHARI ON THE EARLY HISTORY OF THE MAHABHASHYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bearing-of-the-investigation-on-the-study-of-sanskrit.html" class="md-nav__link">
+<span class="md-ellipsis">
+102. BEARING OF THE INVESTIGATION ON THE STUDY OF SANSKRIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="traditional-and-grammatical-element-of-hindu-commentaries.html" class="md-nav__link">
+<span class="md-ellipsis">
+103. TRADITIONAL AND GRAMMATICAL ELEMENT OF HINDU COMMENTARIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sanskrit-word-book-of-the-russian-imperial-academy.html" class="md-nav__link">
+<span class="md-ellipsis">
+104. SANSKRIT WORD-BOOK OF THE RUSSIAN IMPERIAL ACADEMY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-present-critical-position-of-sanskrit-philology.html" class="md-nav__link">
+<span class="md-ellipsis">
+105. THE PRESENT CRITICAL POSITION OF SANSKRIT PHILOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dicta-and-critical-principles-of-professor-roth.html" class="md-nav__link">
+<span class="md-ellipsis">
+106. DICTA AND CRITICAL PRINCIPLES OF PROFESSOR ROTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sanskrit-language-under-dr-bohtlingk-s-treatment.html" class="md-nav__link">
+<span class="md-ellipsis">
+107. THE SANSKRIT LANGUAGE UNDER DR. BOHTLINGK'S TREATMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-champions-of-the-worderbuch-professor-kuhn.html" class="md-nav__link">
+<span class="md-ellipsis">
+108. THE CHAMPIONS OF THE WORDERBUCH.—PROFESSOR KUHN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-champions-of-the-worderbuch-professor-weber.html" class="md-nav__link">
+<span class="md-ellipsis">
+109. THE CHAMPIONS OF THE WORDERBUCH.—PROFESSOR WEBER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-champions-of-the-worderbuch-the-climax.html" class="md-nav__link">
+<span class="md-ellipsis">
+110. THE CHAMPIONS OF THE WORDERBUCH.—THE CLIMAX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hidden-reasons-of-the-editor-of-panini.html" class="md-nav__link">
+<span class="md-ellipsis">
+111. THE HIDDEN REASONS OF THE "EDITOR" OF PANINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+112. CONCLUSION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>East India House a Manuscript (No.</p>
+<p>17), formerly belonging the</p>
+<p>Colebrooke, which bore on collection of outer page its the remark:</p>
+<p>"the number,</p>
+<p>RROO,"</p>
+<p>this commentary of Kumarela syllables, in the Eigveda is 2,200 "), and ended on leaf 120 with these words ll " («'«., "the number, of 32 syllables,</p>
+<p>II fJn^«r*rm^^Jrr^ =^100 of the Commentary of Kumarda").</p>
+<p>the book is 2,200;</p>
+<p>end The remark of the title, which differs in its handwriting from the to have been made by a Hindu, who, the book, seems rest with much counted the number exactness, the syllables for the copying of which he had to pay his scribe</p>
+<p>; but certainly come from one with did not conversant</p>
+<p>Sanskrit literature. Nor</p>
+<p>Shaikh who can better opinion entertained the copying this volume—"Samwat</p>
+<p>1643</p>
+<p>1586 finished after Christ), when the sun was progressing south of the equator, autumn during month the the season, light fortnight the</p>
+<p>(October-November), Karttika the</p>
+<p>Benares, city the for</p>
+<p>Devayika</p>
+<p>(Devakiya ?), and perusal the son</p>
+<p>Jani Mahidhara"—or</p>
+<p>Manuscript,—since the writer the his Shaikh have with professes copied the the utmost latter</p>
+<p>;—for faults and neither were the contents accuracy, all of this learned man volume a commentary on the Eigveda, nor would words, and very common have mis-spelt several ones, of his too, own composition, the name and, above of one of the most all, celebrated authors of India.</p>
+<p>In short, the Manuscript in question of the Manava-Kalpacontained no other matter than a portion commentary of Kumarila-Swamin, together with the Sutras, great Mimansa authority.</p>
+<p>MANAVA-KALPA-Sl/TRA.</p>
+<p>remained ritual work, which had thus discovery this under wrong have would times latent designation, all been welcome those engaged of Yaidik study the literahad from doubt ture gained the that interest facts</p>
+<p>I do not know on what grounds, been whether a copy raised,</p>
+<p>Kumarila had and a commentary survived, that as my knowledge never these yet</p>
+<p>Sutras, had, goes, far been spoken of in any European or Sanskrit book. It was but natural, under these circumstances, that I should making think knowledge had obtained generally the to my available, by manuscript editing but, utter disthis examined having appointment, soon perceived, after the belonged written books, that that detail, class may partially made and of which contents out partially seeming but which incorrect that guessed, are hopelessly amouiit restoration text</p>
+<p>Avould require greater their might than could bo permitted conjecture editor, consistent with the respect due to the author of the work itself.</p>
+<p>When, the Manava-Ealpa-Sutras another copy therefore, to be procured, and with the Commentary of Kumarila was not</p>
+<p>I began that the volume possession of to surmise in the A^'hen the East India House was a unique copy rare work, of this with the consent of Professor Wilson, to have resolved, facwas and lithographed</p>
+<p>This simile resolution printed. strengthened the that even text consideration correct would few these</p>
+<p>Sutras only the serviceable scholars who are familiar with this branch of the oldest Sanski'it literature, and that they would able, by the aid they might get from the Mimansa</p>
+<p>Sutras on the Yaidik and other existing ritual, account even works, turn manuscript, this incorrect of the many</p>
+<p>It was strengthened, doubts spite leaves.</p>
+<p>too, by the conviction I entertain, that unique manuscripts, or those with,—every met which which copy are rarely existing literary value much consequently possesses a exceeding that ordinary manuscripts,—aught to be saved from possible casualties mechanical most contrivances, the which, practical</p>
+<p>MANAVA-KALPA-SirTEA. answering the requirements of the case and entailing the least expense, seems to be that which has been used in the production of the present fac-siraile.</p>
+<p>I must, however, confess that after several disappointments trying secure the necessary probably have should aid, been to abandon my compelled plan, had not been able avail myself of talented young the assistance</p>
+<p>Miss lady, Amelia Eattenbury, who, while devoting herself to the study of Sanskrit, came to my rescue, and, with much patience and skill, accomplished the tracing of the original.</p>
+<p>Her work may, indeed, in some parts, be still open to criticism, so far as the exact thickness letters on a few pages of the concerned, some especially those which shortcomings, are noticed in the Errata, be too much insisted upon but I must in that several omissions of Anuswaras or strokes, as fairness state pointed out in the</p>
+<p>Errata, not her but the result are fault, accidents which occurred in transferring the fac -simile stone and such it would could seem, have been wholly defects not, avoided, careful attention which was notwithstanding the paid to the work by the</p>
+<p>Standidge and lithographic printers, Messrs. Co., and, I may add, in spite of the great trouble</p>
+<p>I took myself in revising the proofs on the stones, and in thus combining the work of a Sanskritist with that of an apprentice in lithography. Several sheets which failed to show distinctly some Anuswaras or though transferred parts of the to the letters themselves, stone and cancelled at once but this expeoriginally visible there, ditious process became, by frequent repetition, so little convenient, that I had to submit at last, though reluctantly, to a list of Errata which, however at variance with the notion small, seems to be of a fac-simile.</p>
+<p>whole, however, and the this censure, the severity after tru«t, no must of which, one will see occasion increase, which before the express that the text laid belief, is, when amended</p>
+<p>Errata the not reader the aid list, merely thoroughly the contents representation correct manuscript from which the the copied, but, special</p>
+<p>MANAVA-KALPA-SITTEA. same good specimen</p>
+<p>Sanskrit time, fac-simile manuscript.'</p>
+<p>Of the work have but for the Sanskrit itself I say, little scholars who will take an interest in it are well acquainted with ritual books which bear the the general characteristics of those name of Kalpa-Sutras, and they know, too, that the Manava-Kalpaconnected with Sutras teach the ceremonial the recension old</p>
+<p>The portion of these of the Yajurveda, the Taittiriya-Samhita. Sutras contained the present comprises the fac-simile first or Ydjamdna four books of the whole work:</p>
+<p>the book, first two chapters (from to 54 a, and 54 a to 55 h);</p>
+<p>the second fol.</p>
+<p>the Agnyddhdna<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">1</a></sup><sup id="fnref:p24-2"><a class="footnote-ref" href="#fn:p24-2">2</a></sup><sup id="fnref:p24-3"><a class="footnote-ref" href="#fn:p24-3">3</a></sup><sup id="fnref:p24-4"><a class="footnote-ref" href="#fn:p24-4">4</a></sup><sup id="fnref:p24-5"><a class="footnote-ref" href="#fn:p24-5">5</a></sup><sup id="fnref:p24-6"><a class="footnote-ref" href="#fn:p24-6">6</a></sup><sup id="fnref:p24-7"><a class="footnote-ref" href="#fn:p24-7">7</a></sup></p>
+<p>MAXAVA-KALrA-SUTEA. Chdturmdsya fol. lOG a to 108 «, sacrifices, in six chapters (from from there to the end fol. 109 a, from 1095</p>
+<p>112 a, from from l]3a to 113a, there to 115a, and hence the end).^ That these books are the first portion of the Manava-Sutra results not merely from the matter treated in them, but also from a fact to my cognizance which accidentally came the printing of after the present volume had been completed.</p>
+<p>who engaged</p>
+<p>Professor in writing history</p>
+<p>Miiller, ^ There occur in the text and commentary of these hooks the following words for sacrificial and other acts connected with them: sacrifices,</p>
+<p>^j'iiiyM. ^fi^?rra^</p>
+<p>3i«j*iifM^^), ?rf^ifr»T.</p>
+<p>(^Rrrarr^-</p>
+<p>^-umch</p>
+<p>^^rim-i.</p>
+<p>^frrrr^,</p>
+<p>^fy^iiui,</p>
+<p>^?R5?rra%fs:,</p>
+<p>^?Tf«iPm. fjf^, ^5!rf*R^, ^?r«r^^, ^^pj^^tit. ^^nf^, -^^jT^^nrR. ^1^41 ft, wr^-</p>
+<p>^[^T^fTI, 4(WH,</p>
+<p>^K^WUR'HI.</p>
+<p>^^rTSSTftT, ^dmA , -v^y^nm</p>
+<p>, ^tra^xsr,</p>
+<p>^^iftT.</p>
+<p>'Strar^.</p>
+<p>^M&lt;4M»i,</p>
+<p>, •qfw^'Jr. TTfr^, (f^^-R), RaM«t, R tMN^i</p>
+<p>, xn^^t^qr^i, Mr&lt;*ii4«i</p>
+<p>Trfi:-</p>
+<p>"Trar, tj-ra^rsr, ^-</p>
+<p>, n4F4&lt;=h&lt;u!, •qf^w. tt^^^, v^iTxir, ^^RTir, tiR^&lt;ui</p>
+<p>-Pni^f^nTR, fqu^fM ^^^-si. ft^^. f^^, Vv^p^' ttre^^wtw'nw.</p>
+<p>-^T^T^tfr, ifr^^. Tm^^ (^^rf^"), Tm»nf^ift^. in^rf^, t^, fire%TT, jfmw. ^ntiw.</p>
+<p>M.^1«h&lt;ui sicfR-n"«*. wmrW, ^^TreH, t»tf^^ (frrft^), tfl[w^. ^fttr^TR.</p>
+<p>ftT;</p>
+<p>^^ifrarr.</p>
+<p>f^asan,.</p>
+<p>€rflft,</p>
+<p>'fr^n^TR.</p>
+<p>^rxTir-</p>
+<p>^n*ini'i objects incidentally mentioned substances, implements, prayers, for sacrificial referring to them: ^f^ ( Wl^'fNrTf^, Wfl^nt^. '^^IWrf^, TIlMWifM, ^t^-</p>
+<p>MANAVA-KALPA-SUTEA. Yaidik literature, had met among the MSS.</p>
+<p>the</p>
+<p>East India House, which he consulted labour, one (No. 599) which his for bore its end of the Manavathe intimation of being a part Sutras; and when he showed me the MS.,</p>
+<p>I saw at once that was written by the same writer who had copied the original of the present though and smaller fac-simile, similar, less elegant, handwriting, and immediately after he had copied the</p>
+<p>For four books.</p>
+<p>closing words himself first states his 'n^MFMilM, ^T"!^,</p>
+<p>•ici&gt;*Mi'd, 'M^, f^py-mf (T^cin^), f^, 5T^, vpJT, ftrs^, "g^ o^), (^»), ftT!^, -gwN, ^^&lt;iN«i, wtm, iraT,</p>
+<p>TrrfHrflcr, irrWTH,</p>
+<p>^tff,</p>
+<p>(^r^fhrr^). tf^^^ftftr), tfci;,</p>
+<p>^irrrg'«ii,</p>
+<p>'si^ra:,</p>
+<p>'skt^, irniT,</p>
+<p>'an^rrf^,</p>
+<p>-sTrar, lt%^. flT^;</p>
+<p>ff^^JlT.</p>
+<p>"/ sacrificial acts,</p>
+<p>^fJJJT.</p>
+<p>irfrpRT. %ft,</p>
+<p>Mi^t^, "^rTRT^IT. asterisms, etc.:</p>
+<p>&lt;^ PiJ Uj I &lt;* I »!)'</p>
+<p>for priests, sacrificer, etc. : ^n^^( ^|m4«1). WfhT. W^TRf^^, derivatives): ^rf^, ^f^^- divinities {and their for</p>
+<p>MANAVA-KALPA-SUTRA.</p>
+<p>&lt;' the fifth part of the Agnishtoma book that he finished copying of the Manava-Sutra, Samwat 1643 after Christ), when</p>
+<p>(or 1586 sun was the progressing north the the winter equator, during season, the month Pausha the light fortnight cember-January), the lunar the fifteenth day, city Benares "</p>
+<p>and the next succeeded by immediately syllable, blank in the MS., makes it probable that he wrote this portion, for the perusal of the son of Mahidhara. too,</p>
+<p>His conscience, however, seems have more been regarding the sensitive which accuracy with he had performed end the his task, of the Agnishtoma portion, since he makes it was than before, a very touching and appeal the indulgence the reader, even modest enough amongst count himself the scribes of limited intellect.^</p>
+<p>The contents manuscript, the this latter description viz.,</p>
+<p>Agnishtoma the five Adhyayas,* now, explain rites too, the meaning our MS.</p>
+<p>concluding words</p>
+<p>120 h)</p>
+<p>of the</p>
+<p>(fol. ffhr, iJMl'Jl (l-SllfM), ^ff5[frT, ^iMi»ig. wt^^ ( wfTghf). w^. ^^.</p>
+<p>i^^yfd, ^r^fi; (wr^), it^' ^NrR^isr.</p>
+<p>, €t%r^w. R&lt;&lt;i^ji4- ^ I subjoin a literal copy of the last page (37) of this MS. with all the faults, which will give some idea of the unhappy fate of these</p>
+<p>Mdnava-Siitras in the hands of their</p>
+<p>II ^if^ '^^Tgi" ^</p>
+<p>TTTf^ Rll^fi 'T^ ignorant transcriber ?m ^Yfr ^ ^^t^ ii ^ar^tfH t^rf^ ^nrR</p>
+<p>II ^^biiiiNidiR fwjfjrraj</p>
+<p>*&lt;i«fj'!*ri fH ^ ^rm »t&lt;^HwtW: ^R &gt;nvi«n*i ^t^T 1 ^^T^ %^^R^</p>
+<p>II R</p>
+<p>I ^^ t^wpfr ft f^ 5^: ^^Tf§^:</p>
+<p>ii % ^f% i MP&gt;aiK&lt;</p>
+<p>H 4(1*11^ ^thj^ %iT!fr^cff*i^mNi^Ti^:</p>
+<p>%x(cinTra^i^: ^ v;^^ qlN*ll^ ^4M^</p>
+<p>11 WT</p>
+<p>=hini«H*d'=ti</p>
+<p>*Tl&lt;S-s!ldl4| ii ^n^^fw ^^rlwt-</p>
+<p>Rift(d4&lt;</p>
+<p>ii w i frm Mif^m M^M*i*[*s 5^raOT%f% ii ^^rar^^r^: ^ ^FHTT ^ ^^jittt:</p>
+<p>I M sii^misb^fir ^ iftfrr</p>
+<p>W5{IM:</p>
+<p>Q. ^^Nmi!</p>
+<p>*'^'* ^^^ piece of scholar-</p>
+<p>I 10</p>
+<p>TJfT TIT ^^T^TP'^^T^'</p>
+<p>II ^TWT: M " ship is added in a diiFerent hand</p>
+<p>II 4A^^-4<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">8</a></sup></p>
+<p>THE COMMENTARY OF KUMA'ETLA. in'Wt'Wr^ ^^ (which ought be irR^»), for they clearly treating on the Soma point rites, which contimiation, conthe MS. tinuation given</p>
+<p>599, as the of the text far this MS. does not contain any further com- Sutras goes, though mentary of Kumarila.</p>
+<p>The text of the</p>
+<p>Sutras in our MS.</p>
+<p>first four books of the unhappily, only fragmentary.</p>
+<p>Sometimes, but</p>
+<p>Sutra rarely, is given in full before the gloss of Kumarila for the most part, however, the copy of the text, as is the case with many manuscripts of Commentaries on Sutras, starts from the assumption that the reader possesses a MS. which contains the words of the Sutra, and to them by merely giving the first and the last word refers</p>
+<p>Now and the sentence which is the subject of the commentary.</p>
+<p>some further words</p>
+<p>Sutra emerge from of the then, it true, gloss of Kumarila, but, though to understand the possible it would be the purport of his comment, task try fruitless full detail of the text, since much to construe from it the of the latter is left unnoticed, as requiring, apparently, no gloss.</p>
+<p>The interest connected with the present volume centres, therefore, chiefly in the commentary of Kumarila, and in the fact itself that it is this great Mimansa writer who composed a commentary on the</p>
+<p>Manava-Siitras of the</p>
+<p>Taittiriya-Samhita.</p>
+<p>For, since in literature, commentaries on Avorks which involve Sanskrit scienwritten by belief were, convictions or religious rule, tific alone who shared in convictions or meant defend those these matter significance that celebrated this belief, this representative of the Mimansa doctrine, who lived before Sankara, the commentator of the Yedanta-Sutras,' should have attached his remarks to a Sutra belonging to the Black-Yajus School.<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">9</a></sup></p>
+<p>THE MrMANSISTS.</p>
+<p>That this circumstance cannot be accidental is rendered probable by</p>
+<p>Kumarila quotes on two occasions collateral facts.</p>
+<p>(fol. 14 a and 85 b)</p>
+<p>the opinion of Sabara-Swamin on passages in the Sutras, and as it is not the commentary of this author on the Jaimini- Sutras to which he refers, his quotation can only imply that Sahara had composed, besides, a gloss either on the Manava-, or on other</p>
+<p>Sahara, however, is, like Kumarila whom Sutras of the same school. he preceded, one of the principal authorities of the Mimansa philo-</p>
+<p>Madhava also, the commentator on the Yedas, who may be sophy.^ considered as the last writer of eminence on the Mimansa, composed or indited a commentary on another Sutra work of the Taittiriya-</p>
+<p>Of commentators on other Samhita,</p>
+<p>Sutra of Baudhayana.</p>
+<p>the Sutras of the Black-Yajur-veda I do not speak, since they have not attained a prominent rank among</p>
+<p>But it ought the Mimansists.</p>
+<p>to be the hand, neither the not unnoticed, other that left Kalpa works connected with the Kigveda, nor those belonging to the Sama-, or White-Yajur-veda, had commentators who, at the same time, wrote Mimansa works.</p>
+<p>It would seem, therefore, and I shall have to advert this more</p>
+<p>Kalpathe point appropriate that detail place, the countenanced, Sutras</p>
+<p>Taittiriya-Samhita represented more tenets and than other of the</p>
+<p>Kalpa-Siitras, the decisions Mimansa philosophers.</p>
+<p>This intimate connection between the two will enable us, then, not merely to remove all doubt, if any to the identity<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">10</a></sup><sup id="fnref:p29-2"><a class="footnote-ref" href="#fn:p29-2">11</a></sup></p>
+<p>AUTHOR OF THE. MAXAVA-KALPA-SUTEA. of the author of the present commentary with the author of the</p>
+<p>Jaimini-^utras,—even if this identity were not Yarttikas on the composition, by his proved by the of Kumarila's peculiar style prose and sloka, by pithy remarks, writing alternately his and it will throw light, too, on the but strong expressions;</p>
+<p>his nature of the commentary itself.</p>
+<p>It is not a commentary in the ordinary sense, merely explaingiving the meaning of the and ing obsolete or difficult words, else than a regular discussion and is often nothing sentences;</p>
+<p>of divergent opinions which were probably expressed refutation</p>
+<p>And the constant use it makes of current in other Kalpa works. Mimansa in their Mimansa parasense, such as apurva^ terms, mapiirva, uha, bddha, to which may be added also, vidhi, anuvdda,</p>
+<p>(mantrabheda^ arthavdda^ purushartha^ hheda vdJcya-</p>
+<p>Jcratwartha^ hheda), on account of the frequent application these latter words in the Mimansa writings,—impresses on the discussions of find a Mimansa reasoning. Kumarila the stamp full though</p>
+<p>There which deserves mention, is one special fact</p>
+<p>In the only an present work. it has indirect bearing the the question whether the</p>
+<p>Jaimini</p>
+<p>10-12, treats of Sutras, as the Veda Kalpa works have the same authority not;</p>
+<p>whether they must ascribed divine other terms, human authorship, and decides in favour of the latter alternative. Kumarila, in his Yarttikas on this chapter, gives instances of the of several authors which would fall under this works category he names, in the course of his discussion, the Sutras of Baudhayana, Yaraha, Masaka, Aswalayana, Yaijavapa, Drahyayana, Latyayana, Katyayana, and Apastamba; but though his imply ccetera^'' that he did not intend a complete give certainly list, not have named the Manava-Sutras, remarkable that he should he makes which commented upon, more he has especially of Manu.</p>
+<p>the Dharmasastra reference</p>
+<p>Sahara, also, his predecessor, who mentions, in his Bhashya on the same Sutras of Jaimini, the Masaka-, Hastika-, and Kaundinya- Kalpa-Sutra, does not speak of the Manava.</p>
+<p>And, to conclude, the same omission strikes us in the Jaiminiya-nyaya-mala-vistara of</p>
+<p>AUTHOR OF THE MjKNAVA-KALPA-SUTRA. Madhava, who names the Baudhayana-, Apastamba-, Aswalayana-, and Katyayana-Zalpa-Stitras, but makes no allusion to our work.</p>
+<p>It may and even that Kumarila wrote probable, the Manaya - Kalpa - Sutra had his gloss finished after his Yarttikas on</p>
+<p>But the</p>
+<p>Sutras of Jaimini.</p>
+<p>circumstance this alone cannot account this Kalpa work from for the omission of offer any explanation of nor his Varttikas, does the general other renowned writers in regard the the silence Mimansa philosophy.</p>
+<p>silence must be the sought believe that reason for this and legendary in the decision of Jaimini, in the character for</p>
+<p>Manu,</p>
+<p>Kalpa the reputed author our work.</p>
+<p>the</p>
+<p>Sahara, Manu was doubt viewed time already his same which countrymen appears the light the his name but Dharmasastra distinctly not that bears professes to be the immediate work of Manu himself, and, consequently, could be safely alluded</p>
+<p>This mythical character, however, of Manu results from connected with the legends personage of this name</p>
+<p>Satapathabrahmana and</p>
+<p>Eigveda the the itself.</p>
+<p>the one hand, the that</p>
+<p>Kalpa-Siitras prove, therefore, are, human and eye work, hold the the before reader's name who, than of an god, was, individual less all be more a man, would have been than believed events, might shaken which have the conviction proceeding either was produce, tinged the doctrine which intended propounders with a hue heresy which certainly neither the nor Madhava meant impart nor Kumarila, his Sahara, evade appeared commentary.</p>
+<p>Probably, safer therefore, this awkward illustration of the human character of a</p>
+<p>Sutrakara, of a more tangible and satisfied with instances less and to be delicate kind.</p>
+<p>our point of view, however, and I conclude from the</p>
+<p>From is no reason of the Mimansists there themselves, point of view</p>
+<p>Sutras, was as present to doubt that a Manu, the author of the much a real personage as Baudhayana and the other</p>
+<p>Siitrakaras</p>
+<p>I can no more to a superhuman dignity. who were never raised</p>
+<p>DATE OF THE MANAVA-KALPA-SUTEA.</p>
+<p>this Manu, see a valid argument doubting the existence of for name would because mean, thinking his etymologically, a man,"</p>
+<p>and because mythology being, has this character lent of the human called Manu, than the there father race, also</p>
+<p>Brahmana would doubting the the existence for real merely because they bodily the ascribe their origin caste,</p>
+<p>And as to the name of Manu (man) Creator of the World, itself, it does not seem more or even more strange than other striking proper names in the Yaidik time;</p>
+<p>the proper than, for instance, names Prana, life ; Eka, one;</p>
+<p>or Anyatara, either of two</p>
+<p>Itara, Panchan, /ye;</p>
+<p>Siras, head ; Loman,</p>
+<p>Saptan, seven ; Ashtan, eight;</p>
+<p>Yindu, drop^ etc. hair;</p>
+<p>to the Manava-Kalpa-Sutras, even approxiassign a date is a task I am incapable though, judging mately, of performing;</p>
+<p>it may seem plausible from the contents of this work, assert of Baudhayana and that they are more recent than the</p>
+<p>Sutras</p>
+<p>But I have not any means of asolder than those of Apastamba. certainiag when these latter works were composed.</p>
+<p>It may to add that they were however, superfluous not, or, at least, not so much preceding his either younger than Panini time as to be ranked by him amongst the old Kalpa works.</p>
+<p>Eor of his grammar he states that the names in an important Sutra of old Kalpa works are formed with the it follows affix therefore that none of the works cf this kind, which are likely to be stm in existence, and amongst them the Manava-Kalpa-Sutras,</p>
+<p>And when are, from Panini's point old Kalpa works.'</p>
+<p>of view, I express the opinion that there is no tenable ground for assigning so recent a date as that which has been given to him, to Panini viz., the middle of the fourth century before Chi'ist, but that there he preceded the contrary a presumption time the that of the founder of the Buddhistic creed,—I have advanced as much,<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">12</a></sup></p>
+<p>MULLEE ON THE INTRODUCTION OF "WRITING. or as as, I believe, can be safely advanced on the date of little, the present Kalpa -work.</p>
+<p>After lines were written I received the foregoing</p>
+<p>Professor Max</p>
+<p>^^ History so far</p>
+<p>Miiller's of Ancient Sanskrit</p>
+<p>Literature, the Brahmans the primitive illustrates</p>
+<p>(1859)."</p>
+<p>religion To acknowledge the merits of this work, which shows the great importance of the religious development of India to acknowledge it throws on the of Hindu literature, the light obscurest parts and the comprehensive learning it has brought to bear on many an intricate topic connected with the rise and progress of Hindu grammar, law, and theology, must be the first and not the least</p>
+<p>Sanskrit, and more gratifying feeling of every one interested in philology,' The this new in Vaidik greater, however, especially editor of the Eigveda the more claim of the our gratitude, his work impose on us the duty of examining, among does the topics of which those which seem to require additional treats, evidence they can having before considered attained definite settlement.</p>
+<p>I take advantage of this opportunity, therefore, to re-open the discussion on two points, which seem to me to fall under this predicament, especially as they concern every work literature, and equally bear on the present ritual of the Yaidik</p>
+<p>I mean book.</p>
+<p>the question of the introduction of writing into and of Yaidik general question of the chronology India, ^ the works.^</p>
+<p>Miiller's view on the first of these questions contained</p>
+<p>(p. 524): "If writing came in towards the the following words</p>
+<p>History, p. 497—524.<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">13</a></sup><sup id="fnref:p33-2"><a class="footnote-ref" href="#fn:p33-2">14</a></sup></p>
+<p>MULLER ON THE INTRODUCTION OF WRITING.</p>
+<p>it would no doubt be applied latter half the Sutra period/"</p>
+<p>the hymns and Brahmanas the same time to reducing time, however, we are bound written form.</p>
+<p>Previously to that the immense collection of the hymns, and to maintain that the mass of the Brahmana literature, were preserved by means of oral tradition only ;" and (p. 507)</p>
+<p>\: "But there are stronger arguments alleged by him, arguments than the pp. 497-507), these</p>
+<p>(viz., and to prove before the time</p>
+<p>Panini, before the that, first of Buddhism literary purposes spreading writing</p>
+<p>India, for</p>
+<p>If writing had been known was absolutely unknown.</p>
+<p>to Panini, some of his grammatical terms would surely point to the graphical</p>
+<p>I maintain that there is not a single word in appearance of words.</p>
+<p>terminology which presupposes the existence of writing Panini' s etc."</p>
+<p>Miiller maintains, therefore, that not merely lefore the time of unknown writing was and Panini, but to Panini himself,</p>
+<p>" Panini lived in the middle of the fourth according to his view, it would follow that, according century B.C.'' (pp. 245, 301 to him, India was not yet in possession of the most useful of arts at the time when Plato died and Aristotle flourished.</p>
+<p>cannot, look upon this</p>
+<p>I must not, and that I could confess assertion otherwise than as a splendid paradox, which, it is true, makes up for its want of power of convincing by the ingenuity is supported, and the interest which of the defence with which may be derived from the extraneous matter it has brought to its and, had I happened to read this chapter before the rest, I aid; should probably have thought that the idea of conceiving India without reed and ink untU, or after, Panini's death, did not originate with Miiller before the close of his learned work, and then only that it were, its merits by some extraordinary feat. he might crown, as But though justice requires me to admit that such is not the case, —that, on the contrary, the same opinion pervades the earlier por-<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">15</a></sup></p>
+<p>CIVILIZATION OF ANCIENT INDIA. tions of his book,'^ I must still say that it does not seem to have taken root in his mind with that strong conviction vrhich produces an impression on others, for it appears psychologically doubtful that an author, having that conviction, could even metaphorically speak of the " prayer4oo7f" of the Hotris (pp. 187, 473), or say that Katyayana, whom he defines as " the contemporary of Panini" (p. 138, and</p>
+<p>^^ writes in the Bhashya"</p>
+<p>^^ wrote the elsewhere),</p>
+<p>138), Varttikas"</p>
+<p>^^ writes prose"</p>
+<p>148), that</p>
+<p>229), could call the Sutrakaras "writers of Sutras'' (p. 215).</p>
+<p>civilized people who one, I believe, will easily imagine at the time of the Mantras (the period prior to that of the Sutras and Brahmanas), were such as to possess " arts, sciences, institutes, and vices golden ornaments, civilized mail, coats life, weapons the use musical offence, precious metals, instruments, and employment the fabrication the cars, the needle knowledge drugs and the the antidotes, medicine, and computation practice of the time divisions of a minute extent, including repeated allusions seventh the season or intercalary month" .... and again, "laws of property," " laws of inheritance, and of simple contract, or buying and ing," '*—^having a civilization which Professor Wilson characterizes sellin the preface to his excellent Translation of the Eigveda (vol.</p>
+<p>as " differing all, from that in which they p. xvii), if at little, at Alexander's invasion,"—no were found by the Greeks one, I believe, will easily imagine a people in such a state of civilization unacquainted with the art of writing, though no mention of this art '^ E.g. p. 137, " the rules of the Pr&amp;tis3,kyas were not intended for written literature f" p. 200, note, " the question whether the Hindus possessed a knowledge of the period, will have to be discussed hereafter ;" p. 302, art of writing during the Sutra "if we remember that in literary works not in writing"</p>
+<p>these old times did exist<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">16</a></sup><sup id="fnref:p35-2"><a class="footnote-ref" href="#fn:p35-2">17</a></sup><sup id="fnref:p35-3"><a class="footnote-ref" href="#fn:p35-3">18</a></sup></p>
+<p>PERSIAN INSCRIPTIONS.-YAVANANI'.</p>
+<p>And is it really plausible that be made iu the hymns to the gods.</p>
+<p>greatest grammarian of India even 600 or 700 the years later, composed a most artificial and most scientific system of grammar, tool which might have assisted utterly ignorant of the simplest to realize an advanced it be possible him in his work?</p>
+<p>Should stage of social development without a knowledge of writing, then arts, sciences, measures, to the is needless, of course, to refer and coins mentioned in the Sutras of Panini;</p>
+<p>yet I will advert, of these preliminary remarks, to one within the limits fact, least, which it may be as well not to overlook.</p>
+<p>We know from Herodotus that Darius, the son of Hystaspes, subdued the Hindus ;^^ and we have inscriptions of this king himself which tell us that amongst the nations subdued by him were the Gadara and Hidhu or the Gandharas, and the peoples living</p>
+<p>Could Panini, therefore, who was on the banks of the</p>
+<p>Indus.'" a native of Gandhara, had he lived as Miiller supafter Darius, case, have remained ignorant that the the fact poses writing was known in Persia ? And if not, would he not, in composing his work, have profited by this knowledge, provided, of course, art, independently that he was not acquainted previously with this of his acquaintance with the Persian alphabet ?</p>
+<p>This question is believe, by a word which the subject answered, however, of one of his special rules (IV. 1, 49), the word yavandni, explained the " writing of the meaning</p>
+<p>Katyayana and</p>
+<p>Patanjali</p>
+<p>Both "Weber and Miiller mention this word, the former Yavanas."</p>
+<p>" the writing of the Greeks or Semites as meaning</p>
+<p>(Ind.</p>
+<p>opines, of the Greeks alone (IV. 89) ; the or, as he later p. 144), latter (p. 521) " a variety of the Semitic alphabet, which, previous and previous</p>
+<p>Panini, became</p>
+<p>Alexander, the type of the</p>
+<p>It would seem to me, that it denotes the writing Indian alphabet."</p>
+<p>Persians, and probably the cuneiform writing which was of the known already, before the time of Darius, and is peculiar enough different enough from the alphabet of the its appearance, and<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">19</a></sup></p>
+<p>LiriKARA. Hindus, to explain the fact that its name called for the formation of a separate word.</p>
+<p>While I intend to address myself now to the special arguments offered by the theory that writing was unknown</p>
+<p>Miiller, for Panini, I find myself, as it were, arrested by his own words for, after having proposed his reasons in support of this theory (from page 497 to page 520), he makes the following remark on the word</p>
+<p>\:—" This lipikara, " a writer or engraver," which I quote in full last word is an important word, for is the only word lipikara of Panini which in the</p>
+<p>Sutras legitimately adduced can prove that Panini was acquainted with the art of writing.</p>
+<p>Whether teaches the formation word, of this iii.</p>
+<p>only word which can adduced such the legitimately for</p>
+<p>But shall have examine.</p>
+<p>even the supposition proof,</p>
+<p>I must really of the whole question the purport that discussion, if Miiller himself admits that Panini would have pointed this word had been defend himself his task llpilcara against the imputation of being ignorant the art of writing.</p>
+<p>the word For it becomes obviously immaterial whether lipikara in the Sutras,—whether another occurs once or a hundred times similar word be discoverable in his Grammar or not one word fact, and to remove establish the doubt.</p>
+<p>sufficient to clearly all This admission of Miiller, which upsets all he has tried to impress upon our minds, is doubtless very creditable to his candour;</p>
+<p>for it truth, and fully confirms our faith in shows his wish to elicit the</p>
+<p>I may what he the end says essay is possible his have overlooked some words in the Brahmanas and Sutras, which would prove the existence of written books previous to Panini.</p>
+<p>But is not from any wish since he suppress them."</p>
+<p>to invalidate by a single word the conclusion has not even tried necessarily follows from it would be which admission, like this to prove what to Athens if I endeavoured carrying owls sufficiently proved already by himself.</p>
+<p>of respect</p>
+<p>Nevertheless, I not only out for his will to make may</p>
+<p>I am going but because the observations labour, is much more evidence in Panini than tend to show that there</p>
+<p>INCONCLUSIVE ARGUMENTS.</p>
+<p>not merely that he was solitary word assumption the for this that his Grammar could not even conversant with writing, but application without the have been composed as is now, of written letters and signs.</p>
+<p>is a negative one the absence</p>
+<p>The chief argument of Miiller</p>
+<p>Thus which mean paper, and the of words book, like.</p>
+<p>ink,</p>
+<p>"Where</p>
+<p>Vaidik hymns writing</p>
+<p>497):</p>
+<p>the says thousand hymns to compose known, almost impossible without bringing in some such words as, writing, reading, paper, single allusion in these hymns to</p>
+<p>Yet "there is not one or pen.</p>
+<p>(p. 512) " If we take the anything connected with writing ;"</p>
+<p>modern words writing, not book, paper, ink, ordinary etc., for</p>
+<p>Sanskrit work in any of them has yet been one discovered an argument, such do not think that genuine antiquity."</p>
+<p>to be a conclusive proof.</p>
+<p>generality, can ever be held its is not the purpose of the Vaidik hymns to tell us that pen and ink were known to the Aryas it becomes, therefore, entirely object be mentioned in so prosaic an of chance whether matter them or not,—whether the poets borrow their figures from paper</p>
+<p>The very instances and book, or from the life of the elements. Miiller has adduced from the Psalms will probably leave in every easily have might one's mind songs the impression that these even if they without any damage reputation, their existed, had not contained the three verses which bespeak the scholarship of</p>
+<p>; and the book of Job too, if it had not that literary their authors longing which quotation contained</p>
+<p>Tiappy</p>
+<p>Miiller's that my words were now they were printed written that</p>
+<p>But what with a book !"</p>
+<p>applies poetical songs, avails still greater force in a grammatical work.</p>
+<p>Panini's object record such phenomena of interest from of the language are</p>
+<p>Sometimes the words which belong a grammatical point of view.</p>
+<p>the same time also of historical and his province, will be at that because interest; but does not follow at antiquarian all, a word of the latter category is omitted in his is absent rules,<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">20</a></sup></p>
+<p>DIVISIONS OF SANSKRIT WORKS. from the language also</p>
+<p>; the extreme conclusion would be that is a word of no grammatical interest ; and this conclusion itself, to be correct, would imply that Panini was a perfect author, and did not omit any word or words which ought to have been noticed by him on grammatical grounds.</p>
+<p>"There no word,"</p>
+<p>says</p>
+<p>"for book,</p>
+<p>Miiller, paper, ink, etc., in any Sanskrit work of genuine antiquity" (p. 512). writing, Of lip, "to write,"</p>
+<p>I need say no more, since the base</p>
+<p>I agree with him that the verbs adhi or vach (in the cans.) lipi. which are used in the sense " to read," contain no proof of their applying literally " to to a written work, since the former means go over mentally, to acquire," and the latter " to cause to speak." " I am admit equally willing that the divisions literary works which are frequently met with, such as anuvdkas, prasnas, mandalas, -pathas, vargas, etc., cannot be compared with suldas, such words</p>
+<p>"volumen, volume, bark the inner liber, of a tree</p>
+<p>/Sv^o?, the inner bark of the papyrus or ^t/3Xo?, beech-wood"</p>
+<p>But admit book, cannot</p>
+<p>515).</p>
+<p>that is no word of genuine antiquity meaning book, or there division of book, which cannot be compared with those latter words of the</p>
+<p>One word is indeed supplied by Miiller himcognate languages. self, at the end of his essay;</p>
+<p>it undoes, as it were, all that precedes subject, in the same way as lipikara undid his arguments this against Panini's acquaintance with writing.</p>
+<p>After the words</p>
+<p>I have quoted above, is not from continues (523): "I any wish them,"</p>
+<p>suppress believe,</p>
+<p>Brahmanas were indeed, that the preserved oral tradition but I should claim an acquaintance with only, inclined feel</p>
+<p>And the of writing the authors the there art for</p>
+<p>Sutras. is one word which seems to strengthen such a supposition. find that several of the Sutras are divided chapters, called into a word never of the</p>
+<p>This used the subdivision patalas.</p>
+<p>for Brahmanas,</p>
+<p>Its meaning surrounding skin the covering, it would seem or membrane also used for a tree.</p>
+<p>Thus Pdnini himself says, V. 2, 84, ^ftfT^T^'^ i'^^-</p>
+<p><em>Scan pages 21–39 of the <a href="https://archive.org/details/wg216">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p24-1">
+<p>h&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-2">
+<p>1)</p>
+<p>third on</p>
+<p>(from</p>
+<p>the</p>
+<p>the</p>
+<p>fol.</p>
+<p>106 a);</p>
+<p>and Agnihotra</p>
+<p>(from&#160;<a class="footnote-backref" href="#fnref:p24-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-3">
+<p>5</p>
+<p>the</p>
+<p>fourth</p>
+<p>the</p>
+<p>fol.</p>
+<p>bound</p>
+<p>obseire</p>
+<p>necessary to</p>
+<p>that</p>
+<p>the</p>
+<p>actual</p>
+<p>condition,</p>
+<p>original,</p>
+<p>its</p>
+<p>in length and [Skt.] inches measures [Skt.] inches</p>
+<p>in breadth, with the exception of fol. (&gt;2</p>
+<p>The surplus of margin which</p>
+<p>is 4 inches broad.</p>
+<p>the</p>
+<p>fac-simile</p>
+<p>belongs,</p>
+<p>there-</p>
+<p>The</p>
+<p>the</p>
+<p>binder,</p>
+<p>reducing</p>
+<p>the fore,</p>
+<p>latter.</p>
+<p>the</p>
+<p>leaves</p>
+<p>the</p>
+<p>original</p>
+<p>cut away</p>
+<p>upon</p>
+<p>and</p>
+<p>has</p>
+<p>various</p>
+<p>instances</p>
+<p>encroached size</p>
+<p>stated,</p>
+<p>the</p>
+<p>writing, either portions of letters or even whole</p>
+<p>; which circumstance will account for</p>
+<p>letters</p>
+<p>the marginal the</p>
+<p>defects</p>
+<p>additions</p>
+<p>55, 11a,&#160;<a class="footnote-backref" href="#fnref:p24-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-4">
+<p>a,</p>
+<p>especially,</p>
+<p>fol.&#160;<a class="footnote-backref" href="#fnref:p24-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-5">
+<p>a, 25 a, 26 a, 32 fi, 33 a, 34 a, 48 a, J, 50 i, 52 a, 53 a, 54 a, 58 a, 60 a, 61 a,&#160;<a class="footnote-backref" href="#fnref:p24-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-6">
+<p>a,&#160;<a class="footnote-backref" href="#fnref:p24-6" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-7">
+<p>a, 66 b, 68 a, 70 b, 74 *, 80 *, 81 a, 86 b, 89 b, 107 *, 108 h, 1 13 a.</p>
+<p>Another destructive animal, the white ant, has also added to the work of devastation in the interior of the</p>
+<p>; on the margin of fol. 16 a two strokes ( = ) indicate the MS., but much more rarely</p>
+<p>Towards</p>
+<p>the end eaten</p>
+<p>of the</p>
+<p>especially from</p>
+<p>fol. 90 upwards, the</p>
+<p>portion. original has the appearance of having been smeared or powdered over ; and this carelessness, caused no doubt by putting the leaves together before the writing was dry,</p>
+<p>produced has</p>
+<p>several</p>
+<p>instances</p>
+<p>the</p>
+<p>errors</p>
+<p>the</p>
+<p>fac-simile,</p>
+<p>especially became</p>
+<p>sometimes</p>
+<p>even</p>
+<p>impossible</p>
+<p>tell whether</p>
+<p>dot</p>
+<p>represented</p>
+<p>difficult an original anuswdra</p>
+<p>or a smear.</p>
+<p>I have</p>
+<p>to mention,</p>
+<p>that</p>
+<p>the</p>
+<p>besides,</p>
+<p>leaves</p>
+<p>are bound</p>
+<p>downwards, and the</p>
+<p>original</p>
+<p>to read</p>
+<p>that the same arrangement has been preser'ed in the present work in order not to allow</p>
+<p>it to deviate from the</p>
+<p>its modem prototype. appearance</p>
+<p>There</p>
+<p>good</p>
+<p>reason, however,</p>
+<p>suppose</p>
+<p>ancient Hindus had</p>
+<p>their [Skt.] that the</p>
+<p>the</p>
+<p>leaves</p>
+<p>arranged</p>
+<p>to read in the reverse or upward direction.</p>
+<p>For one liberty which has been taken</p>
+<p>in the fac-simile, I am personally answerable.</p>
+<p>The remark on the outside page, mentioned above,</p>
+<p>its mis-spelling of the name of Kumdrila and with</p>
+<p>its literary error, will not be found this volume</p>
+<p>is filled by the likeness of the god of literary accuracy who</p>
+<p>its place</p>
+<p>in the commencement of the work. is invoked&#160;<a class="footnote-backref" href="#fnref:p24-7" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>Whether the work which is mentioned in the Catalogue of the Sanskrit [Skt.] at Benares, p. 118, under the title [Skt.] (No. 2503) be the same as the Agnishtoma portion of the M4nava-Siitras, I have had no means of ascertaining. The same Catalogue records the existence of the [Skt.] 78, No. 761), but without naming the Commentaiy of Kumdrila.&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>Compare</p>
+<p>Preface</p>
+<p>the</p>
+<p>edition of</p>
+<p>Wilson's</p>
+<p>Sanskrit</p>
+<p>the</p>
+<p>Dictionary,</p>
+<p>first XK'iii seqq. exist, He speaks I may mention, on this occasion, other quotations made by KumAi-ila. several times of other Sdkhis, without, however, specifying them (fol. 9 b, 17 a, 33 a, once even older teachers b, 41 Krdras'dkhd, (fol. etc. etc.), fol. 43 S—44 a, 85 a, Vriddhachdrya, 119 a), of the Vardha Si'itras (fol. (Pdrvdchdryds,&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>a, 935, 1206), the Bhdshyakdra, who is probably the same as Sahara</p>
+<p>(fol. 115 a), the</p>
+<p>(fol. 60 a), BrAhmanabhdshyakdra</p>
+<p>(fol. 60 b, 63 a, 75 b),</p>
+<p>the GrihyabhAshyakdra</p>
+<p>the</p>
+<p>the Yajurveda</p>
+<p>(fol. 75 b)</p>
+<p>he names the</p>
+<p>Bahvrichds (20 a, 23 b) Hdritabhdshyakrit</p>
+<p>a), the Kdthaka</p>
+<p>(fol. 9 a, 98 (fol. 9 o and b), and Ydjurvedika</p>
+<p>b, 67</p>
+<p>b), the</p>
+<p>(fol.</p>
+<p>; and the Sdmaveda (fol. 96) Taittiriyaka (fol. 60 a, 61 b, 66 b), a Brdhmana (fol. 114 b) Manu is usually called by him Sutrakdra or Sutrakrit (e.g: fol. 43 b, 71 b, 75 b, etc., 29 a,</p>
+<p>; other authors of Sutras, Siitrakdrds or Sutrakritas (fol. 38 a, 77 b).&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-2">
+<p>a, 35 b, etc)&#160;<a class="footnote-backref" href="#fnref:p29-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>Pdnini, iv. 3, 105.</p>
+<p>This Sutra is comprised under the head rule iv. 3, 101, which extends as far as 111.</p>
+<p>In the gloss on some of these Slitras the KdsiltA, the Siddh.-k.,</p>
+<p>Calcutta Pandits who composed or compiled the printed commentary, have and the</p>
+<p>arbitrarily,—since introduced the word tJh41*4B in addition to</p>
+<p>hold,</p>
+<p>vTlrtlH' neither indicated by the head rule, nor met with in the Mahdbhashya.&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>Mailer's</p>
+<p>This chapter</p>
+<p>in the Journal of the</p>
+<p>is reprinted</p>
+<p>ii. 1859), with the following note which became ray first</p>
+<p>Society of Bengal (No. Asiatic</p>
+<p>\: " This paper is an extract from a work inducement to treat the matter on this occasion</p>
+<p>Professor MuUer has sent now in the press on the history of ancient Sanskrit literature. it for the Society's Journal in the hope of eliciting some fresh information from European or native scholars in India on the interesting questions which it discusses."&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-2">
+<p>The same, pp</p>
+<p>244, 313, 435, 572.&#160;<a class="footnote-backref" href="#fnref:p33-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>This period extends, according to his views, from 600 to 200 B.C. (p. 244). Tliis date will be the subject of ulterior remarks.&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>remember ' this on p. 362 is difficult, since the theory is propounded p. 497—524] p. 311, "in India, where before the time of PSnini we have no evidence of any written literature, etc.''&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-2">
+<p>See Wilson's Translation of the 9.ig'eda, vol.</p>
+<p>ii. p. xvi.&#160;<a class="footnote-backref" href="#fnref:p35-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-3">
+<p>Ibid. vol.</p>
+<p>iii. p. xvii. /iero. he tovtov; irepnfKwaama^ 'IvBov^ re KaTearpe-yfraTO Aapeio&lt;;, etc. iv. 44&#160;<a class="footnote-backref" href="#fnref:p35-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>Compare Lassen's Ind. Alterth.</p>
+<p>i. 422;</p>
+<p>ii. 112, 113, and the quotations given there.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>Not even lipi ?&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="errata.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: ERRATA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+ERRATA
+</div>
+</div>
+</a>
+<a href="kanda-sutragrantha.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. KANDA.—SUTRA—GRANTHA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. KANDA.—SUTRA—GRANTHA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

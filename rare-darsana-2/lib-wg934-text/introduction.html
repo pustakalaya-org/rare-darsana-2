@@ -1,0 +1,801 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-wg934-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="first-adhyaya.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e059dc87bc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1890 -The Sacred Books Of East Vol 34 Of 50 Vedant Sutras Part 1 Of 3 Commentary Of Shankaracharya (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="first-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIRST ADHYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECOND ADHYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THIRD ADHYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ankara-s-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+^ANKARA'S INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-adhyaya-i-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. I ADHYAYA, I PADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SECOND PADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THIRD PADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. FOURTH PADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-adhyaya-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. SECOND ADHYAYA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. FIRST PADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-pada-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. SECOND PADA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>To the sacred literature of the Brahmans, in the strict i.e. to the Veda, there belongs a certain sense of the term, number of complementary works without whose assistance is, according to Hindu notions, unable to do the student more commit memory.</p>
+<p>than sacred texts all Vedic texts must, in order to be underthe first place stood, be read together with running commentaries such as Saya;zas commentaries on the Sa;^hitas and Brahma^as, and the Bhashyas ascribed to vSarikara on the chief Upaninot by</p>
+<p>But commentaries these themselves shads. conduce full comprehension of the contents of the texts, since they confine themselves to explaining sacred the meaning of each detached passage without investigating its relation to other passages, and the whole of which they</p>
+<p>; considerations of the latter kind are at any rate form part</p>
+<p>The task of taking a comintroduced occasionally only. prehensive view of the contents of the Vedic writings as a whole, of systematising what they present in an unsystematical form, of showing the mutual co-ordination or subordination of single passages and sections, and of reconciling contradictions—which, according to the view of the orthodox commentators, can be apparent only—is allotted to a separate jastra or body of doctrine which is termed Mtmawsa, i. e. the investigation or enquiry kclt efox^, viz. the enquiry into the connected meaning of the sacred texts. Of this Mimosa two branches have to be distinguished, the so-called earlier (purva) Mima^sa, and the later (uttara)</p>
+<p>The Mima^sa.</p>
+<p>former undertakes systematise karmaka^a, of the Veda which i. e. that entire portion action, and concerned with action, pre-eminently sacrificial which comprises the Sawhitas and the Brahma^as exclusive the latter performs the same of the Ara/zyaka portions to the so-called gn&amp;nakanda, service with regard i. e. that the Ara^yaka part of the Vedic writings which includes</p>
+<p>Brahma/zas, and a number of detached portions of the called Upanishads.</p>
+<p>is not action but treatises</p>
+<p>Its subject knowledge, viz. the knowledge of Brahman. At what period these two ^astras first assumed a definite form, we are unable to ascertain.</p>
+<p>Discussions of the nature of those which constitute the subject-matter of the Purva Mima^sa must have arisen at a very early period, and the</p>
+<p>Mima^sa word together with derivatives itself its already employed in the Brahma^as to denote the doubts and discussions connected with certain contested points of</p>
+<p>The want of a body of definite rules prescribing how ritual.</p>
+<p>i. e. how to perform the various sacrifices full act, accordance with the teaching of the Veda, was indeed an it was an urgent one, because practical want, altogether itself on the adhvaryus engaged pressing continually</p>
+<p>And the task of establishing such rules ritualistic duties. was moreover a comparatively limited and feasible one</p>
+<p>; for the members of a certain Vedic .rakha or school had to do no more than to digest thoroughly their own brahma/za and sa/^hita, without being under any obligation of reconciling with the teaching of their own books the occasionally con-</p>
+<p>It was flicting rules implied in the texts of other jakhas. assumed that action, as being something which depends on the will and choice of man, admits of alternatives, so that sacrifice may be performed in different ways by certain members of different Vedic schools, or even by the followers of one and the same sakhL The Uttara Mima^sa-^astra may be supposed to have originated considerably later than the Purva Mima/^sa. the first place, the texts with which it is concerned doubtless constitute the latest branch of Vedic literature. And in the second place, the subject-matter of those texts did not call it was for a systematical treatment with equal urgency, as in no way connected with practice</p>
+<p>; the mental attitude of the authors of the Upanishads, who in their lucubrations on Brahman and the soul aim at nothing less than at definiteness and coherence, may have perpetuated itself through many generations without any great inconvenience resulting therefrom. But in the long run two causes must have acted with ever-increasing force, to give an impulse to the systematic</p>
+<p>The working up of the teaching of the Upanishads also.</p>
+<p>different Vedic</p>
+<p>^akhas no doubt recogfollowers of the nised already early period truth while that, statements regarding the details of a conflicting sacrifice can be got over by the assumption of a vikalpa, i. e. an with such optional proceeding, not regard topics as the nature of Brahman, the it of the relation human soul, the origin of the physical universe, and the like. Concerning them, one opinion only can be the true one, and it therefore becomes absolutely incumbent on those, who the whole body look on of the Upanishads revealed demonstrate their teaching forms contruth, that whole free from addition sistent contradictions.</p>
+<p>all there supervened the external motive that, while the karmaof the Veda concerned only the higher kanda.</p>
+<p>castes brahmanically which constituted enjoins society, sacrificial performances connected with certain certain wards, the ^Tzanaka/^a, as propounding a certain theory of the world, towards which any reflecting person inside outside the pale of the orthodox community could not but position, must soon have become take up a definite object of criticism on the part of those who held different views on religious and philosophic things, and hence stood in need of systematic defence. At present there exists a vast literature connected with the two branches of the Mima^sa. We have, on the one hand, all those works which constitute the Purva Mima/^sa-.yastra—or as it is often, shortly but not accurately, termed, the Mima^sai-astra—and, on the other hand, all those works which are commonly comprised under the name Vedanta-^astra. the head of this extensive literature there stand two collec-</p>
+<p>(i. e. short aphorisms constituting tions of Sutras in their totality a complete body of doctrine upon some subject), whose reputed authors are Gaimini and Badaraya^a.</p>
+<p>There can, however, be no doubt that the composition of those two Xli of Sutras was preceded by a long series of pre-collections paratory literary efforts of which they merely represent the is rendered probable by highly condensed outcome.</p>
+<p>This as by the exhaustive the analogy of other ^astras, as well thoroughness with which the Sutras perform their task of the Veda, and systematising teaching further proved by the frequent references which the Sutras make to</p>
+<p>If we consider merely the the views of earlier teachers. preserved monuments of Indian literature, the Sutras (of the two Mimosas as well as of other ^stras) mark the beginif we, however, take into account what once existed, ning it is at present irretrievably lost, we observe that although they occupy a strictly central position, summarising, on the one hand, a series of early literary essays extending over many generations, and forming, on the other hand, the head spring of an ever broadening activity of commentators as well as virtually independent writers, which reaches down to our days, and may yet have some future before itself. The general scope of the two Mima/^sd-sutras and their relation to the Veda have been indicated in what precedes. A difference of some importance between the two has, how-</p>
+<p>The systematisation of ever, to be noted in this connexion. the karmaka^a of the Veda led to the elaboration of two classes of works, viz. the Kalpa-sutras on the one hand, and</p>
+<p>The former the Purva Mim&amp;^sa-sutras on the other hand. give nothing but a description as concise as possible of the enjoined</p>
+<p>Brahma/zas;</p>
+<p>while latter sacrifices which and discuss general principles establish author of a Kalpa-sutra has to follow, if he wishes to render his rules strictly conformable to the teaching of the Veda. The ^Tzanak&amp;^a of the Veda, on the other hand, is systematised in a single work, viz. the Uttara Mim&amp;^sa or Ved&amp;nta-sutras, which combine the two tasks of concisely stating the teaching of the Veda, and of argumentatively establishing the special interpretation of the Veda adopted in the Sutras. This difference may be accounted for by two reasons. the first place, the contents of the karmaki^rfa, as being of for summaries such as an entirely practical nature, called the Kalpa-sutras, from which all burdensome discussions of</p>
+<p>Xlll method are excluded</p>
+<p>; while there was no similar reason for the separation of the two topics in the case of the purely-</p>
+<p>And, in the second place, theoretical science of Brahman.</p>
+<p>Vedanta-sutras throughout presuppose</p>
+<p>Purva and may Mima/^sa-sutras, dispense with therefore discussion of general principles and methods already established in the latter. The time at which the two Mima^sa-sutras were composed we are at present unable to fix with any certainty a few remarks on the subject will, however, be made later is that common</p>
+<p>Their outward form all the</p>
+<p>Sutras which aims at condensing a given body of called in a number of concise aphoristic sentences, and doctrine mere even detached words often sentences.</p>
+<p>lieu is common Besides the Mima/^sa-sutras this literary form to the fundamental works on the other philosophic systems, sacrifices, on domestic ceremonies, on sacred on the Vedic</p>
+<p>The law, on grammar, and two metres.</p>
+<p>Mima//zsa-sutras occupy, however, an altogether exceptional position</p>
+<p>All Sutras aim at conciseness in point of style.</p>
+<p>that to which this whole clearly the reason species of literary composition owes its existence.</p>
+<p>This their aim they reach by the of all words which can possibly be rigid exclusion spared, by the careful avoidance of all unnecessary repetitions, and, as in the case of the grammatical Sutras, by the employment of an arbitrarily coined terminology which substitutes single syllables for entire words or combination</p>
+<p>At the same time the manifest intention of the of words.</p>
+<p>is to express themselves with as much clear- Sutra writers ness as the conciseness affected by them admits</p>
+<p>The aphorisms indeed excess, but not are often concise otherwise obscure, manifest care of the intrinsically writers being to retain what in a given phrase, is essential and to sacrifice only what can be supplied, although perhaps not without difficulty, and an irksome strain of memory and</p>
+<p>Hence the possibility of understanding without reflection. a commentary a very considerable portion at any rate of the</p>
+<p>Altogether is the case of the ordinary Sutras.</p>
+<p>different two Mima/^sa-sutras.</p>
+<p>There scarcely one single Sutra xiv</p>
+<p>The most without a commentary. intelligible essential words are habitually dispensed with</p>
+<p>; nothing is, for instance, more common than the simple omission of the subject or</p>
+<p>And when here and there a Sutra predicate of a sentence. occurs whose words construe without anything having to be supplied, the phraseology is so eminently vague and obscure that without the help derived from a commentary we should to make out be unable to what subject the Sutra refers. When of the MimaMsaundertaking translate either sutras we therefore depend altogether on commentaries and hence the question arises which of the numerous commentaries extant is to be accepted as a guide to their right understanding. The commentary here selected for translation, together</p>
+<p>5 (to which we with</p>
+<p>Badaraya;za's Sutras shall henceforth confine our attention to the exclusion of Gaimini's Purva Mima;^sa-sutras), is the one composed by the celebrated theologian Sankara or, as he is commonly called, Sankara-</p>
+<p>There are obvious reasons for &gt;£arya.</p>
+<p>this selection.</p>
+<p>.Sankara-bhashya place, represents first called orthodox side of Brahmanical theology which strictly upholds the Brahman or highest Self of the Upanishads as something different from, and in fact immensely superior to, the divine beings such as Vishnu or Siva, which, for many centuries, have been the chief objects of popular worship in advocated by the second place, the India.</p>
+<p>doctrine Sankara is, from a purely philosophical point of view and from the most apart theological considerations, all portant and interesting one which has arisen on Indian soil neither those forms of the Vedanta which diverge from the view represented by Sankara nor any of the non-Vedantic compared with systems can be orthodox so-called Vedanta in boldness, depth, and subtlety of speculation.</p>
+<p>is, as far as we know, In the third place, Sankara's bhashya the oldest of the extant commentaries, and relative antiquity at any rate one of the circumstances which have to be<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">1</a></sup> taken into account, although, it must be admitted, too much weight may easily be attached to it.</p>
+<p>The .Sankara-briashya further is the authority most generally deferred to in India to the right understanding of the Vedanta-sutras, and ever since 5ankara's time the majority of the best thinkers of India have been men belonging his school.</p>
+<p>If in addition to all this we take into consideration the intrinsic wSankara's work which, merits piece philoargumentation and theological sophical apologetics, doubtedly occupies a high rank, the preference here given it will be easily understood. But to the European—or, generally, modern— translator of the Vedanta-sutras with wSankara's commentary another question will of course suggest itself at once, viz. whether or not wSankara's explanations faithfully render the intended</p>
+<p>To the Indian PaWit meaning of the author of the Sutras. of Ankara's school this question has become an indifferent state the case more accurately, he objects one, as he its being looks on authority raised, wSankara's</p>
+<p>When above doubt and standing dispute.</p>
+<p>pressed make good his position he will, moreover, most probably not enter into any detailed comparison of wSankara's comments with the text of Badar^ya^a's Sutras, but will rather endeavour to show on speculative grounds that wSankara's philosophical view is the only true one, whence it of course it accurately represents the meaning of Badafollows that raya/za, who himself must necessarily be assumed to have</p>
+<p>But on the modern investigator, taught the true doctrine. who neither can consider himself bound by the authority of a name however great, nor is likely to look to any Indian system of thought for the satisfaction of his speculative wants, it is clearly incumbent not to acquiesce from the outset in the interpretations given of the Vedanta-sutras—and the Upanishads—by wSankara and his school, but to submit them, as far as that can be done, to a critical investigation. This is a task which would have to be undertaken even if wSankara's views as to the true meaning of the Sutras and Upanishads had never been into doubt on Indian called soil, although in that case it could perhaps hardly be entered Xvi upon with much hope of success</p>
+<p>; but it becomes much more urgent, and at the same time more feasible, when we meet itself with systems claiming to be Vedantic and in India and Upanishads based</p>
+<p>Sutras of the interpretations</p>
+<p>The claims more or less differing from those of 6ankara. of those systems to be in the possession of the right underof the Vedanta standing of the fundamental authorities must at any rate be examined, even if we should finally be compelled to reject them.</p>
+<p>appears already very period that early Vedanta-sutras had come to be looked upon as an authorineglected by any who wished tative work, not to be</p>
+<p>At present, at their own doctrines to the Veda. affiliate any rate, there are very few Hindu sects not interested in showing that their distinctive tenets are countenanced by</p>
+<p>Owing to this the commentaries Badarayazza's teaching.</p>
+<p>of time become very have course</p>
+<p>Sutras it is at present impossible to give a full and numerous, and accurate enumeration even of those actually existing, much referred to and quoted.</p>
+<p>Mr. Fitz-Edward of those less Hall, in his Bibliographical Index, mentions fourteen commentaries, copies of which had been inspected by himself. Some among these (as, for instance, Ramanu^a's Vedantasara, No. XXXV) are indeed not commentaries in the strict sense of the word, but rather systematic expositions of the doctrine supposed to be propounded in the Sutras;</p>
+<p>but, on the other hand, there are in existence several true commentaries which had not been accessible to Fitz-Edward Hall. It would hardly be practical—and certainly not feasible in this place—to submit all the existing bMshyas to a critical</p>
+<p>All we can do here is to single out one or enquiry at once. a few of the more important ones, and to compare their interpretations with those given by 5ankara, and with the text of the Sutras themselves. The bhashya, which in this connexion is the first to press itself upon our attention, is the one composed by the famous Vaish^ava theologian and philosopher Ramanu^-a, who</p>
+<p>The Ramasupposed to have lived in the twelfth century. nu^a or, as it is often called, the Sri-bh&amp;shya appears to be</p>
+<p>XV11 oldest commentary extant next</p>
+<p>.Sankara's. further to be noted that the sect of the Rdmanu^-as occupies a pre-eminent position among the Vaish^ava sects which themselves, in their totality, may claim to be considered the most important among all Hindu sects.</p>
+<p>The intrinsic value is— as</p>
+<p>6ri-bhashya moreover every student of the quainted with it will be ready to acknowledge—a very high one it strikes one throughout as a very solid performance due to a writer of extensive learning and great power of argumentation, and in its polemic parts, directed chiefly against to be the school of Sankara, it not unfrequently deserves</p>
+<p>And in addition to all this it shows called brilliant even. evident traces of being not the mere outcome of Ramanu^a's on an old and weighty views, but individual of resting tradition. This is clearly of the greatest importance.</p>
+<p>latter point If it could be demonstrated or even rendered probable only oldest bhashya which we possess, that the i.e. the vSanuniform kara-bhashya, and represents uninterrupted interval between Badaraya^a, tradition bridging over the the reputed author of the Sutras, and Sankara</p>
+<p>; and if, on it could be shown that the more modern the other hand, supported but bhcishyas are not old are tradition, nothing more than bold attempts of clever sectarians to force an old work of generally recognised authority into</p>
+<p>; there would certainly the service of their individual tenets be no reason for us to raise the question whether the later bhashyas can help us in making out the true meaning of</p>
+<p>All we should have to do in that case would be the Sutras. to accept Sankara's interpretations as they stand, or at the to make all possible, by a utmost to attempt if at out, careful comparison of Ankara's bhashya with the text of the Sutras, whether the former in all cases faithfully represents the purport of the latter. In the most recent book of note which at all enters into the question as to how far we have to accept 5ankara as a guide to the right understanding of the Sutras (Mr. A. Gough's Philosophy of the Upanishads) the view is maintained (pp.</p>
+<p>ff.) that Sankara is the generally recognised expositor 239 Xvili of true Vedanta doctrine was handed doctrine, that that down by an unbroken series of teachers intervening between him and the Sutrakara, and that existed from the there beginning only one Vedanta doctrine, agreeing in all essential points with the doctrine known to us from vSankara's</p>
+<p>Mr. Gough undertakes to prove this view, firstly, writings. by a comparison of Ankara's system with the teaching of</p>
+<p>; and, secondly, by a comparison the Upanishads themselves of the purport of the Sutras—as far as that can be made out independently of the commentaries—with the interpre-</p>
+<p>To both these points of them by vSankara. tations given we shall revert later on.</p>
+<p>Meanwhile, I only wish to remark if we could show concerning the former point that, even all the Upanishads propound one and with certainty that the same doctrine, there yet remains the undeniable fact of our being confronted by a considerable number of essentially differing theories, all of which claim to be founded on</p>
+<p>And with the Upanishads.</p>
+<p>regard to the latter point as we have have say present long for that, us, we bhashya only before are naturally vSarikara's</p>
+<p>Sutras — which, taken by theminclined find selves, are for the greater part unintelligible—the meaning which them vSankara while ascribes reference other bhashyas may not impossibly change our views once.— Meanwhile, we will consider the question as to the unbroken uniformity of Vedantic from another tradition whether point view, enquiring not viz. Sutras themselves, and the 5ankara-bhashya, furnish any indications of there having existed already at an early time essentially different Vedantic systems or lines of Vedantic speculation. Beginning with the Sutras, we find that they supply ample evidence to the effect that already at a very early time, viz. the period antecedent to the final composition of the Vedanta-sutras there had present their shape, arisen among of the Vedanta chief doctors differences opinion, bearing not only upon minor points of doctrine, but affecting the most essential parts of the system. addition to Badaraya/za himself, the reputed author of the</p>
+<p>XIX Sutras, the latter quote opinions ascribed to the following</p>
+<p>Atreya, A^marathya,</p>
+<p>Auafalomi, teachers</p>
+<p>Karsh/za^ini,</p>
+<p>Among the passages where Klrakrztsna, (Jaimini, Badari.</p>
+<p>are recorded and condiverging views of those teachers importance.</p>
+<p>three trasted are particular</p>
+<p>Firstly, passage in the fourth pada of the fourth adhyaya (Sutras 5-7), where concerning opinions various teachers characteristics of the released soul are given, and where the important discrepancy is noted that, according to Au^ulomi, is thought (^aitanya), while Caimini its only characteristic maintains that it possesses a number of exalted qualities, and Badaraya/za declares himself in favour of a combination of those two views.—The second passage occurs in the third pada of the fourth adhyaya (Sutras</p>
+<p>7-14), where Gaimini maintains that the soul of him who possesses the lower knowledge of Brahman goes after death to the highest Brahman, while Badari—whose endorsed by opinion vSankara it repairs to the lower Brahman only.—Finally, teaches that is met with third and most important passage in the first adhyaya (Sutras 20-23), where the fourth pada of the discussed why passage certain question Brz'hadara;zyaka Brahman is referred to in terms which are conto the individual soul only.</p>
+<p>applicable strictly nexion therewith the Sutras quote the views of three ancient in which the about individual soul the relation teachers</p>
+<p>(if we to A^marathya</p>
+<p>Brahman.</p>
+<p>According stands accept the interpretation of his view given by *Sankara and soul stands to Brahman Ankara's commentators) the the bhedabheda relation, i. e. it is neither absolutely different it, as sparks are from nor absolutely non-different from fire. Au^ulomi, on the other hand, teaches that the soul is altodifferent from Brahman up to the time when obgether is merged</p>
+<p>; and Klsakr/tsna taining final release finally upholds the doctrine that the soul is absolutely non-in some way which</p>
+<p>Brahman, other from different presents itself as the individual soul. That the ancient teachers, the ripest outcome of whose in the Vedantais embodied speculations and discussions disagreed among themselves points vital sutras, sufficiently proved by the importance passages three</p>
+<p>The one quoted quoted.</p>
+<p>specially significant last authorities—deemed worthy showing that recognised being quoted in the Sutras—denied that doctrine on which the whole system of 5ankara hinges, viz. the doctrine of the absolute identity of the individual soul with Brahman.</p>
+<p>itself, we to the 5ankara-bMshya Turning next there also meet with indications that the Vedintins were divided among themselves on important points of dogma.</p>
+<p>These indications are indeed not numerous</p>
+<p>\: 5ankara does not on the whole impress one as an author particularly anxious to strengthen his own case by appeals to ancient authorities, a peculiarity of his which later writers of hostile tendencies</p>
+<p>But yet more than have not failed to remark and criticise.</p>
+<p>' another/ viz., once Sankara also refers to the opinion of commentator of the Sutras, and in several places Sankara's</p>
+<p>' other</p>
+<p>' meant is the VWtticommentators explain that the k&amp;ra (about whom more</p>
+<p>Those said will shortly). references as a rule concern minor points of exegesis, and hence throw little or no light on important differences of dogma at any but there are two remarks of Ankara's</p>
+<p>The one rate which are of interest in this connexion. made with</p>
+<p>Sutras 7-14 third pada reference</p>
+<p>' some/ he says there, of the fourth adhyaya</p>
+<p>' declare those Sutras, which</p>
+<p>I look upon as setting forth the siddhanta merely the purvapaksha view, state difference opinion which, as we have seen above, affects the important of those who have not question as to the ultimate fate</p>
+<p>Brahman.—And knowledge reached of the highest under vSankara, after having explained at length that the individual soul as such cannot claim any reality, but is identical with Brahman, is real only in so far as adds the following words, 'apare tu vadina^ paramarthikam eva ^aivaw rupam iti manyante asmadiyay ka. ke£it/<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">2</a></sup><sup id="fnref:p24-2"><a class="footnote-ref" href="#fn:p24-2">3</a></sup></p>
+<p>XXI was willing to class under the same category himself and philosophers who—as later times the Ramanu^as and others—looked upon the individual soul as not due to the fictitious limitations of Miy&amp;, but as real in itself ; whatever may be the relation in which they considered it to stand to the highest Self. From what precedes it follows that the Vedantins of the to which Sankara himself belonged acknowledged school existence of Vedantic teaching of a type essentially</p>
+<p>We must now proceed to enquire different from their own. whether the R&amp;manug-a system, which likewise claims to be Ved&amp;nta, and to be founded on the Vedanta-sutras, has any title to be considered an ancient system and the heir of a respectable tradition. It appears that Rdmanu^a claims—and by Hindu writers is generally admitted—to follow in his bhashya the authority of Bodhayana, who had composed on the vrztti</p>
+<p>Thus we read in the beginning of the Sri-bhashya Sutras. (Pandit, New Series, VII,</p>
+<p>' Bhagavad-bodhayana-</p>
+<p>163), kritkm vistir/zam brahmasutra-wztti//z purv&amp;£arya^ samkivyakhyasyante.'</p>
+<p>tanmatanusdre^a kshipus sutrakshara/zi Whether the Bodhayana to whom that vritti is ascribed is to be identified with the author of the Kalpa-sutra, and other works, cannot at present be decided. But that an ancient vrztti on the Sutras connected with Bodh&amp;yana's name actually existed, there is not any reason to doubt.</p>
+<p>Short quotations from it are met with in a few places of the Sri-bMshya, and, as we have seen above, Sankara's commentators state that their author's polemical remarks are directed against the</p>
+<p>In addition to Bodhayana, Ramanu^a appeals to Vnttikara. quite a series of ancient teachers—purvaMry&amp;s—who carried on the true tradition as to the teaching of the Vedanta and meaning the Ved&amp;rthasangraha</p>
+<p>Sutras. —a work composed by R^manu^a himself—we meet in one the enumeration of the following place with authorities Bodhayana, 7anka, Drami^/a, Guhadeva, Kapardin, Bharu^i, and quotations from the writings of some of these are not the Vedarthasangraha, as well as the</p>
+<p>Sriunfrequent Xxii</p>
+<p>The author most frequently quoted is Dramk/a 1 bh&amp;shya. who composed the Dramu/a-bhashya sometimes</p>
+<p>Another writer repeatedly referred to as the bhashyakara.</p>
+<p>is, I am told 2 quoted as the vakyakara</p>
+<p>, to be identified with the 7anka mentioned above.</p>
+<p>refrain from inserting relative age of this place the information concerning the these writers which may be derived from the oral tradition</p>
+<p>From another source, however, we of the Ram^nu^a sect.</p>
+<p>that Drami^a^arya or Dravu/aMrya receive an intimation preceded Sankara his /ikd on Sanin point of time.</p>
+<p>to the .Oandogya Upanishad kara's bhashya</p>
+<p>III,</p>
+<p>10, 4, Anandagiri remarks that the attempt made by his author to reconcile the cosmological views of the Upanishad with the teaching of Smrzti on the same point is a reproduction of the analogous attempt made by the Dravida^arya. It thus appears of the that that special interpretation makes which Ved&amp;nta-sutras with</p>
+<p>Sri-bhashya is not due to innovating views on the part of acquainted R&amp;manu^-a, but had authoritative representatives already</p>
+<p>This latter point, at a period anterior to that of »Sankara. moreover, receives additional confirmation from the relation so-called Ramanu^a in which the stands sect earlier</p>
+<p>What the exact position of Ramanu^a was, and of sects. what nature were the reforms that rendered him so prominent as to give his name to a new sect, is not exactly known at present</p>
+<p>; at the same time it is generally acknowledged that the R&amp;manu^as are closely connected with the or Pa^aratras, who are known to so-called Bhagavatas have existed already at a very early time.</p>
+<p>This latter point is proved by evidence of various kinds ; for our present purpose it suffices to point to the fact that, according to the interpremost authoritative commentators, the of the tation last<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">4</a></sup><sup id="fnref:p26-2"><a class="footnote-ref" href="#fn:p26-2">5</a></sup><sup id="fnref:p26-3"><a class="footnote-ref" href="#fn:p26-3">6</a></sup></p>
+<p>XXIU Sutras of the second p&amp;da of the second adhyaya (Ved&amp;nta-sutras) refer to a distinctive tenet of the Bhagavatas—which tenet forms part of the R&amp;manu^a system also—viz. that the highest being manifests itself in a fourfold form (vyuha) as Vasudeva, Sankarsha^a, Pradyumna, Aniruddha, those four forms being identical with the highest</p>
+<p>Self, the indisoul, the internal organ (manas), and the principle vidual</p>
+<p>Whether those Sutras embody an of egoity (ahank&amp;ra).</p>
+<p>to, as Ramanu^a maintains, approval of the tenet referred so much or are meant to impugn it, as vSankara thinks of the best commentators the in the opinion certain that Bhagavatas, the direct forerunners of the Ramanu^-as, are in the Sutras themselves, and hence must not mentioned only have existed, but even reached a considerable degree of importance at the time when the Sutras were composed. And considering the general agreement of the systems of earlier Bhagavatas and the later Ramanii^as, we have full right to suppose that the two sects were at one also in their mode of interpreting the Vedanta-sutras.</p>
+<p>I am The preceding considerations inclined suffice, think, to show that it will by no means be wasted labour to enquire how Rclmanu^a interprets the Sutras, and wherein he differs from Sankara.</p>
+<p>This in fact seems clearly to be the first step we have to take, if we wish to make an attempt at least of advancing beyond the interpretations of scholiasts to the meaning of the Sutras themselves. A full and two comcomparison views exhaustive mentators would indeed far exceed the limits of the space which can here be devoted to that task, and will, moreover, be made with greater ease and advantage when the complete Sanskrit text of the .SYi-bhashya has been printed, and thus</p>
+<p>But meanwhile made available for general reference. possible, and—as said before—even urged upon a translator of the Sutras to compare the interpretations, given by the two bh&amp;shyakaras, of those Sutras, which, more than others, touch on the essential points of the Ved&amp;nta system *.</p>
+<p>This<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">7</a></sup> Xxiv best be done connexion with a succinct but will full review of the topics discussed in the adhikara^as of the</p>
+<p>5ankara; a review which Vedanta-sutras, according to at Ramanu^a's commentsapart from the side-glances will be guide through and</p>
+<p>Sutras useful vSankara-bhashya.</p>
+<p>Before, however, entering that</p>
+<p>I think it advisable to short sketches of the task, insert philosophical systems of 5ankara as well as of Ramanu^a, which may be to when, referred discrepancies later between the two commentators will be noted.</p>
+<p>In these sketches I shall confine myself to the leading features, and</p>
+<p>Of 5ankara's system we possess not enter into any details.</p>
+<p>it may is more than one trustworthy exposition refer to Deussen's System of the Veddnta, suffice which the details of the entire system, as far as they can be learned from the Sutra-bhashya, are represented fully and faithfully, and to Gough's Philosophy of the Upanishads second which, principally chapter, gives lucid its the Sankara Vedanta, founded on sketch the Sutra-bhashya, the Upanishad bhashyas, and some later writers</p>
+<p>With regard to Ramanu^a's belonging to Sankara's school.</p>
+<p>chief source was, hitherto, the Ramanu^a philosophy our chapter</p>
+<p>Sarvadanra^asa/^graha short sketch about given founded altogether</p>
+<p>Sri-bhashya itself. What the Upanishads opinion</p>
+<p>.Sarikara's teach, follows.—Whatever shortly as reality one</p>
+<p>; there universal being called Brahman or only one truly exists Paramatman, the highest</p>
+<p>This being is of an abso-</p>
+<p>Self. lutely homogeneous<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">8</a></sup></p>
+<p>XXV</p>
+<p>Intelligence or thought is not to be predicated of gn&amp;na). Brahman but its substance attribute, constitutes its Brahman is not a thinking being, but thought itself. is absolutely destitute of qualities; whatever qualities attributes are conceivable, can only be denied of it.—But, if nothing exists but one absolutely simple being, whence of the world by which we see ourselves the appearance in which we ourselves exist as individual surrounded, and beings?—Brahman, the answer runs, is associated with a certain power called Maya or avidya to which the appearance</p>
+<p>This power cannot be called of this entire world is due.</p>
+<p>' being ' ' being is only Brahman it be</p>
+<p>; nor can</p>
+<p>' (sat), for</p>
+<p>* non-being' (asat) in the strict sense, for it at any rate called produces the appearance of this world.</p>
+<p>It is in fact a prin-</p>
+<p>; the undefinable cause owing to which there ciple of illusion material world comprehending seems exist a distinct</p>
+<p>Being associated with this principle individual existences. of illusion, Brahman is enabled to project the appearance of the world, in the same way as a magician is enabled by his magical power to produce incomprehensible illusory ap-</p>
+<p>Maya thus of animate and inanimate pearances beings. constitutes the upadana, the material cause of the world; —if we wish the circumstance that attention call Maya belongs to Brahman as a ^akti—we may say that is Brahman in so far as the material cause of the world</p>
+<p>In this latter quality Brahman is is associated with Maya* more properly called livara, the Lord. Maya, under the guidance of the Lord, modifies itself by a progressive evolution into the individual existences all names and (bheda), distinguished special forms, which the world from due it there spring consists elements and the whole succession the different material bodily apparatus belonging sentient beings.</p>
+<p>all forms one apparently individual of existence those indivisible Brahman is present, but, owing to the particular into which Maya has specialised itself, it appears adjuncts it were—into a multito be broken up—it is broken up, as principles, the so-called plicity of intellectual sentient</p>
+<p>What real in each ^ivas (individual or personal souls). xxvi</p>
+<p>Brahman whole only universal giva.</p>
+<p>itself;</p>
+<p>and mental aggregate bodily organs individualising functions, which in our ordinary experience separate and distinguish one £iva from another, is the offspring of Maya and as such unreal. The phenomenal world or world of ordinary experience (vyavahara) thus consists of a number of individual souls engaged in specific cognitions, volitions, and so on, and of the external material objects with which those cognitions and volitions are concerned.</p>
+<p>Neither the specific cognitions nor their objects are of the word, in the true sense real altogether due to MkyL at the same</p>
+<p>But for both are time we have to doctrine certain reject idealistic Bauddha which nothing whatever schools according truly exists, but certain trains of cognitional acts or ideas which correspond;</p>
+<p>external external objects for strict sense of the word, things, although not in the real enjoy at any rate as much reality as the specific cognitional acts whose objects they are. The non-enlightened soul is unable to look through and beyond M&amp;ya, which, veil, hides from true like a its itself to be Brahman,</p>
+<p>Instead of recognising nature.</p>
+<p>with adjuncts</p>
+<p>(upadhi), blindly identifies itself its of Maya, and true thus looks offspring for fictitious its Self in the body, the sense organs, and the internal organ</p>
+<p>The organ (manas), cognition.</p>
+<p>soul, specific which pure non-active, intelligence, infinite, reality becomes were, limited thus limited extent, as</p>
+<p>Through agent and knowledge and power, an enjoyer.</p>
+<p>merit and demerit, the it burdens itself with actions its consequences of which it has to bear or enjoy in series of future embodied existences, the Lord—as a retributor and dispenser—allotting to each soul that form of embodiment</p>
+<p>At the end it is entitled by its previous actions. to which of each of the great world periods called kalpas the Lord i.e. the whole material world retracts the whole world, non-distinct Maya, dissolved and merged while into for the time from actual connexion free individual souls,</p>
+<p>But as the in deep slumber as it were. with up&amp;dhis, lie</p>
+<p>XXV11 consequences of their former deeds are not yet exhausted, they have again to enter on embodied existence as soon as the Lord forth a new material world, and the old sends action, death begins anew to round of birth, last all it has lasted from all eternity. eternity as The means of escaping from this endless sa/^sara, the way out of which can never be found by the non-enlightened</p>
+<p>The karmaki^^a indeed, soul, are furnished by the Veda. whose purport certain actions, cannot lead is to enjoin most works for even meritorious release final</p>
+<p>And necessarily lead to new forms of embodied existence. in the gnknakiinda. of the Veda also two different parts firstly, those chapters and have to be distinguished, viz., passages which treat of Brahman in so far as related to the world, and hence characterised by various attributes, i. e. of l^vara or the lower Brahman;</p>
+<p>and, secondly, those texts set forth the nature of the highest Brahman which tranqualities, and the fundamental identity of the scending all</p>
+<p>Devout mediindividual soul with that highest Brahman. tation on Brahman as suggested by passages of the former kind does not emancipation;</p>
+<p>directly lead final pious worshipper passes on death into the world his the lower Brahman only, where he continues to exist distinct individual soul—although in the enjoyment great power and knowledge—until last he reaches the release.—That highest knowledge, and, through final the other hand, whose soul has of the Veda, on student been enlightened by the texts embodying the higher knowledge of Brahman, whom passages such as the great saying, ' That art thou/ have taught that is no there difference between his true Self and the highest Self, obtains at the moment of death immediate final release, i.e. he withdraws altogether from the influence of Mayd, and asserts himself in his true nature, which is nothing else but the absolute highest Brahman. Thus vSahkara.—According to Ramanu^a, on the other hand, the teaching of the Upanishads has to be summarised as follows.—There exists only one all-embracing being called Brahman or the highest Self or the Lord.</p>
+<p>This being xxviii rather endowed with destitute of attributes, but not all</p>
+<p>' intelligence,'—as imaginable auspicious qualities.</p>
+<p>It is not 6ankara maintains,—but intelligence is its chief attribute. The Lord all-pervading, all-powerful, all-knowing, all-his nature is fundamentally antagonistic to all evil. merciful He contains within himself whatever exists.</p>
+<p>While, according to 5ankara, the only reality is to be found in the non-qualified homogeneous highest Brahman which can only be</p>
+<p>' Being' or pure thought, all plurality being a defined as pure</p>
+<p>; Brahman—according to Ramanu^a's viewmere illusion itself distinct elements of plurality which comprises within all of them lay claim to absolute reality of one and the same</p>
+<p>Whatever is presented to us by ordinary experience, kind. viz. matter in all its various modifications and the individual classes and are degrees, essential real souls different</p>
+<p>Matter and souls (a£it constituents of Brahman's nature. and £it)</p>
+<p>constitute, according to Rctmanu^a's terminology, to him in the same the body of the Lord they stand relation of entire dependence and subserviency in which the matter forming an animal or vegetable body stands to</p>
+<p>The Lord pervades and its soul or animating principle.</p>
+<p>or immaterial—as exist—material things which rules all the fundamental their antaryamin;</p>
+<p>text for this special Ramanu^a tenet—which of the writings sect quoted again and again— is the so-called antaryamin brahmana. (Brz. Up. Ill, 7) which says, that within all elements, sense and, within individual organs, souls, lastly, all all ruler whose body those elements, there abides an inward constitute.—Matter and sense-organs, and individual souls the body of the Lord as forming are also called souls</p>
+<p>They are to be looked upon as his modes of him (prakara). effects, but they have enjoyed the kind of individual existeternity, and never be ence which theirs from will all into Brahman.</p>
+<p>They, however, entirely resolved exist</p>
+<p>At some two different, periodically alternating, conditions.</p>
+<p>in which they do not times they exist in a subtle state possess those qualities by which they are ordinarily known, of individual name and and there is then no distinction is unevolved</p>
+<p>(avyakta) form.</p>
+<p>Matter that state</p>
+<p>XXIX individual souls are not joined to material bodies, and their in a state of contraction, non-manifestation intelligence</p>
+<p>This is the pralaya state which recurs at the end (sanko&gt;£a). of each kalpa, and Brahman is then said to be in its causal</p>
+<p>To that state all those scriptural condition (kara;zavastha).</p>
+<p>of Brahman refer which speak passages or the</p>
+<p>Self</p>
+<p>Brahman being in the beginning one only, without a second. then is indeed not absolutely one, for it contains within itself matter and souls in a germinal condition;</p>
+<p>but as in that condition they are so subtle as not to allow of individual distinctions being made, they are not counted as something second in addition to Brahman.—When the pralaya state comes to an end, creation takes place owing to an act of volition on the Lord's part.</p>
+<p>Primary unevolved matter then it becomes gross and passes over into its other condition thus acquires all those sensible attributes, visibility, tangibility, and so on, which are known from ordinary experience.</p>
+<p>the same time connexion with souls enter into bodies corresponding material to the degree of merit or demerit acquired by them in previous forms of existence the same time undergoes their intelligence certain</p>
+<p>The Lord, together with matter in its expansion (vika^a).</p>
+<p>is Brahman gross state and the</p>
+<p>' expanded' souls, in the condition of an effect (karyavastha).</p>
+<p>Cause and effect are thus at the bottom the same for the effect is nothing but cause which has undergone certain change</p>
+<p>(pari-</p>
+<p>Hence the cause being known, the effect is known /zama). likewise. Owing to of their former actions indieffects implicated vidual souls are endless sa//zsara, action, and death, final escape from which cycle of birth, obtained only through the study of the gnawa.- kanda. of the Veda.</p>
+<p>Compliance with the injunctions of the karmaka^a does not lead outside the sa^sara but he who, assisted by the grace of the Lord, cognizes—and meditates on—him the way prescribed by the Upanideath shads reaches emancipation, his final through of the path passes different stages of Brahman and gods up to the world enjoys an there XXX existence from which is no there everlasting blissful</p>
+<p>The the sphere turn of transmigration.</p>
+<p>characterinto istics of the released soul are similar to those of Brahman qualities and glorious participates all latter's powers, excepting only Brahman's power to emit, rule, and retract the entire world. The in which the two systems sketched chief points above agree on the one hand and diverge on other follows.—Both may be systems shortly stated teach monism.</p>
+<p>There non-duality not advaita, exist several fundamentally distinct principles, such as the prakrzti and the purushas of the Sankhyas, but there exists only one all-embracing being.</p>
+<p>While, however, the advaita taught by Sankara is a rigorous, absolute one, Ramanii^as has to be doctrine characterised advaita, vlsish/a qualified non-duality, non-duality with a difference. cording to 5ankara, whatever is, is Brahman, and Brahman is absolutely homogeneous, so that all difference and itself</p>
+<p>According to Ramanu^a also, plurality must be illusory.</p>
+<p>is, is Brahman ; but Brahman is not of a homowhatever geneous but nature, contains within elements itself plurality owing which truly manifests itself</p>
+<p>The world with diversified world.</p>
+<p>its variety of material forms of existence and individual souls is not unreal Maya, nature, the body investing part of Brahman's but a real</p>
+<p>The Brahman of vSankara the universal</p>
+<p>Self.</p>
+<p>itself a homogeneous mass impersonal, thought, objectless personal God it becomes transcending attributes;</p>
+<p>all only through association with the unreal principle of its Mayd, so that— strictly speaking—Sankara's personal God, f^vara, is himself something unreal.</p>
+<p>Ramanu^a's Brahhis man, on the other hand, essentially a personal God, the all-powerful and all-wise ruler of a real world permeated and animated by is thus no room</p>
+<p>There his spirit.</p>
+<p>for the distinction between a param nirgu^am and an apara^</p>
+<p>Lrvara.—vSah-</p>
+<p>Brahman brahma, between and saguTzam is Brahman in so far as limited by kara's individual soul</p>
+<p>The individual soul of the unreal upadhis due to Maya. Ramanu^a, on the other hand, is it has really individual</p>
+<p>XXXI indeed sprung from Brahman and is never outside Brahman, but nevertheless it enjoys a separate personal existever.—The release ence and will remain a personality for from sawsara means, according wSankara, the absolute merging of the individual soul in Brahman, due to the diserroneous notion missal that soul distinct to R&amp;manu^a</p>
+<p>Brahman it only means from according passing from troubles of earthly into soul's life a kind of heaven or paradise where it will remain for ever bliss.—As Ramanu^a does not undisturbed personal higher and lower Brahman, the distinguish distinction of a higher and lower knowledge is likewise not valid for him of the Upanishads not twofold but</p>
+<p>; the teaching essentially one, and leads the enlightened devotee to one result only 1 I now proceed give conspectus of the contents of the Vedanta-sutras according to 6ankara in which at the same time all the more important points concerning which</p>
+<p>We shall here have to Ramanu^a disagrees will be noted. enter into details which to many may appear tedious.</p>
+<p>But it is only on a broad substratum ofaccurately stated details that we can hope to establish any definite conclusions regarding the comparative value of the different modes of interpreta-</p>
+<p>The line of tion which have been applied to the</p>
+<p>Sutras.</p>
+<p>entirely new one, and is an for the present investigation nothing can be taken for granted or known.—In stating the different heads of discussion so-called adhikara/zas), each of which comprises one or more Sutras, I shall follow the subdivision into adhikara/zas adopted in the Vyasadhikara/zamala, the text of which is printed in the second volume of the Bibliotheca Indica edition of the Sutras.<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">9</a></sup><sup id="fnref:p35-2"><a class="footnote-ref" href="#fn:p35-2">10</a></sup></p>
+<p>XXXI i</p>
+<p>PAda</p>
+<p>The lay down</p>
+<p><em>Scan pages 13–35 of the <a href="https://archive.org/details/wg934">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p18-1">
+<p>The Sutras</p>
+<p>in which the £7zanakaWa of the Veda</p>
+<p>is systematised go various names, being called either Vedanta-sutras, or Uttara Mimawsa-sutras, or Brahma-sutras, or .Sariraka Mimawsa-sutras.&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>other theorisers again, and among them some of ours, are of</p>
+<p>The term opinion that the individual soul as such is real.'&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-2">
+<p>ours/ here made use of, can denote only the Aupanishadas or Vedantins, and</p>
+<p>it thus</p>
+<p>appears</p>
+<p>that</p>
+<p>.Sankara</p>
+<p>himself&#160;<a class="footnote-backref" href="#fnref:p24-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>The name</p>
+<p>is sometimes given as Dramida, sometimes as</p>
+<p>this writer</p>
+<p>"Pandit R&amp;ma Dravk/a.</p>
+<p>opinion</p>
+<p>Mijra</p>
+<p>the</p>
+<p>of the</p>
+<p>Benares</p>
+<p>Gastrin College—himself a Ramanu^a and thoroughly conversant with the books and traditions of his sect—the form&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-2">
+<p>Drami^a' is the correct one.&#160;<a class="footnote-backref" href="#fnref:p26-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-3">
+<p>Viz. by Pandit Rama Mi^ra Gastrin.</p>
+<p>"Pandit intends himself to</p>
+<p>the publish all the traditional information he possesses concerning the history of the Bhagavatas and R&amp;manu^as, I limit myself in the text to stating the most relevant results of my study of the Sri-bhashya and the Vedarthasangraha.&#160;<a class="footnote-backref" href="#fnref:p26-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>Owing to the importance of the 6ankara-bhashya as the fundamental work of the most influential Hindu school of philosophy, the number of topics which</p>
+<p>But might be discussed in the introduction to</p>
+<p>its translation is considerable.&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>Being,' or, which</p>
+<p>nature</p>
+<p>is pure comes to the same, pure</p>
+<p>intelligence or thought (^aitanya,</p>
+<p>limitation of the space at our disposal necessitates a selection, and the</p>
+<p>it can</p>
+<p>that, among</p>
+<p>doubted hardly</p>
+<p>the</p>
+<p>of a</p>
+<p>possible</p>
+<p>tasks</p>
+<p>translator,</p>
+<p>that ascertaining how far the teaching of 6ankara agrees with that of Badaraya^a,</p>
+<p>further, how</p>
+<p>of them and,</p>
+<p>either</p>
+<p>far</p>
+<p>represents</p>
+<p>the</p>
+<p>true</p>
+<p>doctrine</p>
+<p>of the Upanishads, is the one first to be taken in hand.—Some other topics, such as a detailed account of Ankara's teaching according to the bhashya, an enquiry as to the books and authors quoted by .Sahkara, &amp;c, have, moreover, been treated</p>
+<p>l System des not long ago in a very thorough fashion by Dr. Deussen in his Vedanta.'&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>The only&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-2">
+<p>sectarian ' feature of the -Sri-bhashya is, that it identifies Brahman</p>
+<p>; but this in no way affects the interpretations put on with Vish#u or Narayarca</p>
+<p>Narayawa is in fact nothing but another name of the Sutras and Upanishads. Brahman.&#160;<a class="footnote-backref" href="#fnref:p35-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="first-adhyaya.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. FIRST ADHYAYA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. FIRST ADHYAYA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

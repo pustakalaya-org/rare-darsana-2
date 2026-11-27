@@ -1,0 +1,793 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-wg934-text/first-adhyaya.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="second-adhyaya.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e059dc87bc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. FIRST ADHYAYA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-first-adhyaya" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. FIRST ADHYAYA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1890 -The Sacred Books Of East Vol 34 Of 50 Vedant Sutras Part 1 Of 3 Commentary Of Shankaracharya (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. FIRST ADHYAYA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="first-adhyaya.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. FIRST ADHYAYA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-first-adhyaya" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 FIRST ADHYAYA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="second-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECOND ADHYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THIRD ADHYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ankara-s-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+^ANKARA'S INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-adhyaya-i-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. I ADHYAYA, I PADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SECOND PADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THIRD PADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. FOURTH PADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-adhyaya-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. SECOND ADHYAYA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. FIRST PADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-pada-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. SECOND PADA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-first-adhyaya" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 FIRST ADHYAYA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-first-adhyaya">Chapter 1: FIRST ADHYAYA<a class="headerlink" href="#chapter-1-first-adhyaya" title="Permanent link">&para;</a></h1>
+<h2 id="11-first-adhyaya">1.1 FIRST ADHYAYA<a class="headerlink" href="#11-first-adhyaya" title="Permanent link">&para;</a></h2>
+<p>five adhikara^as the fundamental first</p>
+<p>Adhik, I (i) 1 treats of positions with regard to Brahman. what the study of the Vedanta</p>
+<p>Adhik. II presupposes. (2) defines Brahman as that whence the world originates,</p>
+<p>(3) declares that Brahman and so</p>
+<p>Adhik. Ill is the</p>
+<p>Adhik. IV (4) proves Brahman to be source of the Veda.</p>
+<p>Adhik. V (5-1 1) the uniform topic of all Vedanta-texts. is engaged in proving by various arguments that the Brahman, which the Vedanta-texts the cause of represent is an intelligent principle, and cannot be identhe world, with pradhana from which non-intelligent tified world springs according to the Sankhyas. With the next adhikara/za there begins a series of discharacter, extending up cussions of essentially similar</p>
+<p>The question the end of the first adhyaya.</p>
+<p>is throughout whether certain terms met with in the Upanishads denote Brahman or some other being, in most cases the ^iva, the</p>
+<p>6ankara remarks at the outset that, as the individual soul.</p>
+<p>Sutras had preceding ten settled the all-important point all the Vedanta-texts refer to Brahman, the question that now arises why the enquiry should be continued any further, and thereupon proceeds to explain that the acknowhigher Brahman ledged devoid distinction all qualities and a lower Brahman characterised by qualities necessitates an investigation whether certain Vedic texts of prima facie doubtful import set forth the lower Brahman object of devout meditation, or higher Brahman as the object of true knowledge.</p>
+<p>But that such an investigation is actually carried on in the remaining portion of the first adhyaya, appears neither from the wording of the Sutras nor even from 5ankara's own treatment of the Vedic<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">1</a></sup></p>
+<p>XXXU1 texts referred to in the Sutras.</p>
+<p>I, I, so, for instance, the question is raised whether the golden man within the sphere of the sun, with golden hair and beard and lotus-coloured eyes—of whom the ^Oandogya Upanishad speaks in</p>
+<p>I, 6, 6 sun individual soul abiding within highest Lord.</p>
+<p>.Sankara's answer is that the passage refers to the Lord, who, for the gratification of his worshippers, manifests himself in a bodily shape made of Maya.</p>
+<p>So that lies between according to 6ankara himself the alternative the sagu^a Brahman and some particular individual soul, not between the sagu?za Brahman and the nirgu/za Brahman. Adhik. VI (r 2-19) raises the question whether the anandais merely maya, mentioned in Taittiriya Upanishad</p>
+<p>5ana transmigrating individual soul or the highest Self. kara begins by explaining the Sutras on the latter supposition—and the text of the Sutras is certainly in favour of that interpretation—gives, however, finally the preference to a different and exceedingly forced explanation according to which the Sutras teach that the anandamaya is not Brahman, since the Upanishad expressly says that Brahman</p>
+<p>1 .—Ramanu^a's inthe tail or support of the anandamaya of Adhikara/za VI, although not agreeing terpretation all particulars with the former explanation of vSankara, yet in the chief point, viz. that the anandais at one with maya is Brahman.</p>
+<p>that, while</p>
+<p>It further deserves notice</p>
+<p>Adhik. VI looks on series of vSankara first all of which treat the question interpretatory discussions, refer to Brahman whether certain Vedic passages or not, Ramanii^a separates the adhikara/za from the subsequent it with what had preceded. part of the pada and connects In Adhik. V it had been shown that Brahman cannot be<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">2</a></sup><sup id="fnref:p37-2"><a class="footnote-ref" href="#fn:p37-2">3</a></sup><sup id="fnref:p37-3"><a class="footnote-ref" href="#fn:p37-3">4</a></sup> XXXIV</p>
+<p>; Adhik. VI shows that identified with the pradhana from soul, and the proof of the different individual fundamental position of the system is thereby completed — Adhik. VII</p>
+<p>(20, 21) demonstrates that the golden person seen within the sun and the person seen within the eye, in Kh. Up. mentioned</p>
+<p>6, are not some individual soul of high eminence, but the supreme Brahman.—Adhik. VIII that by the ether from which, according to (22) teaches Kh. Up.</p>
+<p>I, 9, all beings originate, not the elemental ether highest Brahman.—Adhik. has to be understood but the IX (23). The also mentioned in Kh. Up.</p>
+<p>pra/za</p>
+<p>11, 5</p>
+<p>.—Adhik. X (24-27) teaches denotes the highest Brahman 2 of in Kh. Up. Ill, 13, 7 light spoken that the is not the</p>
+<p>.—Adhik. ordinary physical light but the highest Brahman 3 XI (28-31) decides that the pra/za mentioned in Kau. Up. Ill, 2 is Brahman.</p>
+<p>PAda Adhik.</p>
+<p>I (1-8) shows that the being which consists of mind, whose body breath, &amp;c, mentioned in Kh. Up.</p>
+<p>The but Brahman.</p>
+<p>not Ill, individual soul, Sutras of this adhikara/za emphatically dwell on the difference of the individual soul and the highest Self, whence vSankara is obliged to add an explanation—in his comment on Sutra 6—to the effect that that difference is to be understood as not real, but as due to the false limiting adjuncts of the highest Self.—The comment of Ramanu^a throughout closely follows the words of the Sutras</p>
+<p>; on Sutra 6 it simply remarks that the of the highest difference</p>
+<p>Self<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">5</a></sup><sup id="fnref:p38-2"><a class="footnote-ref" href="#fn:p38-2">6</a></sup><sup id="fnref:p38-3"><a class="footnote-ref" href="#fn:p38-3">7</a></sup><sup id="fnref:p38-4"><a class="footnote-ref" href="#fn:p38-4">8</a></sup><sup id="fnref:p38-5"><a class="footnote-ref" href="#fn:p38-5">9</a></sup></p>
+<p>XXXV from thereon former individual soul rests that is not subject to the effects of works as free from evil all</p>
+<p>.—Adhik. II (9, 10) decides in the same way as the soul is 1 that he to whom the Brahmans and Kshattriyas are but food (Ka/yfca Up.</p>
+<p>is the highest Self.—Adhik. Ill</p>
+<p>2, 25) (11, 12) shows that the two entered into the cave (Ka/^a</p>
+<p>.—Adhik.</p>
+<p>1) are Brahman and the individual soul 2 IV (13-17) shows that the person within the eye mentioned is Brahman.—Adhik. V (18-20) shows in Kh. Up. IV, 15, that the ruler within (antaryamin) described in Brz. Up. Ill, is Brahman.</p>
+<p>Sutra 20 clearly enounces the difference 7, 3 the Lord hence 6ankara of the soul and individual obliged to remark that that difference is not real.—Adhik.</p>
+<p>seen, &amp;c, that which cannot be</p>
+<p>(21-23) proves that is Brahman.—Adhik. mentioned in Mundaka, Up.</p>
+<p>1, 3 VII (24-32) shows that the atman vaLsvanara of Kh. Up. V, 11, 6 is Brahman.</p>
+<p>PAda</p>
+<p>III. Adhik. I (1-7) proves that that within which the heaven, the earth, &amp;c. are woven (Mu^. Up. II, 2, 5)</p>
+<p>is Brahman. Adhik. II (8, 9) shows that the bhuman referred to in Kh. Up. VII, 23 is Brahman.—Adhik. Ill (10-12) teaches that the Imperishable in which, according to Brz. Up. Ill, 8, 8, is Brahman.—Adhik. IV (13) decides is woven the ether that the highest person who is to be meditated upon with the syllable Om, according to Pra^na Up. V, 5, is not the</p>
+<p>£ivasya iva parasyapi brahma^a^ jarirantarvartitvam abhyupagata?7z ket tadvad eva</p>
+<p>^arirasambandhaprayuktasukhadukhopabhogapraptir ken iti eva sukhadukhopabhogahetu&amp; hetuvaireshyat, jarirantarvartitvam api pu^yapaparupakarmaparavajatvaw tak Hpahatapapmana^ paramatmano na sambhavati.<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">10</a></sup><sup id="fnref:p39-2"><a class="footnote-ref" href="#fn:p39-2">11</a></sup><sup id="fnref:p39-3"><a class="footnote-ref" href="#fn:p39-3">12</a></sup><sup id="fnref:p39-4"><a class="footnote-ref" href="#fn:p39-4">13</a></sup> XXXVI lower but the higher Brahman.—According to Ramanu^a are Brahman and Brahmd the two alternatives</p>
+<p>(^ivasamashrirupo^^adhipatu ^aturmukha^).—Adhik. V and VI (comprising, according to 5ankara, Sutras 14-21) 1 discuss the question whether the small ether within the lotus of the heart mentioned in Kh. Up. VIII, is the elemental ether or Brahman individual soul last alternative being finally adopted.</p>
+<p>In favour of the second alternative the purvapakshin pleads the two passages Kh. Up. VIII, 3, 4 and VIII, 12, 3, about the serene being (samprasada) for by the latter the individual soul only can be understood, and in the chapter, of which the latter passage forms part, it the same there are ascribed freeness qualities</p>
+<p>(viz. from sin, old age, death, &amp;c.) that were predicated in VIII, 1, of the small ether within the heart.—But the reply to this is, that the second passage refers not to the (ordinary) individual soul but to the soul in that state where its true nature has become manifest, it is Brahman i. e. in which that the subject of the passage is in reality not the so-called</p>
+<p>And individual soul but Brahman.</p>
+<p>in the former of the two passages the soul is mentioned not on its own account, but merely for the purpose of intimating that the highest Self is the cause through which the individual soul manifests its true nature.—What Ramanu^a understands by itself in the avirbhava of the soul will appear from the remarks on IV, 4. The two next</p>
+<p>Sutras constitute, according to vSankara, a new adhikara^a (VII), proving that he</p>
+<p>' after whom everything shines, by whose light this is lighted all (KaMa Up. II, 5, 15) is not some material luminous body, but Brahman itself.—According to R&amp;manu^a the two Sutras do not start a new topic, but merely furnish some further arguments strengthening the conclusion arrived in the preceding Sutras 2<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">14</a></sup><sup id="fnref:p40-2"><a class="footnote-ref" href="#fn:p40-2">15</a></sup></p>
+<p>XXXV11 Adhik. VIII (34, 25) decides that the person of the size of a thumb mentioned in Ka#5a Up.</p>
+<p>4, 12 is not the individual soul but Brahman. The two next adhikara/zas are of the nature of a digression. The passage about the angush/^amatra was explained that the human heart the ground is of the size of a</p>
+<p>; the question may then be asked whether also such span individuals as belong to other classes than mankind, more the Gods, capable of the knowledge of are particularly Brahman</p>
+<p>\: a question finally answered in the affirmative. This discussion leads in its turn to several other digressions, among which the most important one refers to the problem in what relation the different species of beings stand to the words denoting them (Sutra</p>
+<p>In connexion herewith 5ankara treats of the nature of words (^abda), opposing the opinion of the Mimawsaka Upavarsha, according to whom the word is nothing but the aggregate of constitutive its letters, to the view of the grammarians who teach that over and above the aggregate of the letters there exists a super-</p>
+<p>' spho/a,' which is the direct cause of sensuous entity called the apprehension of the sense of a word (Adhik. IX</p>
+<p>; Sutras Adhik. X (34-38) explains that £udras are altogether disqualified for Brahmavidya. Sutra 39 constitutes, according to 5ankara, a new adhiin which everything kara^a (XI proving that pra/^a trembles, according to Ka/fa Up.</p>
+<p>2, is Brahman. According to Ramanu^-a the Sutra does not introduce a new reason topic but merely furnishes an additional for parabrahmanukara^ mvyate yada pasyaA pajyate rukmavama;;/ kartaram isa.m purushaw brahmayoniw tada vidvan pu/zyapape vidhuya nira^anaA paramaw anukaryaw paraw samyam ato*nukarta pra^apativakyanirdish/a^ upaitity</p>
+<p>Api</p>
+<p>Sawsari/zo * pi muktavasthaya;^ brahma na daharakafa/&#36;.</p>
+<p>ka. smaryate.</p>
+<p>idaw ^anam parabrahmanukara^ smaryate paramasamyapattilakshawa/fc upamtya, &amp;c—Ke/Sdd anukrztes tasya Hpi smaryate ka. sutradvayam adhiiti bhasa sarvam id&amp;m anubhati sarvaw eva bhantam tasya karawantarazw tarn</p>
+<p>Tat vibhatity asya/fc srutek parabrahmaparatvanirwayaya pravWtta/» vadanti.</p>
+<p>dharmokte/fc dyubhvadyayatanazra sva^abdad ity adhitv adwyatvadiguwako brahmavishayatvapratipadanat gyotiska.- prakarawasya tasya kararcadvayena rawabhidh&amp;nat ity adishu parasya brahma^o bharupatvavagatej kz. purvapakshanutthanad ayuktaw sutraksharavairupya/&amp; ka,. xxxviii decision arrived at under Sutras 24, 25, viz. that the angush- /^amatra is Brahman. On this supposition, Sutras 24-39 f°rm one adhikara^a in which 26-38 constitute a mere digression</p>
+<p>25.— The led up to by the mention made of the heart in angush/^amatra is referred to twice in the Ka/^a Upanishad, once in the passage discussed (II, 4, 12), and once in II, 6, 17 larger than a thumb (' the Person determine not what is meant by the angush^amatra, Ramdnu^-a says, we are enabled by the passage II, 6, 2, 3, which is intermediate between the two passages concerning the angush^amatra, and which clearly refers to the highest Brahman, of which alone everything can be said to stand in awe. The next Sutra (40) gives rise to a similar difference of it constitutes by itself a</p>
+<p>According to Sankara opinion. new</p>
+<p>' light adhikara/za (XII), proving that the</p>
+<p>(,£*yotis) mentioned in Kh. Up. VIII, 12, 3 is the highest Brahman. -—According to Ramanu£*a the Sutra continues preceding adhikara^a, and strengthens the conclusion arrived at by a further argument, referring to Ka^a Up. II, 5, 15 —a passage intermediate between the two passages about the angush/^amatra—which speaks of a primary light that</p>
+<p>The Sutra has cannot mean anything but Brahman.</p>
+<p>' (The angush/^athat case to be translated as follows is Brahman) because (in a passage intervening bematra tween the two) a light is seen to be mentioned (which can be Brahman only).' The three</p>
+<p>Sutras according last are, »Sankara,to be divided into two adhikara^as (XIII and XIV), Sutra 41 deciding that the ether which reveals names and forms [Kh. Up. VIII, 14)</p>
+<p>elemental ether but is not the Brahman</p>
+<p>; and</p>
+<p>42, 43 teaching that the vi£7?anamaya, who consists of knowledge,' of Brz. Up. IV, 3, 7 is not the</p>
+<p>Brahman.—According to Ramanu^a but individual soul the three Sutras make up one single adhikara/za discussing</p>
+<p>Khandogya. whether</p>
+<p>Upanishad passage about refers to Brahman or to the individual soul ether in the</p>
+<p>; the latter of these two alternatives being state of release suggested by the circumstance that the released soul is the subject of the passage immediately preceding</p>
+<p>(' Shaking off</p>
+<p>XXXIX as a horse shakes</p>
+<p>Sutra 41 off his all evil hair,'</p>
+<p>Sec).</p>
+<p>' the ether (is Brahman) because the passage decides that designates the nature of something else/ &amp;c. (i.e. of something other than the individual soul</p>
+<p>; other because to the soul the revealing of names and forms cannot be ascribed, &amp;c.)—But, an objection is raised, does not more than one scriptural passage show that the released soul and Brahman identical, and is not therefore the ether which reveals are names and forms the soul as well as Brahman ?—(The two,</p>
+<p>' because Sutra 43 replies, are states different) deep sleep and departing (the highest Self) is designated as</p>
+<p>' (from the soul)—which point is proved by the different</p>
+<p>;—and same passages which adduces</p>
+<p>*Sankara scriptural ' because</p>
+<p>Lord and the cannot be such terms like is made to</p>
+<p>Reference applied to the individual soul (43). IV, 4, 14, where all ^agadvyapara is said to belong to the even when Lord not soul state only, release.</p>
+<p>Pada IV. The first adhyaya last pada of the is specially directed against the S&amp;nkhyas. The first adhikara^a (1-7) discusses the passage Ka/^a is made of the Great and</p>
+<p>11, where mention</p>
+<p>I, 3, 10 the Undeveloped—both of them terms used with a special the Sankhya-^astra, avyakta being technical sense synonym for pradhana.—Sankara shows by an exhaustive review of the topics of the Ka//za Upanishad that the term avyakta has not the special meaning which the Sankhyas body, more it, but denotes strictly attribute at the same time the subtle body (sukshma jarira), but is viewed as an effect of the gross body also, in so far as it subtle one. Adhik. II (8-10) demonstrates, according to Sankara, that the tricoloured agk spoken of in Sve. Up. IV, 5 is not the pradhana of the Sankhyas, but either that power of the else the primary Lord from which the world springs, or causal matter first produced by that power.—What Ramanu^a in contradistinction from &gt;Sankara understands by the primary causal matter, follows from the short sketch given above of the two systems. Adhik.</p>
+<p>(11-13) shows that panks. pankagana/i</p>
+<p>Ill</p>
+<p>Bri. Up. mentioned are not the twenty-five principles of the Sankhyas.—Adhik. IV (14, 15) proves that Scripture does itself on not all-important contradict point of Brahman, i. e. a being whose essence is intelligence, being the cause of the world. Adhik. V (16-18)</p>
+<p>vSankara, meant is, according to</p>
+<p>' he who is the maker of those persons, of whom prove that in Kau. Up.</p>
+<p>is the work,' mentioned is not this soul, but Brahman. either the vital air or the individual The essentially the same in subject of the adhikara/za Ramanu£*a's view is, however, laid on the</p>
+<p>; greater stress</p>
+<p>Sankhyas, who being polemical adhikara/za against wish to turn the passage into an argument for the pradhana doctrine. The same partial difference of view is observable with</p>
+<p>Sutras 19-22) which regard to the next adhikara;za (VI decides that the 'Self to be seen, to be heard,' &amp;c. (Bri. Up.</p>
+<p>Self, not the individual</p>
+<p>This II, 4, 5) is the highest soul.</p>
+<p>is, according to Ramanu^-a, made the latter passage also subject of discussion in order to rebut the Sankhya who anxious to prove that what is there inculcated as the object of knowledge is not a universal Self but merely the Sankhya purusha. Adhik. VII (23-27)</p>
+<p>teaches that Brahman is not only efficient or operative cause (nimitta) of the world, but its material cause as well. The world springs from Brahman</p>
+<p>; Sutra 26).—Ramanu^a by way of modification (pari/zama views adhikara^a directed against this specially Se^vara-sankhyas who indeed admit existence</p>
+<p>Lord, but addition an independent highest postulate pradhana on which the Lord acts as an operative cause merely. Adhik. VIII</p>
+<p>(28) remarks that refutation Sankhya views is applicable to other theories also, such as the doctrine of the world having originated from atoms.</p>
+<p>xli After this rapid survey of the contents of the first adhyaya and the succinct indication of the most important points in which the views of 5ankara and Ramanu^a diverge, we turn to a short consideration of two questions which here naturally present themselves, viz., firstly, which is the principle on which the Vedic passages referred to in the Sutras have been selected and arranged if, where</p>
+<p>; and, secondly, vSankara and Rimanu^a disagree as to the subdivision of the Sutras into Adhikara^as, and the determination of the Vedic passages discussed in the Sutras, there are to be met with any indications enabling us to determine which of the two commentators is right.</p>
+<p>(The more general question as to how far the vSankara's or Rama-</p>
+<p>Sutras favour either nu^a's general views cannot be considered at present.) The Hindu commentators here and there attempt point out the reason why the discussion of a certain Vedic passage is immediately followed by the consideration of a</p>
+<p>Their explanations—which have occacertain other one. sionally been referred to in the notes to the translation rest on the assumption that the Sutrakara in arranging the texts to be commented upon was guided by technicalities especially by a regard</p>
+<p>Mima^sa-system, for the of the so-called means</p>
+<p>Mima/^saka of proof which various employs for the purpose of determining the proper meaning and position of scriptural passages.</p>
+<p>But that this was the is rendered altogether improbable by a guiding principle, simple tabular statement of the Vedic passages referred in the first adhyaya, such as given by Deussen on page 130;</p>
+<p>in which the for from the latter it appears that the order Sutras exhibit the scriptural passages follows the order in which those passages themselves occur in the Upanishads, it would certainly be a most strange coincidence if that and order enabled us at the same time to exemplify the various their due systematic</p>
+<p>Mima;/zsa sucprama/zas cession. As Deussen's statement shows, most of the passages discussed are taken from the KMndogya. Upanishad, so many indeed that the whole first adhyaya may be said to consist of a discussion of all those ATMndogya passages of which xiii is doubtful whether they are concerned with Brahman or not, passages from the other Upanishads being brought in</p>
+<p>Considering the prominent wherever an opportunity offers. position assigned to the Upanishad mentioned, I think</p>
+<p>Sutrak&amp;ra meant to begin likely that series from doubtful texts with doubtful passage first .Oandogya, and the sixth adhikara/za which that hence the anandamaya mentioned</p>
+<p>Taittiriya treats Upanishad has, in agreement with Ramanu^a's views, to be separated from the subsequent adhikara^as, and to be combined with the preceding ones whose task it is to lay down the fundamental propositions regarding Brahman's nature. —The remaining adhikara^as of the first pada follow the order of passages in the ATMndogya Upanishad, and therefor no remark with exception of the fore last call adhikara^a, which refers to a Kaushitaki passage, for whose</p>
+<p>I am not able to account. being introduced in this place The second pada returns to the first adhikara^a of the A"Mndogya Upanishad. The second one treats of a passage in the Ka/^a Upanishad where a being is referred to which eats everything. The reason why that passage is introduced in this place seems to be correctly assigned in the 5ri-bhashya, it had been which remarks that, as in the preceding Sutra enjoyer, a doubt not an argued that the highest Self arises whether by that being which everything eats highest Self can be meant —The third adhikara^a again,</p>
+<p>' (Ka^a Up.</p>
+<p>' two entered into the cave whose topic is the i), appears, as Ramanu^a remarks, to come in at this it could place owing to the preceding adhikara^a for not be proved that one of the two</p>
+<p>Self, a is the highest doubt would attach to the explanation given above of the * eater,' since the 'two entered into the cave,' and the 'eater'</p>
+<p>therefore be under the same prakara/m, and must stand held to refer to the same matter.—The fourth adhikara^a is again occupied with a jOandogya passage.—The fifth is the Ruler within (antaryamin), adhikara/za, whose topic manifestly owes its place, as remarked by Ramanu^a also,<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">16</a></sup></p>
+<p>xllll to the fact that the Vedic passage treated had been employed in the preceding adhikara^a for the purpose of</p>
+<p>2, 14)</p>
+<p>.—The sixth adhikara^a, again, strengthening the argument</p>
+<p>' that which is not seen' (adrcsya ; Mund. Up. which discusses</p>
+<p>, 6), is clearly introduced in this place because in the preceding adhikara/za it had been said that adrzsh/a, &amp;c. denote the highest Self.—The reasons to which the last adhikara^a of the second pada and the first and third adhikara^as of the third pada owe their places are not apparent (the second adhikara^a of the third pada treats of a ATMndogya passage). The introduction, on the other hand, of the passage from the Pragma Upanishad treating of the akshara Owkara is clearly due to the circumstance that an akshara, of a different nature, had been discussed in the preceding adhikara^a.—The fifth and sixth adhikara/zas investigate KMndogya. passages. The two next Sutras (22, 23) are, as remarked above, considered by Sankara to constitute a new adhikara^a treating</p>
+<p>' being after which everything shines Mxnd. Up. II, 2, of the 10); while Ramanu^a looks on them as continuing the sixth</p>
+<p>There is one circumstance which renders it at adhikara/za. any rate probable that Ramanu^a, and not *Sankara, here</p>
+<p>The general hits the intention of the author of the Sutras.</p>
+<p>is that, wherever a new Vedic rule in the first three padas passage is meant to be introduced, the subject of the disi. e. that being which in the end is declared to be cussion, Brahman is referred to by means of a special word, in most</p>
+<p>From cases a nominative form 2 rule there in the this preceding part of the adhyaya only one real exception, viz.</p>
+<p>1, which possibly may be due to the fact that there a new pada begins, and it therefore was considered super-<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">17</a></sup><sup id="fnref:p47-2"><a class="footnote-ref" href="#fn:p47-2">18</a></sup> xliv of a new topic by a introduction fluous indicate</p>
+<p>The exception supplied by special word.</p>
+<p>is only</p>
+<p>I, 3, 19 for, as remarked above, Sutra an apparent one</p>
+<p>1 9 does not a new begin few exceptions reality adhikara/za.</p>
+<p>places.—Now occurring later on will be noticed their neither Sutra 22, nor Sutra 23 contains any word intimating that a new Vedic passage is being taken into consideration, it appears preferable to look upon them, with and hence Ramanu^-a, as continuing the topic of the preceding adhikara;za.—This conclusion receives an additional confirmation from the position of the next adhikara^a, which treats of</p>
+<p>' a span long' mentioned in Ka/fe Up. II, 4, 12 the being for the reason of this latter passage being considered here is almost certainly the reference to the alpairuti in Sutra 21, and, if so, the angush/Zzamatra properly constitutes the subject of the adhikara^a immediately following on Adhik. V,</p>
+<p>; which, in its turn, implies that Sutras 22, 23 do not form an independent adhikara^a.—The two next adhikara/zas are digressions, and do not refer to special Vedic passages. Sutra 39 forms a new adhikara^a, according to 5ankara, but not according to Ramanu^a, whose opinion seems again to be countenanced by the fact that the Sutra does not exhibit any word indicative of a new topic.</p>
+<p>The same difference of opinion prevails with regard to Sutra 40, and it appears from according the Sutra given above, translation Ramanu^-a's view, that 'gyotik' need not be taken as a nominative.—The last two adhikara/zas finally refer, according to Ramanug*a, to one ATMndogya passage only, and here also we have to notice that Sutra 42 does not comprise any word intimating that a new passage is about to be discussed. From this we seem entitled to draw the following all</p>
+<p>The Vedic passages the three discussed conclusions. first padas of the Vedanta-sutras comprise all the doubtful — or at any rate all the more important doubtful—passages</p>
+<p>.Oandogya</p>
+<p>These from</p>
+<p>Upanishad.</p>
+<p>passages are in the order in which the text of the Upanishad arranged</p>
+<p>Passages from other Upanishad s are exhibits them.</p>
+<p>disoffer, there being always a special cussed as opportunities reason why a certain KMndogya, passage is followed by xlv certain passage from some</p>
+<p>Those other Upanishad. reasons can be assigned with sufficient certainty in a numall, and from among those of cases although not ber passages whose cannot be introduction satisfactorily for some eliminated by counted are our following adopted by subdivision of the</p>
+<p>Sutras adhikara/zas into Ramanu^a, a countenanced subdivision external form of the</p>
+<p>Sutras. The fourth pada of the first adhyaya has to be taken specially and avowedly against directed itself. Sankhya-interpretations of Scripture, not only in its earlier also— as which part passages, but discusses isolated brought out much more clearly in the vSri-bhashya than by vSankara—in latter part which takes a general survey its for Brahman being the of the evidence entire scriptural material as well as the operative cause of the world.</p>
+<p>(p. 221) thinks that the selection made by the Deussen Sutrakara of Vedic passages setting forth the nature Brahman altogether happy not cases one.</p>
+<p>all But this reproach rests on the assumption the pasthat first adhyaya were chosen for the sages referred to in the purpose of throwing light on what Brahman is, and this</p>
+<p>The Vedanta-sutras assumption can hardly be upheld. as well as the Purva Mima^s^-sutras are throughout Mimams&amp;, i.e. critical discussions of such scriptural passages as on a primd facie view admit of different interpretations and therefore necessitate a careful enquiry into their mean-</p>
+<p>Here and there we meet with</p>
+<p>Sutras which do not ing. directly involve a discussion of the sense of some particular Vedic passage, but rather make a mere statement on some</p>
+<p>But those important point.</p>
+<p>cases are rare, and it would be altogether contrary to the general spirit of the Sutras to assume that a whole adhyaya should be devoted to the task of showing what Brahman</p>
+<p>The latter point is sufficiently determined in the five (or six) adhikara/zas first but after we once know what Brahman is we are at once confronted by a number of Upanishad passages concerning is doubtful whether they refer to Brahman or not. which With their discussion all the remaining adhikara/zas of the xlvi adhyaya</p>
+<p>That the Vedanta - sutras are occupied. first view it as a particularly important task to controvert the doctrine of the Sankhyas is patent (and has also been fully</p>
+<p>The out by</p>
+<p>Deussen, adhikara^a pointed fifth</p>
+<p>33J. already declares itself against the doctrine that the world has sprung from a non-intelligent principle, the pradhana, and the fourth pada adhyaya to an returns first against Sahkhya express polemic interpretations certain Vedic statements.</p>
+<p>is therefore perhaps not saying too much if we maintain that the entire first adhy&amp;ya due to the wish, on the part of the Sutrakara, to guard his own</p>
+<p>Sahkhya</p>
+<p>Whatever doctrine against attacks. attitude of the other so-called orthodox systems may be the Veda, the Sahkhya system towards the only one whose adherents were anxious—and actually attempted to prove that their views are warranted by scriptural pas-</p>
+<p>The S&amp;nkhya would be to show tendency thus sages.</p>
+<p>all those Vedic texts which the Vedantin claims as that teaching the existence of Brahman, the intelligent and sole to the pradhana or some cause of the world, refer either the purusha product of the pradhana, else Sankhya i.e. the individual</p>
+<p>It consequently sense, soul. became the task of the Vedantin to guard the Upanishads kind, and this he did against misinterpretations of the adhyaya the Vedanta-sutras, selecting those first for some passages about whose interpretation doubts were,</p>
+<p>Some of the passages reason other, likely arise.</p>
+<p>and hence out singled are certainly obscure, liable is less apparent why various interpretations of others requisite to discuss them it was thought</p>
+<p>But at length.</p>
+<p>in which we are entitled is hardly a matter this find for no modern fault with</p>
+<p>Sutrakara either scholar, European or Hindu, is—or can possibly be—sufficiently at home, on the one hand, in the religious and philosophical the time when the Sutras may views which prevailed at have been composed, and, on other hand, in the tricacies of the Mima/^sa, to judge with confidence which Vedic passages may give rise to discussions and which not.</p>
+<p>xlvii</p>
+<p>SECOND ADHYAYA. The first adhyaya has proved that</p>
+<p><em>Scan pages 36–50 of the <a href="https://archive.org/details/wg934">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p36-1">
+<p>The Roman numerals indicate the number of the adhikarawa</p>
+<p>; the figures in parentheses state the Sutras comprised in each adhikara^a.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>Deussen's supposition (pp. 30, 150) that the passage conveying the second, interpretation is an interpolation is liable to two objections.</p>
+<p>In the</p>
+<p>first place,</p>
+<p>all commentators</p>
+<p>the second</p>
+<p>is accepted and explained by the passage</p>
+<p>the place, Sankara</p>
+<p>passage immediately preceding</p>
+<p>Sutra</p>
+<p>quotes</p>
+<p>the&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-2">
+<p>anandamayo*bhyasat&#160;<a class="footnote-backref" href="#fnref:p37-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-3">
+<p>as giving rise to a discussion whether the adhikarawa</p>
+<p>Now this latter point is not touched param or the aparam brahman is meant. upon at all in that part of the bhashya which sets forth the former explanation, but only in the subsequent passage, which refutes the former and advocates the latter interpretation.&#160;<a class="footnote-backref" href="#fnref:p37-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>Evaw ^i^asitasya brahma^aj Manabhogyabhuta^a^arupasattvara^astamomayapradhanad</p>
+<p>ukta, idaniw</p>
+<p>karmavajyat</p>
+<p>vyavrzttir</p>
+<p>[Skt.]</p>
+<p>pratyagatmano^nyan</p>
+<p>nikhilaheyapratyanikaw</p>
+<p>niratirayanandam</p>
+<p>brahmeti</p>
+<p>pratipadyate, anandamayo * bhyasat.&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-2">
+<p>There</p>
+<p>reason</p>
+<p>consider&#160;<a class="footnote-backref" href="#fnref:p38-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-3">
+<p>atra</p>
+<p>the</p>
+<p>passage</p>
+<p>Ankara's</p>
+<p>ke£it' bhashya on</p>
+<p>Sutra&#160;<a class="footnote-backref" href="#fnref:p38-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-4">
+<p>an</p>
+<p>interpolation</p>
+<p>as Deussen</p>
+<p>does</p>
+<p>It simply contains a criticism passed by Ankara on other commentators.&#160;<a class="footnote-backref" href="#fnref:p38-4" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-5">
+<p>To the passages on pp. 150 and 153 of the Sanskrit text, which Deussen thinks</p>
+<p>to be</p>
+<p>the remark made</p>
+<p>interpolations,</p>
+<p>there</p>
+<p>likewise</p>
+<p>applies</p>
+<p>in the preceding note.&#160;<a class="footnote-backref" href="#fnref:p38-5" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>The second interpretation given on pp. 184-5 °f^e Sanskrit text (beginning with</p>
+<p>aha) Deussen</p>
+<p>interpolation, caused</p>
+<p>apara</p>
+<p>the</p>
+<p>considers</p>
+<p>-5ankara's comment on reference to the Paingi-upanishad</p>
+<p>3, 7 (p. 232).</p>
+<p>The But there</p>
+<p>is no reason whatever</p>
+<p>for such an</p>
+<p>assumption.</p>
+<p>passage p. 232 shows that *Sankara considered the explanation of the mantra given in the Paingi-upanishad worth quoting, and is in fact fully intelligible only in case of its having been quoted before by 6ahkara himself.—That the&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-2">
+<p>apara&#160;<a class="footnote-backref" href="#fnref:p39-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-3">
+<p>quotes the Brzhadara^yaka not according to the Ka^va text—to quote from which Ankara's habit—but from</p>
+<p>the Madhyandina</p>
+<p>is due just to the circum-</p>
+<p>text, stance of his being an&#160;<a class="footnote-backref" href="#fnref:p39-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-4">
+<p>apara,' i.e. not 6ankara.&#160;<a class="footnote-backref" href="#fnref:p39-4" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>Sutras 14-2 1 are divided into two adhikara/zas by the Adhikara/mratnamala, but really constitute a simple adhikara^a only.&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-2">
+<p>Itaj ^aitad evam. Anukrztes tasya £a. Tasya daharakaj-asya parabrahma/zo mukarad ayam</p>
+<p>apahatapapmatvadigu/zako vimuktabandha^ pratyagatma na daharaka^a^ tadanukaras tatsamyaw</p>
+<p>hi pratyagatmanoxpi vimuktasya</p>
+<p>tatha&#160;<a class="footnote-backref" href="#fnref:p40-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>Yadi paramatma na bhokta evaw tarhi bhoktrz'taya pratiyamano ^iva eva syad ity asankyaha atta.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>Sthanadivyapadeja^</p>
+<p>ya.h ^akshushi tish/^ann</p>
+<p>ity adina</p>
+<p>atra</p>
+<p>prati-</p>
+<p>ity padyamanaw</p>
+<p>paramatmana</p>
+<p>siddhaw</p>
+<p>^akshushi</p>
+<p>sthitiniyamanadikaw</p>
+<p>eveti krztv&amp; akshipurushasya paramatmatvaw sadhitam idani//* tad eva samarthayate antary&amp;°.&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-2">
+<p>Anandamaya^ I,</p>
+<p>; anta^ I,</p>
+<p>akasak I,</p>
+<p>; prana^</p>
+<p>1, 12</p>
+<p>1, 20</p>
+<p>1, 22</p>
+<p>1, 23</p>
+<p>; guham pravish^au gyotih</p>
+<p>prana^</p>
+<p>1, 24;</p>
+<p>atta</p>
+<p>2, 11;</p>
+<p>2, 9 antara I,</p>
+<p>; antaryaml</p>
+<p>2, 18</p>
+<p>; valrvanara^</p>
+<p>2, 13</p>
+<p>; adrwyatvadiguTzaka/fc</p>
+<p>1^ 2, 21</p>
+<p>; bhuma I, 3, 8</p>
+<p>; dyubhvadyayatanam I,</p>
+<p>; aksharam I, 2, 24</p>
+<p>3, 10</p>
+<p>sak</p>
+<p>dahara^</p>
+<p>pramita^</p>
+<p>aka^a^ 3, 13</p>
+<p>I, 3, 14;</p>
+<p>I, 3, 24;</p>
+<p>(^-yotlfc</p>
+<p>3, 40;) 3, 4i-&#160;<a class="footnote-backref" href="#fnref:p47-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="second-adhyaya.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. SECOND ADHYAYA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. SECOND ADHYAYA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

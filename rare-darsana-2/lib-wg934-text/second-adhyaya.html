@@ -1,0 +1,655 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-wg934-text/second-adhyaya.html">
+<link rel="prev" href="first-adhyaya.html">
+<link rel="next" href="third-adhyaya.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e059dc87bc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. SECOND ADHYAYA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-second-adhyaya" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. SECOND ADHYAYA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1890 -The Sacred Books Of East Vol 34 Of 50 Vedant Sutras Part 1 Of 3 Commentary Of Shankaracharya (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIRST ADHYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. SECOND ADHYAYA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="second-adhyaya.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. SECOND ADHYAYA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-second-adhyaya" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 SECOND ADHYAYA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="third-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THIRD ADHYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ankara-s-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+^ANKARA'S INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-adhyaya-i-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. I ADHYAYA, I PADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SECOND PADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THIRD PADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. FOURTH PADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-adhyaya-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. SECOND ADHYAYA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. FIRST PADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-pada-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. SECOND PADA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-second-adhyaya" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 SECOND ADHYAYA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-second-adhyaya">Chapter 2: SECOND ADHYAYA<a class="headerlink" href="#chapter-2-second-adhyaya" title="Permanent link">&para;</a></h1>
+<h2 id="21-second-adhyaya">2.1 SECOND ADHYAYA<a class="headerlink" href="#21-second-adhyaya" title="Permanent link">&para;</a></h2>
+<p>all the Vedanta-texts only one unanimously teach that there cause of the world, viz. Brahman, whose nature is intelligence, and that exists no passage which can be used there scriptural establish systems opposed to the Vedanta, more especially</p>
+<p>The task of the two the Sankhya system.</p>
+<p>first p&amp;das of is to rebut any objections which may the second adhyaya be raised against the Vedanta doctrine on purely speculative grounds, apart from scriptural authority, and to show, again on purely speculative grounds, that none of the systems irreconcilable with the Ved&amp;nta can be satisfactorily established.</p>
+<p>Pada the Sankhya Adhikara^a refutes objection that of the Vedanta system involves the acceptation rejection of the S&amp;nkhya doctrine which after all constitutes a part consideration.—To of Smrzti, and as such has claims on replies, would the Vedantin accept</p>
+<p>Scinkhya-smrzti, compel us to reject other Smrztis, such as the Manu-smr/ti, to the Sankhya</p>
+<p>The conwhich are opposed doctrine. flicting claims of Smrztis can be settled only on the ground of the Veda, and there can be no doubt that the Veda does not confirm the Sankhya-smrzti, but rather those Smrztis which teach the origination of the world from an intelligent primary cause. Adhik. II (3) extends the same line of argumentation to the Yoga-smrzti. Adhik. Ill (4-1 1) shows that Brahman, although of the nature of intelligence, yet may be the cause of the non-intelligent material world, and that is not contaminated by the qualities of the world when the is refunded latter into Brahman.</p>
+<p>For ordinary experience teaches us that like does not always spring from like, and that the qualities of effected things when the latter are refunded into their causes—as when golden ornaments, for instance, are melted xlvill and thereby become simple gold again—do not continue to causes.—Here argumentation those exist also against the Sankhyas, who, specially directed in order to for the materiality and the various account imperfections it necessary to assume a causal sub-of the world, think stance participating in the same characteristics. Adhik. IV (12) points out that the line of reasoning followed the preceding adhikara^a valid against also other theories, such as the atomistic doctrine. The one Sutra (13) constituting Adhik.V teaches, according to Sahkara, that although the enjoying souls as well as the objects of fruition are in reality nothing but Brahman, and on that account identical, yet the two sets may practically be held apart, just as in ordinary life we hold apart, and distinguish separate individual things, the waves, ripples, and foam of the sea, although at the bottom waves, ripples, and foam are all of them identical as being neither less than sea-water.—The 6n-bhashya gives more nor different interpretation of the</p>
+<p>Sutra, according totally whatever which latter has nothing with of enjoying souls and objects to non-distinction eventual to Ramanu^a's</p>
+<p>Translated according enjoyed.</p>
+<p>view,</p>
+<p>' If non-distinction (of the Lord the Sutra runs as follows and the individual souls) is said to result from the circumstance of (the Lord himself) becoming an enjoyer (a soul), this objection by instances from every-day exwe refute</p>
+<p>That is to say it be maintained that from perience.' our doctrine previously expounded, according to which this world springs from the Lord and constitutes his body, follows that the Lord, as an embodied being, is not essentially different from other souls, and subject to fruition as the Lord's having a body does we reply that they are; not involve his being subject to fruition, not any more than embodied although himself an ordinary king, life affected by the experiences of pleasure and pain being, is undergo.—The have which construction servants his which Ramanu^a puts on the Sutra is not repugnant either in which the to the words of the Sutra or to the context latter stands, and that it rests on earlier authority appears xlix a quotation made by Ramanu^a from the Dramifrom dabhashyakara Adhik. VI of the non-difference of the</p>
+<p>(14-30)</p>
+<p>treats a Vedanta doctrine which from the cause; effect fended by its adherents against the Vaueshikas according to whom the is something different from the cause.</p>
+<p>effect —The divergent views of 5ankara and Ramanu^a on this point have been important sufficiently illustrated general sketch of the two systems. Adhik. VII (31-33) refutes the objection that, from the insisting on the identity of the Lord and Vedic passages it follows that the Lord must be the individual like soul, evil, and that hence the the individual soul the cause of all-wise Lord being entire doctrine of an all-powerful and the cause of the world has to be rejected.</p>
+<p>For, the Sutrakara remarks, the creative principle of the world is addii. e. other than, the individual soul, the difference tional</p>
+<p>Scripture.—The distinctly declared by of the two being way in which the three Sutras constituting this adhikara^a are treated by 5ankara on the one hand and Ramanu^-a on</p>
+<p>Ramanu^*a throughout simply the other characteristic. follows the words of the Sutras, of which Sutra 21 formu-</p>
+<p>' Thou such based texts art objection lates that Brahman that,' while</p>
+<p>Sutra different replies is expressly declared by Scripfrom that since soul, vSankara, on the other hand, sees himself obliged to ture. add of the two, plainly maintained that the difference Sutra 33, is not real, but due to the soul's fictitious limiting adjuncts. Adhik. VIII (24, 35) shows that Brahman, although destitute of material and instruments of action, may yet produce the world, just as gods by their mere power create<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">1</a></sup></p>
+<p>like, and as milk by itself turns palaces, animals, and the into curds. Adhik. IX (26-29) explains that, according to the express doctrine of Scripture, Brahman does not in its entirety pass over into the world, and, although emitting the world from itself, yet remains one and undivided.</p>
+<p>This is possible, according to 5ankara, because the world is unreal</p>
+<p>; according to Ramanu^a, because the creation is merely the visible and of what previously existed in Brahtangible manifestation man in a subtle imperceptible condition. Adhik. X (30, 31) teaches that Brahman, although desenabled of instruments of action, titute create world by means of the manifold powers which it possesses. Adhik. XI (32, ^) assigns the motive of the creation, or, more properly expressed, teaches that Brahman, in creating the world, has no motive in the strict sense of the word, but follows a mere sportive impulse. Adhik. XII (34-36) justifies Brahman from the charges of partiality and cruelty which might be brought against it owing to the inequality of position and fate of the various animate beings, and the suffering of the world.</p>
+<p>universal Brahman, as a creator and dispenser, acts with a view to the merit and demerit of the individual souls, and has so acted from all eternity. Adhik. XIII (37) sums up the preceding argumentation by declaring that all the qualities of Brahman—omniscience and so on—are such as to capacitate it for the creation of the world.</p>
+<p>Pada The task of the second pada refute, by arguments is to independent of Vedic passages, the more important philotheories concerning the origin of the world which sophical to the Vedanta view.—The are opposed adhikara;za first (1-10) is directed against the Sankhyas, whose doctrine had already been touched upon incidentally in several previous places, and aims at proving that a non-intelligent first cause, such as the pradhana of the Sankhyas, is unable to create dispose.—The second adhikara^a (11-17) and refutes the Vaueshika tenet that the world originates from atoms set in motion by the adrzsh/a.—The third and fourth adhikara^as are directed against various schools of Bauddha phi-</p>
+<p>Ill (18-27) impugns the view</p>
+<p>Adhik. losophers.</p>
+<p>of the sarvastitvav&amp;dins, or bahy&amp;rthavadins, who mainso-called tain the reality of an external as well as an internal world Adhik. IV (28-32)</p>
+<p>against the vi^anavddins, is directed reality.—The according to whom ideas are the only last treated by R&amp;m&amp;nu^a as Sutra adhikara^a of this separate adhikara^a refuting the view of the Madhyamikas, who teach that everything is void, i.e. that nothing whatever is real.—Adhik. V (33-36) is directed against the doc-</p>
+<p>; Adhik. VI (37-41) against those philotrine of the Gainas sophical schools which teach that a highest Lord is not the material but only the operative cause of the world. The last adhikara/za of the pada (42-45) refers, according to the unanimous statement of the commentators, to the doctrine of the Bhagavatas or Pa/zz&amp;aratras.</p>
+<p>But 6ankara and Ramanu^a of the disagree totally drift</p>
+<p>According to Sutrakara's opinion regarding that system.</p>
+<p>is condemned the former the systems previously like is approved according to the referred to latter Sutras 42 and 43, according to both commentators, raise the system;</p>
+<p>Sutra 42 being objections against directed that from the highest against the doctrine being, called Vasudeva, there is originated Sankarsha^a, the ^iva, on the ground that thereby those scriptural passages would</p>
+<p>; and Sutra be contradicted which teach the soul's eternity 43 impugning the that from</p>
+<p>Sankarsha^a there doctrine i.e. the manas.—The Sutra on which springs Pradyumna, the difference of interpretation turns is 44.</p>
+<p>Literally transit runs, 'Or, on account of there being'</p>
+<p>'their lated being') 'knowledge and so is non-contradiction on, there that.'—This means, according</p>
+<p>Safikara, consequence of the existence of knowledge and so on (on the part of Sankarsha^a, &amp;c. they be taken not soul, as Lords of pre-eminent knowledge, mind, &amp;c. but is non-contradiction of that (viz. of the objection yet there</p>
+<p>Bhagavata</p>
+<p>Sutra against raised doctrine).'</p>
+<p>to Raminu^a, on According other hand, the</p>
+<p>Sutra</p>
+<p>' Or, rather there has to be explained as follows is non-</p>
+<p>(i. e. the Pa^aratra doctrine) on accontradiction of that count of their being knowledge and so on</p>
+<p>(i. e. on account</p>
+<p>Which</p>
+<p>Brahman)/ means being</p>
+<p>San-</p>
+<p>Since their karsha^a and so on merely forms are of manifestation of Brahman, the Pa^aratra doctrine, according to which they spring from Brahman, is not contradicted.—The form of the Sutra makes it difficult for us to decide which of the two interpretations is the right one;</p>
+<p>it, however, appears to me that the explanations of the 'v&amp;' and of the</p>
+<p>'tat,'</p>
+<p>in Rdmanu^a's comment, are more than implied natural</p>
+<p>Nor would those resulting from ^ankara's interpretation. it be an unnatural proceeding to close the polemical pada with a defence of that doctrine which—in spite of objections—has to be viewed as the true one.</p>
+<p>PAda</p>
+<p>III. The third p&amp;da discusses the question whether the different forms of existence which, in their totality, constitute the world have an origin or not, i.e. whether they are co-eternal with Brahman, or issue from it and are refunded it at stated intervals. into The first seven adhikara^as treat of the five elementary substances.—Adhik.</p>
+<p>(1-7) teaches that the ether is not co-eternal with Brahman, but springs from first its effect.—Adhik.</p>
+<p>(8) shows air springs from ether that Adhik. IV, V, VI fire springs from</p>
+<p>13) that air, tire, earth from water.—Adhik. Ill (9) explains water from by way that Brahman, which not some of digression entity, but quite generally 'that which is,' cannot special have originated from anything else. Adhik. VII (13) demonstrates that the origination of one element from another is due, not to the latter in itself, but to Brahman acting in Adhik. VIII</p>
+<p>(14) teaches that the reabsorption of the elements into Brahman takes place in the inverse order of their emission. Adhik. IX (15) remarks that the indicated order in which</p>
+<p>Kli the emission and the reabsorption of the elementary sub-interfered with by the is not stances take place creation and reabsorption of the organs of the i.e. the sense soul, organs and the internal organ (manas);</p>
+<p>for they also are of elemental nature, and as such created and retracted together with the elements of which they consist. The remainder of the p&amp;da is taken up by a discussion of the nature of the individual soul, the £*iva.—Adhik. X (16)</p>
+<p>' Devadatta is born,' teaches that expressions such as died,' strictly apply to the body only, and are vadatta has transferred to the soul in so far only as it is connected with a body. Adhik. XI (17) teaches that the individual soul is, according to Scripture, permanent, eternal, and therefore not, like the ether and the other elements, produced from Brahman of creation.— This of course comat the time</p>
+<p>Sutra in a very different manner by 5ankara on the mented on one hand and Ramanu^a on the other.</p>
+<p>According to the identical—and as such co-former, the ^*iva reality eternal— with Brahman what merely originates its limiting adjuncts, and that consoul's connexion with is moreover illusory.—According to R&amp;manu^a, the nexion of Brahman, but has is indeed an existed ^-iva effect Brahman from all eternity as an individual being and a mode (prak&amp;ra) of Brahman.</p>
+<p>So indeed have also the is an important material elements yet there distinction owing to which the elements may be said to originate at the time of creation, while the same cannot be said of the elements</p>
+<p>Previously to creation the material exist soul.</p>
+<p>in which they possess none of the condition in a subtle qualities that later on render them the objects of ordinary hence, when passing over into the gross state experience at the time of creation, they may be said to originate. The all times the same souls, on other hand, possess i.e. they cognizing agents;</p>
+<p>only, are essential qualities, new they takes associate whenever creation place, bodies, and therewith with intelligence themselves their development expansion undergoes a</p>
+<p>(viklra), certain contrasting with the unevolved or contracted state</p>
+<p>(sanliv ko£a) which characterised it during the preceding pralaya. But this change is not a change of essential nature (svarupdnyathabhava), and hence we have to distinguish the souls as permanent entities from the material elements which at the time of each creation and reabsorption change their essential characteristics. Adhik. XII (18) defines the nature of the individual soul. The Sutra that the</p>
+<p>This means, declares soul according to .Safikara, that intelligence or knowledge does not, as the Vai^eshikas teach, constitute a mere attribute of the soul which itself is essentially non-intelligent, but is the very essence of the soul. The soul is not a knower, but intelligence.—Ramanu^*a, knowledge intelligent, but not</p>
+<p>' gna.' by 'gn&amp;tri, on the other hand, explains i.e. knower, knowing agent, and considers the Sutra to be directed not only against the VaLreshikas, but also against those philosophers who— like and</p>
+<p>Scinkhyas the Vedantins 6ankara's school—maintain that the soul is not a knowing agent, but pure ^aitanya.—The wording of the Sutra certainly seems to favour Ramanu^a's interpretation</p>
+<p>; we can hardly imagine that an author definitely holding the views of .Sankara should, when propounding the important dogma of the soul's nature, use the term gna.</p>
+<p>of which the most obvious interpretation is gnatrt, not ^anam. Adhik. XIII question whether the</p>
+<p>(19-33)</p>
+<p>treats i. e. of very minute size, or omniindividual soul</p>
+<p>Here, again, we present, all-pervading (sarvagata, vy&amp;pin).</p>
+<p>views.— In meet with opposite diametrically</p>
+<p>.Sankara's opinion the Sutras 19-28 represent the purvapaksha view, according to which the ^*iva is ami, while Sutra 29 formulates the siddhanta, viz. that the ^iva, which reality all-pervading, is spoken of as ami in some scriptural passages, because the qualities of the internal organ—which itself is ami—constitute the essence of the individual soul as long in the sawsara.—According to as the latter is implicated Ramanu^a, on the other hand, the first Sutra of the adhikara/za gives utterance to the siddh&amp;nta view, according to which the soul is of minute size</p>
+<p>; the Sutras 20-25 confirm this view and refute objections raised against it</p>
+<p>; while the Sutras 26-29 resume the question already mooted under*</p>
+<p>1 8, viz. in what as knowing agent Sutra relation the soul (gna.tri) stands to knowledge (gna.na).—In order to decide between the conflicting claims of these two interpretations we must enter into some details.—Sankara maintains that Sutras 19-28 state and enforce a purvapaksha view, which is</p>
+<p>What here strikes us at the outset, finally refuted in 29. the unusual length to which the defence of a mere prima facie view is carried in no other place the Sutras take so much trouble to render plausible what is meant to be rejected in the end, and an unbiassed reader certainly will feel inclined to think that in 19-28 we have to do, not with the preliminary statement of a view finally to be abandoned, but with an elaborate bond fide attempt to establish and vindicate an essential dogma of the system.</p>
+<p>it is not</p>
+<p>Still altogether impossible that the purvapaksha should here be treated at greater length than usual, and the decisive point is therefore whether we can, with 5ankara, look upon Sutra 29 as embodying a refutation of the purvapaksha and thus implicitly acknowledging the doctrine that the individual soul</p>
+<p>Now I think there can be no doubt that is all-pervading. Sankara's interpretation of the Sutra is exceedingly forced. Literally translated (and leaving out the non-essential word * pra^avat ') the Sutra runs as follows</p>
+<p>' But on account of</p>
+<p>; " or else " on account of the that quality (or "those qualities quality—or qualities—of that ") being the essence, (there is)</p>
+<p>This Anthat designation (or " the designation of that").'</p>
+<p>' Because mean, kara maintains qualities buddhi are the essence of the soul state, sa;/zsara is sometimes spoken of as therefore the soul itself a/2u.' Now, in the first place, nothing in the context warrants the</p>
+<p>And—which</p>
+<p>' by buddhi.</p>
+<p>' tat explanation of the first important— in more more than the second place, doubtful whether on Sahkara's own system qualities of the buddhi— such aversion, pleasure, pain, desire, &amp;c.— can with any propriety be constitute said</p>
+<p>The essence essence of the soul even in the sawsara state.</p>
+<p>state, according to Sankara's in whatever sysof the soul is due to</p>
+<p>; whatever is knowledge or tem, intelligence its lvi more buddhi with non-essential association unreal, strictly, false. There are no similar difficulties in the way of R^manu^a's</p>
+<p>He agrees with 5ankara interpretation of the adhikara^a. in the explanation of Sutras 19-25, with-this difference that he views them as setting forth, not the purvapaksha, but the siddh&amp;nta. Sutras 26-2,8 also are interpreted in a manner not stress being laid on very different from Sankara's, special the distinction made by Scripture between knowledge as a as a knowing agent, the sub-mere quality and the soul</p>
+<p>This discussion naturally gives rise stratum of knowledge.</p>
+<p>the question how in some that</p>
+<p>Scripture places of the term vignana. when meaning the indimakes use</p>
+<p>' The soul is</p>
+<p>The answer is given in Sutra 29, vidual soul. designated as knowledge because it has that quality for its i. e. because knowledge essence/ is the essential characteristic quality of the soul, therefore the term</p>
+<p>' knowledge employed here and there to denote the soul</p>
+<p>This itself.</p>
+<p>rise to no doubt whatever. latter interpretation gives wording and does not closely follows text</p>
+<p>The 'tu' of the necessitate any forced supplementation.</p>
+<p>meant to Sutra which, according</p>
+<p>^Sankara, discard the purvapaksha, serves on Rctmanu^a's view to aside set previously-raised objection altogether legitimate assumption. Of the three remaining Sutras of the adhikara/za (30-32), 30 explains, according to 6ankara, that the soul may be a/zu, since, as long as called in the sa/^sara conexists</p>
+<p>According connected with buddhi. dition, Ramanu^a the Sutra teaches that the soul may be called wignkna. because the latter constitutes its essential quality as long as it exists.—Sutra 31 intimates, according to 5ankara, that in the states of deep sleep, and so on, the soul is potentially connected with the buddhi, while in the waking state</p>
+<p>The connexion becomes same that actually manifest. Sutra</p>
+<p>3 according to Ram^nu^-a, teaches that gnatritva properly said constitute soul's essential nature, is actually manifested in some states of the soul although only.—In Sutra 32, finally, 5ankara sees a statement of the lvil doctrine that, unless the soul had the buddhi for its limiting adjunct, it would either be permanently cognizing or permawhile, according to R&amp;m&amp;nu^a, the nently non-cognizing; Sutra means that the soul would either be permanently cognizing or permanently non-cognizing, it were pure knowledge and all-pervading (instead of being gndXri and reality).—The three Sutras can be made it must in with interpretation, although either fit of them noted none that explicitly soul's refers connexion with the buddhi. Adhik. XIV and XV (33-39</p>
+<p>; 40) refer to the kartn'tva of i. e. the question whether the is an the ^Iva, soul agent. Sutras 33-39 clearly say that it is such.</p>
+<p>But as, according to vSankara's system, this cannot be the final view,—the soul being essentially non-active, and all action belonging to the world of upadhis,—he looks upon the next following Sutra (40) as constituting an adhikara^a by itself, and teaching is an agent when connected with the instruthat the soul it ceases to be so when ments of action, buddhi, &amp;c, while dissociated from them, 'just as the carpenter acts in both ways/ i. e. just as the carpenter works as long as he wields his instruments, and rests laid them after having aside. Rclminu^*a, perhaps more naturally, does not separate Sutra 40 from the preceding</p>
+<p>Sutras, but interprets it as follows is indeed an attribute of the soul</p>
+<p>; but Activity essential therefrom it does not follow that the soul is always actually active, just as the carpenter, even when furnished with the requisite instruments, may either work or not work, just as he pleases. Adhik. XVI (41, 42) teaches that the soul in its activity is dependent on the Lord who impels it with a view to its former actions. Adhik. XVII (43-53) treats of the relation of the individual soul to Brahman.</p>
+<p>Sutra 43 declares that the individual soul is a part (amsa) of Brahman, and the following Sutras show how that relation does not involve either that Brahman is affected by the imperfections, sufferings, &amp;c. of the souls, that one soul has to participate in the experiences of</p>
+<p>The two commentators of course take entirely other souls. lviii different views of the doctrine that the is a part of soul Brahman.</p>
+<p>According to Rdmdnu^*a the souls are in reality of Brahman 1</p>
+<p>' af/wa according to vSankara parts the Sutra must be understood to mean</p>
+<p>' a part</p>
+<p>' a^j-a iva,'</p>
+<p>indivisible Brahman having it were</p>
+<p>' the one universal parts, but appearing to be divided owing real its adjuncts. — One</p>
+<p>Sutra adhikara^a limiting this</p>
+<p>According to Sankara the words for special calls notice.</p>
+<p>eva £a' mean '(the mere 'albMsa soul reflection/ which, as the commentators remark, is a statement of the so-called pratibimbavada;</p>
+<p>i. e. the doctrine that the so-called is nothing but the reflection of the individual soul</p>
+<p>Self in the buddhi</p>
+<p>; while Sutra 43 had propounded the so-called avaM^edav&amp;da, i. e. the doctrine that the soul is the highest adjuncts.—According to limited by Self far its R&amp;manu^a the £bh&amp;sa of the Sutra has to be taken in the</p>
+<p>Idaniw kim ayaw</p>
+<p>61vasya kaxtritv&amp;m paramapurusMyattam ity uktam. gtv&amp;h parasmad atyantabhinna^ uta param eva brahma bhrantam uta brahmaivopidhyava^Minnam atha brahmawja iti sazwrayyate jrutivipratipatte^ sa.msaya.a. Nanu tadananyam arambhawarabdMibhya^ adhikaw bhedanird&amp;fad ity atraivayam artho eva</p>
+<p>Satya/rc ninatvaikatvajrutivipratipattya nirnfta/i.</p>
+<p>Yavad dhi<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">2</a></sup></p>
+<p>llX</p>
+<p><em>Scan pages 51–62 of the <a href="https://archive.org/details/wg934">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p53-1">
+<p>Lokavat.</p>
+<p>Yatha loke ra^ajasananuvartinaw</p>
+<p>ka. ra^anugrahanigrahakrztasukhadukhayoge^pi na sa^ariratvamatrewa jasake ra^-any api jasananuvrz'ttya-</p>
+<p>Yathaha</p>
+<p>Drami^/abhativ^'ttmimittasukhadukhayor</p>
+<p>bhokt^tvaprasanga/fc.</p>
+<p>ghore*narthasawkafe*pi shyakara^</p>
+<p>pra^uradandajuke</p>
+<p>yatha</p>
+<p>loke</p>
+<p>ra^a pradere vartamano * pi vya^anadyavadhutadeho doshair na sprwyate abhipretams ka lokan paripipalayishati bhogawj ka gandhadin avirva^anopabhogyan dharayati tathasau lokcyvaro bhramatsvasamarthyaHmaro doshair na spmyate rakshati ka lokan brahmalokadi#w Hvii-va^anopabhogyan dharayatiti.&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>kshipya ^ivasya brahmaw.ratvopapadanena vlreshato</p>
+<p>niraiyate.</p>
+<p>brahmano * nanyatvaw</p>
+<p>brahmawsatvaw ^ivasya</p>
+<p>niraitam</p>
+<p>tava^* ^ivasya</p>
+<p>Kim brahma^as tasmad adhikatvaw</p>
+<p>praptam.</p>
+<p>tavat</p>
+<p>pratitish^ati. Atyantaw bhinna</p>
+<p>Gnkgnau dvav ityadibhedanirde.rat.</p>
+<p>Kuta^.</p>
+<p>Gna.gna.yor</p>
+<p>iti. abhedairutayas tv agnina sizzled itivad viruddharthapratipadanad aupa^arikya^. Brahma/zo * mso ^iva ity api na sadhiya^, ekavastvekadcrava^i by a.msa.sa,bda.a,</p>
+<p>Na ka, brahma- ^ivasya brahmaikade-ratve tadgata dosha brahmani bhaveyu^. khaWo gha,</p>
+<p>ity aw^atvopapatti^ kha^ananarhatvad brahma^a^</p>
+<p>pragukta-</p>
+<p>durupapadam. doshaprasanga^</p>
+<p>tasmad</p>
+<p>atyantabhinnasya</p>
+<p>ta.damsa.ta,m Yadv&amp; bhrantaw brahmaiva ^iva^.</p>
+<p>asi ayam atma brah-</p>
+<p>Tat tvam</p>
+<p>Kuta^. metyadibrahmatmabhavopadejat, nanatmatvavadinyas tu pratyakshadisiddharthanuvaditvad ananyathasiddhadvaitopadejaparabhi/^ jrutibhi^ pratyakshadaya^</p>
+<p>avidyantargata/fc khyapyante.—Athava brahmaivanadyupadhyava/^Minnaw</p>
+<p>Na Hyam</p>
+<p>Tata</p>
+<p>upadhir ^iva^.</p>
+<p>eva</p>
+<p>brahmatmabha.vopade.rat.</p>
+<p>Kuta/fc.</p>
+<p>ita vaktum sakyam</p>
+<p>bandhamokshadivyavasthanupapatter. bhrantiparikalpita Ity evaw</p>
+<p>Brahma^wa</p>
+<p>Nana.vyapade.rad</p>
+<p>prapte * bhidhiyate.</p>
+<p>Kuta&gt;&amp;.</p>
+<p>iti. anyatha &gt;£aikatvena vyapadcrad ubhayatha hi vyapade^o dwyate.</p>
+<p>Nanavya-</p>
+<p>srash/rztvasrz^yatva — niyantrztvaniyamyatva — sarva^/zatvapadcras</p>
+<p>tavat gnalva.— svadhinatvaparadhmatva— juddhatvaj-uddhatva — kalyaTzagrmakaratvaviparitatva— patitvareshatvadibhir</p>
+<p>Hbhedena</p>
+<p>dwyate.</p>
+<p>Anyatha</p>
+<p>vyapa-</p>
+<p>asi ayam atma brahmetyadibhir drwyate.</p>
+<p>Api dsbakita-</p>
+<p>tat tvam de.yo.spi vaditvam apy adhfyate eke, brahma d&amp;ra brahma da^a brahmeme kitava ity atharvamka brahma^o darakitavaditvam apy adhiyate,</p>
+<p>ka. sarva^ivavya-</p>
+<p>tataj*</p>
+<p>Evam ubhayavyapade^amukhyatvapitvena abhedo vyapadlryata ity artha^. siddhaye give*ya.m brahma^o * msa.</p>
+<p>ity abhyupagantavya^.&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="first-adhyaya.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. FIRST ADHYAYA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. FIRST ADHYAYA
+</div>
+</div>
+</a>
+<a href="third-adhyaya.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. THIRD ADHYAYA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. THIRD ADHYAYA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
