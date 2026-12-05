@@ -1,0 +1,960 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-239562-text/book-ii-of-the-evolutions-of-prakriti.html">
+<link rel="prev" href="samkhya-pravachana-sutram.html">
+<link rel="next" href="book-iii-of-dispassion.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=bcf0ac274d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. BOOK II. OF THE EVOLUTIONS OF PRAKRITI - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-book-ii-of-the-evolutions-of-prakriti" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. BOOK II. OF THE EVOLUTIONS OF PRAKRITI
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Samkhya-Pravachana-Sutram (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-samkhya-pravachana-sutram.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SAMKHYA-PRAVACHANA-SUTRAM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tattva-samasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+TATTVA-SAMASA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kapila-sutram.html" class="md-nav__link">
+<span class="md-ellipsis">
+KAPILA-SUTRAM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="samkhya-pravachana-sutram.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. SAMKHYA-PRAVACHANA-SUTRAM
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. BOOK II. OF THE EVOLUTIONS OF PRAKRITI
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="book-ii-of-the-evolutions-of-prakriti.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. BOOK II. OF THE EVOLUTIONS OF PRAKRITI
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-book-ii-of-the-evolutions-of-prakriti" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 BOOK II. OF THE EVOLUTIONS OF PRAKRITI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="book-iii-of-dispassion.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. BOOK III. OF DISPASSION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-book-ii-of-the-evolutions-of-prakriti" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 BOOK II. OF THE EVOLUTIONS OF PRAKRITI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-book-ii-of-the-evolutions-of-prakriti">Chapter 2: BOOK II. OF THE EVOLUTIONS OF PRAKRITI<a class="headerlink" href="#chapter-2-book-ii-of-the-evolutions-of-prakriti" title="Permanent link">&para;</a></h1>
+<h2 id="21-book-ii-of-the-evolutions-of-prakriti">2.1 BOOK II. OF THE EVOLUTIONS OF PRAKRITI<a class="headerlink" href="#21-book-ii-of-the-evolutions-of-prakriti" title="Permanent link">&para;</a></h2>
+<p>products of the Pradhana.</p>
+<p>Bhdsya:—Tho Topics of the Sastra have been ascertained. Now, in order to prove that it belongs to Purusa not to undergo transformation, the author will, in the Second Book, explain, in very great detail, how the procession of Creation proceeds from Prakriti. Therein too the intrinsic nature of the products of Prakyiti will be declared very fully, with a view to the very clear discrimination of Puruga from them algo, It is for this reagon that, in the verse fra tele fa ged a earTay in aatag fara a avant Rryeat i</p>
+<p>Transformation as well as Prakriti and also Puruga the eternal,—whoso knoweth thom as they are in thomsel ves, he, thirsling no more, is released.—Mah4-Bhérata, XII. 7879, of the Moksa-Dharfha Section of the Mahabharata, and in other places, it has been declared that all the threes (things mentioned in the above verse) are objects which require to be known.</p>
+<p>The Purpose of Creation.</p>
+<p>Prepared ATs AT THAT 1 1 8 I fageetrart vimukta-moksa-artham, for the purpose of the release of the released. rt sva-artham, for its own sake. a vad, or. swe pradhAnasya, of Pradhdna or Prakriti,</p>
+<p>1. Of Prakriti, (the agency or the becoming the procreatrix) is either for the release of the released or for her own sake.—165.</p>
+<p>Vitti :—-The Self is free by nature. Of the Pradhana, the becoming the procreatrix of the.world is for the purpose of the release of the Self from abhimanika or assumed or imagined bondage.</p>
+<p>In regard to creation which is painful, since Dispassion naturally grows towards it, Puruga at once strives to obtain release. And in regard to creation which gives pleasure, since, it being tainted with painfulness, pleasure also is thrown on the side of pain, it is Dispassion only that ultimately is produced towards it.</p>
+<p>This Dispassion is fourfold, being distinguished under the names of Yatamina, Vyatireka, Ekendriya, and Vasikara.</p>
+<p>Note :~—These technical terms require explanation. “ Dispassion, Vairagya, is the extinction (or absence) of raga, (lit.) colour, or passion, which, like dyes of various buos, tinctures the soul,” The various stages of its unfoldment have been described as Yatamana or Striving, Vyatireki or Discriminating, Ekendriya or Longing, and Vasikfra or Supreme. Vaichaspati Misra has explained them in his commentary on the Simkhya- Kfariké, Verse XXIII, and, in his gloss on Vyisa's commentary on Patafjali’s Yoga-Sitram, 1.15. We give the following extract from the former:</p>
+<p>UMNga: BUNAaaasa:, Again que Aare waa aATSA sativa feaisafrurnh aqataraarcea: gaat gaara ataraa araeranra Sens: ger: wat a aq aaa qaladrara aie wazarina: eae: Eat afteuraaa afitnea cerasgeaaadeaar qeTaatregaarsa aakt asaengaaheem heqerarrenty Rafe fearaft ecrauratisag of aerate gareiar ar astrenrcea araranart Tasnieadatant—enanraasgtarmey qatar ATA A</p>
+<p>Passion and the like, which act like dyes of different hues, reside in the Chitta or the Retentive Faculty, By them the Indriyas, the Powers of Cognition and Action, are employed on their respective objects, Now, the endcavonr, ie, the putting forth of energy, for the purpose of boiling down and dissolving them, with the desire that the Indriyas may not go out to the objects, is designated as Yataméina, And when the boiling is once begun, some passions will become boiled, while others will be in the course of being boiled, In that stage, the relation of before and after thus coming into existence, the ascertainment of the boiled by means of their discrimination from those that are in the course of being boiled, is designated as Vyatireki. They being thus disabled to excite the Indriyas to activity, the persistence of the boiled passions inthe mind in the form of mere longing, is designated as Ekendriya. The surcease of even the mere longing in regard to sensible and scriptural objects of enjoyment, even though they be near at hand, which, in its appearance, is subsequent to the first three stages, is designated as Vasikara: which the terrestrial divinity, Patafijali has described as quautenaatacaes aairenrceaat ScraK i Areva V1 es It</p>
+<p>Nispassion, designated as Vasikira, is of him who has no thirst for sensible as well as scriptural objects. ~Yoga-Satram, 1. 15. os</p>
+<p>“The Avoidable,” 2.¢., Pain not-yet-come, is of twenty-one. varieties, viz., the Body, the six Indriyas or Senses, the six Objects, the six Buddhis, Pleasure, and Pain. Among them, the Body is a form of Pain, because it is the seat of Pain. The Senses, Objects, and Ideas (are so), because they stand in the relation of being instrumental to its production. Pleasure (is a form of Pain), because of its close association with Pain. Pain is<sup id="fnref:p236-1"><a class="footnote-ref" href="#fn:p236-1">1</a></sup></p>
+<p>That which accomplishes it, that is, its uncommon or specific cause, is A-vidya, Trisnd, Dharma and A-dharma. A-vidyé consists in contrary cognition (ie, in knowing a thing to be different from what it really is). And the Samskaira or impression thereof has been declared, by those who know, to be the uncommon cause of Trisnaé or thirst, etc.</p>
+<p>And “the Avoidanee of Pain” (aimed at in this Sastra) consists in that cessation of the production of Pain, which is absolute or final.</p>
+<p>The means thereof is the knowledge of the truth in respect of the Self, inasmuch as the cessation of A-vidya or unreal Cognition takes place from it. Aecordingly it has been declared</p>
+<p>MA A Ae Awe: MASI arent Mirena:</p>
+<p>sitaen wbrarereat aererataaiety: 1</p>
+<p>Heal @ Bad wa a Wawa:</p>
+<p>ace fenaraher |i</p>
+<p>Lo! the Self verily requires to be seen, heard, thought, and contemplated.—Brihat- Aranyaka-Upanigat, IV. iv. 5.</p>
+<p>(The Self) should be heard from the declarations in the Voda, thought by means of arguments, and, after befng thought, should be constantly meditated. These are the ways of seeing.</p>
+<p>The knower of the Self transcends grief.—Chhindogya-Upanisat, VIE, i. 8.</p>
+<p>It (ze, the Self) is twofold: Higher and Lower, Thus has it been declared</p>
+<p>“a mend Araea qe’ arataa a</p>
+<p>Two Rrahmans have to be known ; the Higher as well as the Lower.</p>
+<p>The Higher Self is the Lord Mahedvara, possessed of the power of Real Cognition and Lordliness ; not in the least touched by, or associated with, the virtues which cause transmigration ; the All-knower, the Providence, as all creation proceeds from Him,</p>
+<p>Ilow is He to be known? = Either through Anumina or inference, or through Sama or tranquility of mind.</p>
+<p>Note :—Jn the place of “ Anumaniat va Samat va" (either through inference or through tranquility of mind), xs read by r. Garbe, which we have adopted, the text of Pandita Kalivara Vedaintavigisa, is “ Anumfnat va igamit (through Revelation) v4,"</p>
+<p>Thus, the subject of discussion, that is, the thing perceived, must have a cause, because it, being non-existent before, has come into exiastence, as is the case witha picture. This is inference. ‘Thereafter of what is, (through inference), known in a general way, knowledge in particular is obtained by means of Yoga.</p>
+<p>Of the lower (self), 7.e,, the Jiva, the proof is from self-perception itself.</p>
+<p>And the activity of Prakriti is for the purpose of the discriminative knowledge of these two, the Higher and the Lower Self. Herein she is declared to be altruistic.</p>
+<p>And her selfishness consists in this that she keeps aloof from that Puruga to whom she has exhibited her form by means of discrimination.</p>
+<p>(It may be asked), how activity can arise in Prakriti who (ex hypothest) is non-intelligent ? (To this our reply would be that) the activity of even non-intelligent things is seen, e.g. of trees, by way of prodacing fruits, etc.—l.</p>
+<p>Bhdsya :—The word “ agency ” is brought in from the last aphorism of the preceding book.</p>
+<p>The Pradhina becomes the maker of the world for the purpose of the release of Purnga who is by nature free from the bondage of pain, from pain in the form of reflection, or, in other words, for the purpose of release from pain which is connected with Puruga by the relation of a reflection.</p>
+<p>Or, it is for her own sake, that is to say, for the purpose of her own release from pain which really belongs to her (vide Aphorism IT. 7 post).</p>
+<p>Although Bhoga or Experience (of Pleasure and Pain) is as much a purpose of Creation as Release, yet Release alone is mentioned (in this aphorism), inasmuch as it is the principal one,-—1.</p>
+<p>The Cause of Successive Creation.</p>
+<p>fave aafee: weisz faewea viraktasya, of the dispassionate. ang: ‘Tat-siddheh, because the accomplishment of this, z¢., release, is,</p>
+<p>2, (Successive Creation is necessary), because the accomplishment of Release is of him (only) who has become free from passion.—166.</p>
+<p>Vritti :—Now, in regard to who are adhikarins or entitled to Release, the author declares.</p>
+<p>So also says the Sruti qavararar Reivaratear Shama sqearara Rrarard ache</p>
+<p>Having put forth activity out of desire for son, desire for wealth, and desire for hetter worlds, men thereafter live the life of mendicants.—Brihat-Aranyaka-Upanigat, LH,</p>
+<p>TEM stra Sacafeatags: Barkan yrarenareara Teale y</p>
+<p>Being tranquil in mind, controlling the external Senses, withdrawing from the world, being ready to renunciate everything, and being steady in meditation, one sees the Self within oneself.—Brthat Aranyaka Upanisat, IV. iv. 28.—2.</p>
+<p>Bhésya :—But, if Creation were for the purpose of Release, then, Release being possible by means of one Creation only, there would be, one may say, no Creation again and again. To this the author replies</p>
+<p>Release does not take place (for all) through creation once only, But the praduction of Release occurs in the case of him who has been intensely tormented by the various pains of birth, death, sickness, etc., repeated many times, and has, in consequence, Higher Dispassion produced in Isim by means of the knowledge of the discrimination between Parnsa and Prakriti. Such is the meaning.--2.</p>
+<p>Dispassion cannot qrow in ene creation, a ATUATATAaaReTaeseaaal ATA WLAN</p>
+<p>Wha, not. wen gravanamatrat, from mere hearing. aafef|: tat-siddhib, growth of Dispassion, wifgarerm: anadi-vasanaydb, of visana which has been coming down from eternity. “ VAsan&amp; asthe resultant impression of all the past experiences. Itis that which inclines to re-birth, vewart balavattvat, on account of the forcibleness. For ‘“Anfdi-vdasanfiyah’ balavattvat,” Aniruddha, Mahadeva and Nigesa read “ Anddi-vasandpatutvat,” which meane the same thing,</p>
+<p>8. Lt (Dispassion) does not arise from the mere hearing (i.e., learning about it from the Sastras), because of the forcibleness of the eternal Vasana.—167.</p>
+<p>Vritti :—-If Release were to result through Dispassion immediately after the hearing, then, there woald be, some one may say, the release of all immediately after they receive instructions from the Guru or preceptor, but such is not observed to be the cago. To this the author replies:</p>
+<p>Release does not take place immediately after the hearing. But, in the case of one whose eternal Visané has become weak, Release appears quickly, and, in the case of others, it is late in appearance,— 3,</p>
+<p>Bhagya :—The author tells the reason why Dispassion does not grow by means of one creation only</p>
+<p>Even the hearing takes place by means of the merits acquired in many births. Even then the oecurrence of Dispaasion is not from the mere hearing, but through immediate cognition (sikgatkéra), And immediate cognition does not take place at once, because of the false Visana which has existod from eternity. But it takes place through steadiness in Yoga. Aud in Yoga there isan abundance of obstacles, (Vide Yoga-Sttram of Patafijali, Book 11.) Hence, it is only after many births that Dispassion as well as Release take place, at-rare intervals, in the case of a very few only.—3.</p>
+<p>The Rule of Individuata.</p>
+<p>AQYAAT TARTU RU agyemm vahu-bhritya-vat, asis the case with many dependants (of one householder). a vA, or, wear_ pratyckam, every one,</p>
+<p>4, Or, as is the case with the many dependants (of a single householder), every individual (Purusa) (has his own lot, and hence the stream of creation flows on eternally.)— Aniruddha,</p>
+<p>— Or, asa single householder has many dependants under him, so every one of the Gunas has innumerable Purusas to liberate, and hence the stream of creation, etc.-—Vijdana Bhiksu.—168.</p>
+<p>Vritti :—The author states another argument.</p>
+<p>As aman may have many. servanis some of whom are released through faithful attendance, some share in his grace, while some are killed in consequence of their faults ; so Prakriti is one, while Purasas are many. Among them, for those who have got clear knowledge of the discrimination of Prakpiti and Purusa, there is speedy release ; for those who have risen up to the Jevel of mere worship, it is gradual; and for others, there is none.—4.</p>
+<p>Bhasya :--The author gives another reason in support of the theory of a stream of successive creations.</p>
+<p>As, in the case of the householders, every one of them has to maintain a good many dependants in the persons of the wife, the son, and the like; likewise also, in the case of the Gunay, Sattva and the rest, every one of them has to set free Purnsas without number. Hence, even when a certain number of Purusas have obtained Release, the stream of creations must still continue for the purpose of securing Release to other Purvgas, inasmuch as Purusas are infinite in number. Such is the meaning. Thus there is the Yoga-Satram<sup id="fnref:p240-1"><a class="footnote-ref" href="#fn:p240-1">2</a></sup> Proof of the Theory of Adhyasa or fictitious attribution (e.g., of bondage, release, creativeness, etc.) in regard to Purusa, wafaaraa a gererearafefa: uz tk tl aerate’ prakpiti-vastave, the reality (of bondage, crealiveness, etc.) in the ease of Prakriti being established. ~ cha, and. gewe purugasya, of Purusa. worefefg: adbyasa-siddhih, proof of adlydsa or fictitious attribution.</p>
+<p>5. And when (itis established that. bondage, creativeness, etc.) really belong to Prakriti, proof (is thereby obtained) of their being fictitious attributions to Purusa.—-169.</p>
+<p>Vrittt:— The Self, being katastba or immutable, one may say, Bondage (real or fictitious) does not verily belong to it, (and, therefore, the question of Release does not arise, and consequently there is no scope for this Sastra). In regard to thisythe author says:</p>
+<p>Release consists in the inactivity of Prakriti towards that Purusa to whom she has fully exhibited herself. She catches the reflection of, and also casts her shadow in, that Purusa towards whom she becomes active. The change thus appearing in Puruga is merely an adhydsa or superimposition, and is in no sense real. So has it been said:</p>
+<p>aor asaisesnt fart arg earaa:</p>
+<p>a f&amp; wea aategiorerercaact 4</p>
+<p>Were the Self impure, untransparent, and changcful, by nature, Release would not accrue to it even by hundreds of births, isvara-Gita.— 5.</p>
+<p>Bluisya :--But how can it he asserted, it may be asked, that creativeness belongs to Viakyiti alone ? when the creativeness of Purusa also is proved from such Vedic texts as</p>
+<p>UACATSIAA MRT: ARYA: Ul</p>
+<p>From this Self has Akasa been evolved.—Taittiriya-Upanisat, IL. 1,</p>
+<p>To this the author replies</p>
+<p>When, further, the reality of creativeness Is established (vide IL. 6 post) in the case of Prakriti, it follows that in the Vedas has been made only a fictitious attribution (adhysa) of creativeness to Parusa, for, updsana or worship is the primary object of the Vedas, and nothing else. That creativeness belongs to Prakriti in a real sense is proved by such other texts of the Veda as the one beginning with Ajim ekim, the Unborn One, (Svetadvatara Upanisat, 1V. 5). Moreover, were the attributions of creativeness to Puruga, made in the Vedas, real, then these texts would contradict those other texts of the Veda which declare that Purusas are mere unchanging consciousnesses, Such is the meaning.</p>
+<p>And this adbydsa or attribution, in the form of transference of epithet, is, in fact, one of the current figures of speech amongst mankind. As, ¢.g., victory and defeat, Geally) present in the soldiers who make up the force of the king, are transferred or attributed to the king; in like manner, are creativeness, etc., (really) present in Prakriti, the Energy of Purusa, attributed to Purugas, the possessors of that Energy, on the strength of the maxim of the non-difference of energy and the possessor thereof. So has it been said in the Kfirma Purana;</p>
+<p>afafanadg eats aarra:</p>
+<p>Bae aragraia snframeafarcar kt</p>
+<p>The Yogins who contemplate the Tattvas (Prakpiti, etc.), see the differense between the energy and the possessor thereof, and, again, they discern their ultimate non-difference.—Karma-Purfna, XU. 28,</p>
+<p>“ Bhedam,” “ difference,” means anyonya-abhdvam or mutual non-existence (as, ¢.g., in the case ofthe non-existence of the nature of the cow in the horse, and vtee versa); “abbedam,” “ non-difference,” means non-difference in the form of avibhiga or non-division. These are seen by the worshippers of Prakriti and the other Tattvas. Such is the meaning.</p>
+<p>Examples of both these cases may be found in the following :—- maa raat Af aru</p>
+<p>Now, then, is the direction “14 is not,’ “It is not,” etc. Brihat-Aranyaka-Upanisat, UI, iii. 6.</p>
+<p>maT Baz</p>
+<p>Verily all this is the Self —Chhandogya-Upanigat, VII. xxv. 2.</p>
+<p>Such is the import.— 5.</p>
+<p>The reality of Prakriti’s creativeness is proved from the products.</p>
+<p>TIAA AS: WRU arm: kdryatah, from the products, mmf: tat-siddheh, because of the proof thereof,.</p>
+<p>6. Because it (the reality of Prakriti’s creativeness) is proved from (the reality of) the products.—170.</p>
+<p>Vritti:—The author adduces evidence to show that bondage really belongs to Prakyiti, and not to Puruga.</p>
+<p>Irom seeing the unbroken succession of Mahat and the rest, the products of Prakriti, there is proof of the bondage of Prakriti.— 6,</p>
+<p>Bhagya :—But how can it thus be taken for certain, rejoins our opponent, that creativeness is real even in the case of Prakyiti, when we also hear from the Vedas that creation is like a dream and so forth? In regard to this, the author says:</p>
+<p>Because, the meaning is, whereas the reality of the products arises by means of their producing impressions and exhibiting acts, therefore, from the products themselves, there is establishment of the real creativeness of Prakriti, by means of dharmi-graéhaka-pramAna, 7.e., the kind of proof which cognises the subject of inference as possessing a particular property (as, here, for instance, Prakriti as the seat of the power which created those products).</p>
+<p>The texts of the Veda, on the other hand, which declare the resemblance of creation to a dream and the like, should be understood to bear merely on the aspect of (unreality or) non-existence of creation in the form of its non-eternality, or, on that aspect of it in which it is (fictitiously) attributed to Purusa; for, otherwise,.there would be contradiction of the texts demonstrating (the reality of) creation. Moreover, the things which we call dreams, are not absolutely non-existent, inasmuch as they are transformations of Manas.—6. Knowledge and Iqnorance are the sole determinants of Release and Bondage,</p>
+<p>Aaaeusaa: ATeHAAAG WRI</p>
+<p>Fataaa chetana-uddesat, with reference to one knowing. ffw4: niyamah, the rule, why some escape Prakriti while others do not. svewteaq kaptaka-moksa-vat, ag in the case of the release of (or escape from). a thorn.</p>
+<p>7. The rule is with reference to one knowing, as in the case of the release of a thorn.—171.</p>
+<p>Vritti :—It might be objected that, since activity is of the very nature of Prakriti, she will cause activity in all Purusaa without distinction; what, then, is the use of seeing the discrimination and non-discrimination between Prakriti and Puruga? In regard to this, the author says:</p>
+<p>Just as, on seeing a thorn, some one warns another by saying, ‘Do not come by this way,” and does not warn all passers-by indiscriminately so the rule is that, according to adhikfra or degree of excellence or stage of evolution, the activity of Prakriti takes place in regard to a particular conscious entity (7.e., Puruga), and not in regard to all.—7.</p>
+<p>Bhasya :—Now, on the alternative view (vide II. L ante) that the activity of Prakriti is for her own benefit, she, it may be said, would be active with reference to the released Purusa also, To this the author replies</p>
+<p>By reason of its derivation from the root “chiti” in the sense of full knowledge, “ chetana” here means one who knows well, Just as one and the same thorn is released only by one who is “ chetana,” te, knowing, that is to say, does not become a cause of pain to him alone, but certainly becomes so to others; so too the “rule,” 7.e,, arrangement of things in the. world, is that Prakriti is released by him only who is “chetana,” i.¢., knowing, and having all his objects fulfilled, that is to gay, she does not become a cause of pain to him alone, but certainly beromes a cause of pain to others who are not knowing. Such is the ‘meaning.</p>
+<p>Hereby takes place Prakriti’s own release, although she isin bondage ‘by nature. And hence she does not become active with reference to the released Purusa.—7.</p>
+<p>Vedintin Mahddeva :—-“ Chetana”’ is one who knows, 1.¢., one who possesses immediate vision of viveka or the discrimination between Prakriti and Purusa. ‘“ Uddesit,’ with reference to him, i.e. towards him. “ Niyamah,” ze, (restraint, cessation, or) absence of the activity of ‘Prakriti. As there is: release (of the thorn from its own activity of causing pain) with reference to one who is aware of (the existence of) the thorn, For, it should be understood that the activity of Prakyiti is for the purpose of her own release from the pain inhering in herself. And thua release is verily effected on her coming into contact with a Purusa pos- ‘sessing discriminative knowledge. Because Prakriti is of the form of pain in this sense and to this extent only that she is the efficient cause of the experience of pain, appertaining to Purusa, and consisting of the reflection of Buddhi which contains pain as its essence. And _ that (efficient causality) is certainly gone on the absence of the experience of pain for a Purusa who possesses discriminative knowledge. Owing to the absence of any particular purpose regarding herself, she does not become active towards the released Puruga, but does so towards the unreleased Purugsa alone. Such is the idea..</p>
+<p>The Theory of Adhyasa further argued,</p>
+<p>HATA arse wIataeangaq we wis i wart anya-yoge, though there be conjunction with the other, ie. Prakriti. afi api, even, wmfefy: tat-siddhih, proof of the existence thereof, t.e., of bondage (Aniruddha), of creativeness (Vijfidna Bhiksu). 4 na, not, err’ Afijasyena, immediately, Wiener ayo-déha-vat, as is the case with the burning action of iron.</p>
+<p>8. Even though there is conjunction with the other (i.e., Prakriti), this (bondage, creativeness, etc.) does not exist (in Puruga) immediately, just as is the case with the burning action of iron.—172.</p>
+<p>Vritt?:—Bondage, it has been declared, does not belong to the Self. The author argues the point.</p>
+<p>It is the characteristic of exciting to activity (or efficient causality) that makes for the bondage of Prakriti. Notwithstanding that there is conjunction of Prakriti (with Purnea), Gt does not follow that the bondage of Purusa is real, but) that the abhiména, conceit or misconception of bondage arises in Purusa by means of the falling of the shadow of Prakriti upon him.</p>
+<p>“Na diijasyena,” not really. (That is, even the conjunction of Puruga with Prakyiti is not real, but only reflectional.)</p>
+<p>“ Ayo-diha-vat:” as, where conjunction takes place with a piece of hot iron, it is felt as if the iron causes burning, while, in fact, the power to cause burning does not belong to iron, but comes, through conjunction, from fire alone.—8.</p>
+<p>Bhdsgya :—Well, one may say, what has been stated, namely, that, in the case of Purusa, the creative character is merely a fictitiously attributed one,—that is not reasonable, for itis hut proper that, by the conjunction of Prakyiti, Puruga also should be transformed as Mahat, etc., because it is observed, that by the conjunction of earth, etc., transformation of wood, etc., similar to, or resembling, earth, etc., takes place. In regard to the position thus taken up, the author says</p>
+<p>Even though there is the conjunction of Prakriti, still it is not proved that creativeness belongs to Purusa “ &amp;ijasyena” or immediatly, An example of this is: “ ayo-dahd-vat.” As the burning power does not directly belong to iron, but is merely fictitiously attributed to it, being borrowed from the fire conjoined with it ; such is the meaning.</p>
+<p>In the example just mentioned, however, transformation of both (the fire and iron) is admitted, it being proved by sense-perception ; while in the instance in question, since the case is explained by the transformation of one only (i.e., Prakriti), there would be cumbrousness in supposing the transformation of both ; as, otherwise, transformation of the colour of the crystal would result from the conjunction of the China rose.--8,</p>
+<p>The instrumental cause of Creation is Raga, Passion or Desire</p>
+<p>TatATAA aT: BS: WAIVE tafe: raga-virdgayoh, from passion and dispassion. 3m yogab, concentration, Yoga. «fe: sristih, creation.</p>
+<p>9. Creation (results) from Passion ; Release, from Dispassion,—173.</p>
+<p>Vritti :—What, it may be asked, is the object of creation? To this the author replies:</p>
+<p>Bhoga or worldly experience proceeds from passion or desire ; Release, from dispassion. In reality or ultimately, however, nothing but dispassion results from passion or attachment also, through seeing the defects of the object of the senses in the course of Bhoga or experience.—9.</p>
+<p>Bhdsya :—It. has already (vide HI. 1 ante) been stated that the fruit of creation is Release. Now the author states the chief occasional or instrumental cause of creation.</p>
+<p>When there is Passion, there is creation; and when there is Dispassion, there is “yogah,” 2.¢., the abiding of the Self in its own essence (svarfipa), that is to say, Release, or, in other words, the suppression of the modifications of the Chittam or the thinking principle (vide Yoga Aphorisms, [. 2). Such is the meaning. And thus it is proved, by the methods of agreement and difference, that Raga or Passion is the cause of creation. ‘This is the import. And, thus, the Veda also, after declaring the goals in the form of Bralima-hood, etc., attainable by the performance of the various Karmas or actions, declares aft g araaarar atsarat a aes sar separated</p>
+<p>Thus, however, (fare) those who.desire.Of him who is desireless, the Pranas or life-breaths do not go out (into other living forms).— Brihat-Aranyaka-U panigat, LV, iv. 6,</p>
+<p>Passion and Dispassion also are but properties of Prakyiti.—9.</p>
+<p>The order of creation.</p>
+<p>HLTMHAT WATT N RI eo tl aeafamte mahat-Adi-krameya, by the series of Mahat and the rest, weyarn paiicha-bhfiténdm, of the five Bhfitas or gross elements.</p>
+<p>10. The creation of the five Bhitas is in the order of Mahat and the rest.—174.</p>
+<p>Vritti:—The twenty-five Principles have been declured by the aphorism beginning with “Sattva, Rajas, Tamas” of the first book (vide I, 61, page 93). Now the author declares the order of their evolution along with all other details.</p>
+<p>The word “creation” completes the sentence. The order will be stated in the sequel.—10.</p>
+<p>Bhasya:—After this the author begins to describe the process of creation.</p>
+<p>“Creation” —this follows from the preceding aphorism. Although from the texts of the Veda such as</p>
+<p>QAEATETHA ATH: AHA: I</p>
+<p>From this, Self, was evolved Aka#a,—Taittiriya-U panigat, IL. 1, it is heard that the creation of the five Bhdtas took place at the very beginning, still the creation of the five Bhitas, just in the order of Mahat and the rest, is desired. Such is the meaning.</p>
+<p>As in the Vedic texts on the creation of Fire, etc., the creation of Akasa and Air has to be supplied, or is pre-supposed, so too, in the Vedic texts quoted above, the creation of Mahat and the rest, previously to that of the five Bhiitas, has to be supplied. Such is the idea.</p>
+<p>And in this matter, asin the case of the creation of the water-pot, the proof (of the aforesaid order of succession) consists in the inference that the creation of all the rest, other than the Antah-karana or the Inner Sense, must have been preceded by the function or modification of the Antah-karana. Moreover, the creation of Mahat and the rest, prior to the creation of the five Bhidtas, is known for certain by having regard to the order of their mention appearing in another Vedic text, viz.,</p>
+<p>QAEASTIA AT Ha: Alar a araqeatiacrrar qeay eaer erica |i</p>
+<p>From this (the Self) was produced Prdna; Manas and all the Indriyas; Ether, Air, Fire, Water, and Earth, the supporter of the Universo.—Mundaka-Upanigat, IT. i, 5. and also by means of the other Vedic text beginning with</p>
+<p>@ rama street a angen i</p>
+<p>He created Prana; from Prana, Sraddha or Faith, Ether, Air, efc,—Prasna-Upanigat, VI. 4.</p>
+<p>And Prana is, as the author will later on (vide II. 31) declare, a particular modification of the Antah-karana. Hence, in this text of the Veda, “ Prana”’ itself is the Principle of Mahat.</p>
+<p>Likewise does the Vedanta-Sétram also describe creation just in the order of Mabat and the rest. Thus aac feared maw args</p>
+<p>In the interval, Vijiidna and Manas,—in this order ; because of the inferential mark thereof.— Vedanta-Sftram, IT. ili, 14,5. B. H, Vol. V, page 345,</p>
+<p>(‘In the interval,” t.e.,) between the existent (Self) and Ether, should be produced Buddhi and Manas,—in this order; such is the meaning. Ahamkara is included in Manas.-—L0Q.</p>
+<p>Note:—Vide the Sacred Books of the Hindus, Vol, V, page 245. The full translation of the Veddnta-Sitram in question from which Vijiiéna Bhikgu has quoted the Parvapaksga only, as given there according to the Govinda Bhasyam, is as follows: “Tfit be objected that the organs of cognition and mind, occurring between Pripa and the elements, in the Mundaka-Upanigat, are mentioned in their order of succession, owing tu an inferential mark of this ; we say, no, because on account of non-difference,” It will at once be seen from this that the Vedanta-Sdtrakdra reads a separate purpose altogether in the Mundaka text (IJ, i. 8), also cited by Vijffna Bhikga in his support, and throws away the pdrva-pakga on which the latter apparently relies. It need not be feared, however, that there is, therefore, necessarily a conflict and contradiction of views between the two high authorities such as Vydsa and Vijiianaare, “The order of the origin of the various Tattvas held authoritative in this (Vedénta as also in the Simkhya) system is that which is Jaid down in the Scriptures like those of Subfla, ete, namely, Pradhdna, Mahat, Ahamkdra, Tan-mftras, Senses, and the Gross Elements beginning with Ether.” The origination of all these Tattvas has been.shown in the third Pada of the second Adhy4fya of the Veddnta-S(tras, and “the order of succession, as we find laid down in the Vaittiriya-Upanigat and the rest, has also been discussed there, in order to show that there is no real conflict between these texts of the Subdlas and the Taittiriyas and others.</p>
+<p>But it would appear that there is 4 real conflict between the teachings of the Simkhys and the Vedanta as tothe immediate source of the origin of the Tattvas severally. For, according to the Sémkhya-Pravachana-Sttram, I. 61, etc., Mahat, ete,, take their rise, the succeeding from the preceding one; while, according to the Govinda-bhasyam, “all the various Tattvas mentioned in the Muniaka-Upanigat, beginning with Prana and ending with earth, are taught as coming out directly from the Lord,... In fact, the word “Ktasmat” of that text is to be read along with every one of these Prana, Manas, etc. Thus, frou Him is born Préna, from Him is born Manas, from Him are born the Indriyas, etc.” The idea seems to be, as elsewhere (under Vedanta-Sttram, II. iii, 18) observed in the Uovinda-Bhasyam, that “the Tattvas like the Pradhina and the rest being insentient, vannot modify themselves into their succeeding 'Tattva, without the co-operation of an intelligent cause,” namely Brahman. If this be so, then, there would be no real conflict, and the two theories can be easily reconciled,</p>
+<p>The origination of Mahat, etc., is not for their own sake.</p>
+<p>SATAY FSATATHTY ATA WR LLU wreriar atmaé-artha-tvat, being for the sake of the Self. ww: sristeh, of creation, na, not, ®t exfim, of these, Mahat, etc. set Atma-arthe, for the sake of themselves. sera: drambhah, origination.</p>
+<p>11. Since creation is for the benefit (7.e., deliverance) of the Self, the origination of these (.e., Mahat, etc.) is not for their own sake.—175.</p>
+<p>Vritti:—Is their origination for their own sake, or is it for the sake of another? To this the author replies.</p>
+<p>Since creation is for the sake of Purusa, the origination of these, iz, Mahat and the following, is not “ Atmé-arthe,” for the sake of themselves.</p>
+<p>Prakriti being eternal, creative activity, for a self-regarding object, is justified in her case. But, since Mahat, etc., perish by being dissolved into their cause, in their case, it is mere creation (without reference to any self-regarding object).—-11.</p>
+<p>Bhaésya:—Of Prakyiti alone, the creativeness is for the purpose of her release (vide I]. 1 supra), she being eternal. But of Mahat, etc., the being the creators of their respective modifications, is not for their own release, they being non-eternal. This difference (between the creative character of Prakriti and that of her products), the author points out.</p>
+<p>‘Hsam,” of Mahat, etc. the creative character “ Atmé-artha-tvat,” heing for the purpose of the release of Purusa, their ‘‘4rambhah,” creative character, is not for their own sake, on account of their unfitness for release in consequence of their perishableness. Such is the meaning,</p>
+<p>(But why is it asserted that their creative activity ia for the benefit of Puruga instead of for that of Prakriti? This question the Bhasya-kaéra next answers.)</p>
+<p>And when the release of another must be the end, it is but proper that the release of Purusa should alone be the end in question and not that the release of Prakriti should be the end, inasmuch as she is “guna” or subservient to Paruga,—Il.</p>
+<p>Theory of Space and Time.</p>
+<p>feqararararentaya: 81 g3 tI fag dik-kAlau, space and time, wennffu: fkasa-Adi-bhyah, from Ak&amp;éa, etc. .</p>
+<p>12. Space and Time come from Akga and the Upadhis.— 176.</p>
+<p>Vritti:—Space and Time are well-known entities. How is it, then, that they are not heard of in the enumeration (of the Tattvas, I. 61, P. 93) ? To this the author replies.</p>
+<p>It is Akasa itself that, according to the distinction of this and that Upadhi or external condition, is denoted by the terms Spaco and. Time, They are, therefore, included in Akasa.</p>
+<p>The word “ adj” in the aphorism has come by sampita or accident,</p>
+<p>-The use of the fifth case-ending in “ 4kada-idi-bhyah” is in the sense of the locative.—12.</p>
+<p>Veddntin Mahddeva :—By the word “adi” the Upadhis are comprised. (Vide Bhigya below.)</p>
+<p>Bhésya:—The author describes the creation of limited space and time.</p>
+<p>Those space and time which are eternal, are of the form of the Prakriti or root-cause of Akaga, and are nothing but particular Guaas or modifications of Prakriti. Hence, the universality of space and time is established. The universality of Akésa also, as alluded to by such Srutisas wae, STAT FET: - Like AkAga, all-penetrating and eternal, is hereby explained.</p>
+<p>But those space and time which are limited, are produced from Akasa through the conjunction of this or that Upadhi or limiting object. Such is the meaning ; as the word adi?’ comprises the UpAdhis.</p>
+<p>Although limited space and time are (in reality, not the products of Akasa, but) Akaga itself as particularisod by this or that limiting object, still they have been stated here to be the effects of Akada, similarly as, in the Vaisesika System, the sense of hearing has been stated to be the effect of Akasa, following the custom admitting the thing particularised as a separate and additional entity.—12</p>
+<p>Definition of Baddhi.</p>
+<p>qa Fre: wi er ware: adhyavasiyah, judgment, ascertainment, determination of a thing in its true form, gf: buddhih, Buddhi, understanding.</p>
+<p>13. Buddhi is ascertainment.—-177.</p>
+<p>Vritti :—The author states the characteristic mark of Buddhi called Mahat.</p>
+<p>“Tn thia way only and in no other way,” ~-certainty or ascertainment in this form is “ adhyavasiyah.”—13.</p>
+<p>Bhasya :—Now the author exhibits the Tattvas alluded to by the phrase “in the order of Mahat and the rest” (in IL 10 above), one by one, with reference to their svarfpa or intrinsic form as well as with reference to their properties (dharma).</p>
+<p>“ Buddhih,” this isa synonym of the Mahat Tattva. And “ adhyavasiyah,” called ascertainment, is its general function, Such is the meaning.</p>
+<p>The mention (of the function and the functionary) in the relation of non-difference (made in the aphorism in which adhyavasaya and buddhi stand in apposition to each other), is according to the maxim of the non-difference of the property and the thing of which it is the property.</p>
+<p>And this Buddhi possesses “ greatness” (and is called Mahat, Great), because, it should be understood, it pervades all effects whatever other than itself and because it is of great aisvarya or power. On this point, says the Smriti :—</p>
+<p>SAHA MUAY ALAATAMAT weit aa: eafretarat aaa at</p>
+<p>From the Pradhfina, undergoing modification, was produced the principle of Mahat; wherefrom is always produced in the minds of men the illumination that “(it is) great,”</p>
+<p>There are, again, texts of the Veda and the Smriti such as</p>
+<p>Wey HEAT Zata Pusat: I</p>
+<p>Of this Great Being, is the breathing, this, the Rig Veda.—Bryibat-Aranyaka-Upanigat UU. iv. 10,</p>
+<p>But in them the application of the term ‘“‘ Great” to Hiranya-garbha (the Golden-Egged Brahma whose breathing the Rig-Veda is), even though he is chetana or sentient, has been made only on account of his conceit (abhimana) of, or of his identifying himself with, Buddhi; in the same way as is made the application of the term“ Harth ” to the sentient entity (the deity presiding over earth) which has the mistaken belief (abhimana) that it is earth. In the very same way also should be understood the application of the terms Ahamkara, etc., to Rudra and others. And of one and all the deities without exception, commencing from the one possessing the abhimdana of (ie., the belief of identity with) Prakriti and ending with those possessing the abhimana of (i.e, the belief of identity with) the Bhatas or Elements, the regular and constant Upadhis in the forms of their respective Buddhis, are nothing but parts of the Principle of Mahat itself,~—13.</p>
+<p>Products of Mahat.</p>
+<p>AH TANT WRU LI atata’ tat-karyam, its product, wtf dharma-ddi, dharma or virtue, etc.</p>
+<p>14. Virtue, etc., are its products.—178.</p>
+<p>Vrittt :—Wherein are ‘Virtue, etc., included ? To this the author replies.</p>
+<p>Virtue, Knowledge, Dispassion, and Power,—by their being the products of Mahat, is refuted the theory that they are the properties of the Self,</p>
+<p>Since there is non-difference between effect and cause, the place of their inclusion (in Mahat) has hereby been shown.—14.</p>
+<p>Bhdgya :— The author states the other properties also of the Principle of Mahat.</p>
+<p>Virtue, Knowledge, Dispassion, and Power also have Buddhi as their material cause, and do not have Ahamkara, etc., as their material cause; because Buddhi alone is the product of transcendental Sattva (ze, the purest form of Sattva, absolutely free from the admixture of Rajas and Tamas),—14.</p>
+<p>How the same Mahat ts modified into the form of Demerit, etc., also, meqafaatiagd wR 1 kN aea mahat, Mahat, seq upardgat, through adjacent tincture; through the influence or interpenetration. fa78n_ viparitam, the reverse.</p>
+<p>15. The: (ame) Mahat (gives rise to) the opposite (products) through the adjacent tincture (of Rajas and Tamas).—179.</p>
+<p>Vritti:—The author states the (other) particular modifications of Buddhi.;</p>
+<p>These are Demerit, Ignorance, Passion, and Impotence. Tor, difference of products, according to difference of contributory causes, is gecn. Just as the calamus seed (by itself) produces the calamus shoot, and, in co-operation with the conjunction of fire, produces the plantain stem, so does Mahat, in co-operation with Sattva, produce Virtue, etc., and, in co-operation with Tamas, produce Demerit, etc.-~15,</p>
+<p>Bhagya :—But, then, it may be asked, how can the predominance of Demerit in the parts of Buddhi inhering in man, beasts, etc., be accounted for ? ‘To this the author replies.</p>
+<p>The very same ‘‘ Mahat,” the Principle of Mahat, through the tincture received from the adjacent Rtajas and Tamas, becomes also “ the reverse,” i.e, small (the opposite of great), z.e., endowed with the properties of Demerit, Ignorance, Passion, and Impotence. Such is the meaning.</p>
+<p>Hereby is explained also the tradition current in the Veda and the Smriti that all Purusas are, without exception, fgvaras or Lords ; inasmuch as it shows that the innate lordliness of their Upadhis (i.e., of the Buddhic parts appertaining to them) suffers obscuration by Rajas and Tamas, (whereby they appear to be Jess and lower than [Svaras),</p>
+<p>But, then, it may be urged, for the purpose of the inherence of virtue, etc., Buddhi also must be eternal; how, then, can it be a product (of Prakriti, as declared before)? The author replies by saying that such is not the case ; because, seeing that the residue or aroma of Karma, and the like resides in the Principle of Mahat in the seed-state, which is then only a particular modification of Sattva, still forming a part of Prakriti, we admit the production only of this seed of Mahat as a sprout during the causal state of knowledge. So that, just like Akéda, Buddhi is of the form of both the eternal and the non-eternal, And just as Akdga, in its causal state, is spoken of as Prakriti, and is not spoken of as Akiga, on account of the non-existence, in that state, of Sound which is the distinctive mark of Akasa, similarly also is Buddhi in the causal state spoken of only as Prakriti, and is not treated as Buddhi on account of the non-existence, in that state, of adhyavasiya or ascertainment, etc., which is the distinctive mark of Buddhi.—15,</p>
+<p>Definition of Ahamkara,</p>
+<p>BAAS HIT: WR 1 EN whens: abhiménah, self-assumption, conceit, eee: aham-kdrah, Abamkére, the I-maker.</p>
+<p>16. Ahamkdra is self-conceit.—180.</p>
+<p>Vritti :-—Fhe author states the definition of Ahamkara, etc., which are the next in order,</p>
+<p>“T am,’—~such is abhim4na or self-econsciousness.—16,</p>
+<p>Bhagye :-- Having detined the Principle of Mahat, the author defines its product, Ahamkira.</p>
+<p>“Ahamkaéra” is that which makes the “J,” just as, for instance, “ Kumbhakara” jar-maker, is one who makes the jar, It is the substance called the Antah-karana, the Inner Sense, And this, inasmuch as a property and the thing of which it is the property are indivisible, has been spoken of as abhimfna or self-consciousness, in order to give the hint that self-consciousness is its uncommon or specific function or modification.</p>
+<p>it is only in regard to an object which has previously been ascertained by Buddhi to be this or that, that the making of the “I” and the making of the “Mine” take place. Hence, by following the relation of effect and cause between the functions or modifications (viz., abhimana, self-conciousness, and adhyavas4ya, ascertainment), the existence of the relation of effect and cause also between those of which they are the modifications, (viz., Ahamkdra and Buddhi), is inferred ;—this has been stated long before. It has also been stated long before that the Antah-karana is one and one only, and that, according to the three-fold distinction of mere states, as in the case of the seed, the sprout, and the huge tree, etc., it falls under the relation of effect and cause. It is for this reason that Manas and Baddhi have been spoken of as synonymous terms in such passages of the Vayu and the Matsya Purana as war aay afer an qa at eareegaz: i</p>
+<p>Manas, Mahat, Mati (Intelligence), Brahma, Par (the City), Buddhi, Khyati (Uhwmination), Isvara (sre synonymous).—Vayu-Puréna, [V, 25.—16.</p>
+<p>Produets af Ahamkara.</p>
+<p>WHET WAM AHA NRL V9 Ul vara okAdadga, eleven, wearary paficha-tan-matram, the five Tan-matras. memray tat-karyam, its product.</p>
+<p>17. The eleven (Indriyas) and the five Tan-matras are its producis.—-181.</p>
+<p>Vrittt :—The author states its product,</p>
+<p>The eleven Indriyas, the five Tan-mitras—these sixteen are its products.--17.</p>
+<p>Bhdsya :—~—The author mentions the product of Ahamkara, which has arrived in order. The eleven Indriyas as well as the five Tan-matras are the products of Ahamkira. Such is the meaning.</p>
+<p>“ By this Indriya this Rapa (Colour and Form), etc., should be enjoyed by me; it is this that is the means of accomplishing pleasure,” —~it is from abhimana or self-affirmation such as this, that, in the primary creations, were produced the Senses and their Objects; hence Ahamkara is the hetu or the instrumental cause of the production of the Senses, etc.; inasmuch as it is seen in the world that only by perscns having abhimana for, i.e, given to, enjoyment, there is, by means of their Raga, attachment, desire, or passion, the making of the materials of their enjcyment ; and inastauch, moreover, a8 it is recollected in the Maksa-Dharma Section of the Maha- Bharata, by such passages as</p>
+<p>SAINTE:</p>
+<p>From Raga or passion for Rapa or Colour-cum-Form, was produced the Eye.—.Mah§- Bharata, X11, 7758, that only from the Riga or passion of Hiranya-Garbha (the Golden- Egged Brahma) was produced the samasti, collective or universal, Eye or the Sense of Vision. Such is the idea,</p>
+<p>And from this the difference of the Samkhya teaching is this that, amongst the Bhitas and the Indriyas, it is Manas of which Raga or passion is the property, that is, according to it, first of all, produced from Ahamkara ; inasmuch as the Tan-mitras, etc., are the effects of Raga.— 17.</p>
+<p>Origin of Manas arRananers sada aHareeag WRI Is Ul atferk sittvikam, consisting of Sattva; sdtivic. emyri ckddasakam, the eleventh. sae® pravartate, proceeds, erm vaikritat, from the vaikrita (modificational), i.e. Sattvic (Ahamkéra), weataq ahamkdrAt, from Ahamkéara,</p>
+<p>18. The Sattvic eleventh (Indriya, 7.e., Manas) proceeds from the Vaikrita Ahamkaéra.—182.</p>
+<p>Vritti :—But do the insentient and the illuminating both come from one and the same cause? To this the author replies.</p>
+<p>From Ahamkdara which is (vaikrita) a modification of Mahat, proceed * ekddadaka,” the eleven senses,“ sAttvikam,” being attended with Sattva, and the Tan-matras, being attended with Tamas.—18.</p>
+<p>Bhdgya :—Even in this (2.¢., the manner of their evolution), the author points out a distinction,</p>
+<p>“ Ekadasakam,” the completer of the eleven, (the eleventh, 7.e.) Manas, is, amongst the sixteen-fold group, the “sattvikam” (Sattvic or Sattva-relating). Ilenceit is produced “vaikritét ahamkarat,” from the Sattvic Ahamkfra. Such is the meaning.</p>
+<p>From this it should also be understood that the ten (remaining) Indriyas are produced from the RAjasa Ahamkaéra, and the Tan-matras, from the Tamasa Ahamkara; as is ascertained from the Smritis themselves, such as:</p>
+<p>Serta aaaed ee frat</p>
+<p>Meare Saritargyyqe it</p>
+<p>Satiterar &amp; ar qulfreryA ae:</p>
+<p>aaerkPzareee arama a aaa yoenigaa: @ fear:</p>
+<p>Vaikdrika, and Taijasa, and Tamasa,—thus is Ahamk4fra threefold, From the Vaikarika Aham-Prineiplo, undergoing modification, was Manas; as also the Devas Vaikarika, from whom is the manifestation of Objects. And from the Taijasa (Ahamkara) (sprang) the Indriyas themselves, constituted by Jfifna, Cognition, and Karma, Action, TAmasa are the Bhata-sikamas or Subtile Elements (the Tan-matras), etc., from which is Akada, its own inferential mark.—Sri-mad-Bhagavatam, IIL. v. 28—8L.</p>
+<p>Hence verily, following the Purina, etc., it has been stated in the Kariké also:</p>
+<p>afta Tarearn: cera Swarr</p>
+<p>YAAAAM F AHATATA FAT Ut</p>
+<p>The Sétivic Bleventh procueds from the Vaikpita Ahamkara; the Tan-mitra of the first of the Elements,—it is Tamasa: both (the Indriyas of Cognition and Aation), from the Rajasa.—Samkhya-Karika, KXV.</p>
+<p>“Taijasa”’ means RAjasa. “ Both” denotes the Indriyas of Cognition and Action.</p>
+<p>But, then, it may be asked, in the future aphorism (IL 21) beginning with Devatalayasratih, the author will speak of the Devas (the presiding Deities) of the Indriyas ; why, then, by the Karik’ also, has it not been stated that the Devas are the products of the Sittvic Ahamkara? In reply to this, we say: Of the Being possessing the Collective Eye, etc., as the body, it is the chetan4 or sentiency of Sarya, etc., says the Sruti, that ia the Deva of the Hye, etc. Aud from this it results that of the discrete or individual Indriyas, the Devas are the concrete or collective Indriyas, So that, intending to draw attention to the unity of the discrete and the concrete, the Devas have not, in this S4stra (the Simkhya-Karika) been mentioned separately from the Indriyas,. Hence the concrete Indriyas, containing, as they do, less Sattva than Manas, have been mentioned just as being the products of the Rijasa Ahamksra; while in the Sinritis, they have been stated as being the products of the Sattvic Ahamkara on account of their containing greater Sattva as compared with the discrete Indriyas; thus, it should be found, there is no contradiction.</p>
+<p>Thus, from this threefoldness of Ahamkara, should be understood the threefoldness of Mahat also, the cause thereof; as there is the Smyiti arferet usar gt aaa Prat ware</p>
+<p>Sattvic, RAjasa, and Taémasa,—thus is Mahat threefold,—Markandeya-Purgna, 45. 88,—18..</p>
+<p>Of the Eleven Indriyas.</p>
+<p>HA eTAZATAUATARITTAT RUE ti afexaageg’: karma-indriya-buddhi-indriyaih, together with the Indriya of Action and the Indriya of Cognition. racq Antaram, the inner. eran ekdadadakam, the eleventh. 2</p>
+<p>19. Together with the Indriyas of Action and the Indriyas of Cognition, the Inner (Indriya, Manas) is the eleventh.—183. ’</p>
+<p>Vritti :—The author mentions the threefold division of the Indriyas.<sup id="fnref:p256-1"><a class="footnote-ref" href="#fn:p256-1">3</a></sup></p>
+<p>The Indriyas of Action, namely the Organ of Speech, Hand, Foot, Auus, and the Genital, are five in number; and the Indriyas of Cognition, namely the Eye, the Kar, the Skin, the Nose, and the Tongue, are five in nutnber ; along with these ten, “ fintaram,’ Manas, is “ekadagakam,” the elevenfold Indriya. Such is the meaning.</p>
+<p>“Tndriyam ” is that which is the karana or instrument of Indra, the Lord of the Body. Thus, the characteristic mark of the Indriya is that, while it is a product of Ahamkara, it is, at the same time, an instrument (of Action or Cognition).—19,</p>
+<p>The Indriyas are not formed out of the Bhiitas or Elements.</p>
+<p>SAHA WAHT WR 1 Ro I argaricarama: ~Ahamkérika-tva-sruteh, there being the Srati that they are formed of Ahamkara. ana, not, ‘fe bhautikéni, formed of the Bhitas.</p>
+<p>20. (The Indriyas.are) not formed of the Bhiitas, as there is the Sruti that they are formed of Ahamkara.—184,</p>
+<p>Vritit:—With a view to refute the theory (held by the Nydya-Vaisesikas) that the Indriyas are formed of the Bhitas, the author says:</p>
+<p>Tn that theory there is contradiction of the Veda. Such is the meaning.—20.</p>
+<p>Bhasya : —The author rejects the theory that the Indriyas are formed of the Bhitas or Gross Elements... (Cf, Kandda-Satram, VII, ii. 5-6, 8. B. H. Vol. vi, p. 285).</p>
+<p>«The Indriyas,” such is the complement of the aphorism.</p>
+<p>The Sruti whjch is the evidence for the theory that the Indriyas are formed of Ahamakara, although it has been lost in course of time, can yet he inferred from the statement of the Achiryas or renowned 'l'eachers, as recorded in the Smritis of Manu and all the rest. The Sruti which can be immediately cited in evidence, is:</p>
+<p>TE Ay cary veniz</p>
+<p>I will be many, etc.—-Chhandogya-Upanisat, VI. ii. 3.</p>
+<p>Well, it may be urged, there is Vedic evidence also for the theory that the Indriyas are formed of the Bhatas; e.g.</p>
+<p>wend f ate aa remy</p>
+<p>Verily, O Calm Ono, is Manas formed of food, etc.—Chh, Upa, VI. v. 4.</p>
+<p>But such, we say, is not the case. Inasmuch as it is but proper and necessary that the material cause of the Antah-karana should bear resemblance to that which possesses the power to cause illumination (ie, manifestation of objects), the Sruti that the Indriyas are formed of Ahamkara, is alone the principal one (between this and the contrary Sruti). And, further, since the Biiditas also are produced by the will (samkalpa) of Hiranya-Garbha (the Colden-Egged Brahma), food itself is a product of Manas. The Sruti, on the other hand, that the Indriyas are formed of the Bhitas, is of less authority, and speaks of the formation of the Indriyas in a figurative sense, pointing, as it does, to the mere manifestation (abhivyakti) (as contradistinguished from formation or creation) from out of the Bhiitas, of the discrete Manas, cte., which, until then, were lying only as associated with the Bhatas (and had no separate, manifest existence of their own).—20.</p>
+<p>A doubtful Sruti explained.</p>
+<p>AAA ANT AHET WRU RL gamer: devata-laya-srutil, the Srutiion-the dissolution or absorption into the Devas. ‘This is the reading of Vijfana-Bhilksu. Aniruddha reads @aareem?: devata-laya-sruteh, since there is the Sruti on the dissolution into the Devas. tna, not. wma Arambhakasya, of the originator.</p>
+<p>21. Since there is the Sruti declaring the dissolution (of the Indriyas) into the Devas, of the (supposed) originator (i.e., the Bhiitas) 1s not (the causality).—Aniruddha.</p>
+<p>The Sruti declaring the dissolution (of the Indriyas) into the Devas, does not (refer to the Devas as their) originator.— Vijiaéna-Bhiksu. —185.</p>
+<p>Vrittt :—-The author gives a further reason.</p>
+<p>Dissolution of the effect is in the cause ; this is established.</p>
+<p>Dissolution into the Deva is heard from such texts as aried &amp; erartcater</p>
+<p>Verily the Eye goes (back) to Aditya.—~Maitri-Upanigat, VI, 6.</p>
+<p>It follows, therefore, that the causality in question ig not “ arambhakasya,” .¢., of the Bhita supposed to be the originator, —21.</p>
+<p>Bhdsya :—But, still, it may be argued, the ascertainment of their being formed of Ahamkara is not possible; because by means of the dec-<sup id="fnref:p258-1"><a class="footnote-ref" href="#fn:p258-1">4</a></sup> of the dissolution of the Indriyas into the Devas, it is possible also to hold that the Devas are the material causes of the [ndriyas; inasmuch as it is in the cause only that the dissolution of the effect takes place.</p>
+<p>Pondering over this doubt, the author says</p>
+<p>The Sruti that there is, regarding the dissolution into the Devas,— the same is not ‘‘4rambhakasya,” 7.e., does not refer to the originator as its subject; such is the meaning ; because we see the disappearance of a drop of water into what notwithstanding is not its originator, namely, the ground; and also because we hear of the disappearance of the Self into the Bhitas, notwithstanding that they are not its originators, from such Srutis as eral Tae yar agers aaarg Rrazale</p>
+<p>Vijfiéna-Ghana itself (the Cloud of Pure Knowledge, ie, the Self), after having sprung up from these Bhitas, disappears into those very Bhitas again,—Brihat-A ranyaka- Upanigat, IT. iv. 12.</p>
+<p>Such is the import.—21,</p>
+<p>The Indriyas are not elernal.</p>
+<p>ACT AMAAATTTMATST WRU RTA agrafema: tat-utpatti-sruteh, there being the Sruti about their production. This is the reading of Vijiana-Bhiksu, Anirnddha reads tat-utpattih srdyate, we hear of their production. fnegied vinisa-darséan&amp;t, from seeing their destruction. cha, and, also.</p>
+<p>22. (The Indriyas are not eternal), because, in the Sruti, we hear of their production, and also because their destruction is seen.—186.</p>
+<p>Vrittt :—The Indriyas are eternal, such is the view of some. In order to reject this, the author says</p>
+<p>We hear of their production from Ahamkara. And destruction of what is produced is also inevitable. ~22.</p>
+<p>Bhdsya :—Manas, included amongst the Indriyas, is eternal, such is the opinion held by some. (Cf. Kandda-Satram, III. 11. 2,8. B. H. Vol. vi, p- 126.) The author rejects it.</p>
+<p>Of these, 7.e., of every one of the Indriyas, there is production, as we learn from the Srutis such as</p>
+<p>Case ad Aas wahearity si</p>
+<p>From Him are produced Prana, Manas, and all the (other) Indriyas.— Mundaka- Upanigat, IT, i. 3.;</p>
+<p>Moreover, by means of the fact that, in old age and like other conditions, Manas also, like the eye, and the rest, undergoes decay, etc., it is ascertained that there is also destruction of Manas, Such is the meaning. So also has it been said ;-— qaea Paaea wa: wahrarin @ ti</p>
+<p>Manas together with the ten,—that is, all the Indriyas come to cease.</p>
+<p>The declarations (nade in the Sruti and elsewhere) about the eternality of Manas, are, however, directed (not to Manas manifested as such but) to the seed (of Manas) called Prakyiti.--22.</p>
+<p>The Indriyas are not the same as their physiological counterparts.</p>
+<p>adttaqttiead wrarmrarierd tt 2123 0 wifegd ati-indriyam, supersensuous. xa indriyam, sense, Indriya. “weary bhrantAndm, of mistaken persons. wfeart adhisthdno, in the site.</p>
+<p>23. The Indriya is ‘supersensuous; of mistaken persons, (the notion of the Indriya is) in respect of (its physiological) site.—187.</p>
+<p>Vrittt:—From seeing the difference of the powers belonging severally to the Eye, etc., it might be concluded that the Indriyas are sensuous. This the author prevents.</p>
+<p>Of mistaken persons, the notion of the Indriya is in respect of ite site, for instance, the eye-balls, etc. Were the notion not a mistaken one, then, hearing would not be possile for one whose ears have been cut off, while, on the other hand, apprehension of Ripa (Culour-cum-Form) would be possible for one whose eyes are jaundiced,-—23,</p>
+<p>Bhdgya :—The author repels the Nastika or heretical opinion that the Indriya is, for example, just the sets of eye-balls.</p>
+<p>The Indritya is, in all the cases, supersensuous, and not an object of sense-perception ; it is, on the other hand, with mistaken persons only that the Indriya exists in the condition of identity with its site, for example, the eye-ball. Such is the meaning. The more correct reading, therefore, will be ‘‘adhigthdénam,” (that the Indriya is the site, instead of that it is in the site).—23.</p>
+<p>There is not one, but many, Indriyas.</p>
+<p>afeaaste Nafta Aaa 2) Vt aft? dakti-bhede, in the case of a difference of powers. ‘fi api, even. ‘afe bheda-siddhau, difference being established, 4 na, not, wey ekatvam, oneness.</p>
+<p>24. A difference being established, even if a difference of power (be admitted), there is not a oneness (of the Indriyas).—188..</p>
+<p>Vrittt:--The Indriya is only one in number; plurality attaches to it from a difference of UpAdhis or extrinsic limitations;—in regard to this opinion, the author says</p>
+<p>Let there be a difference of Upadhis; still a difference of powers must be affirmed; and this difference is genuine; hence, plurality also is genuine. ~24,</p>
+<p>Bhégya:—The author rebuts the opinion that one single Indriya performs different functions through diversity of powers.</p>
+<p>Even by the admission of a difference of powers of one single Indriya, a difference of Indriyas is established, inasmuch as the powers also possess the character of the Indriyas; hence there is not a oneness of the Indriya. Such is the meaning.—24.</p>
+<p>Rules of Thought must not be allowed to stand against the Evidence of the Senses.</p>
+<p>A FTAA: TATUETSET WVU RK ana, not. serntr: kalpanf-virodhah, contradiction to thought. SANT Ser pramAna-dristasya, of that whichis “seen” or known or ascertained by means of evidence.</p>
+<p>25. There can be no contradiction to thought, of that which is established by evidence.—189.</p>
+<p>Vrittz :—Lest it be said that the case being explained by a oneness only (of the Indriyas), the supposition of (their) plurality is redundant; so the author says :.</p>
+<p>(The meaning) is clear.—25.</p>
+<p>Bhasya :-—But, then, it may be urged, in the supposition of the production of diverse Indriyas from one and the same Ahamkéra, there is a contradiction of the Rules of Thought (Nydya). To this the author replies. This is simple.—2d.</p>
+<p>Definition of Manas.</p>
+<p>SMITH AT Uz’ RE N swank ubhaya-—Atmakam-possessing the character of both. #1: manas, Manas. Aniraddha reads a “ cha” between “ ubhaya-Atmakam ” and “ manas.”’</p>
+<p>26. Manas (partakes) of the character of both (Cognition and Action).—190.</p>
+<p>Vritit :—The author states the difinition of Manas:</p>
+<p>Manas possesses the character of the Indriya of Cognition and the character of the Indriya of Action, because its operation is in both directions, according to site.— 26.</p>
+<p>Bhasya:—The author declares that of Manas, the one leading Indriya, the other ten are the different powers.</p>
+<p>Manas possesses the character of the Indriyas of Cognition and Action. Such is the meaning. —26.</p>
+<p>Veddntin Mahddeva.—Inasmuch as, without the application of Manas, the Indriyas are incapable of performing their respective offices, Manas itself is, therefore, designated asthe) Indriya of Cognition and as the Indriya of Action,</p>
+<p>Diversity of Manas explained.</p>
+<p>YUULUTANAATATaAAATCATAT tt 1 aw tl qeuftaratgid gupa-parigAma-bhedat, owing toa difference of the transformations of the Guyas, Sattva, etc, meaty nindtvam, diversity, wera avasthd-vat, like conditions,</p>
+<p>27. The diversity (of Manas) is owing to the difference of the transformations of the Gunas ; as is the case with the (diverse) conditions (of one single man).—191.</p>
+<p>Vritt? :—But how can more than one Indriyas come from one and the sae Ahamkara? ‘To this the author replies:</p>
+<p>By reason of the differences of the transformations of the Gunas, Sattva, etc, acting in co-operation with Dharma, Merit, and A-dharma, Demerit, (there is the production of} more than one; “ AvasthA-vat :” as, of one single body, are caused infancy, youth, and old age.—27.</p>
+<p>Bhasya:—‘ Of thé character of both” (vide IL. 26 above),—of this phrase the author himself explains the meaning</p>
+<p>Just as one self-same man puts on a variety of characters according to the influence of association: being, through association with his beloved, a lover; through association with one indifferent to the world, dispassionate; and through association with some other, something else; so Manas also, through association: with the Eye, etc., becomes manifold, by being particularised (or specifically differentiated) with the function of seeing, etc., by reason of its becoming one with the Eye, etc. The cause. of this diverse modification is “ Guna, etc.,” that is, that the Gunas, Sattva, etc., are capable.of various transformations. Such is the meaning.</p>
+<p>And this is inferred from the incapability of the Eye, etc., to perform their functions without the conjunction of Manas,—a fact established by such Srutis as</p>
+<p>MUTA WT APNT,</p>
+<p>I was with my Manas diverted elsewhere ; I did not hear,—Brihat-Aranyaka-Upanigat, 1, v. 3.—27.</p>
+<p>What are the Objects of the Indriyas.</p>
+<p>SUVlaAaea SAI! UUs Ul enfgorrare: riipa-Adi-rasa-mala-antah, beginning with Colour and ending with the dirt of the juices. w%: ubhayoh, of both,</p>
+<p>28. Of both, (the object is) that beginning with Colour and ending with the dirt of the juices.—192.</p>
+<p>Vritta :—The author mentions the object of both the Indriyas.</p>
+<p>‘“Ubhayoh,” of the Indriya of Cognition and the Indriya of Action.</p>
+<p>The objects of the Indriya of Cognition are Colour, Taste, Smell, Touch, and Sound. The objects of the Indriya of Action are Speech, Prehension, Movement, Pleasurable Excitement, and the dirt of the juices..</p>
+<p>‘ Rasa-mala”’ is the name of 2 particular kind of dirt. The number of objects ends with it.—-28.</p>
+<p>Bhdsya :—The author mentions the object of the Indriyas of Cognition and of Action.</p>
+<p>The dirt of the juices of food is the ordure, etc.</p>
+<p>Thus, the ten objects of both, namely, the Indriyas of Cognition and of. Action, are (respectively) Colour, Taste, Smell, Touch, Sound, the Speakable, the Prehensible, the Approachable, the Excitable, and the Excretable,</p>
+<p>“The Excitable”” which is the object of the Genitals, is something within the Genitals.—28.</p>
+<p>Purusa is different from the Indriya.<sup id="fnref:p263-1"><a class="footnote-ref" href="#fn:p263-1">5</a></sup></p>
+<p>Vrittt:—The author points out the characteristic difference between the Self and the Indriya.</p>
+<p>This is clear.—29.</p>
+<p>Bhagya :—Of what Indra (Samghata-Idvara, Embodied Consciousness, vide 11.19, Bh&amp;sya), by what service, these are termed the Indciyas, Instruments,—both these things the author declares.</p>
+<p>The pentad beginning with the being the seer, the pentad beginning with the being the speaker, and the being the thinker are “Atmanah,” of Purusa ; while, in the operations of seeing, etc., the instrumentality is of the Indriyas. Such is the meaning.</p>
+<p>But, it may be urged, when the being the seer, the being the hearer, etc., may sometimes develop into anubhava or immediate cognition, it is just possible that they should belong to Purusa, notwithstanding that he is unchanging ; but the being the speaker, etc., is merely an act (which is nothing but achange); how can it-be possible in the case of the Immutable (Purnga)? We reply that) sueli is not the case ; because here the meaning of the terms the being the seer, etc., is nothing more than this that it belongs to Purusa to cause the performance of the functions of seeing, etc., (by the Indriyas), by his mere proximity (to them) ; as is the case with the loudstone. For, as an emperor, even without himself actively operating, becomes a warrior through his instrument, the army, inasmuch as, by his orders simply, he incites them into action ; so Puruga, though immutable, through the instruments of the Eye, and all the rest, becomes the seer, the speaker, the thinker, and such like, inasmuch as he incites them to action simply by his mere proximity (to them) which is called “Samyoga” or Conjunction; as is the case with the loadstone (which moves the iron by mere proximity to it, without actively exerting any force itself)..</p>
+<p>And here “ kartritva,” agency, (in “ to cause the performance of the functions of seeing, etc.” above) consists in being that which sets in motion (kéraka-chakra) the wheel of all that helps towards the accomplishment of the action ; and “ karanatva,” instrumentality, in the possession of the operation which is the cause of the action, or in being the most efficient means of accomplishing it ; as is the case with the axe, etc.</p>
+<p>The agency in seeing, etc., which is prohibited in the Sastras in the case of Purusa,—that consists in the possession of action favourable to those acts (i.¢., seeing, etc.), or in the possession of those acts themselves, So has it been said aa me ET ART a a Shea</p>
+<p>ARsearaRaisar pat afafrarwa:</p>
+<p>Hence agency a8 well as non-agency is established in the Self: being free from desire, it is a non-agent ; (it is) an agent through mere proximity.</p>
+<p>For the very same reason, since the power to set in motion the * karaka-chakra ” or all that helps towards the accomplishment of an action, is of the svarapa or intrinsic form of the Self, the being the seer, the being the speaker, etc., eternally belongs to the Self,—this is heard from such Srutis as a ree es fateh fad a aadafsattart Pred u</p>
+<p>Of the Seer, there is no absolute loss of vision; of the Speaker, there is no absolute loss of speech, ete,—Byihat-Aranyaka-Upanigat, IV. iii, 28, 26.</p>
+<p>But, it may be urged, in the division of Pramanya (vide I. 87 ante), instrumentality has been mentioned only of the functions or modifications of sense-perception, etc.; how is it, then, that the same is here predicated of the Indriya? To this we reply that such is not the case; because here instrumentality is ascribed to the. Indriyas only in respect of the modifications that, in the form of vision, ete, take place in Buddhi through the gateways of the Eye, etc.; while there the instrumentality of the functions (of sense- perception, etc.) has been declared in respect of the result (lit. fruit) called Bodha or Knowledge, appertaining to Purusa.—29.</p>
+<p>The Internal Indriyas distinguished.</p>
+<p>WATT TaTAATAA WRI RON wai trayapam, of the three Internal Indriyas, “teg-w svilaksapyam, possession of distinctive characteristics of their own,</p>
+<p>30. The three (Internal Indriyas) have their own function as their distinguishing characteristics —194.</p>
+<p>Vritti:—The author points out the difference in character of the three Internal Indriyas mutually.</p>
+<p>Of Mahat, Ahamkfra, and Manas, there is “ svalaksanyam,” individual or specific characteristic : of Mahat, there is adhyavasfya or ascertainment; of Ahamkéfra, abhimana or self-consciousness ; of Manas, samkalpa or deliberation.—30.</p>
+<p>Bhdsya:—Now the author mentions the distinctive functions of the three Internal Indriyas.</p>
+<p>*Trayanam,” of Mahat, Ahamkara, and Manas, there is “svAlakganyam,” that is, the condition or state of being ‘ svalaksana’ which isa compound word with the middle term elided, meaning things of which the respective definitions are their uncommon or distinguishing functions, Such is the meaning.</p>
+<p>Ia the popular view also the mark of a great man is the possession of adhyavasdya or certain knowledge and other higher qualities ; of a conceited man, the attribution to himself of the qualities which do not exist in him ; and of (a strong) mind, the resolution, ‘“‘ This must be.”</p>
+<p>And so it follows that the modification of Buddhi is adhyavasdya or ascertainment; that of Ahamkara is abhiména or self-conceit ; that of Manas, is samkalpa or deliberation and vikalpa or doubt. Samkalpa is the will to do, as follows from the teaching</p>
+<p>AHA: FA AAA It</p>
+<p>Samkalpa is an action of Manas.—Amara-kosa, L i, 4. 11,</p>
+<p>And Vikalpa is doubt, or the so-called particular kind of error mentioned in the Yoga-Dardana (vide Yoga-Aphorisms of Patafjali, I. 6, S. B. H. Vol. 1V, page 21), but not the cognition of a thing as possessing a particular property, because that isa function or modification of Buddhi.</p>
+<p>The Resemblance amongst the Internal Indriyas. MATH: STYTA ATT: THT WV Re Ul ararerncagitt: amAnya-karana-vrittih, the common modification of the Internal Instruments, wen: préna-AdyAb, Prina and the rest, aaa: vayavah, airs, Vayus, 4 paiicha, five.</p>
+<p>31. The five beginning with Prana, (familiarly known as) Airs, are the common modifications of the (three Internal) Instruments.—195.</p>
+<p>Vritti:—The author points out the similarity in character of these (Internal Indriyas).</p>
+<p>The five ‘ Airs” beginning with Prana, are supported by the three ‘(Iriternal) Instruments.—31L.</p>
+<p>Bhdsya :—The author mentions the common modification also of the three (Internal Instruments).</p>
+<p>The five in the form of Prana, etc., which, from their air-like movements, are familiarly known as airs,-—-these are “sAmanya,” common,<sup id="fnref:p266-1"><a class="footnote-ref" href="#fn:p266-1">6</a></sup></p>
+<p>Of the three, the modifications are their respective characteristics ; these are uncommon: the common modification of the (Internal) Instraments is the five, beginning with Prana, known as the Airs,~ Simkhya-Karika, XX1X.</p>
+<p>Some think that Prana, ctc., are nothing but particular kinds of Air, and that they are made to operate (as they do) by the modification of the Internal Instrument in the form of volition, the source of vitality, and so they say that, in the present aphorism, there is the statement of their non-difference in the fori that Prina, etc., are the modifications of the (Internal! Tastrument, But it is not so; for, by the Vedinta Aphorism aigint gait area tl</p>
+<p>(The chief Prana is) neither air, nor any function of air, because the text enunciates it separately (fram air) — Vedinta-Sdtram, If, iv, 9,8. B. H. Vol. V, page 401. the characteristic of being air and the characteristic of being a transformation of att have expressly been denied to Prana, and it is ‘but proper that the present aphorism also should have the same import as the one in question of the Vedauta-Satram. |. Moreover, see the property of Manas, eg. cupidity, cte., becomes the cause of disturbance in Prina, it must needs be that they have a common substratum.</p>
+<p>The Srutis, however, in which there is separate enunciation of Air and Prina, are, for instance</p>
+<p>TAMIATAT STAT Has VAAN a I wa aryeatfacrast eat favred arta i</p>
+<p>From Him is produced Prius; Manas and all the Indriyas; Ether, Air, Fire, Water, and Earth, the supporter of the universe.—Mund, Upa., IT, 1. 8.</p>
+<p>(But, it may be asked, when Préana, etc., are thus a modification of the Internal Instrument, low is it that they have not been counted among the component parts of the Litga-Sarira or Subtle Body? To this the Commentator next replies.)</p>
+<p>It is for this reason that, notwithstanding the non-enumeration of the Préuas within the Linga-Sarira (vide JI. 9 post), there is no defect, because Buddhi itself, by reason of its power of action, takes the names of Sfitra-dtma, Prana, etc.</p>
+<p>(But, again, when Prinais a modification of the Internal Instrument what is the justification for speaking of it as air? ‘To this the Commentator now replies.)</p>
+<p>Although it is a modification of the Internal Instrument, still the use of the term, air, is accounted for by the fact of its having peculiar movements like those of air, and also of its being presided over by the Deva, Vayu.—3l. The modifications of the Indriyas are simultaneous as well as successive,</p>
+<p>HAM SHAM TITea: WRU RWU ma: kramagah, successive, wit a-kramagah, not successive. 4 cha, and, also, efFgaefet: indriya-vrittih modification of the Indriyas. ©</p>
+<p>32, The modifications of the Indriyas (take place) successively as well as simultaneously.—196.</p>
+<p>Vrittt :—The author mentions the modifications of the Indriyas,</p>
+<p>“ Kramasas cha,” and successively : after seeing u thief in dim light, a man first judges of the thing by the help of the Indriyas, then with the help of the mind forms the judgment, “It is a thief,” next, by means of Ahamkara, becomes self-conscious, reflecting “ He steals money,” and then, with the help of Buddhi, makes certain in the form of “1 will catch the thief.”</p>
+<p>“ A-kramagas cha,” and also simultaneously: after seeing a tiger at night under the flash of a lightning, a man instantly rans away. In this case there is the simultaneous modification of all the four (viz., Indriyas, Manas, Ahamkara, and Buddhi), Although it being impossible for the modifications to arise alJ at one and the same moment, here also their appearance is really successive, still it has been stated to be not-successive on account of their non-manifestation as successive, according to the maxim of utpala-data-patra-vyatibheda or the piercing through of one hundred petals of the water-lily, (in which case the petals are, in fact, pierced successively, one after another, but the whole thing seems to take place in a single moment of time).— 32.</p>
+<p>Bhdsya : —It is not a fixed rule with us, as it is with the Vaisesikas (vide Kandda-Sdtram, IIL. ii. 3, 8. B. AH. Vol. VI, page 126), that the modifications of the Indriyas take place only successively, and not simultaneously. ‘This the author declares</p>
+<p>This is easy to understand,</p>
+<p>Tnasmuch as promiscuity of classes is nota fault in our view, given the required collocation of materials, there is nothing of an obstruction to the production of modifications at oue and the same time by more than oue Indriyas. Such is the idea.</p>
+<p>The division of the modifications of the Indriyas have also been explained by the Karika meqey Gsaramearaanrsreaas Tha:</p>
+<p>TAATATATLMATTATIT TSATATA Il</p>
+<p>In respect of Sound, and the rest, the mod ification of the five (Indriyas of Cognition) is desired to the 4lochana or simple awaroncss or observation of particular kinds, Of the five (Indriyas of Action, the modifications are) speech, prehension, movement, excretion and oxcitation.—Samkhya-K4rikd, XX VI,</p>
+<p>Alochana ” also has been explained by the ancient teachers, thus:</p>
+<p>afea mraraa ara cad Afaserny gt Game aequasenyhAeaea4 I</p>
+<p>For, first, there arises “ alochana," that is, nirvikalpaka or objectless cognition; afterwards, again, it is made discrete by means of the properties of the object as well as by moans of its class, etc.—Sdmkhya-Tattva Kaumudi on Samkhya-Kérikfé, XXVII.</p>
+<p>And “ Param,” the subsequent cognition, again, which is savikalpaka or discrete “‘ vastu-harmaih” or by reason of the properties of the thing as also “ jati-Adi-bhih” or by reason of the class, etc., is “ tathé,” called by the name “Alochana,” Such is the meaning.</p>
+<p>So that, it is obtained that sensuous cognition in the form of nirvikalpaka or indiscrete and savikalpaka or discrete, is, in both of its forma, designated by the name’of “ flochana.”</p>
+<p>According to some, however, the above verse means that nirvikalpaka cognition alone is dlochana and is the product of the Indriya, while savikalpaka cognition is the product of Manas only. But such is not the meaning of the verse ; because, in the Commentary on Yoga, it has been established by the revered Vy‘isa that visista-jfiina or the cognition of a thing as possessing a particular character is also a product of the Indriyas; and, further, because there is nothing ofan obstruction to the cognition, by the Indriyas, of a thing as possessing! a particular character,</p>
+<p>The same authority (cf. Aniraddha also) explains the meaning of the aphorism also in this way: The modification of these, beginning with the external Indriyas and ending with Buddhi, ordinarily takes place by succession ; but occasionally, for instance, at the moment of secing a tiger and the like, on account of special fear, modification takes place simultaneously in all the Instruments (Vide I], 38), like the flash of astreak of lightning; such is the meaning. This too is incorrect ; because in the aphorism there is mention of the successive and simultaneous appearance of the modifications of the Indriyas only ; there is not the remotest allusion to the modification of Buddhi and Ahamkéra. Moreover, since a divergent opinion is held by our opponent only in respect to the simultaneity of the modifications of the several Indriyas, it is but proper that the aphorism should be directed only to the establishment of such simultaneity, with a view to repel the atomicity of Manas (vide Vaisesika-Sitram, 8. B. H. Vol. VI, page 230), but not that it should be directed to make search for the tooth of a crow.—-32,<sup id="fnref:p269-1"><a class="footnote-ref" href="#fn:p269-1">7</a></sup></p>
+<p>Number and Character of the Modifieations.</p>
+<p>qua: asqaza: fHeerfHer: 21 33 li ama: vrittayah, modifications. wera pafichalayyah, fivefold, faerie: klistaa-klistih, painful and non-painful,</p>
+<p>33. The modifications are fivefold, and are painful and non-painful (cf. Yoga Aphorisms, I. 5).—197.</p>
+<p>Vyilti -—-How many are the modificaticus ? To remove this curiosity, the author says</p>
+<p>(The fivefold modifications are) Pramina, Viparyaya, Vikalpa, Nidré, and Smyiti. Sense-perception, Inference, and Word, are the Pramanas or Proofs, te, Sources of Knowledge. (Vide Yoga Aphorisms, L. 6, and 7,8. B. 0 Vol. IV, p. 14). Viparyaya is unreal cognition, resting. on a form not possessed by that whichis its object (vide Yoga Aphorisms, 1. 8,8. B. H. Vol. LV, p. 18). © Vikalpa is eognitiou swinging between both the alternatives (ef. Yoga Aphorisms, 1. 9, S. B. H. Vol. LV, p. 20). Nidri (Sleep) is cognition smpporting on ‘Tamas (cf. Yoga Aphorisms, |. 10, S. B. H. Vol. LV, p. 22). Smyiti (Memory or Reminiscence) is cognition of the past.(Cf, Yoga Aphorisms, J. 11,8, B. JT., Vol. 1V, p. 24).</p>
+<p>“ Klistih ” means attended with pain, that is, constituted by Rajas</p>
+<p>“£6 cos . A a . a . - and “Tamas ; “ A-klistah” means having the painful in it burnt up, that is, constituted by Sattva,—33.</p>
+<p>Bhaésya :—Lumping together the modifications of Buddhi, the author, in the first place, exhibits them, with the object of showing that they are the cause of Samsara or worldly existence.</p>
+<p>Whether they be painful or non-painful, the modifications are parichatayyah ,”</p>
+<p>of five kinds only, and not more, Such is the meaning. “ Klistihl,” that is, pain-giving, are the worldly modifications ; “ a-klistéih,” that is, the opposite thereof, are the modifications taking place at the time of Yoga.</p>
+<p>The fivefaldueas of the modifications has been declared by fhe (Yoga) Aphorism of Patafijali sarafradiaprecahereray: I</p>
+<p>Tramfna,..Viparyaya, Vikalpa, Nidrd, and Smpiti (are the modificatidna),—Yoga. Sitram, I. 6.;</p>
+<p>Amongst these, the modification called Pramana has also been similarly described in this (Samkhya-Sastra, vide I. 87 ante). But Viparyaya, in our view, consists only in the non-apprehension of viveka or the discrimination between Purusa and Prakriti,. because we reject the theory of anyatha-khyati, that is, that a thing can be seen in a light different from its own. Vikalpa, again, is cognition such as “ The. head of Rahu” (when Rahuw is all head), ‘ The consciousness of Purusa ” (when Purusa is nothing but consciousness’, even at the time of the observation of the peculiarity, And Nidré is the modification of Buddhi taking place during the state of dreamless sleep. And Smriti is cognition produced from Samskara or previous impressions, All this has been aphorised in the System of Pataiijali —33.</p>
+<p>The svartipa of Purusa indicated.</p>
+<p>AMAIA: AST: WA 1 AVN afwa@ tat-nivyittau, on the cessation of these (modifications), camera: upasdnta-uparagah, having the tincture subsided, wer sva-sthah, self-seated,</p>
+<p>34. On the cessation of these (modifications), as the colour reflected (on him by them) disappears, (Purusa remains) self-seated.— 198,</p>
+<p>Vrittt :—'The author says that, on the cessation of the modifications, there results Release,</p>
+<p>On the cessation of the modifications, Ignorance, Egoity, Desire, Aversion, and Love of Life (vide Yoga Aphorisms, IL. 3, 8. B. H. Vol. LV, p. 91) having been exhausted, (Puruga).““sva-sthah,” recovers his svaripa or intrinsic form.—34,</p>
+<p>Bheisya :—These modifications of Buddhi that have just been mentioned— it is entirely due to them as UpAdhis, and net to himself, that Puruga seems to have a form other than his own; and on the cessation of these, Puruga becomes fixed in his svaripa. From thia side (of the question) also the author makes us acquainted with the gvard@pa of Purusa.;</p>
+<p>In the state of repose of these modifications, their reflections having subsided, Purusa becomes self-seated, just as he is, at other times also, in the state of aloneness. So also say the three Yoga Aphorisms y ga Ap arataaa tamer:</p>
+<p>aql FE: AedsTATAT afaareatacs i</p>
+<p>Yoga is the suppression of the modifications of the Chitta,</p>
+<p>Then is the resting of the on-looker in his own form.</p>
+<p>Elsewhere there js identity of form with the modificationg.—Yoga-Aphorisms of Pataiijali, I, 2, 3, 4,8 B. H, Vol. iv, pp. 5, 9, 10,</p>
+<p>And the being self-seated, in the case of Purusa, denctes nothing else than the cessation of the reflection of the modifications of his Upddhi (i.e., Buddhi).</p>
+<p>A similar condition of Purusa has been shown by means of an illustration, in the Yoga-Vasistha-Ramayanam watatinateryatarasa fe arzzir eauzaa aqua saarnerateai tl we wa TaREMs vend TeTATAA eareresit Rawat fad zaeaadiert ii</p>
+<p>For, in a mirror which has not received the reflections of the hills and hundred other objects, the single nature that there ia, of being a mirror, consisting of its own intrinsic form alone, the same aloneness there will be in the on-looker, when he standa not seeing, the panorama of scencs showing the “I," the “ You,” and the * World,” ete, having gone down.—34,</p>
+<p>Above illustrated.</p>
+<p>SANIT AMT: WRU Rw N govaa kusuma-vat, like the flower. 4 cha, and, =#j@: manih, the jewel.</p>
+<p>35. And as (is the case with) the jewel, in relation to the flower.—199.</p>
+<p>Vrittt :—The author gives an illustration,</p>
+<p>As redness appears in the crystal (which is naturally of a white colour), through its association with a China-rose flower, and, after its removal, the crystal stande by its own intrinsic form; so does he also, —35.</p>
+<p>Bhagya :—The author elucidates this by an illustration.</p>
+<p>The word “cha” denotes the cause; so that the meaning is that as the jewel is by means of the flower,</p>
+<p>As the crystal, by reason of the China-rose flower, becomes red, i.e,, not standing by itself, and, on the removal thereof, becomes red-less, i.e, Standing by itself; similarly does Purusa. So has it been stated in the Kiirma-Pariina<sup id="fnref:p272-1"><a class="footnote-ref" href="#fn:p272-1">8</a></sup></p>
+<p>What moves the Indriyas to operate.</p>
+<p>GENT AUN AASAF NSA WR 1 RE yew = purusa-artham, for the accomplishment of the object of Puruga, acta: karana-udbhavah, awakening or activity of the Instruments, i api, also. ‘agra adrigta-ullasat, from the development of Adristam, the unseen Merit and Demerit,</p>
+<p>36. The Instruments also rise into activity, for the sake of Purusa, from the development of Adristam.—200.</p>
+<p>Vritti: —Lest it be thought that, the Instruments being on a par with one another, they will always have similarity of forms; so the author says !</p>
+<p>There can be no such similarity, on account of the difference of the development and non-development- of the Instruments into activity. And this difference comes from the development of Adristam which is the stronger factor in the case,—30.</p>
+<p>Bhésya :—But, it may be asked, by whose effort or volition the aggregate of the Instruments come into operation, when Purusa is immutable, and when (the intervention of) [dvara.is denied? ‘To this the author replies</p>
+<p>Like the activity of Prakyiti, “karana-udbhavah,” the activity of the Instruments, which also is for the sake of Puruga, proceeds only from the manifestation of the Adristam of Purusa, Such is the meaning.</p>
+<p>And Adristam is (really) of the Upadhi itself (of Purusa) (vide II. 46, Bhasya}.—36.</p>
+<p>Above illustrated,</p>
+<p>YSTTATA WRU RU</p>
+<p>®qaa dbenu-vat, like cow, 94 vatsaya, for the sake of the calf,</p>
+<p>37. As does the cow for the calf,—201.</p>
+<p>Vrittt :—The author gives an illustration.</p>
+<p>As, although cows resemble one another in being cows, the milch one nourishes the calf.— 37.</p>
+<p>Bhagya :—The author gives an illustration of spontaneous activity for another’s sake.</p>
+<p>As the cow, for the sake of the calf, quite spontaneously distils milk, and awaits no other effort, in the very same way do the Instruments come into operation quite spontaneously for the sake of Purusa, their lord. Such is the meaning. And it is also seen that, from deep sleep, Buddhi quite spontaneously wakes up.</p>
+<p>The very same thing has been stated by the Karika also:</p>
+<p>wat wai aftaeret qreqaqatgat afar</p>
+<p>Tend cy at Hay AIT HLM UI</p>
+<p>(Tho instruments) go into their respective modifications, occasioned by mutual sympatliy ; the purpose of Purugsa is the only cause (of it); by none is an Lnastrument moved to action.—Samkhya-Kariké, XXXI.-—37,</p>
+<p>The number of the Instruments.</p>
+<p>BUY ANT TAAFATAAT WR LAS U aw karanam, Instrument. auqufeq trayodaga-vidham, thirteen-fold, warraviar avéntara- bhedat, through subsidiary division . 38. The Instrument.is of thirteen kinds, according to subsidiary differences,—202.</p>
+<p>Vrittt :—Through external and internal division, how many are the Instruments? To this the author replies</p>
+<p>The internal (Instruments) are Buddhi, Ahamkara, and Manas; the external ones are the ten Indriyas.-—38,</p>
+<p>Bhasya :—There being room for the enquiry as to how many the Tnstruments are, with the external and the internal ones combined ; the author says</p>
+<p>The three internal Instruments and the ten external Instruments, being combined, are thirteen. The word “ vidham,” kinds, has been used in order to show that amongst these (thirteen), again, there is an infinity through the difference of individuals. The expression “ according to subsidiary differences” has been used with this in mind that Buddhi alone is the principal Instrument; the meaning being that the Instruments of the one single Instrument called Buddhi, are more than one.—38,</p>
+<p>Why the Indriyas are called Instruments.<sup id="fnref:p274-1"><a class="footnote-ref" href="#fn:p274-1">9</a></sup> the quality of the most efficient Instrument (viz., Buddhi); as in the case of the axe.—-203. )</p>
+<p>Vritts :—How does instrumentality belong to the Indriyas? To this the author replies</p>
+<p>As instrumentality arises in the axe, it being the most efficient means of accomplishing the act ; so also in the case of the Indriyas.—39.</p>
+<p>Bhasya :—But Buddhi itself, because it makes over objects to Purusa, is the principal Instrument, while the instrumentality of the others is due to their possessing the quality of the former ; what, then, it may be asked, is that quality (here required?) ‘There being room for such an enquiry, the author says:</p>
+<p>In the Indriyas, there exists, mediately, the quality of the Instrument, Buddhi, in the form of being the most efficient means of accomplishing the purpose of Purusa ; hence thirteen kinds of Instruments are made out; such is the connection with the preceding aphorism.</p>
+<p>“As in the case of the axe; As, although the principal instrumentality, in the act of cutting, is of the blow alone, since it cuts off our non-connection with the fruit or result, yet instrumentality belongs to the axe also, through its conjunction with the quality of being an excellent means; similarly, Sach is the meaning.</p>
+<p>Bearing in mind the oneness of the internal Instruments, it is not declared here that instrumentality ina secondary sense belongs to Ahamkdra.—-39,</p>
+<p>Pre-eminence of Buddhi illustrated.</p>
+<p>sat ware wat ataargeraity 2 1 ve N ww: dvayoh, of the two. warm’ pradhdnam, principal. #4: manah, Manas. whey loka-vat, as some one person (Vijfidna), as in the world (Aniruddha), yraig bhyitya-varge-gu, among a troop of servants.</p>
+<p>40. Of the two, the principal is Manas, as is some one person, among a troop of servants. —204.</p>
+<p>Vrittt:—The author describes the action of the thirteen Instruments,</p>
+<p>“Dvayoh,” of the Indriyas of Cognition and the Indriyas of Action, the principal is Manas, because the activity of the others proceeds only from its superintendence over them ; as, in the world, is the master among the servants.—40,</p>
+<p>Bhésya :~-Specifying how the case stands in regard to the relation of the secondary and the principal, the author says</p>
+<p>‘“‘Dvayoh,” among the external and the internal, “ manas,’ Buddhi alone is “ pradhdnam,” the principal, in other words, the immediate Instrument, because it is that which makes over the object to Puruga. Just as, among a host of servants, some one person alone becomes the prime minister of the king, while the others are, as his subordinates, the governors of villages, and the like; similarly. Such is the meaning.</p>
+<p>Here the word “ manas” does not denote the third internal Instrument (vide II. 30) ; because it is impossible for anything other than Buddhi to be, as will later on (vide II. 42) be declared, the receptacle of all the numerous Samskdras or past impressions, or, even if it were possible, because, (in that case), the supposition or conception of Buddhi would be futile, —40,</p>
+<p>Why Buddlii is the principal.</p>
+<p>Bova WRI wafreraq a-vyabhichérat, from not wandering away.</p>
+<p>41. (Buddhi is the principal), because it never wanders away.—205.</p>
+<p>Vrittt :—The author gives the reason for the above.</p>
+<p>This is clear.—41.</p>
+<p>Bhdsya :--The author gives, in three aphorisms, reasons why Buddhi is principal,</p>
+<p>Because it pervades all the Instruments, or because it never fails to produce the fruit (in the shape of knowledge).—41.</p>
+<p>A second reason.</p>
+<p>TUSTIN WR LRU am tatha, so foo, ‘wasdenrrereraq adega-samskara-Adhara-tvat, from being the depository or receptacle of infinite samskdras or past impressions.</p>
+<p>42, So, too, because it is the receptacle of infinite Samskaras. ~206.</p>
+<p>Vritti :—The author gives another reason.</p>
+<p>Because there are seen to survive the samsk4ras, recepts or impress sions of even lost Indriyas.—42.</p>
+<p>Bhdsya :—It belongs to Buddhi alone to be the receptacle of all the samskaras, and not to the Eye, ete, nor to Ahamk4ra, nor to Manas, inasmuch as the recollection, by the blind, the deaf, etc., of objects previously seen, heard, etc., cannot otherwise be explained or be possible. Moreover, it is seen that, even after the dissolution of Ahamkara and Manas by means of Tattva-Jfiana or Knowlege of ‘Truth, there remains recollection. Hence, by reason also of its being the depository of infinite samskfras, Buddhi alone possesses pre-eminence over all. Such is the meaning.—42,</p>
+<p>A. third reason.</p>
+<p>CAMISAATATET U1 23 erm amritiya, by memory, reminiscence, or recollection. ayarm anumanat, from inference, "cha, and, also.</p>
+<p>43. And also because (there is) inference (of its pre-eminence) by means of reminiscence.—207.</p>
+<p>Vritts:—The author shows the reasoning.</p>
+<p>From seeing that recollection takes place even in the absence of the Indriya, Manas is inferred. —43.</p>
+<p>Bhisya:— Also because, ‘“ Smritya,”’ by means of the modification in the form of chintana or thinking, there is inference of the pre-eminence (of Buddhi). Such is the meaning.) For, the modification of the chinta or thinking, called dhyana or contemplation, is the noblest of all the modifications; and, by being the seat thereof, Buddhi itself, otherwise named chitta or the thinking principle, is nobler than the Indriyas possessing modifications other than this, Such is the meaning. —43.</p>
+<p>Recollection is not spontaneous to Puruga,</p>
+<p>TEMA TAT VU VI ul aeitt sambhavet, is possible, na, not. «4: svatah, from Purusa.</p>
+<p>44, (Recollection) cannot come from Purusa,—208.</p>
+<p>Vritti:—Lest it be thought that Samskara has its receptacle in the Self; so the author says</p>
+<p>“ Svatah,” from the Self, it cannot be possible, owing to the fact that the Self is immutable and has no direct relation to the Gunas.—44,</p>
+<p>Bhégya :—But, it may be said, let the modification called thinking or contemplation belong to Puruga himself. To this the author replies</p>
+<p>“ Svatah,” of Purusa, recollection cannot be possible, on account of his being immutable. Such-is the meaning.</p>
+<p>Or, the aphorism can be explained in the following manner:</p>
+<p>Well, then, it may be objected, let Buddhi alone be the Indriya, and do away with the subsidiary Indriyas. Apprehending this, the author says: Sambhavet na svatah ; the meaning being that, without the intervention of the Eye, etc., the instrumentality of Buddhiin all its operations, cannot arise spontaneously, since, in that case, it would happen that the blind, etc., also would see Colour, etc.—-44.</p>
+<p>Relativity of the Condition of Principal and Secondary.</p>
+<p>Baan TTITAaa: Baalararg uz 1 ek tl arifea: Apeksgiksh, relative, mutually respective. srarnera: guya-pradhénabhavah, the relation or condition ofsecondary and principal. fireafaita kriyévisesdt, owing to distinction of funétion.</p>
+<p>45. The condition of secondary and principal is relative to the distinction of function.—-209.</p>
+<p>Vritti:—But when they are all equally instruments, to what cause, it may be asked, is due the condition of their being secondary and _principal? To this the author replies:</p>
+<p>This is clear.—-45.</p>
+<p>Bhasya:—But, then, it may be asked, Buddhi alone thus being the principal, how has it been qeclared before (vide I]. 26) that Manas partakes of the character of both (the Indriya of Cognition and the Indriya of Action)? To this the author replies.</p>
+<p>The condition of being secondary and principal among the Instruments is relative towards (the performance of) particular acts. H.g., in the operations of the Tye, etc., Manas is principal; in the operation of Manas, again, Ahamkara is principal ; and in the operation of Ahamkdra, Baddhi is principal.— 4d. Why one particular Buddhi, and not another, acts for the benefit of one<sup id="fnref:p278-1"><a class="footnote-ref" href="#fn:p278-1">10</a></sup><sup id="fnref:p278-2"><a class="footnote-ref" href="#fn:p278-2">11</a></sup> Buddhi), for the benefit of one particular Purusa, is due to its having been purchased by the Karma of that particular Purusa ;—just as in the world.—210.</p>
+<p>Vritti: —When there is the absence of any adjustment of aim, why does not, it may be asked, a different one act or energise for the sake of another? To this the author replies:</p>
+<p>Having been acquired by the Karma of Purusa as reflected in Buddhi, the other-regarding activity of Buddhi, etc. is for the benefit of Puruga; as, in the world, a servant does the work of the person by whom he has been purchased.—46.</p>
+<p>Bhasya :— Well, it may be asked, what is the cause of the arrangement that of this Purusa is this Buddhi alone the Instrument, and not another? To this the author replies:</p>
+<p>Because the Instrument.i8 originated from the Karma of a particular Purusa, ‘‘abhichesta,” all its operations are for the sake of that Purusa, just asin the world. Such is the meaning. Just as, in the world, whatever axe, etc., has been acquired, by the act of buying, etc., by whatever man,— the operation (of that axo, etc.) such as cutting, etc., is only for the sake of that man; such is the meaning. Hence is the specific distribution of the Instruments. Such is the idea.</p>
+<p>(But how ean it be said: “ Karma of Puruga,” when Puruga is incapable of action? This point is next considered in the Bhagya.)</p>
+<p>Although, by reason of his being immobile or immutable, there is no Karma in Puruga, still, inasmuch as it, being the means of bhoga or experience, is related to Purusa as its owner, therefore Karma is said to belong to Puruga, in the same way, for example, as victory, etc. (really achieved by the army, is said to belong) to the king (because he is the owner of the army.)</p>
+<p>But what is there to determine the particular adjustment of Karma itself to particular Purusas? To this we reply that it is nothing but other Karmas similarly related. In saying this we do not commit the fault of anavastha or nothing-to-stand-upon (i.e¢., non-finality), because Karma is without beginning.</p>
+<p>What, on the other hand, some one (Aniruddha, vide Vritti), not possessing discrimination, says, namely that Karma is of Purusa reflected in Buddhi; that is not so; because, the very same relation (of Karma to Purusa), as has been mentioned by us, having been mentioned in the Commentary on Yoga, no other relationship is creditable; and also because, by reason of the fact that a reflection is not a Vastu or independent objective existence, Karma, and the like are impossible for it, for; otherwise, on the admission of Karma and the experience thereof as appertaining to thé reflection, the supposition or conception of Puruga, admitted by him also to be the substance casting reflection into Buddlii, would, as has already been established by us, be futile.—-46.</p>
+<p>The topic of the pre-eminence of Buddhi concluded. AAAHHA JS: Wares aHIsiHAT zl Vou eam? samana-karma-yoge, performance of like acts notwithstanding. ¥y¥: buddheh, of Buddhi, sraeq pridhanyam, principalship. @erq Joka-vat, as in the world,</p>
+<p>47, Although they perform like offices, principalship belongs to Buddhi, just as in the world, just as in the world. —211.</p>
+<p>Vritti:—The author declares that everywhere principalship belongs to Buddhi.</p>
+<p>Just as in the world, the governor of the state is superior to the governor of the village, and superior to him, again, is the king, so, because Manas operates for the sake of Buddli, Buddhi is the principal of all; “ samAnak-arma-yoge,” although all of them perform acts equally for the purpose of Purusa.</p>
+<p>The repetition of the expression “just as in the world ”’ is to indicate the close of the book.—47.</p>
+<p>Here ends the Second Book, of the Evolutions of Prakriti, in the Vritti on the Samkhya-Pravachana-Sitram of Kapila.</p>
+<p>Bhasya :—In order to bring out prominently the principalship of Buddhi, the author concludes</p>
+<p>Although, the function of all the Instruments is, just the same, in being for the purpose of Purusa, stil] principalship belongs to Buddhi alone, just as in the world. For, in the world, as pre-eminence belongs to the primeminister alone among the governors of villagesand the rest, even although there is no particular distinction in their being (workers) for the benefit of the king; similarly. Such is the meaning.</p>
+<p>Heuce is it that in all Sastras, Buddhi alone is celebrated as Mahat or the Great One.</p>
+<p>The repetition (viz, “ just as in the world, just as in the world”) marks the end of the Book.— 47,</p>
+<p>The components of the Lihga-Deha, the subtle body, which are seventeen in number,—these subtle products of Prakriti have been examined in this Book.</p>
+<p>Note:—The components of the Liaga-Deha are “ Mahat-adi sikgma-paryantam ” (Samkhya-Bariké, XL. q.v.): Mahat, Ahamkdra, Manas, the five Indriyas of Cognition, the five Indriyas of Action, and the five Tan-m4tras, which would be eighteen in number. Vijaana-Bhiksu follows Sémkhya-Pravachana-Sdtram, III. 9, which reduces the number to seventeen, by taking Buddhi and Ahamk4ra as one.</p>
+<p>Here ends the Second Book, of the Hvolutions of Prakriti, in the Commentary composed by Vijttdna Acharya, on the Sdmkhya-Pravachana- Sitram of Kapila.</p>
+<p>OF DISPASSION.</p>
+<p>INTRODUCTION.</p>
+<p>Vritti :—Now, after the ascertainment of the Evolutions of Prakriti, is made the beginnjng of the Third Book, for the purpose of discussing</p>
+<p><em>Scan pages 235–281 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Samkhya-Pravachana-Sutram_with_the_Vritti_o.../nid=239562">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p236-1">
+<p>the Avoidable par excellence, because it contains affliction, uneasiness, and anguish ag its very essence.&#160;<a class="footnote-backref" href="#fnref:p236-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p240-1">
+<p>wary aft aunerag aqeranncarary 8 1 22 Hl</p>
+<p>“Although destroyed ia relation to him whose objects have been achieved, it (the sensible world) is not destroyed, befng common to others,''— Vide Yoga Aphorisms of Pataiijall, Hy, 22,8, B.H. VoJ. 1V, page 138,—-4.&#160;<a class="footnote-backref" href="#fnref:p240-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p256-1">
+<p>Antaram,” Manas, along with the five Indriyas of Action, viz., Speech, etc., and the five Iudriyas of Cognition, viz., Smell, etc., these are the eleven Indriyas,—19.</p>
+<p>Bhasya :—The author shows the eleven Indriyas,&#160;<a class="footnote-backref" href="#fnref:p256-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p258-1">
+<p>laration, niade in the Srutis such as</p>
+<p>meq qerenii amceaia ara” ora cizertrenk</p>
+<p>Of this Purfga, the Speech returns to Agni, Prina to Vayu, the Eye to Aditya — Brihat-Aranyaka-Upanisat, [Skt.] ii, 18,&#160;<a class="footnote-backref" href="#fnref:p258-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p263-1">
+<p>[Skt.] TAIT [Skt.] RU</p>
+<p>werae: drastri-tva-Adi, the being the seer, etc. wem: &amp;tmanah, of the Self. wemay karana-tvam, the being the instrument. xfeyaerq indriydpdm, of the Indriyas,</p>
+<p>29. The being the seer, etc., is of the Self; the being the instrument is of the Indriyas.—-193,&#160;<a class="footnote-backref" href="#fnref:p263-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p266-1">
+<p>vpitti’”” kind of transformation, “ karanasya,” of the three Internal Instruments. Such is the meaning.</p>
+<p>Accordingly, has this been declared by the Karika:</p>
+<p>erewed ase or waereararat</p>
+<p>[Skt.] ATTA? [Skt.] Il&#160;<a class="footnote-backref" href="#fnref:p266-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-1">
+<p>Note,—Anirnddha, however, accepts the Vaigegika theory of the atomicity of Manas, Vide Vpitti on TI, 14.&#160;<a class="footnote-backref" href="#fnref:p269-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p272-1">
+<p>Tar qaeaa Ta Bas [Skt.] WA:</p>
+<p>[Skt.] WA [Skt.] tt As the pure crystal is seen by men to be red by reason of something which makes it look red, lying near about it, so is the case with the Great Purusa,—Kdrma-Purana, IL, ii, 28, —35,&#160;<a class="footnote-backref" href="#fnref:p272-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p274-1">
+<p>ghaag aan [Skt.] WIRE</p>
+<p>«faq indriyesu, in the Indriyas, ereraraqatarm sidhakatama-tva-guna-yogat, from conjunction of the quality of the most efficient means of accomplshing the object of Purusa, yarean kuthAra-vat, like an axe,</p>
+<p>39, (There are thirteen kinds of Instruments), because, in the Indriyas (excepting Buddhi), there is conjunction of&#160;<a class="footnote-backref" href="#fnref:p274-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p278-1">
+<p>particular Purugsa, and not another.</p>
+<p>AqHAaASIATTAAAET AHA NR 1 Ve&#160;<a class="footnote-backref" href="#fnref:p278-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p278-2">
+<p>co AN ha</p>
+<p>meaaifa ara tat-karma-arjitatvat, having been acquired or purchased by the Karma or deeds of that (particular Puruga), api tat-artham, for his purpose. afatset abhichest&amp;, activity towards another, @raaa Ioka-vat. as in the world.</p>
+<p>46, The other-regarding activity (of one particular&#160;<a class="footnote-backref" href="#fnref:p278-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="samkhya-pravachana-sutram.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. SAMKHYA-PRAVACHANA-SUTRAM">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. SAMKHYA-PRAVACHANA-SUTRAM
+</div>
+</div>
+</a>
+<a href="book-iii-of-dispassion.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. BOOK III. OF DISPASSION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. BOOK III. OF DISPASSION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

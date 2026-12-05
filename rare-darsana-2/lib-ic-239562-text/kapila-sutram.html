@@ -1,0 +1,562 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-239562-text/kapila-sutram.html">
+<link rel="prev" href="tattva-samasa.html">
+<link rel="next" href="samkhya-pravachana-sutram.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=bcf0ac274d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>KAPILA-SUTRAM - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#kapila-sutram_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+KAPILA-SUTRAM
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Samkhya-Pravachana-Sutram (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-samkhya-pravachana-sutram.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SAMKHYA-PRAVACHANA-SUTRAM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tattva-samasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+TATTVA-SAMASA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+KAPILA-SUTRAM
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="kapila-sutram.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+KAPILA-SUTRAM
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#kapila-sutram_1" class="md-nav__link">
+<span class="md-ellipsis">
+KAPILA-SUTRAM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="samkhya-pravachana-sutram.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. SAMKHYA-PRAVACHANA-SUTRAM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-of-the-evolutions-of-prakriti.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. BOOK II. OF THE EVOLUTIONS OF PRAKRITI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iii-of-dispassion.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. BOOK III. OF DISPASSION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#kapila-sutram_1" class="md-nav__link">
+<span class="md-ellipsis">
+KAPILA-SUTRAM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="kapila-sutram">KAPILA-SUTRAM<a class="headerlink" href="#kapila-sutram" title="Permanent link">&para;</a></h1>
+<h2 id="kapila-sutram_1">KAPILA-SUTRAM<a class="headerlink" href="#kapila-sutram_1" title="Permanent link">&para;</a></h2>
+<p>deration of the Real and the Unreal, with a view to demonstrate the Avoidable, (2. ¢., pain), through the removal of false knowledge, by means of this collection of twenty-two aphorisms, briefly proposes the beginning of the Sastra, for the illumination of the disciple.</p>
+<p>The Sémkhya (-Pravachana-Sitram), consisting of six books, of which the first aphorism is, l'inal cessation of the threefold pain is the supreme object of desire, appears, it is said, to be a repetition or reproduction of what is taught in this Sistra, inasmuch as brevity in speech shoul be the characteristic of Kapila who is spoken ofin the Veda and who was master of meditation. ‘lus there is the Sruti aft wad afte cena sfiatd aaarasa we</p>
+<p>(Who at first nourishes the Seer Kapila, when brought forth, with knowledge, and also looks upon him as he is brought forth.)</p>
+<p>This is true; for, their subject-matter being the same, the present ouc was taught as an elementary course, while the object of both the Sastras is the ascertainment of the Principle of the Self.</p>
+<p>- Kapila’s system is called the Saimkhya, because the word Simkhya conveys a technical or singular sense derived from its etymology. Thus there is the authority of the Mahabharata (Santi Parvan)</p>
+<p>erent sada Sa seta a Tae aa T aah 84, eieat: satfaat a [They are called Samkhyas, because, they cause illumination (of the nature of the Self), and declare Prakriti or the First Cause and the twenty-four Principles].</p>
+<p>What, then, is that Sdstra ?</p>
+<p>AMAA TAT UU wa Atha, now, denotes undertaking and refers to the subject-matter. wa: Atah, therefore, gives the reason why cultivation of knowledge is required. ara ‘l'attve, of truths, principles. ae: Samasah, collection, compendium,</p>
+<p>1. Now, therefore, a Compendium of Principles (is wanted),.—1.</p>
+<p>“Atha signifies a good omen, enquiry, inception of an act, sequence, undertaking, promise, substitution, etc.” Although so many different meanings of the word, Atha, are observed, yet it is here taken in the sense of an undertaking, the other senses being inappropriate. lt may be rightly urged that, at the commencement of a book, the observance of a good omen is indispensable, as, without the observance of a good omen, the completion of the book cannot be expected. But we believe that the sense of a good omenis obtained here from the mere recital of the word, Atha, which drives away all possible hindrances. Hence there is no violation of the practice of the polite. Atha, therefore, denotes undertaking. The word, Atah, conveys the sense of cause or reason. ‘The meaning is, because the fruit of action does not endure, as declared by the following and other Sratis aye waar Sra: tat Takatga quater ara: etae</p>
+<p>(As here the world conquered by action wears away, so there also the world conquered by virtue wears away.)</p>
+<p>The word, tattva, bears the sense of reality as demonstrated in the Veda. Samadsah means throwing in together or collection, w¢, compendium or abridgment. ‘lattve (locative) samasah has been used for tattavasya (genitive) samisal, ashorl account of the Principles. ‘The expression, “should be understood,” is the evinplement of the aphorism.—1.</p>
+<p>In order to throw light on those Principles, the author lays down the aphorism</p>
+<p>HAI Bert TBAT: Ut wan Kathayami, declare, describe, mat Aplau, eight, saw: Prakritayal, Prakritis, natures, roots, radicals, originals, evolvents, first causes,</p>
+<p>2. (1) describe or declare (the Prakritis), (There are) eight Prakritis-—2.</p>
+<p>There is a stop after Kathayami, ‘The meaning is that the author is declaring the Prakritis one by one. What is the designate of the word, Prakriti? What, again, are the kinds of Prakyiti? And how many (are the Prakritis)? Prakriti (devived from pra-kyi-kti, in the sense that) it multiplies, modifies, procreates, means procreatrix, that which brings forth. It is two-fold: pure and mixed. Pure Prakriti is one, being the state of equilibrium, or neutral state, of Sattva, Rajas, and Tamas, the sentient, mutative, and conservative Principles, or the Principles of Illumination, Evolution, and Iuvolution; it is Unmanifest, Principal, Insentient, and the Cause of the World. By means of their unequilibrated, disengaged, or perturbed states (arise; the Principles of Mahat, Ahamlsira, and the five Tan-mitras, (collectively) called Prakriti-vikriti or motherprinciples as well as products or transformations. ‘The mixed Prakritis, therefore, are seven. These are the eight Prakritis. Cf.</p>
+<p>GAA, ALAS, HER TAT ALATA th</p>
+<p>(Mahat springs from Prakriti ; from Mahat, Ahamkara ; from Abamkara, the five Tan-matras.)—(Samkhya-Pravachana-Sittram I. 61).</p>
+<p>What is the nature of Mahat? It is a species of Buddhi or Understanding. Ahamkara, on the other hand, is the Principle underlying such conduct as “Ido.” The five Tan-mitras also are the five species of sound, touch, form or colour, taste or flavour, and smell.</p>
+<p>But how can there be production from an insentient cause? For no production can take place in the absence of ascntient agent, as, for example, the water-pot will not be produced where there is no sentient agent at work. This may be rightly contended, except that productive power is observed in insentient things also, as, e. g., even insentient milk causes the growth of the baby. In like manner, insentient cow-dung, etc., give birth to insects. Similarly. If itis rejoined that, in the case of milk and cow-dung, the power of production comes from the sentient principle presiding over the bodies of theanother and the cow, we reply that this is not well said. How can the perception of sentiency in the bodies of the cow and the mother be continued as the perception of sentiency in the milk and cow-dung-cxpurgated by them? At no time 1s sentiency perceived in them as they are being ejected. Or, it may be understood in this way that as the loadstonc, which is unconnected with sentiency, is found to possess the power of causing vibration of particles in other bodies by means of its mere proximity to thom, so do sentient effects everywhere follow from insentient causes.— 2.</p>
+<p>After declaring Prakriti, the author Jays down the following aphorism, with the object of reciting the Transformations</p>
+<p>Geran at: nu tena: Sodasakah, sixteenfold. g'lu, only. fee: Vikdrab, transformation, modification, evolute, product,</p>
+<p>3. Transformation is numerically sixteen only.—3.</p>
+<p>Transformation is sixteen in number. The word, tu, is used to show that the enumeration is exhaustive. Now, what are the sixteen Transformations? ‘The sixteen ‘l'ransformations are the five elements, riz, Earth, Water, ire, Air, and Hther; the five Energies of Action, locally named as the voice, hand, leg, anus, and organ of generation; the five Energies or Faculties of Perception, located in the ear, skin, eye, tongue, and nose; and Manas, Intellect. But why should Karth, etc., which enter into the production of the water-pot, and the like, as material causes, be characterised as Transformations only, when, like the five Tan-miatras,</p>
+<p>TATTVA-SAMASA 8, 4. 5 they embrace the nature of both Prakriti and Vikéra? This objection cannot be allowed, as, in that case, the result would be infinite regression in this way that curd is the tranformation of milk, cream is the transformation of curd, bad smell is the transformation of cream, and go on. Moreover, the objects, water-pot, cloth, etc., are not different from Earth, etc., as is found in the Sruti:</p>
+<p>Ta Ree: wad ahrkeata wen |)</p>
+<p>(Transformation, such asa pot, a plate,a cup, etc., isa name, the creation of speech, while, in reality, it is nothing but clay).—Chh. Up., VI. 1.4, Hereby it is understood that water-pot, milk, sprout, etc., are not different objects from earth, animal, seed, etc., since perceptual cognition arises In the same form in both the cases.—3.</p>
+<p>Motion in a chariot and the like, which are insentient, arises from their conjunction with horses, In like manner, the perception of sentiency in objects is everywhere duo to their relation to a sentient object. Intending to teach this, the author says:</p>
+<p>Fee: tl 8 li yet: Purusah, Person, Spirit; Self, In-dweller.</p>
+<p>4, (There is one) in-dwelling Self (in every object appearing as sentient).—4.</p>
+<p>He who lies (sete) within the body, like one within a room (purt), is Puruga, by conjunction with whom everything appears to possess sentiency, Ile is the Enjoyer, stainless, eternal, and unproductive. So say the Srutis, e. g. :—</p>
+<p>VASAT Far sitfatangas:</p>
+<p>Ua Ye Gara as et Tar A aq</p>
+<p>(The Purusa, of the measure of the thumb, ‘smokeless’ like light, the Lord of the past and the future; He is the very same to-day and will remain so the next day ; this is that)—Katha Upanisat, II. iv, 13.</p>
+<p>- WAT ACTRARIAAA</p>
+<p>[(He) produces no sound, gives no touch, possesses no form, and is immutable. ]</p>
+<p>Now, here the question may be raised whether there is only one -Puruga, or whether there are many Purusas. Let us see how the two theories stand, . Objection to the first theory :—It is not tenable, as, there being unity of the Purusa, on the death of one, all would die, and so on, and that thereby creation would suddenly vanish out of existence.</p>
+<p>Answer : —Still there may be unity of the Puruga since he is capable of manifold divisions, according to variety of upédhis or external limitations, like (portions of) space confined within a water-pot and a temple and known as Chata (water-pot)-Akaga (space) and Matha (temple)-Akada,</p>
+<p>Objection :—-Even if the accidental manifoldness of the Purnga be conceded, it would still entail the disappearance of the world (Samséfra) in course of time, as, the Sruti teaches, Release is attained on the destruction of the upadhi by knowledge of truth, For, a thing which is not capable of growth, cannot be lasting, in the same way, for example, as immeasurable masses of wealth, belonging to a charitable person, will be spent up in no time, if there be no fresh source of income.</p>
+<p>Answer:—This is not .a sound objection. The body of the son, produced from the muther and the father, being made up of parts of their bodies, what is there to prevent, in the son, etc., the inflow of the parts of the Purugas seated within the parental bodies as well as of the part of their Vasana or the tendency of their nature? For, living beings do not spring into existence as net embodying parts of the bodies of their parents. Consequently, scntiency of the same kind as exists in the causes, is perceived in the effects, as, for example, pieces of cloth are perceived to be rel or yellow, because the threads which are their material causes, have conjunction with red or yellow colour. In the Mahibharata we find :—</p>
+<p>Ratua aaa afr Tatar aq i</p>
+<p>(And a part of Kali, O king, was born on earth as Duryodhana.)-— Also in the Veda:</p>
+<p>arent &amp; saa ge:</p>
+<p>(Verily the Self is born as the son).</p>
+<p>Thus the one unborn Puruga becomes multiplied to infinity as emanations from successive parents. Amongst them, some undergo transmigration, and some are released.</p>
+<p>Objection: —Such a view cannot find favour with those who know the traditions of the School, as it is in contradiction with the Samkhya conception of the Puruya as undergoing no transformation at all.</p>
+<p>Hence the second theory should be accepted, namely, that there are many Purugas, there being diversity of pleasures, pains, births, deaths, etc., as well as variety of virtuous lives such as Varna, castes, Asramna, stages of life, etc. It cannot be said that in this theory also there will be an end of the world, since such aconclusion is contravened by the infinity and eternality of the Puruga.</p>
+<p>These are the twenty-five principles maintained by the Samkhya teachers.</p>
+<p>Now, why should not the Puruga, it may be asked, have a beginning or birth? We reply that the Purasa is unborn, because, there being the Vasan&amp; or tendency towards transmigration, the beginning of which is not known, the Vedas had no oecasion to believe in repeated births and deaths of the Purusa, as repeated windings and turnings are required in the case of the clock and the potter’s wheel. For, there is the Srati:</p>
+<p>aratr S sarvaeae eraaraca aq ae faker a rated &amp; aqaaaa arnahrawad a cr gauged aeata FETT § TSH: ata: qhaat ceroreaea os ae chr fama waratu aver agada azar Raa graatasaigaiiaraad</p>
+<p>(The whole year is verily the’ Lord of Beings. It consists of two Paths, the southern and the northern. Those who worship by means of sacrifices and benevolent deeds, surely ascend to the World of the Moon. It is they that return into transmigratory existence. So the Lisis, desirous of progeny, take to the Southern Path. This is Bhuh, this is Rayi, this is the Path of the Pitris. Again, by the Northern Path, by penance, by continence, by faith, by reason, one should search for knowledge. Tor these they are born.)—4.</p>
+<p>After declaring the twenty-five Principles, the author now analyses the subsidiary states</p>
+<p>AUT Wy Ul wary Traigunyam, tri-qualified-ness,</p>
+<p>5. Prakriti has three modes, manifestations, or states.</p>
+<p>Traigunyam means the essential form, essence, or (unmanifested) existence, of the three Gunas, modes or states, namely, Sattva, Rajas, and Tamas. Herefrom it is learnt that Traigunyam or Prakritiis Pradhinam, z. e., the Principal or Primary (as distinguished from the Gunas which are, as their name probably implies, Secondary or Subsidiary), and is the existence of Sattva, Rajas, and Tamas in their intrinsic or essential form and in equilibrium, apart from the state of their predominance over one another, Ifit be asked, what the reason for ihis interpretation is, we reply that it is so taught in the Veda. Thus:</p>
+<p>watt SkagEHRat Tat IAT GAATAt SST:</p>
+<p>OA TF BIarIMsgar werceat warTagrse: i</p>
+<p>[The One Unborn (Purusa), for enjoyment, cousorts with the One Unborn (Prakriti), having the colours of red, white, and black, the procreatrix of manifold progeny, like unto herself. ‘Che other Unborn deserts her, after she is enjoyed.]J~—Svetadvatara Upanisat, 1V. 5.</p>
+<p>There is connection of the unattached, sentient Purusa with these modes, or subsidiary states, inherent in their material cause (Prakriti), and this connection takes place through mere proximity, as in the case of a lamp and darkness.</p>
+<p>Objeetion :--But how can connection of states or modes, be possible in the case of the material cause-of the world, which contains no parts ? In the world, blue and other attributes are observed in the lotus and the like, which are made up of parts. But nowhere is found connection of attributes in things which contain no parts.</p>
+<p>Answer :—'his is true. But we may point out that super-ordinary things, made known by the Vedas, do not possess merely the same power as do ordinary things, since objects, proved in the Vedas, are capable of everything. Or, we may say, if white and other attributes may be admitted in the case of part-less, popular entities, namely, ultimate atoms, then the anomaly in the case of the all-powerful (material) cause of the world is really an adornment —5.</p>
+<p>After stating Sattva, and the other modes or states, of Prakriti, the author lays down the following aphorism, with the desire of declaring their properties also wat: ofaaat: W &amp; 0 asm: Saficharah, production, appearance, ftaset: Prati-saficharah, destruction, disappearance.</p>
+<p>6. Entities spring from the eight Prakritis, and disappear into them.—6.</p>
+<p>The meaning of the word, Safichara, is production, and of the word, Prati-safichara, dissolution. It is learnt from the Vedas that production is from the eight Prakritis, and that dissolution is into them. How? Because, as, in the Veda itself :—</p>
+<p>NHAAK, HEART, AERA WT TATA AS from Prakriti, Mahat; from Mahat, Aharnkéra; and from Ahamkira, the five Tan-mAtras are produced, so the five Tan-mitras are dissolved into Ahamkara, Ahamkara into Mahat, and Mahat into Prakriti. Asa tortoise sometimes extends and sometimes withdraws its limbs, and, similarly, as a spider itself spins out and withdraws its thread, in like manner the Prakritis also work in the order of evolution and involution. —b.</p>
+<p>Since these Predicables of the Samkhya System possess the characteristics of pleasure and pain, the author now describes the nature of Pleagure and Pain:</p>
+<p>PATAALTAANATS WO warvq Adhi-Atmain, adhydtma, springing from the embodiment of the self, wiry Adhi-bhitam, adhibbita, caused by elemental creation, afvaq Adhidaivam, adhidaiva, caused by celestial beings, super-human agencica</p>
+<p>7. Pain is threefold: adhyatma, adhibhita, and adhidaiva.—7.</p>
+<p>In the world of living entities, none is known to be free rom the three-fold suflering. Why? Because they are subject to three kinds of pain. What, then, are those three kinds of pain? ‘To this it is replied. warmakyaaaasy Adhyitmam means that (pain) which is adhi, relative, dtmani, to (the embodied state of) the self. It is twofold: bodily and mental, Bodily (pain) is occasioned by disorders of wind , bile, and phlegm within the physical organism. Mental (pain) is occasioned by desire, anger, lust, bewilderment, fear, sadness, envy, and non-attainment of the object of desire. All this should be regarded as adhydtma pain, because they are produced from within, (that is, from the person himself). Adhibhitam is that (pain) which is adhi, relative, bhdtam, to the clemeuts, that is, occasioned by men, beusts, birds, reptiles, and immovable things, Adhidaivam is that (pain) which is udi, relative, datvane, to celestial agencies, that 1s, occasioned by the influence of planetary powers, Vindyaka, Yaksa, Raksasa, and the like.</p>
+<p>The import of the aphorism is that Prakriti, the Prakriti-and- Vikdiras, and the Vikaras (mentioned above) have identity of nature with these threefold pains.</p>
+<p>There are many easy means of exterminating thom. Thus, for the cure of bodily pain, such an easy means as arborial elixir has been prescribed by the physicians. ‘lo counteract the torments -of the mind, there are such pleasaut and easily applicable remedies as a splendid palace, woman, excellent dishes, ornaments, and so forth. In like manner, for the prevention of elemental pain, thorough mastery of polity or the science and art of civic life, is the means. Similarly, again, for the removal of adhidaiva pain, use of jewels and incantations is the means.</p>
+<p>(Oljection :--When pain is remediable by these quite ordinary means, where, then, is the necessity for this. Sistra which purports to teach discrimination of the Purnsa from Prakriti as the means for the termination of pain ?)</p>
+<p>Answer :— There are no doubt all these means, but still, it should be observed, absolute or permanent cessation of pains is not possible by them, there still remaining the possibility of the re-appearance of those pains, time after time.—7.</p>
+<p>Being desirous of pointing out the general characteristic of Buddhi or understanding, the author frames the aphorism qatiges: Ws Ul we Pajicha, five. whaga: Abhi-buddhayah, cognitive facultics or powers.</p>
+<p>8. The Cognitive Powers are five—S8.</p>
+<p>Abhibuddhayah means that by which objects are known. How many are they? Five. Which, again; are they? The three inner senses, the power of perception, and the power of action. Buddhi, Ahamkira, and Manas are the inner senses. Adhyavasdya, certainty, is the characteristic of Buddhi, Understanding (another word for Mahat); Ablimana, undue application of the Self (e. q¢., to think that the Self is the agent tm all acts, which, however, is not a fact), or Self-assumption, is of Ahamkira, Egoity; and Samkalpa, idcation (or conception), and Vikalpa, imagination, are of Manas, Intellect. The Powers of Perception are, according to the differences of the acts of sccing, cte., respectively (localised in) the eye, ear, nose, tongue, and skin. Their sub-divisions are five. The Powers of Action, again, are, as, according to the differences of the acts of speaking, etc., respectively (localised in) the vocal organ, hand, leg, anus, and the organ of generation, five in number. Taking them all together, with their sub-divisions, we find, Karana, sense or the instrument of knowledge, is of thirteen kinds. Hence, in this world, consisting of births and deaths in continuous succession the beginning of which is enveloped in darkness, every object being knowable, these Powers of Knowledge are maintainable.</p>
+<p>Some are, however, of opinion that, amongst the inner senses; Manas is not a sense or power or faculty of knowing. But this is not a sound</p>
+<p>TATTVA-SAMASA 8, 9. i] opinion, because, as in the case of a ball of iron, the (external) senses are found to have, with regard to their respective objects, identity of nature with Manas, the ruler of all the senses. The sense-ness of Buddhi and Ahamkara is hereby explained, inasmuch as there is such perceptual knowledge as “I shall go,” “Iam happy,” etc. For, there could not be such perceptual knowledge, did not Buddhi, etc., possess the characteristic of senses,.</p>
+<p>Objection :-—But, in your theory, even when you admit the (co-) extensiveness of all the predicables, diversity of Buddhi, etc., according to diversity of Puruga, is not justified. Why? Because there is certainty of their (ultimate) unity or homogeneity.</p>
+<p>Answer :~-True, but your objection is futile. For, we admit (diverse) Buddhi, etc., as undergoing change or transformation (at every moment), and taking their origin and form from the (peculiar) Vasani or tendency (of each individual ,embodied Self) By reason of this Vasand or tendency the senses attend to; or turn away from, particular objects.—8.</p>
+<p>(An objection is apprehended :) This may be the case. But whence is this invention of Visand? With this apprehension, the author says;</p>
+<p>qa Haag &amp; tl wa Paficha, five, ama: Karma-yonayah, action-borns, the products of action, the functions of Buddhi, Understanding or Consciousness,</p>
+<p>9. The products of action are five—9.</p>
+<p>Karmayonayah means things of which karma, action, alone is yoni, the source or origin, that is, modifications of the understanding or states of consciousness. ‘Thus, the products of action which, distinguished as painful and non-painful, are responsible for the experience (bhoga) of pleasure and pain by living beings, are used as being five in number. Thus, in consequence of the painful modification, the living being suffers pain, being scorched with the fire of Samsara or transmigration, and, similarly, by means of the non-painful modification, enjoys pleasure, possessing developed discriminative knowledge, and being desirous of Release and filled with the greatest bliss. What are those functions? It is said, (they arc) Pramana, Proof, Viparyaya, Fallacy, Vikalpa, Fancy, Nidri, Sleep, and Smyiti, Rocollection, Vijiana-Bhiksu has elaborately explained this point in his Commentary on the Samkhya Aphorisms in Six Chapters. We refrain from doing the same here for tle sake of brevity. —9.</p>
+<p>Now the author shows the formal differences of one of the elements:</p>
+<p>Gat aTag: tl go ll ava Paficha, five, ama: Vayavah, airs,</p>
+<p>10. The Airs are five—10.</p>
+<p>These An's should be known to be five, secing that living beings, undergoing production and destruction, possess a variety of (physiological) functions of Air, namely Prana, ApdAna, Samina, Udana, and Vydna. Where are these different functions of Air located? The function operating inthe mouth, nose, etc., belongs to Prina; the function operating in the back, anus, the organ of generation, etc., belongs to ApéAna; the function operating in the heart, navel, and all the joints, belong to Udana: the function operating in the skin, etc., belongs to Vy4na,</p>
+<p>Objection: —But Vayu, Air, also may be regarded as causing all living beings to move or to shine, being -ttself sentient, moving, and the performer of vital activities in all bodies. Why, then, do you imagine ‘a sentient Purusa different from it?</p>
+<p>Answer :—Quite so, but there is nothing to be disputed here, because we learn from the Veda that there is a Purusa different from Prana, etc. ‘Thus there is the Sruti:</p>
+<p>Bey Get rey</p>
+<p>(This Purusa is unattached, and so forth.)</p>
+<p>Or, were Priina itself the »sentient Principle, then, in the case of a person in dreamless sleep, whose Préina does not at that time leave him, water-pot, cloth, and other objects would be perecived by him, in that state, in the same way as perecptual knowledge arises in him in the waking state, because in dreamless sleep Priina exists all the same. But no such cognition takes place in dreamless sleep, as the senses then cease to be active. ‘The matter should be regarded in this light that, as the owner of a house goes out, with his whole family, employing a gate-man to guard the door, so docs the Purusa, (in dreamless sleep), rest in bliss, employing Prana alone to protect the body.—10.</p>
+<p>After stating Sattva and the other Gunas of Prakriti, the author now ascertains the essences of action:</p>
+<p>Gat HAT: 1k vq Paficha, five, avr: Karma-dtmanab, essences of action.</p>
+<p>11. The essences of action are five.—~11.</p>
+<p>TATTVA-SAMASA, 11, 12, 13</p>
+<p>Karmitmé means fitma, the discriminator, that is, determinant, karmanim, of actions, Herefrom it should be Jearnt that the determinants or essences of actions are five, of which the causes are Yama, Abhyasa, Vairagya, Samadhi, and Praja. hese, being developed, enable all acts to be performed. The proof, on this point, is furnished a area HA KENT</p>
+<p>[Action does not belong to him (Purusa), etc.]</p>
+<p>They are described, one by one: Yama, Restraint, is the designation of harmless-ness, truthfulness, non-stealing, continence, not to enter into family life or unworldliness, etc. Abhydsa, Ifabituation, denotes attention to pure thoughts, deeds, and objects, for a long time, without intermission. Vairdgya, Dispassion, is absence of desire for enjoyment here and hereafter. Samadhi, Goneentration or Meditation, consists in one-pointed-ness of Manas. «Prajiié, Trae» Knowledge, means knowledge of Prakriti and Purusa as different things. This has been explained by Vydsa Deva in the Aphorisms of Patafjali.—11.</p>
+<p>Now, in the next aphorism, the author teaches the mutual distinctions of the five kinds of A-vidyaé or Walse Knowledge:</p>
+<p>qaqat Ba at eR Nl wquat : Paiicha-parvah, five-knotted) afer: A-vidyah, false knowledges,</p>
+<p>12, False Knowledge has five knots.~12.</p>
+<p>Here parva means a knot. Kinds of False Knowledge which is knotty, are five. As, in consequence of the hardness of the knot in a string, @ man cannot casily free himself from it, so also in consequence of the surpassing hardness of the knot of Samséra or transmigration.</p>
+<p>How many are they? A-vidya, ignorance, Asmita, the sense of “TL am,” 2e, egoity, Raga, attraction, Dvega, aversion, and Abhiniveda, clinging-to, idle terror, or love of life, respectively called Tamas, obscurity, Mola, infatuation, Mahimoha, great infatuation, Tamisra, darkness, Andha-tamisra, blinding darkness, will be five in number. It is A-vidya to call things eternal, pure, and pleasant, which are, in reality, perishable, impure, and painful, Its form or function is as, e.g., “I am surely a Brihmana,” the conceit. being due to the identification of the Self with the Not-Self (ar cognition of the Not-Self as the Self). Asmita is of the form of Abhiména (q.~ “ Wealth is dearer to me ’—such a state of mind is of the form of Rig “It is not desirable, being perishable ”— such a state of mind is of the form of Dvesa. Abhiniveda is the state of mind having the form of, that is, leading into, births and deaths,</p>
+<p>There are eight varicties of Tamas and Moha; ten varieties of Maha-moha; and thirty-six varicties of the other two, The same has been declared in the Karika (Verse 48);</p>
+<p>Aranda Arey a eakrar Aerare:</p>
+<p>afiratsatzarar aa waereraritre: It</p>
+<p>(The division of Tamas is eightfold; so it is also of Moha; Maha-moha is tenfold; ‘lMimidra is eightecnfold ; the same is Andha-Tamigra,)</p>
+<p>Thus declaring the five divisions of the opposite of Trae Kuowledge, the author describes the twenty-eight varieties (of Incapacity):</p>
+<p>HAUATIAIISATH: URN mafasien Astavimiati-dha, twenty-eightfold. aka: Asaktih, feebleness, incapacity, disability,</p>
+<p>13. Incapacity is twenty-eightfold.---13.</p>
+<p>Here the suffix. dhi, is employed in the sense of variety. Hence it should be known that incapacity has twenty-eight varicties, inasmuch as it is diversified in form on account of A-vidyA. What are those varieties? It is said: Owing to the dead-ness or depravity of the senses or powers of perception and action, there exist eleven varicties of incapacity belonging to the-eleven senses, namely, deafness, paralysis, blindness, loss of taste, loss of smell, dumbness, inactivity of the hand, lameness, constipation, impotence, and insanity, respectively belonging to the ear, skin, eye, tongue, nose, voice, hand, leg, anus, organ of generation, and Manas. Similarly, there are seventeen more varicties constituted by the opposities of Tustis and Siddhis. By their addition, these are the twenty-eight A-siddhis or imperfections (or inversions of Siddhis). Although the senses are the seats of those imperfections, still Vritti or state of consciousness is included in Buddhi, Understanding or Consciousness and nowhere else, since there is no room for a state of consciousness in any other place except where Buddhi is the material cause.— 13.</p>
+<p>The author now enumerates Tustis aaa Ge: ee y amar Navadha, ninefold. gfe: Tusti, acquiescence, complacency.</p>
+<p>14. Complacency is ninefold.—14,</p>
+<p>It, Tusti, is (primarily) twofold: Adhydtmika, internal, and Bahya, external. The internal divisions are four, designated by reference to Prakriti, Upidana, means or materials, Kila, time, and Bhagya, luck. Immediate intuition of the difference of Purusa from Prakriti is really aspecies of Transformation, and is the work of Prakriti itself, while I (Purusa) am perfect; what is the use of contemplation, and the like? —the Tusti which the disciple derives from so thinking, (is of the first kind). It is called Ambhas. For, Viveka, discriminative knowledge, does not result from Prakriti alone. The same ‘Tusti is found in retirement; there is no use of contemplation, and the like,—the Tusti which hes in such instrnetions, is designated by UpAdina. It ig called Salila. Retirement will take place, by means of meditation, after waiting for along time,—the ‘Tusti which lies in such instructions, is designated by Time. It is called Megha. Nirvikalps Samadhi, meditation without discreet consciousness, will result by the force of luck alone,—the Tusti Which lies in this, is designed by Luck. Itjs called Vrisi.</p>
+<p>Five external complacencies are produced or arise for him who unduly applies the characteristi¢ of the Self to Prakriti, Mahat, Ahamkéra, Tan-mitras, and the gross Elements. These complacencies, consequent on the disappearance, dissolution, or dispersal of objects which entail acquisition, preservation, waste, enjoyment, and injuriousness, are respectively known by the names of Para, Sup/ira, Para-péra, An-uttama-ambhas, and Uttaina-ambhas, Whatever people will become delighted by obtaining external complacency, would not be knowers of Principles ; for, é.g.,. acquisition of wealth can be effected only with the greatest trouble, and also there is no knowledge of Principles in it. So it has been said:</p>
+<p>MAAS F URAT Tear wl ea aa ge fearat Gets ar i</p>
+<p>(There is trouble in the acquisition of wealth, and the same also in its preservation. ‘There is pain in attachment to it, and also in its expenditure. Similarly, again, in the case of injuriousness or killing.)—Mahabharata,</p>
+<p>By the aggregation of these, complacency is said to be ninefold—14.</p>
+<p>The author now lays down an aphorism, enumerating the minor divisions of the uninverted Siddlis alluded to above (vide Aphorism 13):</p>
+<p>seu fafa: u ek ul age Asta-dha, eightfold, fafg: Siddhih, perfection.</p>
+<p>15. Perfection is eightfold—15.</p>
+<p>What, again, are those eight sorts of perfection? Accordingly they are being specifically ascertained:</p>
+<p>It is divided into two sorts: three primary ones and five secondary ones. The three primary ones are those named Pramoda, hilarious; Mudita, delighted ; and Modamand, joyful. Study, oral knowledge, reasoning, intercourse of friends, and charity are the secondary perfections. Thus, knowledge ‘that is produced, after causing the disappearance of Adhidaiva pain, is Pramodé Siddhi; knowledge that is produced, after causing the removal of Adhibhita pain, by means of service, etc., is Mudita Siddhi; knowledge that is born, immediately after the prevention of Adhyatma pain, is Modamina Siddhi.</p>
+<p>To receive instruction regarding knowledge of the Self, from a competent teacher, with due rites and ceremonies, constitutes study. That which is established by study, is oral or verbal knowledge. Reasoning is that perfection which consists it reasoning about the Principles, under the influence of previous practice, instinet, without instruction from a teacher. Intercourse of friends is where pleasure is obtained by the mere company of near and dear ones. ‘The perfection in charity consists in donation, according to ordinances, by one whose mind is absolutely free from all sorts of impurity,—15.</p>
+<p>Now the author distributes properties or characteristics amongst the twenty-five Principles.</p>
+<p>aayaAra Wee aa Dasa, ten. afeenrat: Millika-arthah, radical or root objects.</p>
+<p>16. The root objects are ten.—16,</p>
+<p>Herefrom these, malikah, root, arthih, objects (of perception), should be known to be ten, (Why are they called root objects?) Because objects reside, so far aamay be. in one or other predicable amongst these twenty-five Principles. What are they? Where do they reside? All this will be stated. Unity, productiveness, and existence for the sake of another 2, @., Puruga), have been declared with regard to Prakriti; other ness, non-agent-ship, and diversity, with regard to Purugas ; and is-ness, union, and separation, with regard to both. Occupation of space or existence in time (has been declared) with reference to gross and subtle bodies. Thus, in the Bhoja-Vartika</p>
+<p>TAUATRATARATT LATTA TAT</p>
+<p>Wereass aares Rete Bet ce eT aivahacad ef Areeerat: azar 7a A</p>
+<p>(Principal existence, unity, productiveness, other-ness, existence for. another, plurality, separation, union, finite existence, and non-agent-ship are remembered to be the ten root objects or primary qualities).—16,</p>
+<p>After declaring the properties of the twenty-five Principles, the author now describes the manner of Creation.</p>
+<p>BIAS: A: Vou wgae: Anu-grahah, taking or putting together, composition accumulation, aggregation. #1: Sargah, emanation, evolution, production, creation,</p>
+<p>17. Emanation is accumulation.—17,</p>
+<p>Here the word, anu, has the sense of ‘together with,’ Anngrahah nieans that which takes together, It is springing into existence. And it has two varieties: one, of the form of Visana or tendency or disposition, and the other, of the form of the &gt;subtile. body. Both these forms are capable of being known, as they do not appear one without the other, For, there can be no subtile body im the absence of Vasana, nor does: Visana exist in the absence of subtile body, as is the case with seed and shoot.</p>
+<p>Objection :—But, since, in your theory, Buddhi, and the other predicables are beginningless, how can you hold the theory of emanation with a beginning ?</p>
+<p>Answer :—Quite so, but, in spite that they are beginningless, yet. perforce, by the maxim of ripples and. waves, it is hinted that emanation appears in the form of development and envelopment.—17.</p>
+<p>Evolution of species is next elaborately ascertained aqgeuan Waa: Uys sgaafta ; Chaturdaga-vidhah, of fourteen sorts, wet: Bhata-sargah, elemental creation, evolution of beings.</p>
+<p>18. Evolution of beings is of fourteen sorts.—18.</p>
+<p>Herefrom the evolution of all entities should be known: to be chaturdaga-vidha, of fourteen specific kinds, For, all living beings come into existence, under the influence of Vasand or tendency, by the form of Svedaja, sweat-born; Anda-ja, egg-horn ; Udbhid-ja, shoot-born; and Jardyu-ja, uterus-born, during the disengaged state of Sattva, Rajas, ant Tamas. And this evolution has three minor divisions: celestial or superhuman, human, and the grovelling. The first has eight varieties, the second, one, and the third, five. These varieties are declared: Bréhma, Prajapatya, Aindra, Gindharva, Yaksa, Riksasa and Paidicha, these are the eight varieties of superliuman evolution, Human evolution las ono variety only, Beasts, domestic animals, birds, reptiles, and immoeveables are the grovelling kinds.</p>
+<p>Objection :--But why is evolution of entities Hmited to fourteen kinds only, when we observe evolution of such entities as a water-pot, etc. ?</p>
+<p>Answer ;-~Tho objection cannot be allowed, because we do not know of any producible thing, like a water-pot, etc., which is different from the five gross elements, Similarly, it should be understood in all other cases. —18,</p>
+<p>It is so; for, without the knowledge of the predicables already mentioned, cessation of bondage cannot take place, since bondage has no beginning. Intending, therefore, to declare the nature of bondage, the author introduces the next aphorism</p>
+<p>Prat aes: th ge fafa: Tri-vidhah, threefold. a*a: Bandhah bondage.</p>
+<p>19. Bondage is threefold.--19.</p>
+<p>Here, what is precisely the nature of bondage? Bondage is the fabrication of [alse knowledge, ovcasioned by upadhi or external condition or adjunct, and is by no means real. Of how many kinds is it? (They are) Prakritika, Vaikarika, and Daksinaka. ‘This threefold bondage should be known. They are, therefore, successively recited. Thus, the absorption into the Prakritis, of those, who devote themselves to Prakriti by meditation, wrongly believing that the eight Prakritis are the ultimate or transcendental realities, constitutes Prakritika bondage. The absorption into the Vikiras or Transformations, of those who devote themselves to them, wrongly believing that sentiency exists in the Vikaras, eg., the powers of perception and action, etc., constitute Vaikarika bondage. ‘Those whose mind has been misled by transmigration, and who, knowing only the sacred performances intended for the Southern Path (vide Aphorism 4), think that the performance of Adva-medha and other sacrifices is the supreme object of life, and thereby experience the fruits of action,— theirs is Daksinaka bondage, for they uniformly Lollow the revolutions of births and deaths, like a wheel. So says the Sruti:</p>
+<p>aiaeT weed TOT TAY</p>
+<p>UAa Tait UHH VAATA</p>
+<p>TATTVA-SAMASA, 19, 20, 21. 19</p>
+<p>(According to their action and enlightenment, migratory Selves, for the sake of embodiment, resort, some to wombs, and others to immoveablo entities).—Katha Upanisat, 1]. V. 7—-19.</p>
+<p>Notwithstanding, therefore, that bondage has no beginning, exertion must still be made for its dissolution. So thinking, the author reads the aphorism faiaat Ata: th Ro 0 fafaa: Tri-vidbah, threefold. ra: Moksab, release, liberation.</p>
+<p>20), Release is threefold.--20.</p>
+<p>Now, threefold release of living beings results by the exhaustion of virtue and vice. What, then, are these three kinds of release? So it is said Krama-moksa, gradual release; Vi-deha-kaivalya, disembodied singleness ; and Svardpa-pratistia, rest in one’s self. Where aman who is attached to the objects of the world, pursues also the investigation of the Principles, for him release will result in another bir 1, This is Krama-moksa. For, we may recall agat HeAAA BAA AT Ta</p>
+<p>‘The wise come unto Moat the end of many births).—Gita, VII, 19.</p>
+<p>Dis-embodied singleness implies the enjoyment of that bliss which is attained by a man who is dispassionate towards the objects of the worldand who “regards pleasuve.and-pain in the same light,” as the Sruti says;</p>
+<p>MWA AaAGAal wyA</p>
+<p>[We drank the Soma (acid asolepias) juice, and we became immortal. ]</p>
+<p>Itest in one’s self means existence of one by one’s pure essential form, continued through the endless future time. For according to the Sruti ae a a aticey freniraarcaetactia” connection with the essence of Buddhi may again take place.—20,</p>
+<p>The author now fully defines the characteristic of Praména or Proof:</p>
+<p>ft warm uu Re ul fafay Tri-vidham, threefold. wry Pramanam, proof.</p>
+<p>91. Proof is threefold.—21.<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">1</a></sup> . Here Praminam means that by which something is proved, that is to say, the instrument of Pram4 or certain knowledge. Proof is threefold, viz, Drista, Anuména, ‘and Apta-vachana. Whatever entities Buddhi makes its objects, in the form of their identity with Chitta or Manas, by the gateways of the senses or powers of perception, the same are objects perceived. This is Drigta, visible or immediate, proof, e. g., ‘I see the Deva,” “Iam happy,” etc. Anuména, inference, is threefold: (successional, fram the observed to the unobserved), Pairva-vat, from cause to effect, Sega-vat, from effect to cause, and (co-existential, from two equally observed marks :) SAminyato-drista, equally observed. Pdrva-vat inference is where the effect isinferrel from the cause ; as, ¢.g., a shower by the ascent of clouds. Sesa-vat inference is where the cause is inferred by means of the effect; as, ¢. g., ultimate atoms, etc., by the observation of a water pot. Siményato-drista inference is where, after leaving a place for a time, something, previously observedsin one ‘place, is next observed in another place ; as, e. 9., going is inferred by the observation that Davadatta who was previously observed inside his housé, is now outside it, ‘The Veda which is the repository of all knowledgs and the cause of the divisions of Devas, Yaksas, birds, mon, castes, stages of life, etc., not being the work of a personal author (and being accordingly free from the defects of personal equation’, its declarations are Apta-vachana, trustworthy sayings, upon which proceeds the conduct of the elders that this is real, that this is unreal, that this is a water-pot, ete,</p>
+<p>Diseriminative knowledge of Prakriti and Purusa by means of this threefold proof, is the source of the supreme object of desire with Purusa—21.</p>
+<p>Therefore, after declaring these predicables, and desiring to briefly recapitulate them, for showing that release is attainable through knowledge of them, the author lays downs the aphorism</p>
+<p>CAT ATR ATA HABA: CATT a yafaaa geared tt 28 Ul wm Etat, this. amy Samyak, thoroughly, sa Jiatva, knowing, wager: Krita-krityah, fulfilled, successful, rq SyAt, will be,. 1Na, not, gw: Punab, again. fafa Tri-vidhena, by threefold. g:@1 Duhkhena, by pain. araa Anibhfyate, made to feel, joied,</p>
+<p>22, By thoroughly knowing this, man will be fulfilled, and will not have to suffer again from the threefold pain.—22,</p>
+<p>Etat is easily understood. Here ‘man’ is the complement of the sentence: Samyak jiAtv krita-krityah syat. ‘Tri-vidhena, with pains Adhydtma, etc. Na anubhdyate, is not conjoined; for, on account of their absolute extinction, it is impossible for them to come to appear again.—22,</p>
+<p>This Commentary on the Samkhya was composed, with great delight, by Sri Narendra, a terrestrial divinity (4, ¢., 2 Brahmana’, in the Saka era 1793.</p>
+<p>Tue Eno,</p>
+<p><em>Scan pages 6–25 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Samkhya-Pravachana-Sutram_with_the_Vritti_o.../nid=239562">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p23-1">
+<p>#*I.e., (Verily there can be no extinction of the pleasant and the non-pleasant sc lone as there ramaing the body.—Ohh. Tn. [Skt.] xii. T.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="tattva-samasa.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: TATTVA-SAMASA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+TATTVA-SAMASA
+</div>
+</div>
+</a>
+<a href="samkhya-pravachana-sutram.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. SAMKHYA-PRAVACHANA-SUTRAM">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. SAMKHYA-PRAVACHANA-SUTRAM
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
