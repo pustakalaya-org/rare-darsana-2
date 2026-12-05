@@ -1,0 +1,745 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-240116-text/chapter-xiii-the-canon.html">
+<link rel="prev" href="chapter-xii-asoka.html">
+<link rel="next" href="chapter-xiv-meditation.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=bcf0ac274d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>15. CHAPTER XIII / THE CANON - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#151-chapter-xiii-the-canon" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+15. CHAPTER XIII / THE CANON
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Hinduism and Buddhism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="early-indian-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. EARLY INDIAN RELIGION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-religions-of-india-and-eastern-asia.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER I / RELIGIONS OF INDIA AND EASTERN ASIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-historical.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER II / HISTORICAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-general-characteristics-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER III / GENERAL CHARACTERISTICS OF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-vedic-deities-and-sacrifices.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER IV / VEDIC DEITIES AND SACRIFICES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-asceticism-and-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER V / ASCETICISM AND KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi-religious-life-in-pre-buddhist-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VI / RELIGIOUS LIFE IN PRE-BUDDHIST INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii-the-jains.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VII / THE JAINS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pali-buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. PALI BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii-life-of-the-buddha.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER VIII / LIFE OF THE BUDDHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix-the-buddha-compared-with-other.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER IX / THE BUDDHA COMPARED WITH OTHER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-the-teaching-of-the-buddha.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER X / THE TEACHING OF THE BUDDHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-monks-and-laymen.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XI / MONKS AND LAYMEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii-asoka.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XII / ASOKA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+15. CHAPTER XIII / THE CANON
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-xiii-the-canon.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+15. CHAPTER XIII / THE CANON
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-chapter-xiii-the-canon" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 CHAPTER XIII / THE CANON
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv-meditation.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XIV / MEDITATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv-mythology-in-hinduism-and-buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XV / MYTHOLOGY IN HINDUISM AND BUDDHISM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-chapter-xiii-the-canon" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 CHAPTER XIII / THE CANON
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-15-chapter-xiii-the-canon">Chapter 15: CHAPTER XIII / THE CANON<a class="headerlink" href="#chapter-15-chapter-xiii-the-canon" title="Permanent link">&para;</a></h1>
+<h2 id="151-chapter-xiii-the-canon">15.1 CHAPTER XIII / THE CANON<a class="headerlink" href="#151-chapter-xiii-the-canon" title="Permanent link">&para;</a></h2>
+<p>various canons are not altogether similar and the standard for the inclusion or exclusion of particular works is not always clear. We know something of four or five canons.</p>
+<p>(1) The Pali Canon, accepted by the Buddhists of Ceylon, Burma and Siam, and rendered accessible to European students by the Pali Text Society. It professes to contain the works recognized as canonical by the Council of Asoka and it is reasonably homogeneous, that is to say, although some ingenuity may be needed to harmonize the different strata of which it consists, it does not include works composed by several schools.</p>
+<p>(2) The Sanskrit Canon or Canons.</p>
+<p>(a) Nepalese scriptures. These do not correspond with any Pali texts and all belong to the Mahayana. There appears to be no standard for fixing the canonical character of Mahayanist works. Like the Upanishads they are, held to be revealed from time to time.</p>
+<p>(6) Buddhist texts discovered in Central Asia. Hitherto these have been merely fragments, but the number of manuscripts found and not yct published permits the hope that longer texts may be forthcoming. Those already made known are partly Mahayanist and partly similar to the Pali Canon though not a literal translation of it. It is not clear to what extent the Buddhists of Central Asia regarded the Hina and Mahayanist scriptures as separate and distinct. Probably each school selected for itself a small collection of texts as authoritative?.</p>
+<p>(3) The Chinese Canon. This is a gigantic collection of Buddhist works made and revised by order of various Emperors.<sup id="fnref:p379-1"><a class="footnote-ref" href="#fn:p379-1">1</a></sup> The imperial imprimatur is the only standard of canonicity. The contents include translations of works belonging to all schools made from the first to the thirteenth century 4.p. The originals were apparently all in Sanskrit and were probably the texts of which fragments have been found in Central Asia. This canon also includes some original Chinese works.</p>
+<p>(4) There is a somewhat similar collection of translations into Tibetan. But whereas the Chinese Canon contains translations dated from 67 A.D. onwards, the Tibetan translations were made mainly in the ninth and eleventh centuries and represent the literature esteemed by the medieval Buddhism of Bengal. Part at least of this Tibetan Canon has been translated into Mongol.</p>
+<p>Renderings of various books into Uigur, Sogdian, Kuchanese, ““Nordarisch”’ and other languages of Central Asia have been discovered by recent explorers. It is probable that they are all derived from the Sanskrit Canon and do not represent any independent tradition. The scriptures used in Japan and Korea are simply special editions of the Chinese Canon, not translations.</p>
+<p>In the following pages: propose to consider the Pali Canon, postponing until later an. account of the others. It will be necessary, however, to touch on the relations of Pali and Sanskrit texts.</p>
+<p>The scriptures published by the Pali Text Society represent the canon of the ancient sect called Vibhajjavadins and the particular recension of it used at the monastery in Anuradhapura called Mahavihara., It is therefore not incorrect to apply to this recension such epithets as southern or Sinhalese, provided we remember that in its origin it was neither one nor the other, for the major part of it was certainly composed in India!. It was probably introduced into Ceylon in the third century B.o. and it is also accepted in Burma, Siam and Camboja*®. Thus in a considerable area it is the sole and undisputed version of the scriptures.<sup id="fnref:p380-1"><a class="footnote-ref" href="#fn:p380-1">2</a></sup><sup id="fnref:p380-2"><a class="footnote-ref" href="#fn:p380-2">3</a></sup></p>
+<p>The canon is often known by the name of Tripitaka! or. Three Baskets. When an excavation was made in ancient India it was the custom to pass up the earth in baskets along a line of workmen? and the metaphorical use of the word seems to be taken from this practice and to signify transmission by tradition.</p>
+<p>The three Pitakas are known as Vinaya, Sutta, and Abhidhamma. Vinaya means discipline and the works included in this division treat chiefly of the rules to be observed by the members of the Sangha. The basis of these rules is the Patimokkha, the ancient confessional formula enumerating the offences which a monk can commit. It was read periodically to a congregation of the order and those guilty of any sin had to confess it. The text of the PAtimokkha is in the Vinaya combined with a very ancient commentary called the Sutta-vibhanga. The Vinaya also contains two treatises known collectively as the Khandakas but more frequently cited by their separate names as Mahavagga and Cullavagga. The first deals with such topics as the rules for admission to the order, and observance of fast days, and in treating of each rule it describes the occasion on which the Buddha made it and to some extent follows the order of chronology. For some parts of the master’s life it is almost a biography. The Cullavagga is<sup id="fnref:p381-1"><a class="footnote-ref" href="#fn:p381-1">4</a></sup><sup id="fnref:p381-2"><a class="footnote-ref" href="#fn:p381-2">5</a></sup><sup id="fnref:p381-3"><a class="footnote-ref" href="#fn:p381-3">6</a></sup><sup id="fnref:p381-4"><a class="footnote-ref" href="#fn:p381-4">7</a></sup></p>
+<p>The Vinaya contains several important and curious narratives and is a mine of information about the social conditions of ancient India, but much of it has the same literary value as the book of Leviticus. Of greater general interest is the Sutta Pitaka, in which the sermons and discourses of the Buddha are collected. Sutta is equivalent to the Sanskrit word Sitra, literally a thread, which signifies among the Brahmans a brief rule or aphorism but in Pali a relatively short poem or narrative dealing with a single object. This Sutta Pitaka is divided into five collections called Nikayas. The first four are mainly in prose and contain discourses attributed to Gotama or his disciples. The fifth is mostly in verse and more miscellaneous.</p>
+<p>The four collections of discourses bear the names of Digha, Majjhima, Samyutta and Anguttara. The first, meaning long, consists of thirty-four narratives. They are not all sermons and are of varying character, antiquity and interest, the reason why they are grouped together being simply their length?. In some of them we may fancy that we catch an echo of Gotama’s own words, but in others the legendary character is very marked. Thus the Mahdsamaya and Atanatiya suttas are epitomes of popular mythology tacked on to the history of the Buddha. But for all that they are interesting and ancient.</p>
+<p>Many of the suttas, especially the first thirteen, are rearrangements of old materials put together by a considerable literary artist who lived many generations after the Buddha. The account of the Buddha’s last days is an example of such a compilation which attains the proportions of a Gospel and shows some dramatic power though it is marred by the juxtaposition of passages composed in very different styles.</p>
+<p>The Majjhima-Nikaya is a collection of 152 discourses of moderate (majjhima) length. Taken as a whole it is perhaps the most profound and impassioned of all the Nikayas and also the oldest. The sermons which it contains, if not verbatim reports of Gotama’s eloquence, have caught“the spirit of one who urged with insistent earnestness the importance of certain difficult truths and the tremendous issues dependent on right conduct and right knowledge. The remaining collections, the<sup id="fnref:p382-1"><a class="footnote-ref" href="#fn:p382-1">8</a></sup> Samyutta and Anguttara, classify the Buddha’s utterances under various headings and presuppose older documents which they sometimes quote!. The Samyutta consists of a great number of suttas, mostly short, combined in groups treating of a single subject which may be either a person or a topic. The Anguttara, which is a still longer collection, is arranged in numerical groups, a method of classification dear to the Hindus who delight in such computations as the four meditations, the eightfold path, the ten fetters. It takes such religious topics as can be counted in this way and arranges them under the numbers from one to eleven. Thus under three, it treats of thought, word and deed and the applications of this division to morality; of the three messengers of the gods, old-age, sickness and death; of the three-great evils, lust, ill-will and stupidity and so on.</p>
+<p>The fifth or Khuddaka-Nikaya is perhaps the portion of the Pali scriptures which has found most favour with Europeans, for the treatises composing it are short and some of them of remarkable beauty. They are in great part composed of verses, sometimes disconnected couplets, sometimes short poems. The stanzas are only imperfectly intelligible without an explanation of the occasion to which they refer. This is generally forthcoming, but is sometimes a part of the accepted text and sometimes regarded as merely a commentary. To this division of the Pitaka belong the Dhammapada, a justly celebrated anthology of devotional verses, and the Sutta-Nipata, a very ancient collection of suttas chiefly in metre, Other important works included in it are the Thera and Theri-giatha or poems written by monks and nuns respectively, and the Jataka or stories about the Buddha’s previous births?. Some of the rather miscellaneous contents of this Nikéya are late and do not belong to the same epoch of thought as the discourses<sup id="fnref:p383-1"><a class="footnote-ref" href="#fn:p383-1">9</a></sup><sup id="fnref:p383-2"><a class="footnote-ref" href="#fn:p383-2">10</a></sup> attributed to Gotama. Such are the Buddha-vamsa, or lives of Gotama and his twenty-four predecessors, the Cariy4-Pitaka, a selection of Jataka stories about Gotama’s previous births and the Vimana and Peta-vatthus, accounts of celestial mansions and of the distressful existence led by those who are condemned to be ghosts},</p>
+<p>Though some works comprised in this Nikaya (e.g. the Sutta-nipdta) are very ancient, the collection, as it stands, is late and probably known only to the southern Church. The contents of it are not quite the same in Ceylon, Burma and Siam, and only a small portion of them has been identified in the Chinese Tripitaka, Nevertheless the word pavicanekdyika, one who knows the five Nikaéyas, is found in the inscriptions of Sanchi and five Nikayas are mentioned in the last books of the Cullavagga. Thus a fifth Nikaya of some kind must have been known fairly early.</p>
+<p>The third Pitaka is known by the name of Abhidhamma. 1 The following is a table of the Sutta Pitaka:</p>
+<p>I. Digha-Nikaya</p>
+<p>II. Majjhima-Nikaya Collections of discourses mostly attributed to the</p>
+<p>Ill. Samyutta-Nikéya Buddha.</p>
+<p>IV. Anguttara-Nikaya</p>
+<p>V. Khuddaka-Nikaya: a collection of comparatively short treatises, mostly in poetry, namely:</p>
+<p>PN Sor whe</p>
+<p>Dhammapada.</p>
+<p>Udana ) Utterances of the Buddha with explanations of the</p>
+<p>Itivuttakam{ attendant circumstances,</p>
+<p>Khuddaka-patha: a short anthology.</p>
+<p>Sutta-nipdta: a collection of suttas mostly in verse.</p>
+<p>Thera-githé: poems by monks.</p>
+<p>Theri-gatha: poems by nuns.</p>
+<p>Niddesa: an old commentary on the latter half of the Sutta-nipata, ascribed to Sdriputta.</p>
+<p>*9. The Jataka verses.</p>
+<p>10. Patisambhida. *11, Apaddna.</p>
+<p>*12, Buddha-vamsa. *13, Vimana-vatthu.</p>
+<p>*14. Peta-vatthu. *15. Cariyd-pitaka. The works marked * are not found in the Siamese edition of the Tripitaka but the Burmese editions include four other texts, the Milinda-pafiha, Petakopadesa,<sup id="fnref:p384-1"><a class="footnote-ref" href="#fn:p384-1">11</a></sup> Dhamma is the usual designation for the doctrine of the Buddha and Buddhaghosa! explains the prefix abhi as signifying excess - and distinction, so that this Pitaka is considered pre-eminent because it surpasses the others. This pre-eminence consists solely in method and scope, not in novelty of matter or charm of diction, The point of view of the Abhidhamma is certainly later than that of the Sutta Pitaka and in some ways marks an advance, for instead of professing to report the discourses of Gotama it takes the various topics on which he touched, especially psychological ethics, and treats them in a connected and systematic manner. The style shows some resemblance to Sanskrit sitras for it is so technical both in vocabulary and arrangement that it can hardly be understood without a commentary. According to tradition the Buddha recited the Abhidhamma when he went to heaven to preach to the gods, and this seems a polite way of hinting that it was more than any human congregation could tolerate or understand. Still throughout the long history of. Buddhism it has always been respected as the most profound portion of the scriptures and has not failed to find students. This Pitaka includes the Katha-vatthu, attributed to Tissa Moggaliputta who is said to have composed it about 250 B.c. in Asoka’s reign,</p>
+<p>There is another division of the Buddhist scriptures into nine angas or members, namely: 1. Suttas. 2. Geyya: mixed prose and verse. 3. Gath4i: verse. 4. Udana: ecstatic utterances. 5. Veyyaikarana: explanation. 6. Itivuttaka: sayings beginning with the phrase “Thus said the Buddha.” 7. Jataka: stories of former births. 8. Abbhutadhamma: stories of wonders. 9. Vedalla: a word of doubtful meaning, but perhaps questions 1 See J.R.A.S. 1891, p. 560. See too Journal P.T.S. 1919, p. 44. Lexicographical notes. 2 Mrs Rhys Davids’ Translations of the Dhamma-sangant give a good idea of these books, 3 The works comprised in this Pitaka are:</p>
+<p>1, Dhamma-sangani. 2. Vibhanga.</p>
+<p>3. Kathd-vatthu. 4. Puggala-pafifiatti,</p>
+<p>5. Dhatu-katha. 6. Yamaka.</p>
+<p>7. Patthana. The Abhidhamma of the Sarvistivddins was entirely different. It seems probable that the Abhidhamma books of all schools consisted almost entirely of explanatory matter and added very little to the doctrine Jaid down in the suttas. It would appear that the only new topic introduced in the Pali Abhidhamma is the theory of relations (paccaya). and answers. This enumeration is not to be understood as a statement of the sections into which the whole body of scripture was divided but as a description of the various styles of composition recognized as being religious, just as the Old Testament might be said to contain historical books, prophecies, canticles and so on. Compositions in these various styles must have been current before the work of collection began, as is proved by the fact that all the angas are enumerated in the Majjhima- Nikayat.</p>
+<p>This Tripitaka is written in Pali? which is regarded by Buddhist tradition as the language spoken by the Master. In the time of Asoka the dialect of Magadha must have been understood over the greater part of India, like Hindustani in modern times, but in some details of grammar and phonetics Pali differs from Magadhi Prakrit and seems to have been influenced by Sanskrit and by western dialects. Being a literary rather than a popular language it was probably a mixed form of speech and it has been conjectured that it was elaborated in Avanti or in Gandhara where was the great Buddhist University of Takshasilé. Subsequently it died out as a literary language in India® but in Ceylon, Burma, Siam and Camboja it became the vehicle of a considerable religious and scholastic literature. The language of Asoka’s inscriptions in the third century B.c. is a parallel dialect, but only half stereotyped. The language of the Mahavastu and some Mahayanist texts, often called the language of the Gathds, seems to be another vernacular brought more or less into conformity with Sanskrit. It is probable that<sup id="fnref:p386-1"><a class="footnote-ref" href="#fn:p386-1">12</a></sup><sup id="fnref:p386-2"><a class="footnote-ref" href="#fn:p386-2">13</a></sup><sup id="fnref:p386-3"><a class="footnote-ref" href="#fn:p386-3">14</a></sup> in preaching the Buddha used not Pali in the strict sense but the spoken dialect of Magadha‘, and that this dialect did not differ from Pali more than Scotch or Yorkshire from standard English, and if for other reasons we are satisfied that some of the suttas have preserved the phrases which he employed, we may consider that apart from possible deviations in pronunciation or inflexion they are his ipsissima verba. Even as we have it, the text of the canon contains some anomalous forms which are generally considered to be Magadhisms?.</p>
+<p>The Cullavagga relates how two monks who were Brahmans represented to the Buddha that “monks of different lineage... corrupt the word of the Buddha by repeating it in their own dialect. Let us put the word of the Buddhas into chandas*®.” No doubt Sanskrit verse is meant, chandas being a name applied to the language of the Vedic verses» Gotama refused: “You are not to put the word of the Buddhas into chandas. Whoever does so shall be guilty of an offence. I allow you to Iearn the word of the Buddhas each in his own dialect.” Subsequent generations forgot this prohibition, but it probably has a historical basis and it indicates the Buddha’s desire to make his teaching popular. I¢ is not likely that he contemplated the composition of a body of scriptures, He would have been afraid that it might resemble the hymns of the Brahmans which he valued so little and he wished all men to hear his teaching in the language they understood best. But when after his death his disciples collected his sayings it was natural that they should make at least one version of them in the dialect most widely spoken and that this version should be gradually elaborated in what was considered the best literary form of that dialect‘. It is probable that the text underwent several linguistic revisions before it reached its present state.</p>
+<p>Pali is a sonorous and harmonious language which avoids<sup id="fnref:p387-1"><a class="footnote-ref" href="#fn:p387-1">15</a></sup><sup id="fnref:p387-2"><a class="footnote-ref" href="#fn:p387-2">16</a></sup><sup id="fnref:p387-3"><a class="footnote-ref" href="#fn:p387-3">17</a></sup><sup id="fnref:p387-4"><a class="footnote-ref" href="#fn:p387-4">18</a></sup> combinations of consonants and several difficult sounds found in Sanskrit. Its excellence lies chiefly in its vocabulary and its weakness in its syntax. Its inflexions are heavy and monotonous and the sentences lack concentration and variety. Compound words do not assume such monstrous proportions as in later Sanskrit, but there is the same tendency to make the process of composition do duty for syntax. These faults have been intensified by the fact that the language has been used chiefly for theological discussion. The vocabulary on the other hand is copious and for special purposes admirable. The translator has to struggle continually with the difficulty of finding equivalents for words which, though apparently synonymous, really involve nice distinctions and much misunderstanding has arisen from the impossibility of adequately rendering philosophical terms, which, though their European equivalents sound vague, have themselves a precise significance. On the other hand some words (e.g. dhamma and attho) show an inconveniently wide range of meaning. But the force of the language is best seen in its power of gathering up in a single word, generally a short compound, an idea which though possessing a real unity requires in European languages a whole phrase for its expression. Thus the Buddha bids his disciples be atiadipé atta-sarand, anaiifiasarand: dhammadipd dhammasarand'. “Be ye lamps unto yourselves. Be ye a refuge unto yourselves. Betake yourselves to no external refuge. Hold fast to the truth as a lamp. Hold fast to the truth as a refuge.” This is Rhys Davids’ translation and excellent both as English and as giving the meaning. But the five Pali words compel attention and inscribe themselves on the memory in virtue of a monumental simplicity which the five English sentences do not possess.</p>
+<p>But the feature in the Pali scriptures which is most prominent and most tiresome to the unsympathetic reader is the repetition of words, sentences and whole paragraphs. This is partly the result of grammar or at least of style. The simplicity of Pali syntax and the small use made of dependent sentences, lead to the regular alignment of similar phrases side by side<sup id="fnref:p388-1"><a class="footnote-ref" href="#fn:p388-1">19</a></sup> like boards in a floor. When anything is predicated of several subjects, for instance the five Skandhas, it is rare to find a single sentence containing a combined statement. As a rule what has to be said is predicated first of the first Skandha and then repeated totidem verbis of the others. But there is another cause for this tedious peculiarity, namely that for a long period the Pitakas were handed down. by oral tradition only. They were first reduced to writing in Ceylon about 20 8.c. in the reign of Vattag&amp;amani, more than a century and a half after their first importation in an oral form, This circumstance need not throw doubt on the authenticity of the text, for the whole ancient literature of India, prose as well as verse, was handed down by word of mouth and even in the present day most of it could be recovered if all-manuscripts and books were lost. The Buddhists did not, like. the “Brahmans, make minute regulations for preserving and memorizing their sacred texts, and in the early ages of the faith were impressed with the idea that their teaching was not a charm to be learnt by heart but something to be understood and practised. They nevertheless endeavoured, and probably with success, to learn by heart the words of the Buddha, converting them into the dialect most widely understood. It was then a common thing (and the phenomenon may still be seen in India) for a man of learning to commit to memory a whole Veda together with subsidiary treatises on ritual, metre, grammar and genealogy. For such memories it was not difficult to retain the principal points in a series of sermons. The Buddha had preached day by day for about forty-five years. Though he sometimes spoke with reference to special events he no doubt had a set of discourses which he regularly repeated. There was the less objection to such repetition because he was continually moving about and addressing new audiences. There were trained Brahman students among his disciples, and at his death many persons, probably hundreds, must have had by heart summaries of his principal sermons.</p>
+<p>But a sermon is less easy to remember than a poem or matter arranged by some method of memoria technica, An obvious aid to recollection is to divide the discourse into numbered heads and attach to each certain striking phrases, If the phrases can be made to recur, so much the better, for there is a guarantee of correctness when an expected formula appears at appropriate points.</p>
+<p>It may be too that the wearisome and mechanical iteration of the Pali Canon is partly due to the desire of the Sinhalese to lose nothing of the sacred word imparted to them by missionaries from a foreign country, for repetition to this extent is not characteristic of Indian compositions. It is less noticeable in Sanskrit Buddhist stitras than in the Pali but is very marked in Jain literature. A moderate use of it is a feature of the Upanishads. In these we find recurring formule and also successive phrases constructed on one plan and varying only in a few words}.</p>
+<p>But still I suspect that repetition characterized not only the reports of the discourses but:the discourses themselves. No doubt the versions which.we have are the result of compressing a free discourse into numbered paragraphs and repetitions: the living word of the Buddha was surely more vivacious and plastic than these stiff tabulations. But the peculiarities of scholars can often be traced to the master and the Buddha had much the same need of mnemonies as his hearers. For he had excogitated complicated doctrines and he imparted them without the aid of notes and though his natural wit enabled him to adapt his words to the capacity of his hearers and to meet argument, still his wish was to formulate a consistent statement of his thoughts. In the earliest discourse ascribed to him, the sermon at Benares, we see these habits of numbering and repetition already fully developed. The next discourse, on the absence of a soul, consists in enumerating the five words, form, sensation, perception, sankharas, and consciousness three times, and applying to each of them consecutively three statements or arguments, the whole concluding with a phrase which is used as a finale in many other places. Artificial as this arrangement sounds when analyzed, it is a natural procedure for one who wished to impress on his hearers a series of philosophic propositions without the aid of writing, and I can imagine that these<sup id="fnref:p390-1"><a class="footnote-ref" href="#fn:p390-1">20</a></sup> rhythmical formule uttered in that grave and pleasant voice which the Buddha is said to have possessed, seemed to the leisurely yet eager groups who sat round him under some wayside banyan or in the monastery park, to be not tedious iteration but a gradual revelation of truth growing clearer with each repetition.</p>
+<p>We gather from the Pitakas that writing was well known in the Buddha’s time}, But though it was used for inscriptions, accounts and even letters, it was not used for books, partly because the Brahmans were prejudiced against it, and partly because no suitable material for inditing long compositions had been discovered. There were religious objections to parchment and leaves were not employed till later. The minute account of, monastic life given in the Vinaya makes it certain that the monks did not use writing for religious purposes. Equally conclusive, though also negative, is the fact, that in the accounts of the assemblies at Rajagaha and Vesali? when there is a dispute as to the correct ruling on a point, there is no appeal to writing but merely to the memory of the oldest and most authoritative monks. In the Vinaya we hear of people who know special books: of monks who are preachers of the Dhamma and others who know the Sutta: of laymen who have learnt a particular suttanta and are afraid it will fall into oblivion unless others learn it from them. Apprehensions are expressed that suttas will be lost if monks neglecti to Jearn them by heart®?. From inscriptions of the third century B.c.4 are quoted words like Petaki, a reciter of the Pitakas or perhaps of one Pitaka: Suttantika and Suttantakini, a man or woman who recites the suttantas: Pancanekayika, one who recites the five Nikayas. All this shows that from the early days of Buddhism onwards a succession of persons made it their business to learn and recite the doctrine and disciplinary rules and, considering the retentiveness of trained memories, we have no reason to doubt that the doctrine and rules have been preserved without much loss®.<sup id="fnref:p391-1"><a class="footnote-ref" href="#fn:p391-1">21</a></sup><sup id="fnref:p391-2"><a class="footnote-ref" href="#fn:p391-2">22</a></sup><sup id="fnref:p391-3"><a class="footnote-ref" href="#fn:p391-3">23</a></sup><sup id="fnref:p391-4"><a class="footnote-ref" href="#fn:p391-4">24</a></sup><sup id="fnref:p391-5"><a class="footnote-ref" href="#fn:p391-5">25</a></sup></p>
+<p>Not, however, without additions. The disadvantage of oral tradition is not that it forgets but that it proceeds snowball fashion, adding with every generation new edifying matter. The text of the Vedic hymns was preserved with such jealous care that every verse and syllable was counted. But in works of lesser sanctity interpolations and additions were made according to the reciters’ taste. We cannot assign to the Mahabharata one date or author, and the title of Upanishad is no guarantee for the age or authenticity of the treatises that bear it. Already in the Anguttara-Nikaya!, we hear of tables of contents and the expression is important, for though we cannot give any more precise explanation of it, it shows that care was taken to check the contents of the works accepted as scripture. But still there is little doubt that during the.two or three centuries following the Buddha’s death, there went on’a process not only of collection and recension but also of composition.</p>
+<p>An account of the formation of the canon is given in the last two chapters of the Cullavagga?. After the death of the Buddha his disciples met to decide what should be regarded as the correct doctrine and discipline. The only way to do that was to agree what had been the utterances of the master and this, in a country where the oral transmission of teaching was so well understood, amounted to Jaying the foundations of a canon. Kassapa cross-examined experts as to the Buddha’s precepts. For the rules of discipline Upali was the chief authority and we read how he was asked where such and such a rule—for instance, the commandment against stealing—was promulgated.</p>
+<p>‘At Rajagaha, sir.”</p>
+<p>“Concerning whom was it spoken?”</p>
+<p>“‘Dhaniya, the potter’s son.”</p>
+<p>“Tn regard to what matter?”</p>
+<p>“The taking of that which had not been given.”</p>
+<p>For collecting the suttas they relied on the testimony of Ananda and asked him where the Brahmajala® was spoken. He replied “between Rajagaha and Nalanda at the royal resthouse at Ambalatthika.” ‘Concerning whom was it spoken?”<sup id="fnref:p392-1"><a class="footnote-ref" href="#fn:p392-1">26</a></sup><sup id="fnref:p392-2"><a class="footnote-ref" href="#fn:p392-2">27</a></sup> “Suppiya, the wandering ascetic and Brahmadatta the young Brahman.”</p>
+<p>Then follows a similar account of the Sdmafifiaphala sutta and we are told that Ananda was “questioned through the five Nikayas.” That is no doubt an exaggeration as applied to the time immediately after the Buddha’s death, but it is evidence that five Nikayas were in existence when this chapter was writtent,</p>
+<p>Lines of growth are clearly discernible in the Vinaya and Sutta Pitakas. As already mentioned, the Khuddaka-Nikaya is, as a collection, later than the others although separate books of it, such as the Sutta-nipata (especially the fourth and fifth books), are among the earliest documents which we possess. But other books such as the Peta-? and Vimana-vatthu show a distinct difference in tone and are probably separated from the Buddha by several centuries. Of the other four Nikayas the Samyutta and Anguttara are the more modern and the Anguttara mentions Munda, King of Magadha who began to reign about forty years after the Buddha’s death. But even in the two older collections, the Digha and the Majjhima, we have not reached the lowest stratum. The first thirteen suttantas of the Digha all contain a very ancient tractate on morality, and the Samaififiaphala and following sectionsjof the Digha and also some suttas of the Majjhima contain either in whole or in part a treatise on progress in the holy life. These treatises were probably current as separate portions for recitation before the suttas in which they are now set were composed. _ Similarly, the Vinaya clearly presupposes an old code in the form of a list of offences called the Patimokkha. The Mahavagga contains a portion of an ancient word-for-word explanation of this code? and most of the Sutta-vibhanga is an amplification and exposition of it. The Patimokkha was already in existence when these books were composed, for we hear‘ that if in a<sup id="fnref:p393-1"><a class="footnote-ref" href="#fn:p393-1">28</a></sup><sup id="fnref:p393-2"><a class="footnote-ref" href="#fn:p393-2">29</a></sup><sup id="fnref:p393-3"><a class="footnote-ref" href="#fn:p393-3">30</a></sup> company of Bhikkhus no one knows the Patimokkha, one of the younger brethren should be sent to some better instructed monastery to learn it. And further we hear! that a learned Bhikkhu was expected to know not merely the precepts of the Patimokkha but also the occasion when each was formulated. The place, the circumstances and the people concerned had been in each case handed down. There is here all the material for a narrative. The reciter of a sutta simply adopts the style of a village story-teller. ‘Thus have I heard. Once upon a time the Lord was dwelling at Rajagaha,” or wherever it was, and such and such people came to see him. And then, after a more or less dramatic introduction, comes the Lord’s discourse and at the end an epilogue saying how the hearers were edified and, if previously unconverted, took refuge in the true doctrine.</p>
+<p>The Cullavagga states that the Vinaya (but not the other Pitakas) was recited and verified at the Council of Vesali. As IT have mentioned elsewhere, Sinhalese and Chinese accounts speak of another Council, the Mahasangha or Mahdsangiti. Though its date is uncertain, there is a consensus of tradition to the effect that it recognized a canon of its own, different from our Pali Canon and containing a larger amount of popular matter.</p>
+<p>Sinhalese tradition states that the canon as we now have it was fixed at the third Council held at Pataliputra in the reign. of Asoka (about 272-232.B.¢.)) The most precise statements about this Council are those of Buddhaghosa who says that an assembly of monks who knew the three Pitakas by heart recited the Vinaya and the Dhamma.</p>
+<p>But the most important and interesting evidence as to the existence of Buddhist scriptures in the third century B.c. is afforded by the Bhabra (or Bhabra) edict of Asoka. He recommends the clergy to study seven passages, of which nearly all can be identified in our present edition of the Pitakas?. This edict<sup id="fnref:p394-1"><a class="footnote-ref" href="#fn:p394-1">31</a></sup><sup id="fnref:p394-2"><a class="footnote-ref" href="#fn:p394-2">32</a></sup> does not prove that Asoka had before him in the form which we know the Digha and other works cited. But the most cautious logic must admit that there was a collection of the Buddha’s sayings to which he could appeal and that if most of his references to this collection can be identified in our Pitakas, then the major part of these Pitakas is probably identical in substance (not necessarily verbally) with the collection of sayings known to Asoka.</p>
+<p>Neither Asoka nor the author of the Katha-vatthu cites books by name. The latter for instance quotes the well-known lines “anupubbena medhavi” not as coming from the Dhammapada but as “spoken by the Lord.” But the author of the Questions of Milinda, who knew the canonical books by the names they bear now, also often adopts a similar method of citation. Although this author’s probable date is not earlier than our era his evidence is important. He mentions all five Nikayas by name, the titles of many suttas and also the Vibhanga, Dhatu-katha, Puggala-Pafifiatti, Katha-vatthu, Yamaka and Patthana.</p>
+<p>Everything indicates and nothing discredits the conclusion, that this canon of the Vibhajjavadins was substantially fixed in the time of Asoka, so far as the Vinaya and Sutta Pitakas are concerned. Some works of minor importance may have had an uncertain position and subsequent revisions may have been made but the principal scriptures were already recognized and ' contained passages which occur in our versions. On the other hand this recension of the scriptures was not the only one in existence. If the patronage of Asoka gave it a special prestige in his lifetime, it may have lost it in India after his death and for many centuries the Buddhist Canon, like the list of the Upanishads, must have been susceptible of alteration. The Sarvastivadins compiled an Abhidhamma Pitaka of their own, apparently in the time of Kanishka, and the Dharmagupta school also seems to have had its own version of this Pitakat.<sup id="fnref:p395-1"><a class="footnote-ref" href="#fn:p395-1">33</a></sup> The date of the Pali Abhidhamma is very doubtful and J do not reject the hypothesis that it was composed in Ceylon, for the Sinhalese seem to have a special taste for such literature. But there is no proof of this Sinhalese origin.</p>
+<p>According to Sinhalese tradition all three Pitakas were introduced into Ceylon by Mahinda in the reign of Asoka, but only as oral tradition and not in a written form. They received this latter about 20 B.c., as the result of a dispute between two monasteries!. The controversy is obscure but it appears that - the ancient foundation called Mahavihara accepted as canonical the fifth book of the Vinaya called Parivara, whereas it was rejected by the new monastery called Abhayayiri. The Sinhalese chronicle (Mahavamsa xx x11. 100-104) says somewhat abruptly “The wise monks had hitherto handed down the text of the three Pitakas (Pitakattayapalim) as well as the commentary by word of mouth, But secing that mankind was becoming lost, they assembled together and wrote them in books in order that the faith might long endure.” This brief account seems to mean that a council was held not by the whole clergy of Ceylon but by the monks of the Mahavihara at which they committed to writing their own version of the canon including the Parivara. This book forms an appendix to the Vinaya Pitaka and in some verses printed at the conclusion is said to be the work of one Dipa. It is generally accepted-as a relatively late production, composed in Ceylon. If such,a, work was included in the canon of the Mahavihara, we must admit the possibility that other portions of it may be Sinhalese and not Indian.</p>
+<p>But still the onus proband lies with those who maintain the Sinhalese origin of any part of the Pali Canon and two strong arguments support the Indian origin of the major part. First, many suttas not only show an intimate knowledge of ancient Indian customs but discuss topics such as caste, sacrifice, ancient heresies, and the value of the Veda which would be of no interest to Sinhalese. Secondly, there is no Sinhalese local colour and no Sinhalese legends have been introduced. Contrast with this the Dipa- and Maha-vamsa both of which open with accounts of mythical visits paid by the Buddha to Ceylon?,<sup id="fnref:p396-1"><a class="footnote-ref" href="#fn:p396-1">34</a></sup><sup id="fnref:p396-2"><a class="footnote-ref" href="#fn:p396-2">35</a></sup> xu] THE CANON 293</p>
+<p>In Ceylon versions of the scriptures other than that of the Mahavihara were current until the twelfth century when uniformity was enforced by Parakrama Bahu. Some of these, for instance the Pitaka of the Vetulyakas, were decidedly heretical according to the standard of local orthodoxy but others probably presented variations of reading and arrangement rather than of doctrine. Anesaki! has compared with the received Pali text a portion of the Samyuktdgama translated by Gunabhadra into Chinese. He thinks that the original was the text used by the Abhayagiri monastery and brought to China by Fa Hsien.</p>
+<p>The Sinhalese ecclesiastical history, NikAya-Sangrahawa, relates? that 235 years after the Buddha’s death nine heretical fraternities were formed who proceeded to compose scriptures of their own such as the-Varnapitaka and Anguliméla-Pitaka. Though this treatise is late (¢. 1400 4.p.) its statements merit attention as showing that even in orthodox Ceylon tradition regarded the authorized Pitaka as one of several versions. But many of the works mentioned sound like late tantric texts rather than compositions of the carly heretics to whom they are attributed.</p>
+<p>Ecclesiastical opinion in Ceylon alter centuries of discussion ended by accepting the edition of the Mahavihara as the best, and we have no grounds for rejecting or suspecting this opinion. According to tradition Buddhaghosa was well versed in Sanskrit but deliberately preferred the southern canon, The Mahayanist doctor Asanga cites texts found in the Pali version, but not in the Sanskrit?. The monks of the Mahdvibara were probably too indulgent in admitting late scholastic treatises, such as the Parivara. On the other hand they often showed a critical instinct in rejecting legendary matter. Thus the Sanskrit Vinayas contain many more miraculous narratives than the Pali Vinaya.<sup id="fnref:p397-1"><a class="footnote-ref" href="#fn:p397-1">36</a></sup><sup id="fnref:p397-2"><a class="footnote-ref" href="#fn:p397-2">37</a></sup><sup id="fnref:p397-3"><a class="footnote-ref" href="#fn:p397-3">38</a></sup></p>
+<p>European critics have rarely occasion to discuss the credibility of Sanskrit literature, ior most of it is so poetic or so speculative that no such question arises. But the Pitakas raise this question as directly as the Gospels, for they give the portrait of a man and the story of a life, in which an overgrowth of the miraculous has not hidden or destroyed the human substratum. How far can we accept them as a true picture of what Gotama was and taught?</p>
+<p>Their credibility must be judged by the standard of Indian oral tradition. Its greatest fault comes from that deficiency in historic sense which we have repeatedly noticed. Hindu chroniclers ignore important,events and what they record drifts by in a haze in which proportion, connection, and dates are lost. They frequently raise a structure of fiction on a slight basis of fact or on no basis at all. But the fiction is generally so obvious that the danger of historians in the past has been not to be misled by it but to ignore the elements of truth which it may contain. For the Hindus have a good verbal memory; their genealogies, lists of kings and places generally prove to be correct and they have a passion for catalogues of names. Also they take a real interest in describing doctrine. If the Buddha has been misrepresented, it is not for want of acumen or power of transmitting abstruse ideas. The danger rather is that he who takes an interest in theology is prone to interpret a master’s teaching in the light of his own pet views.</p>
+<p>The Pitakas illustrate the strong and weak points of Hindu tradition. The feebleness of the historical sense may be seen in the account of Devadatta’s doings in the Cullavagga?! where the compiler seems unable to give a clear account of what he must have regarded as momentous incidents. Yet the same treatise is copious and lucid in dealing with monastic rules, and the sayings recorded have an air of authenticity. In the suttas the strong side of Hindu memory is brought into play. Of consecutive history there is no question. We have only an introduction giving the names of some characters and localities followed by a discourse. We know from the Vinaya that the monks were expected to exercise themselves in remembering<sup id="fnref:p398-1"><a class="footnote-ref" href="#fn:p398-1">39</a></sup> these things, and they are precisely the things that they would get rightly by heart. I see no reason to doubt that such discourses as the sermon preached at Benares! and the recurring passages in the first book of the Digha-Nikaya are a Pali version of what was accepted as the words of the Buddha soon after his death. And the change of dialect is not of great importance. Asoka’s Bhabri Edict contains the saying: Thus the good law shall long endure, which is believed to be a quotation and certainly corresponds pretty closely with a passage in the Anguttara-Nikaya?. The King’s version is Saddhamma cilathitike hasati: the Pali is Saddhammo ciratthitiko hott. Somewhat similar may have been the differences between the Buddha’s speech and the text which we possess. The importance of the change in language is diminished and the facility of transmission is increased by the fact that in Pali, Sanskrit and kindred Indian languages ideas are concentrated in single words rather than spread over sentences. Thus the principal words of the sermon at Benares give its purport with perfect clearness, if they are taken as a mere list without grammatical connection. Similarly I should imagine that the recurring paragraphs about progress in the holy life found in the early Suttas of the Digha-Nikaya are an echo of the Buddha’s own words, for they bear an impress not only of antiquity but of eloquence and elevation. This does not mean that we have any sermon in the exact form in which Gotama uttered it. Such documents as the Samafifiaphala-sutta and Ambattha-sutta probably give a good idea of his method and style in consecutive discourse and argument. But it would not be safe to regard them as more than the work of compilers who were acquainted with the surroundings in which he lived, the phrases he used, and the names and business of those who conversed with him. With these they made a picture of a day in his life, culminating in a sermon’,</p>
+<p>Like the historical value of the Pitakas, their literary value can be justly estimated only if we remember that they are not books in our sense but treatises handed down by memory and<sup id="fnref:p399-1"><a class="footnote-ref" href="#fn:p399-1">40</a></sup><sup id="fnref:p399-2"><a class="footnote-ref" href="#fn:p399-2">41</a></sup><sup id="fnref:p399-3"><a class="footnote-ref" href="#fn:p399-3">42</a></sup> that their form is determined primarily by the convenience of the memory. We must not compare them with Plato and find them wanting, for often, especially in the Abhidhamma, there is no intention of producing a work of art, but merely of subdividing a subject and supplying explanations. Frequently the exposition is thrown into the form of a catechism with questions and answers arranged so as to correspond to numbered categories. Thus a topic may be divided into twenty heads and six propositions may be applied to each with positive or negative results. The strong point of these Abhidhamma works—and of Buddhist philosophy generally—lies in careful division and acute analysis but the power of definition is weak. Rarely is a definition more than a collection of synonyms and very often the word to be defined is repeated in the definition. Thus in the Dhamma-sangani the questions, what are good or bad states of mind? receive answers cast in the form: when a good or bad thought has arisen with certain accompaniments enumerated at length, then these are the states that are good or bad. No definition of good is given,</p>
+<p>This mnemonic literature attains its highest excellence in poetry. The art of composing short poems in which a thought, emotion or spiritual experience is expressed with a few simple but pregnant words in the compass of a single couplet or short hymn, was carried by the early Buddhists to a perfection which has never been excelled. The Dhammapada! is the best known specimen of this literature. Being an anthology it is naturally more suited for quotation or recitation in sections than for continuous reading. But its twenty-five chapters are consecrated each to some special topic which receives fairly consecutive treatment, though each chapter is a mosaic of short poems consisting of one or more verses supposed to have been uttered by the Buddha or by arhats on various occasions. The whole work combines literary beauty, depth of thought and human feeling in a rare degree. Not only is it irradiated with the calm light of peace, faith and happiness but it glows with sympathy, with the desire to do good and help those who are struggling in the mire of passion and delusion. For this reason it has found more favour with European readers than the detached and<sup id="fnref:p400-1"><a class="footnote-ref" href="#fn:p400-1">43</a></sup> philosophic texts which simply preach self-conquest and aloofness. Inferior in beauty but probably older is the Sutta-nipAta, a collection of short discourses or conversations with the Buddha mostly in verse. The rugged and popular language of these stanzas which reject speculation as much as luxury, takes us back to the life of the wanderers who followed the Buddha on his tours and we may imagine that poems like the Dhaniya sutta would be recited when they met together in a resthouse or grove set apart for their use on the outskirts of a village.</p>
+<p>The Buddhist suttas are interesting as being a special result of Gotama’s activity; they are not analogous to the Brahmanic works called stitras, and they have no close parallel in later Indian literature. There is little personal background in the Upanishads, none at all.in the Sankhya and Vedanta sitras. But the Sutta Pitaka is an attempt to delineate a personality as well as to record a doctrine: Though the idea of writing biography has not yet been clearly conceived, yet almost every discourse brings before us the figure of the Lord: though the doctrine can be detached from the preacher, yet one feels that the hearers of the Pitaka hungered not merely for a knowledge of the four truths but for the very words of the great voice: did he really say this, and if so when, where and why? Most suttas begin by answering these questions. They describe a scene and report a discourse and.in so doing they create a type of literature with an interest and individuality of its own. It is no exaggeration to say that the Buddha is the most living figure in Hindu literature. He stands before us more distinctly not only than Yajfiavalkya and Sankara, but than modern teachers like Nanak and Raménuja and the reason of this distinctness can I think be nothing but the personal impression which he made on his age. The later Buddhists compose nothing in the style of the Nikayas: they write about Gotama in new and fanciful ways, but no Acts of the Apostles succeed the Gospels.</p>
+<p>Though the Buddhist suttas are suz generis and mark a new epoch in Indian literature, yet in style they are a natural development of the Upanishads. 'The Upanishads are less dogmatic and show much less interest in the personality of their sages, but they contain dialogues closely analogous to suttas. Thus about half of the Brihad-Aranyaka is a philosophic treatise unconnected with any particular name, but in this are set five dialogues in which Y4Ajfiavalkya appears and two others in which Ajatasatru and Pravahana Jaivali are the protagonists.</p>
+<p>Though many suttas are little more than an exposition of some doctrine arranged in mnemonic form, others show eloquence and dramatic skill. Thus the Samajfifiaphala-sutta opens with a vivid description of the visit paid one night by Ajatasattu to the Buddha}. We see the royal procession of elephants and share the alarm of the suspicious king at the unearthly stillness of the monastery park, until he saw the Buddha sitting in a lighted pavilion surrounded by an assembly of twelve hundred and fifty brethren, calm and silent as a clear lake. The king’s long account of his fruitless quest.for truth would be tiresome if it were not of such great historic interest and the same may be said of the Buddha’s, enumeration of superstitious and reprehensible practices, but from this point onwards his discourse is a magnificent crescendo of thought and language, never halting and illustrated by metaphors of great effect and beauty. Equally forcible and surely resting on some tradition of the Buddha’s own words is the solemn fervour which often marks the suttas of the Majjhima such as the descriptions of his struggle for truth, the admonitions to Rahula and thereproof administered to SAti.</p>
+<p>As mentioned above, our Pali Canon is the recension of the Vibhajjavadins. We know from the records of the Chinese pilgrims that other schools also had recensions of their own, and several of these recensions—such as those of the Sarvastivadins, Mahdsanghikas, Mahisdsakas, Dhammaguttikas, and Sammitiyas—are still partly extant in Chinese and Tibetan translations. These appear to have been made from the Sanskrit and fragments of what was probably the original have been preserved in Central Asia. A recension of the text in Sanskrit probably implies less than what we understand by a translation. It may mean that texts handed down in some Indian dialect<sup id="fnref:p402-1"><a class="footnote-ref" href="#fn:p402-1">44</a></sup> which was neither Sanskrit nor Pali were rewritten with Sanskrit orthography and inflexions while preserving much of the original vocabulary. The Buddha allowed all men to learn his teaching in their own language, and different schools are said to have written the scriptures in different dialects, e.g. the Mahasanghikas in a kind of Prakrit not further specified and the Mahdsammatiyas in Apabhramsa. When Sanskrit became the recognized vehicle for literary composition there would naturally be in India (though not in Ceylon) a tendency to rewrite books composed in other dialects’. The idea that when any important matter is committed to writing it should be expressed in a literary dialect not too intelligible to the vulgar is prevalent from Morocco to China, The language of Bengal illustrates what may have happened to-the:Buddhist scriptures. It is said that at the beginning of the nineteenth, century ninety per cent. of the vocabulary of Bengali was Sanskrit, and the grammatical construction sanskritized as well. Though the literary language now-a-days is less artificial, it still differs widely from the vernacular. Similarly the spoken word of the Buddha was forced into conformity with one literary standard or another and ecclesiastical Pali became as artificial as Sanskrit. The same incidents may be found worked up in both languages. Thus the Sanskrit version of the story of Pirnd in the Divyavadana repeats what is found in Pali in the Samyutta-Nikaya? and reappears in Sanskrit in the Vinaya of the Milasarvastivadin school.</p>
+<p>The Chinese Tripitaka has been catalogued and we possess some information respecting the books which it contains, though none of them have been edited in Europe. Thus we know something? of the Sarvastivadin recension of the Abhidhamma. Like the Pali version it consists of seven books of which one, the Jfiana-prasthina by KA&amp;tyayaniputra, is regarded as the principal, the rest being supplementary. All the books are attributed to human authors, and though some of these bear the names of the Buddha’s immediate disciples, tradition connects Katydyaniputra with Kanishka’s council. This is not<sup id="fnref:p403-1"><a class="footnote-ref" href="#fn:p403-1">45</a></sup><sup id="fnref:p403-2"><a class="footnote-ref" href="#fn:p403-2">46</a></sup><sup id="fnref:p403-3"><a class="footnote-ref" href="#fn:p403-3">47</a></sup> a very certain date, but still the inference is that about the time of the Christian era the contents of the Abhidhamma-Pitaka were not rigidly defined and a new recension was possible.</p>
+<p>The Sanskrit manuscripts discovered in Central Asia include Satras from the Samyukta and Ekottara Agamas (equivalent to the Samyutta and Anguttara Nikayas), a considerable part of the Dharmapada, fragments of the Sutta-Nipdta and the Pratimoksha of the Sarvastivadin school. These correspond fairly well with the Pali text but represent another recension and a somewhat different arrangement. We have therefore here fragments of a Sanskrit version which must have been imported ‘to Central Asia from northern India and covers, so far as the ‘fragments permit us to judge, the same ground as the Vinaya and Suttas of the Pali Canon,-Far from displaying the diffuse and inflated style which characterizes the Mahayana texts it is sometimes shorter and simpler than our Pali version}.</p>
+<p>When was this version composed and what is its relation to the Pali? Adefinite reply would be premature, for other Sanskrit texts may be discovered in Central Asia, but two circumstances connect this early Buddhist literature in Sanskrit with the epoch of Kanishka. Firstly the Sanskrit Abhidharma of the Sarvastivadins seems to date from his council and secondly a Buddhist drama by Asvaghosha? of about the same time represents the Buddha as speaking in Sanskrit whereas the inferior characters speak Prakrit. But these facts do not prove that Sanskrit was not the language of the canon at an earlier date’ and it is not safe to conclude that because Asoka did not employ it for writing edicts it was not the sacred language of any section of Indian Buddhists. On the other hand some of the Sanskrit texts contain indications that they are a translation from Pali or some vernacular’, In others are found historical allusions which suggest that they must have received additions after our era5,<sup id="fnref:p404-1"><a class="footnote-ref" href="#fn:p404-1">48</a></sup><sup id="fnref:p404-2"><a class="footnote-ref" href="#fn:p404-2">49</a></sup><sup id="fnref:p404-3"><a class="footnote-ref" href="#fn:p404-3">50</a></sup><sup id="fnref:p404-4"><a class="footnote-ref" href="#fn:p404-4">51</a></sup><sup id="fnref:p404-5"><a class="footnote-ref" href="#fn:p404-5">52</a></sup> xT] THE CANON 301</p>
+<p>T have already raised the question of the relative value attaching to Pali and Sanskrit texts as authorities for early history. Two instances will perhaps illustrate this better than: a general discussion. As already mentioned, the Vinaya of the Milasarvastivadins makes the Buddha visit north-western India and Kashmir, whereas the Pali texts do not represent him as travelling further west than the country of the Kurus. The Sanskrit account is not known to be confirmed by more ancient evidence, but there is nothing impossible in it, particularly as there are periods in the Buddha’s long life filled by no incidents. The narrative however contains a prediction about Kanishka and therefore cannot be earlicr than his reign. Now there is no reason why the Pali texts should be silent, about this journey, if the Buddha really made it, but one can easily imagine reasons for inventing it in the period of the Kushan kings. North-western India was then full of monasteries and sacred sites and the same spirit which makes uncritical Buddhists in Ceylon and Siam assert to-day that the master visited their country impelled the monks of Peshawar and Kashmir to imagine a not improbable extension of his wanderings!.</p>
+<p>On the other hand this same Vinaya of the Mélasarvastivadins probably gives us a fragment of history when it tells us that the Buddha had three wives, perhaps too when it relates how R&amp;ahula’s paternity was called.in question and how Devadatta wanted to marry Yasodharé after the Buddha had abandoned worldly life?. The Pali Vinaya and also some Sanskrit Vinayas? mention only one wife or none at all. They do not attempt to describe Gotama’s domestic life and if they make no allusion to it except to mention the mother of Rahula, this is not equivalent to an assertion that he had no other wife. But when one Vinaya composed in the north of India essays to give a biography of the Buddha and states that he had three wives, there is no reason for doubting that the compiler was in touch with good local tradition.<sup id="fnref:p405-1"><a class="footnote-ref" href="#fn:p405-1">53</a></sup><sup id="fnref:p405-2"><a class="footnote-ref" href="#fn:p405-2">54</a></sup><sup id="fnref:p405-3"><a class="footnote-ref" href="#fn:p405-3">55</a></sup></p>
+<p>CHAPTER XIV Inp14n religions lay stress on meditation. It is not merely</p>
+<p><em>Scan pages 379–405 of the <a href="https://www.indianculture.gov.in/rare-books/title=Hinduism_and_Buddhism:_An_Historical_Sketch_Vol.../nid=240116">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p379-1">
+<p>See for instance the Life of Hstian Chuang; Beal, p. 39; Julien, p. 50.</p>
+<p>18—2&#160;<a class="footnote-backref" href="#fnref:p379-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p380-1">
+<p>T consider it possible, though by no means proved, that the Abhidhamma was put together in Ceylon.&#160;<a class="footnote-backref" href="#fnref:p380-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p380-2">
+<p>For the Burmese Canon see chap. xxvi1. Even if the Burmese had Pali scriptures which did not come from Ceylon, they sought to harmonize them with the texts known there. similar in construction but less connected in style’.&#160;<a class="footnote-backref" href="#fnref:p380-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p381-1">
+<p>Pali Tipitaka.&#160;<a class="footnote-backref" href="#fnref:p381-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p381-2">
+<p>So in Maj. Nik. xx1. a man who proposes to excavate comes Kuddalapitakam ‘ ddaya, “With spade and basket.”&#160;<a class="footnote-backref" href="#fnref:p381-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p381-3">
+<p>The list of the Vinaya books is:</p>
+<p>Parajikam&#160;<a class="footnote-backref" href="#fnref:p381-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p381-4">
+<p>together constituting the Sutta-vibhanya.</p>
+<p>Pacittiyam</p>
+<p>Mahavagga</p>
+<p>together constituting the Khandakas.</p>
+<p>Cullavagga</p>
+<p>Parivara-pitha: a supplement and index. This book was rejected by some</p>
+<p>schools,</p>
+<p>Something is known of the Vinaya of the Sarvdstivadins existing in a Chinese translation and in fragments of the Sanskrit. original found in Central Asia. It also consists of the Patimokkha embedded in a commentary called Vibhaga and of two treatises describing the foundation of the order and its statutes. They are called Keshudrakavastu and Vinayavastu. In these works the narrative and anecdotal element is larger than in the Pali Vinaya. See also my remarks on the Mahavastu under the Mahayanist Canon. For some details about the Dharmagupta Vinaya, see J.A, 1916, 0. p. 20: for a longish extract from the Malasarv. Vinaya, J.A. 1914, Il. pp. 493-522.&#160;<a class="footnote-backref" href="#fnref:p381-4" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p382-1">
+<p>J find it hard to accept Francke’s view that the Digha should be regarded as the Book of the Tathagata, deliberately composed to expound the doctrine of Buddhahood. Many of the suttas do not deal with the Tathagata.&#160;<a class="footnote-backref" href="#fnref:p382-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p383-1">
+<p>The Samyutta quotes by name a passage from the Digha as “spoken by the Lord’’: compare Sam. Nik. xxu. 4 with Dig. Nik. 21. Both the Anguttara and Samyutta quote the last two cantos of the Sutta-Nipdta.&#160;<a class="footnote-backref" href="#fnref:p383-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p383-2">
+<p>It appears that the canonical book of the Jataka consists only of verses and does not include explanatory prose matter. Something similar to these collections of verses which are not fully intelligible without a commentary explaining the occasions on which they were uttered may be seen in Chandogya Up. v1. The father’s answers are given but the son’s questions which render them intelligible are not found in the text but are supplied in the commentary.&#160;<a class="footnote-backref" href="#fnref:p383-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p384-1">
+<p>Suttassanigaha, and Nettipakarana.</p>
+<p>The Khuddaka-Nikaya seems to have been wanting in the Pitaka of the Sarvastivadins or whatever sect supplied the originals from which the Chinese Canon was translated, for this Canon classes the Dhammapada as a miscellaneous work outside the Sutta Pitaka. Fragments of the Sutta-nipéta have been found in Turkestan but it is not clear to what Pitaka it was considered to belong. For mentions of the Khuddaka-Nikaya in Chinese see J.4. 1916, pp. 32-3.&#160;<a class="footnote-backref" href="#fnref:p384-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p386-1">
+<p>Maj. Nik. xxi and Angut. Nik. rv. 6.&#160;<a class="footnote-backref" href="#fnref:p386-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p386-2">
+<p>Pali means primarily a line or row and then a text as distinguished from the commentary. Thus Palimattam means the text without the commentary and Palibhasé is the language of the text or what we call Pali. See Pali and Sanskrit, R. O. Franke, 1902. Windisch, ‘Ueber den sprachlichen Character des Pali,” in Actes du XIV™ Congrés des Orientalistes, 1905. Grierson, “Home of Pali” in Bhandarkar Commemorative Essays, 1917.&#160;<a class="footnote-backref" href="#fnref:p386-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p386-3">
+<p>It is not easy to say how late or to what extent Pali was used in India. The Milinda-Pafiha (or at least books m1. and 101.) was probably composed in North Western India about the time of our era. Dharmapala wrote his commentaries (c. 500 A.D.) in the extreme south, probably at Conjeevaram. Pali inscriptions of the second or third century A.D. have been discovered at Sarnath but contain mistakes which show that the engraver did not understand the language (Hig. Ind. 1908, p. 391). Bendall found Pali mss. in Nepal, J.R,A.S, 1899, p. 422,&#160;<a class="footnote-backref" href="#fnref:p386-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p387-1">
+<p>Magadha of course was not his birth-place and the dialect of Kosala must have been his native language. But it is not hinted that he had any difficulty in making himself understood in Magadha and elsewhere.&#160;<a class="footnote-backref" href="#fnref:p387-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p387-2">
+<p>H.g. nominatives singular ine. For the possible existence of scriptures anterior to the Pali version and in another dialect, see 8. Lévi, J.A. 1912, 1. p. 495.&#160;<a class="footnote-backref" href="#fnref:p387-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p387-3">
+<p>Cullavag. v. 33, chandago dropema.&#160;<a class="footnote-backref" href="#fnref:p387-3" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p387-4">
+<p>Although Pali became a sacred language in the South, yet in China, Tibet and Central Asia the scriptures were translated into the idioms of the various countries which accepted Buddhism.&#160;<a class="footnote-backref" href="#fnref:p387-4" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p388-1">
+<p>Mahaparinibbana-sutta, 11. 26. Another expressive compound is Dhimakélikam (Cullav. xx. 1. 9) literally smoke-timed, The disciples were afraid that the discipline of the Buddha might last only as long as the smoke of his funeral pyre.&#160;<a class="footnote-backref" href="#fnref:p388-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p390-1">
+<p>Winternitz has acutely remarked that the Pali Pitaka resembles the Upanishads in style. Sce also Keith, At. Ar. p. 55. For repetitions in the Upanishads, see Chand. v. 3. 4 ff., v. 12 ff. and much in vi. and vur., Brihad.-Ar. m1. ix. 9 ff, VI. iii. 2, etc. This Upanishad relates the incident of Yajfavalkya and Maitreyi twice. So far as style goes, I see no reason why the earliest parts of the Vinaya and Sutta Pitaka should not have been composed immediately after the Buddha’s death.&#160;<a class="footnote-backref" href="#fnref:p390-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p391-1">
+<p>Bg. Mahav. 1. 49, Dig. Nik. 1. 14, Sut. Vib. Bhikkhuni, Lxrx., Sut. Vib. Paraj. ut. 4. 4.&#160;<a class="footnote-backref" href="#fnref:p391-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p391-2">
+<p>Cullav. iv. 15. 4.&#160;<a class="footnote-backref" href="#fnref:p391-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p391-3">
+<p>Ang. Nik. Iv. 100. 5, ib. v. Ixxiv. 5.&#160;<a class="footnote-backref" href="#fnref:p391-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p391-4">
+<p>See Buhler in Epigraphia Indica, vol. 1. p. 93.&#160;<a class="footnote-backref" href="#fnref:p391-4" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p391-5">
+<p>Even at the time of Fa Hsien’s visit to India (c. 400 a.p.) the Vinaya of the Sarvastivddin school was preserved orally and not written. See Legge’s trans. p. 99.&#160;<a class="footnote-backref" href="#fnref:p391-5" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p392-1">
+<p>Ang. Nik. rv. 160. 5, Bhikkha bahuesuta...... matikaédharé monks who carry in memory the indices.&#160;<a class="footnote-backref" href="#fnref:p392-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p392-2">
+<p>Cullavag. XI, XII. 3 Dig. Nik. 1.&#160;<a class="footnote-backref" href="#fnref:p392-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p393-1">
+<p>It is remarkable that this account contemplates five Nikéyas (of which the fifth is believed to be late) but only two Pitakas, the Abhidhamma not being mentioned,&#160;<a class="footnote-backref" href="#fnref:p393-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p393-2">
+<p>It refers to a king Pingalaka, said to have reigned two hundred years after the Buddha’s time.&#160;<a class="footnote-backref" href="#fnref:p393-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p393-3">
+<p>Mahav x1. 3. 4 Mahav. wu. 17.</p>
+<p>E. 19&#160;<a class="footnote-backref" href="#fnref:p393-3" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p394-1">
+<p>Cullav. ox. 5.&#160;<a class="footnote-backref" href="#fnref:p394-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p394-2">
+<p>The passages are: 1. The Vinaya-Samukasa. Perhaps the sermon at Benares with intro-</p>
+<p>ductory matter found at the beginning of the Mahdvagga. See</p>
+<p>Edmunds, in J.R.A.S. 1913, p. 385. 2. The Alia-Vasani (Pali Ariya-Vasdini)=the Samgiti-sutta of the Digha</p>
+<p>Nikaya. 3. The Andgata-bhayani= Anguttara-Nikaya, v. 77-80, or part of it. . The Munigatha =Sutta-Nipata, 206-220. . The Moneyasute = Moneyya-sutta in the Itivuttakam, 67: see also Ang. Nik. mr. 120. 6. The Upatisapasine. The question of Upatissa: not identified. 7, The Laghulovade musividam adhigicya. The addresses to Rahul beginning with subject of lying = Maj. Nik. 61.&#160;<a class="footnote-backref" href="#fnref:p394-2" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p395-1">
+<p>See J.A. 1916, 11. pp. 20, 38,</p>
+<p>19-2&#160;<a class="footnote-backref" href="#fnref:p395-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p396-1">
+<p>For the date see the chapter on Ceylon.&#160;<a class="footnote-backref" href="#fnref:p396-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p396-2">
+<p>[Skt.] Lévi gives reasons for thinking that the prohibitions against singing sacred texts (ayataka gitassara, Cullavag. v. 3) go back to the period when the Vedic accent was a living reality. See J.A. 1915, 1. pp. 401 ff.&#160;<a class="footnote-backref" href="#fnref:p396-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p397-1">
+<p>Muséon, 1905, p. 23. Ancsaki thinks the text used by Gunabhadra was in Pali but the Abhayagiri, which had Mahayanist proclivities, may have used Sanskrit texts.&#160;<a class="footnote-backref" href="#fnref:p397-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p397-2">
+<p>Nikéya-Sangrahawa. Fernando, Govt. Record Office, Colombo, 1918.&#160;<a class="footnote-backref" href="#fnref:p397-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p397-3">
+<p>See Mahdyana-siitrilankara, xvt. 22 and 75, with Lévi’s notes.&#160;<a class="footnote-backref" href="#fnref:p397-3" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p398-1">
+<p>Cullav. vir 3.&#160;<a class="footnote-backref" href="#fnref:p398-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p399-1">
+<p>Tn the first book of the Mahavagga.&#160;<a class="footnote-backref" href="#fnref:p399-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p399-2">
+<p>Ang. Nik. v. 201 and vi. 40.&#160;<a class="footnote-backref" href="#fnref:p399-2" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p399-3">
+<p>It may be objected that some Suttas are put into the mouths of the Buddha’s disciples and that their words are very like those of the Master. But as a rule they spoke on behalf of him and the object was to make their language as much like his as possible.&#160;<a class="footnote-backref" href="#fnref:p399-3" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p400-1">
+<p>The Pali anthology known by this name was only one of several called Dhammapada or Udana which are preserved in the Chinese and Tibetan Canons.&#160;<a class="footnote-backref" href="#fnref:p400-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p402-1">
+<p>The work might also be analyzed as consisting of three old documents (the tract on morality, an account of ancient heresies, and a discourse on spiritual progress) put together with a little connecting matter, and provided with a prologue and epilogue.&#160;<a class="footnote-backref" href="#fnref:p402-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p403-1">
+<p>But in Ceylon there was a decided tendency to rewrite Sinhalese treatises in Pali.&#160;<a class="footnote-backref" href="#fnref:p403-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p403-2">
+<p>Cf. Divydv. ed. Cowell, p. 37 and Sam. Nik. P.7.8. edition, vol. Iv. p. 60.&#160;<a class="footnote-backref" href="#fnref:p403-2" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p403-3">
+<p>See Takakusu on the Abhidharma literature of the Sarvastivadins in the Journ. of the Pali Text Society, 1905, pp. 67-147.&#160;<a class="footnote-backref" href="#fnref:p403-3" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p404-1">
+<p>But not always. See 8. Lévi, J.A. 1910, p. 436.&#160;<a class="footnote-backref" href="#fnref:p404-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p404-2">
+<p>See Liiders, Bruchstitche Buddhistischer Dramen, 1911 and ib. Das Sdri putraprakarana, 1911.&#160;<a class="footnote-backref" href="#fnref:p404-2" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p404-3">
+<p>Inscriptions from Swat written in an alphabet supposed to date from 50 B.c. to 50 a.p. contain Sanskrit verses from the Dharmapada and Mahaparinirvanasitra. See Hpig. Indica, vol. iv. p. 133.&#160;<a class="footnote-backref" href="#fnref:p404-3" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p404-4">
+<p>Hg. The Sanskrit version of the Sutta-Nipdta. See J.R.A.S. 1916, pp. 719-732,&#160;<a class="footnote-backref" href="#fnref:p404-4" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p404-5">
+<p>See the remarks on the Samyuktdgama in J.A. 1916, 11. p. 272.&#160;<a class="footnote-backref" href="#fnref:p404-5" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p405-1">
+<p>In the same spirit, the Chinese version of the Kkottara (sec. 42) makes the dying Buddha order his bed to be made with the head to the north, because northern India will be the home of the Law. See J.d. Nov., Dec. 1918, p. 435.&#160;<a class="footnote-backref" href="#fnref:p405-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p405-2">
+<p>See for the whole question, Péri, Les Femmes de Cikya Muni, [Skt.] 1918, No. 2.&#160;<a class="footnote-backref" href="#fnref:p405-2" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p405-3">
+<p>Those of the Dharmaguptas, Mahdsanghikas and Mahisasakas.&#160;<a class="footnote-backref" href="#fnref:p405-3" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-xii-asoka.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 14. CHAPTER XII / ASOKA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+14. CHAPTER XII / ASOKA
+</div>
+</div>
+</a>
+<a href="chapter-xiv-meditation.html" class="md-footer__link md-footer__link--next" aria-label="Next: 16. CHAPTER XIV / MEDITATION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+16. CHAPTER XIV / MEDITATION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
