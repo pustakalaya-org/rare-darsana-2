@@ -1,0 +1,672 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-theoriginalgita-text/concluding-notes.html">
+<link rel="prev" href="bhakti-contrasted-with-sankhya-yoga.html">
+<link rel="next" href="index-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=bcf0ac274d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>CONCLUDING NOTES - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#concluding-notes_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+CONCLUDING NOTES
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Original Gita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-original-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE ORIGINAL GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="authors-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+AUTHOR’S PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-despondency-of-arjuna.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE DESPONDENCY OF ARJUNA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-song-of-the-supreme.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE SONG OF THE SUPREME
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yoga-and-the-yogins.html" class="md-nav__link">
+<span class="md-ellipsis">
+YOGA AND THE YOGINS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-original-form-of-the-bhagavad-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE ORIGINAL FORM OF THE BHAGAVAD-GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-doctrinal-treatises-of-the-second-part.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE DOCTRINAL TREATISES OF THE SECOND PART
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-treatises-of-the-first-part.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE TREATISES OF THE FIRST PART
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-god-of-the-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE GOD OF THE GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhakti-contrasted-with-sankhya-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+“BHAKTI” CONTRASTED WITH “SANKHYA” & “YOGA”
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+CONCLUDING NOTES
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="concluding-notes.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+CONCLUDING NOTES
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#concluding-notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+CONCLUDING NOTES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#concluding-notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+CONCLUDING NOTES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="concluding-notes">CONCLUDING NOTES<a class="headerlink" href="#concluding-notes" title="Permanent link">&para;</a></h1>
+<h2 id="concluding-notes_1">CONCLUDING NOTES<a class="headerlink" href="#concluding-notes_1" title="Permanent link">&para;</a></h2>
+<p>field—the fateful decree of the great God, and equally the réle of Arjuna himself as “the tool’’ of Him “from Whom everything arises”. ‘Then Krishna removes the Soka by the first portion of (The Reference Numbers are to Chapters and Verses of his speech, and Arjuna indicates this to him by acknowledging,</p>
+<p>The Gita)</p>
+<p>after hearing his words, that “the perplexity has disappeared”</p>
+<p>(xvi. 73). Krishna gives him “insight” into the will of the</p>
+<p>God of Destiny by his self-manifestation as Kala, and also by 11. 9: Govinda means “‘the finder of cows”; and the less has the significance, in the first place, of a “seer” who lies declaring :—‘‘Be thou nought but My tool” (x1. 33). This verse Samuel, knew how to find and point out run-away or stolen gives, therefore, in the clearest and most concise way, as it were the programme for Krishna’s speech and his deed of revelation. cattle, together with the spirit that inspires him. Such a spirit as the patron of cows, the vrishnis will have worshipped in addi.</p>
+<p>The Vulgate term—prajiavadan—is a questionable and disputed construction. In my Translation I have attempted to tion to the naras and naradyanas previously referred to. Then when Krishna himself became identified with Narayana he derive some meaning from it, although I prefer the Kashmir reading. Madhva explains the expression prajiidvadan by himself too became Govinda. The myth that I have alread quoted relates how the vanquished Indra humbles himself before svamanishottha-vacanani (words arising from one’s own intelligence), and his commentator adds:—‘‘Words that originate only Krishna and consecrates him as king by abhisheka (sprinkling, or from thy own knowledge, not from the instruction of the writings baptism). At the same time, at this r i</p>
+<p>, egal thus addresses him :— Ber Consecration De and the masters”; the relation between prajna (knowledge) and vada (doctrine) is to be interpreted as that of cause to effect, “T am Indra of the devas, but thou hast gai, um ina oft st gained Indra’s power the compound being a genitive tatpurusha, Now the poet was certainly not thinking of the contrast with the doctrines of As yowinda the people will ever praise thee.</p>
+<p>writings or of masters, but may have intended to refer merely to nd because the cows have set thee as Indra (lord human reflection and judgment, incapable as this is of insight over (upari) myself, * Gord) and god into God’s eternal decrees. The deities in heaven will sing to thee as Upa-Indra.’"1</p>
+<p>11. 14-19, 21: On the rejection of this Gloss cf. pp. 145 f.</p>
+<p>It is clear that v. 20 is connected with 13; and Garbe’s exclusion (Here upa is derived from upari on the basi i stymoleey) ‘p asis of an incorrect of 17 is unjustified, since 17 and 18 require each other and, taken in conjunction, they explain 16. Further, in 18 Saririn is ur. ro: “These words’. To this there corres i . . ponds in xX. r:— in the singular, as is ¢at in 17, while tat is not Brahman but the Now hear further My supreme utterance’. The former term dima-tattvam (Ramanuja). But whether this is regarded here as constitutes the first reference to Arjuna’s ‘“‘care”’ and “sorrow”</p>
+<p>singular or as plural cannot be decided from this passage; either and as such it is only the introduction to the main subjects of is possible. Krishna’s discourse to Arjuna—‘‘From Me everything arises”, and</p>
+<p>Il. 23-28: This argument, springing from the spiritual attitude the truth that Arjuna is to be God’s “‘tool’”’.</p>
+<p>of a resigned agnosticism that is wholly foreign to the diman i. 11: In The Kashmir Recension of The Bha ita gavadgita® Otto Schrader has shown that the most probable reading here is doctrine, likewise occurs in the Sections of Moksha-dharma,</p>
+<p>174, 17, which are congenial to Buddhism. It is obvious that it contrasts most violently with the confident assurance of<sup id="fnref:p140-1"><a class="footnote-ref" href="#fn:p140-1">1</a></sup></p>
+<p>u. 46: I believe that Otto Schrader’s ingenious explanation strophes 20, 22, 29, and that the writer of v. 29 cannot also have of this verse is inaccurate, because it implies that the ra written 28. In the crassest possible way it completely separates an” is not “wise” but stupid. Here, rather, the activity of th strophes 22 and 29, closely connected together though these are.</p>
+<p>Brahmanic-Vedic cult, as directed to individual profit a II. 30: quod evat demonstrandum. Were a clear summary is evidently referred to, so that in the following verse t rename given of the theme stated in 12, 13, and subsequently substanation of “profit” may be opposed to it; ony as interpola tiated by the sacred words of authority of vv. 20, 22, 29. In this i igorous rejection in vv. 42-45. summary, however, there is not one word of the Sankhya doctrine a res Ww arma-bhonda, or the fetters due to Karman, is that that the dtman itself is not active, nor a single reference to any which results from action in general, both bad and good ale. part of the other material interpolated here.</p>
+<p>Or in other terms, Yoga deprives action of its dangerous c aracta Il. 45: nitya-sattva-stha: sattva is the first of the three gunas;</p>
+<p>(similarly with Sankara). The translation: Yoga gives S as to the nature of the gunas, The Gita itself provides detailed with regard to actions’, is seriously misleading an whe Hy information in xrv. 5. In this verse Arjuna is called upon to opposed to the true sense of the context, Enquiries a out stand above the gunas; and this would also mean above the guna someone’s kawgéalam refer to his good health, not to his poss _ sativa; at the same time, however, he is required to stand in the sion of skill; and in this connection, kausalam correspon ste nitya-sattva. Here there is opposed to the ksharam—that is to</p>
+<p>“the abode free from sickness” of v. 51. It is py no means ne the sattva which pertains to whatever is “ephemeral” —a sattva yogin’s purpose to exalt action and its accomplis men s nor te that is not a guna of an ephemeral “nature”, but is the nityamshow how proficiency therein is acquired. Rather ein nds not fleeting but everlasting. This is, however, the real meaning to indicate how, with respect to the action whick is m art of sattvam itself, while actually the use of the term sattva for a unavoidable, the danger is to be averted of being aver y the guna of “ephemeral” character is a self-contradiction. My own fatality which always attends all action, as ee c oie es conjecture is that the position of sattva among the Nature gunas ing of the right”, as of his ! here is not original, but that in contrast to rajas and tamas, joyously oes work”, and again of Nietzsche’s “manifestation sattva at one time denoted the actual ideal, and that this subseof power”, this Hindu Bthics knows absolutely nothing an quently rendered it imperative to distinguish, from sattva as a have comprehended it.; guna, a nitya-sativa that was not a guna at all. Thus it correve o " Gyolavyasya Svutasya ca: this onomatopoeic alliteration sponds to the sixth Prapdathaka of The Chandogya, from which, is intended as an ironical reference to the continual chatter me in fact, the guna doctrine no doubt originates. Here “Sar’’ is by the brahmans reciting their Texts, with which, ast e suka not one of the vikévas—not one of the later-born constituents of legend mockingly says, they “fill the world’’; cf. t e en created Nature—but that which precedes all Nature and forms chatter of the brahmans” in Sanatsujataparoan, 42, 6. aise! its foundation. And to this the ancient doctrine of the three u. 66: A bhavita is a man of cultivated, developed and isc gunas evidently refers in Treatise III, (The Gitd, xvu. 26), plined character, and the term has been employed previous which again is not Sankhya. In accordance with the inculcation in 11. 34 in the sense of “honourable”. I would suggest t 2 in of Equanimity-Yoga in general, mitya-sattva here becomes this passage the word bhdavand,? about which there as et movalized, denoting in the first instance the firm and constant much controversy, is to be understood in accordance with , S spiritual attitude of inner freedom and superiority which is based derivation. According to Petersburger Worterbuch, bhavi « on the vyavasdya of 11. 45. The latter, nevertheless, always buddhi means one who has cultivated his understanding, ans remains metaphysically overshadowed. It is the prelude to a in this verse buddhi is closely connected with bhavand. hi transcendent condition, never more clearly defined, but which have already discussed the meaning of Buddm-Yoga in this can be indicated by Nirvana, Brahma-Nirvina, Brahmi sthitis,<sup id="fnref:p141-1"><a class="footnote-ref" href="#fn:p141-1">2</a></sup> Treatise!:—the “cultivation” of buddhi until it acquires the</p>
+<p>Treatise he specifically defends that very Sannyasa ideal which steadfast form of steeled and immutable force of resolution, based the latter most emphatically combats. For in vv. 17 an ee ° on the fundamental vyavasdya of v. 45. Thus interpreted, howteaches, in accordance with the genuine Brahmanic ioe a at ever, bhavand actually approaches very closely to “character”</p>
+<p>he who is perfect acts no more, but follows the path o uv and (in its Kantian sense), For “character” is in itself precisely the actual nirvritti, passing on from Matter to Spirit. As cont ras e permanent development of buddhi by means of maxims &gt; and with the ideal of Equanimity-Yoga, both standpoints al e are for our yogin this is the state of mind which actually accompanies — true scholastic Brahmanism. On the one hand it de en Ss on Santi, or inner spiritual serenity, which is for him at the same subtle grounds the way of Vedic sacrifice, while for t le sam time the condition of genuine “happiness’’.</p>
+<p>reasons, on the other hand, it extols the ideal of the Parvor dja ia I. 3: This is inaccurate, and is moreover a slight modification</p>
+<p>—an ancient religious community. Sankara quite met y of the sense of buddhi. In the preceding passages the essential]</p>
+<p>utilizes this passage in pursuing his well-known met 10 or point was, in the first place, that if we act, we should do so completely inverting the doctrine of action in The ‘ i a and without attachment, but not as yet that we should act; this is with equal justice he refers also to the Brihad-Aranya a Upa wdeferred to a later stage. And buddht, which hitherto has been shad, Ut. 5, I,—the locus classicus for the ancient Parivraja the “practical wisdom”’ of firm resolution, is here equated to the ideal that disavows action." ted theoretical jaidna of the sdnkhyas. The dual significance of ty. The two reasons for the duty, never to be neglected, of is Gloss is very clearly presented :— buddht, as force of resolution and also as knowledge, here facilitates this extension of its meaning, while the author’s own ificial action:</p>
+<p>arn’ He who does not sacrifice robs the gods: 9-13. and standpoint, in desiring to be at one and the same moment both sankhya and yogin, demands it.</p>
+<p>(B). He who does not sacrifice contemns Brahman itself an ul. 4: The condition of the siddha. The siddhas were at one i the Brahman wheel: 14-16.</p>
+<p>i) The ideal of the ae ema) ae ae which is time perfected yogins who had attained the magical aisvaryam (lordship)—deified magical beings, powerful and blessed.2. For i that of the sacrificer (yajamdna): 17,10.</p>
+<p>ePacther as regards (Z, 6), v. 14 traces “the beings”, in the rst their mode of being our author subsequently employs the expression brahmi sthitih—the Brahmic transcendent and miraculous place, back to the sacrifice; they rest on its (magical) opera ton state of perfection—and also Brahma-Nirvdna, which for him</p>
+<p>—that is to say, they are supported by this. Then, says v. an has the same meaning.</p>
+<p>“Brahman itself, so far as it is all pervading (sarvagatam), res &#36; 11. 9-18: This Section is quite clearly recognizable as a Brahalways on the sacrifice’. Plainly each is intended to supp emanic Gloss, if only because in its ultimate tendency it stands ment the other, as they actually do if sarvagatam is taken &amp; - in the sharpest contrast to the doctrines of the author of the ally here. Thus from Brahman, in its form as undeve pee Treatise himself. For he never regarded “‘action’” as being</p>
+<p>Aksharam (eternal or imperishable), is distinguished Brahman specficially sacrificial action, and his express teaching is that as sarvagatam: Brahman, in other terms, no longer as Ap by no means sacrificial action only, but ali actions, do not bind cendent and undeveloped but as “having become the MI — their doer when they are performed without attachment to that is as having become all beings. Since all beings are action and its fruits; and, above all else, that it is precisely he supported by the sacrifice, and since they also are Bra man as who aspires to perfection who must perform actions. The sarvagatam, it is therefore true that Brahman itself, Precise as Glossographer, however, intended to correct this doctrine in the sarvagatam, is sustained by the sacrifice too; whence it fo ons totally different sense that only sacrificial action does not bind;</p>
+<p>that whoever despises the sacrifice despises Brahman also. ‘ and what is still more important, as against the writer of the does this, moreover, in so far as sacrifice reposes on genera 1 Chapter vi, p. 228. 2 cf. p. 122,</p>
+<p>1 of. VI. I.</p>
+<p>i. 29: The dual distinction between the aiman and the gunas Veda action, this again on Veda Sabdabrahman, and this in turn on the one hand, and the karmani (works) on the other, according on the Highest Brahman-—on Aksharam.</p>
+<p>to Sridhara. Such a person, at the same time, interferes with the spokes of</p>
+<p>Metaphysically, God ‘dwells’ in all beings; here, however, we a mighty wheel. Certainly the course of the line just delineated are concerned with the specific indwelling by grace; and this was traced backwards from the bhiidani (the existent beings)</p>
+<p>contrast pertains to developed Bhakti theology :— to Aksharam: both these, however, are Brahman: and thus</p>
+<p>“The host of creatures, O King, is connected with Vishnu in the line goes from Brahman to Brahman: it is a circle; and with two ways, this figure of the circle is associated that of the wheel—of the</p>
+<p>In general, on the one hand, and again in particular. World-wheel, and finally the continued rotation, or else the</p>
+<p>In general, all that lives and moves is united with him, retardation, of the wheel. This seems to me to be the most</p>
+<p>In so far as it originally sprang from him and now finds life probable sense of this verse, even though it conflicts with the through him. Commentaries; and if vv. 14b-15a followed 15b, it would be obvi-</p>
+<p>No doubt this wiles to him, but the bond is insufficient to ous. But in this order the concatenation requisite to introduce bestow salvation, the image of the circle would be interrupted.</p>
+<p>And to free from the fetters of samsdva. For this there must The author of the Gloss forcibly inserts this between vv. 8 and exist a better unity. 19, although these are as closely associated as are the two shells</p>
+<p>This is the second mode, which I indicated to thee as the of one nut. He wishes to immunize v. 8, and with this to provide</p>
+<p>‘particular’ .’’2 a prophylactic antidote to vv. 19 ff. This Gloss again, which</p>
+<p>Il. 33-43: With vv. 30-32 the doctrine hitherto expounded is undoubtedly interpolated, yields in its unmistakable signature had reached a definite conclusion. It appears to me that, a good method of identifying its writer in other passages; and originally, 1v. 1 ff. immediately followed these verses; IV. I the same hand, pursuing the same tendency, has composed the obviously resumes “this My teaching” as from II. 32, so that circumstantial sacrificial theory in the interpolation Iv. 24-32, the intervening Section is a digression. In any case we must where he once more confuses the context and diverges from the say of vv. 33-35 what, according to Schrader,? Abhinavagupta actual trend of the author himself. He even repeats (and this asserts in another connection—atra kecid asambaddhah slokah as an entering in to Brahman!) the ‘food as the remains of the kalpitah:—“here some unconnected verses have been composed”; sacrifice’—the last feature that would ever have occurred to for v. 33 has not the remotest reference to what precedes, while the mind of our Karma-yogin. Here too we find his assertion it contradicts all the essential implications of Character-Yoga, that the sacrifice rests upon (Vedic) action; and he converts since this is certainly not resigned when confronted by “Nature’, the ‘“‘knowledge”’ extolled by the Sénkhya-Yoga author into the but demands that it be overcome and presupposes that this can knowledge that all ‘sacrifice’, or in other words all religious be done. Similarly v. 34 is antithetic to v. 33, because the practices and methods, originate in Vedic action.</p>
+<p>former inculcates fighting the “enemy”; v. 35, again, is comiI. 15: Sridhara explains Karman and Brahman as yajamandadipletely unconnected (asambaddha). It appears to me, therefore, vyapara-rapam karma; brahma vedah; karma tasmat pravritiam;</p>
+<p>that these three verses are disconnected Notes that have invaded and thus, unquestionably, it is to be understood.</p>
+<p>the Text from the margin. As regards the beginning of the series in v. 14: “the beings”</p>
+<p>it. 34: of. Sanatsujataparvan, 42, 17 ff.: “lurks around men, are the sarvagatam Brahma. Since “the beings” are sustained spying out their weak points, as the hunter stalks the game’”’.® by the sacrifice, Brahman itself{—that is as sarvagatam—is supiv. 6: In view of its intentionally paradoxical character, this ported by the sacrifice. He who is reluctant to offer, therefore, retards the very progress of Brahman.<sup id="fnref:p143-1"><a class="footnote-ref" href="#fn:p143-1">3</a></sup><sup id="fnref:p143-2"><a class="footnote-ref" href="#fn:p143-2">4</a></sup><sup id="fnref:p143-3"><a class="footnote-ref" href="#fn:p143-3">5</a></sup></p>
+<p>as v. 33 also proves. It is not at all concerned with offering verse must perhaps be given a still more pointed expression</p>
+<p>“action” as sacrifice, but of employing jana as yajnia:—cf. “Though I am unborn and unchanging, the Lord of ‘those who jnana-yajnias in v. 28; yajfia is then not so much “sacrifice”, have come into existence’ (and therefore Myself absolutely regarded as an offering to the gods, but has the ancient sense of distinct from all that has come into existence)—I become.’</p>
+<p>a magical act of power; like tapas, yajiia is a capacity for magical That He Who exists beyond all becoming and changing should Himself enter into becoming is an impossibility, and contradicts effects.</p>
+<p>The author of this Treatise is both sankhya and yogin, and his His “Nature” as that of Him Who has not become, of the unsankhya aspect is once more proclaimed by this accentuation changeable, of the Lord above and beyond all that has become. But God “is superior” to (adhishthdya) His own “Nature” and of jiana.</p>
+<p>IV. 25: yajnena eva: here what is instrumental, as so frequently is not subjected to it, while His Maya is “the capacity to render happens, assumes the meaning of “as”. Certainly these people the impossible actual”. Thus He can condition His own Nature do not sacrifice raw offerings, nor only to the lower devas, but (svam prakritim adhishthaya), and by His own Maya (dtmamasacrifice with the correct ritual in the “Brahman fire”’; nevertheyaya) enter into becoming.</p>
+<p>less they perform their sacrifice “only as” a yajfa, that is to say This verse is therefore not at all ‘“‘docetic”’, as has been sugwithout at the same time transforming the sacrificial act into gested; and the becoming of the One Who has not become is meditative Brahman mysticism, as brahmans do. Thus they not “mere Maya” in the sense of “mere appearance’, but is fail to do what v. 24 demands—to contemplate the act of sacrifice wholly realistically intended in the sense of an actual miracle itself as Brahman. of Yoga-Mayd, quite correctly identified by some commentators</p>
+<p>The Sandilya Samhita, v. 2, 18, Tuns as follows:—‘‘In the with the sva-iccha—the “free Will”—of God, Who is not bound beginning of the second World era the threefold Veda appeared, even by the predicate of the Absoluteness of His own “Nature”.</p>
+<p>and (in consequence of this) it was provided with the sacrificial Sridhara, himself a monist, here explains prakritim adhishthaya fire. But in primitive times ‘yajfena yajiam ayajan’”’; which as “free from subservience to Karma’ (karma-paratantryahere means: “The sacrifice was performed ‘simply as a sacrifice’, vahita), while for him Maya is by no means merely apparent but without doing this in the ritual form of the fire offering”; activity but “capacity, consisting in unerring knowledge, here too, then, what is instrumental takes the form of “as”. strength, power, eic.”’ connected with one’s own free volitional iv. 26: Moral-ascetic allegorizing of the idea of sacrifice. resolution, Elsewhere he calls it “the supernatural and wholly</p>
+<p>Iv. 26b: The sense is obscure. In view of the graduated series, incomprehensible Sakti of the Supreme Lord”.</p>
+<p>something profounder than what precedes must here be implied. rv. 10: madbhavam: this does not mean that “they are annihi-</p>
+<p>The Anugita, 20, 23, may provide some illumination, where lated in Me’, but that “they attain the same supernatural mode objects are subjectively produced, then cast into the “sacrificial of Being that I too possess”. Sridhara, again as a monist, fire” of perception, and by this method projected into the outer also expounds madbhavam in terms of mat-sayujyam—union as world. Is it possible that the present passage means the reverse community.</p>
+<p>of all this?—that the objects are burnt, while they are at the IV. II: This expresses my own impression ; according to Sridhara, same moment meditatively recognized as being mere subjective vartma is equivalent to mama bhajana-margam—the way of products of sense imagery? worshipping Me.</p>
+<p>Iv. 30: The experts in hungering and the fasting ascetics, who Iv. 13: The sense of the context 11-14 is :—"T impart eternally by their fast lower their own vitality, and finally go so far as to to the whole Universe, I create the world of the four castes, and lose their lives by deliberately fasting to death. But why in so doing I have regard to both gunas and Karman. Therefore praneshu? has this been inserted merely from delight in mystically I am ever active. And nevertheless am I a ‘non-worker’.”</p>
+<p>sounding words? Iv. 23: With this cf. 1v. 1o—jfana-tapas. In accordance with</p>
+<p>Iv. 32: Earlier, in 111. 14, 15, says the same Glossographer :— this, here too in this passage it is a question of the jaana-yajna, “the sacrifice is produced by (ritual) action, (ritual) action from</p>
+<p>VI-IX:</p>
+<p>Treatise VI: Bhakti Theology, associated with Sa-I §varathe Vedas, the Vedas from Aksharam Brahma’.</p>
+<p>Yoga as the subordinate stage. With respect to sacrifice, this Brahmanic theologian first of</p>
+<p>(A). The Subordinate Stage: VI. all regards all religious practices as “yajhas’ and then asserts</p>
+<p>(x). Editorial connection with Treatise V. Genuine that, as such, they are all to be derived from Vedic ritual ‘“‘action’’.</p>
+<p>Sannyasa in Yoga: 1-9. And for him the redeeming knowledge is—Brahmanic orthodoxy</p>
+<p>(2). The systematic discipline of technical Yoga: 10-22. about sacrifice! His philosophy of sacrifice depends on the</p>
+<p>(3). Helpful factors towards Yoga: 23-36, omitting 27-32. allegorizing of jana as a magically powerful yajfa, and he</p>
+<p>(4). Specific questions by the Yoga disciple: 37-46. attempts to reinterpret the j/idna of the sankhya-yogin ad matorem gloriam of his Brahman, his Veda and the Vedic sacrifice wisdom,</p>
+<p>(B). The Higher Stage: Bhakti Theology as developing Visishwhich the writer of this Treatise himself, however, had rejected tddvaita: VI. 47-1X. as “flowery” priestly learning.</p>
+<p>(z). Correct knowledge: vil. I-14. v. Treatise V. This is a supplement to VII, which reached</p>
+<p>(2). He who knows truly, and he who does not know: its clearly defined conclusion in 1v. 42. Its Theme is to be found</p>
+<p>15-30. in vv. 1-6: “Sankhya and Yoga are connected together”, as the</p>
+<p>(3). Eschatology: obvious supplementary justification of the standpoint actually</p>
+<p>(a). Individual eschatology: VII. 5-16.</p>
+<p>(b). Cosmic eschatology and the transcosmic realm of assumed by the writer of the previous Treatise. There follows the proof of the Theme by drawing parallels between the positions salvation: 17-21. held by sankhya and yogin respectively :—</p>
+<p>(c). Conclusion of (a) and (6): 22.</p>
+<p>(4). God’s Freedom from the Law of Karman: 1X. 7-9. (1): The first comparison:</p>
+<p>(5). The Relations between Bhakti faith, unbelief, and (a). The sankhya’s attitude, 8, 9.</p>
+<p>partial belief: 10-25. (0). That of the yogin, 11, 12.</p>
+<p>(6). Praise of Bhakti religion, which imparts blessedness:</p>
+<p>26-34. (11): The second comparison:</p>
+<p>v1. 3: This Gloss completely inverts the sense of this Treatise</p>
+<p>(a). The attitude of the saénkhya, 13-17.<sup id="fnref:p145-1"><a class="footnote-ref" href="#fn:p145-1">6</a></sup> “to direct:to something’. This verse, therefore, is not “in a different terms) not permitting one’s temperamental attitude to hopeless condition’’, as Otto Schrader believes; but is perfectly be changed by either pain or pleasure. Thus the translation clear. For whenever one has overcome the self, or in other should run:—‘‘He who, remaining always like himself, perceives words his senses, and is therefore in the psychical state of the one and the same in joy and woe, must be esteemed as the equilibrium of Santi, then, as has already been explained a greatest of all yogins’’. In that case, only the yogen’s general hundred times, one is sama-ahita with regard to the ‘‘pairs”’ (to mood of equanimity would be praised. But in view of the which the second half of the verse refers), that is to say, focused preceding pretentious verses, this would be a veritable anti-upon equanimity and firmly directed thereto: pavama-atman (the climax. Sridhara’s alternative interpretation is doubtless corhighest aman) becomes clear also. He who overcomes body, rect: he takes dima-aupamya to mean “equality of others with senses and the play of thought conquers “himself” too; but the oneself”, and adds:—“Among all the yogins who worship Me” self that subdues “‘itself’’ is vastly different from the “self” to</p>
+<p>(to whom v. 31 had referred) “I look upon him as foremost who be subjugated, and is far sublimer (pavama); cf. v. 5. In this is benevolently inclined to all beings. For it follows from the connection parama-atman is simply equivalent to adhyatmanequality of everyone with all others that as I value and experience Vatman par préférence—‘‘the essential self’ or (as it is generally well-being and love, sorrow and pain, so too do all others. He translated) the real self as contrasted with the bodily, sensuous who, thus perceiving the equality that subsists between all, or merely psychical self.</p>
+<p>desires only love to all (just as he desires love to himself) but vi. 15: Matsamstha means not ‘“‘dependent on Me” but “abiding ill to none, him I (God) esteem most highly.” This would be in Me’. The Isvara of Sa-Isvarva-Yoga, properly speaking, is precisely the regula aurea Christi in its positive form, except that not the bestower of peace of soul, but exists therein as the</p>
+<p>He speaks of doing and not merely of wishing; of. The Anugita, “Supreme Spirit” eternally freed from Karman, and as eternally</p>
+<p>19, 3, “He who treats all beings as himself. . . .’”? satisfied (aptakadma) also eternally at ‘‘peace’. The-yogin, too,</p>
+<p>It is clear that, in this Gloss, the “‘infinite happiness” of mere attains similar peace. In the first place, then, this term does</p>
+<p>Yoga-Kaivalyam in v. 21 is to be reinterpreted in the sense of not as yet transcend the frontiers of mere Sa-Isvarva-Yoga, and</p>
+<p>Advaita. But here it is a matter of a peculiar type of Advaita, must not, thus far, be understood as Bhakti theology. With which I have previously discussed.2 It is theistic Advaita, this vv. 20, 21, are in complete agreement: here the goal of Yoga penetrated by Bhakti, which emphatically protests (in v. 30) is not joy in the Lord, and in community with Him, but the against ‘‘being lost’”’, that is to say against submergence into an blessedness of the self in itself. Here too the end is only the impersonal Brahman and an impersonal Brahma-Nirvana; Kaivalyam (isolation from the world), although at the same time vv. 29-32 are probably the most beautiful in the entire Gita. the Kaivalyam of the yogin is positive bliss, while that of the</p>
+<p>Nevertheless it is equally obvious that this Section (27-32) is sdnkhya is merely the absence of pain. In this connection, also, only a Gloss. For the systematic writer of the Treatise does not this goal of absoluteness is, quite as a matter of course, called introduce his passage, outbidding mere Sa-I’Svarva-Yoga, until Nirvana.</p>
+<p>Chapter VII, where it is specifically and fully presented at its vi. 20-22: I have employed demonstratives in order to clarify, close after he has first of all discussed special problems concerning to some extent, the tumultuous and intertwined relatives of this</p>
+<p>Yoga itself. He would not have anticipated himself in any way dithyrambically agitated glorification of the happiness of Yoga, that so deeply perturbs his own arrangement of the material. ending in a semi-anacolouthon. The longer portion closes with</p>
+<p>Finally, v. 33 is too obviously connected with v. 26. an elegant play of words on Yoga, as equivalent to “‘conjuncvi. 46: The jfanins:—the sankhyas, that is to say. This is a tion”, which cannot be at all adequately rendered in any European polemic against the previous Treatise; as contrasted with the language.</p>
+<p>earlier author, this writer declines to associate Sadnkhya with VI. 32: Perhaps dtma-aupamyena means “equanimity within oneself’, in the sense of “remaining always like oneself’, or (in</p>
+<p>1 Deussen, p. 898. 2 P, 166, vi. 6, 7: This God of personal Bhakti is in every respect a Yoga. In this instance, therefore, the yogin is exalted above the</p>
+<p>Universal God also, or in other words the God Who includes the three groups of penitents, philosophers and sacrificers, while</p>
+<p>Universe within Himself, projects it from, and resumes it within, again, in v. 47, the bhakta is ranked higher than the yogin.</p>
+<p>Himself, that is from, and into, His own ‘Nature’. God and vu. 1: While the mere Sa-Isvara-yogin certainly possesses</p>
+<p>Universe, however, are not identical—they are One not analytiknowledge of God, only in Bhakti religion is this knowledge</p>
+<p>; cally but synthetically; cf. p. 14. possessed “without doubt and entirely”. At this point the vil. 8-11: This again is a Gloss: it maintains something wholly writer of the Treatise is evidently about to begin a new and different from the Text itself. For this means the God Who, by higher phase, which he delimits as against what has already been.</p>
+<p>virtue of His Nature, is “‘all in all’, while the Gloss accords expounded.</p>
+<p>with the standpoint of Treatise VIII, which asserts not that vu. 3: “For Siddwi’’:—that is for the stage of perfection such</p>
+<p>God is everything universally but that, by means of specific as Yoga already knows of and mediates.</p>
+<p>hypostases (vibhitis), He is the optimum in things and in all vil. 4: God’s lower Nature is distinguished from His Higher;</p>
+<p>classes of things; and this presupposes a totally different point of the latter is “the jiva’’, embracing the psychic-spiritual in the view. The true sense of v. 7 of the Text itself is much more clearly Universe (conceived as an infinite number of individual psychicresumed in v. 12, where by no means only the optimum, which spiritual subjects). Penetrated and animated by Him is the could indeed be only sattvam, but also and equally vajas and tamas, lower’ Nature also, the realm of the “material’’ or, still better is involved, in His Maya—that is in His creative Power. the “‘apathetic’”’ or the ‘‘dull’”’, although to this “apathy’”’ pertain vu. to: As the superiority of what is superior? factors which we should not attribute to the ‘material’, such as vil. 12: Here bhava must imply ‘Being’, otherwise 12b loses indriyas, manas and buddhi. These however are “dull” or all meaning. torpid’”’ because, in accordance with Hindu Psychology, the vu. 13: The gunas are what we should call ‘“‘constituents, or senses, understanding and reason effect nothing more than factors, of Nature”. The purblind world sees the play of Nature’s contact with their objects; apperception proper, on the other constituents, but it does not perceive the divine player of this hand, results only when the jfdna of the spiritual subject “illuguna-play; it lets itself be “deceived”’. minates” them.t To these belongs also the ahamkara—the vu. 14: My Maya. As I have already observed, Garbe trans- “maker of the ego’; and my own translation of this term as lated this as “the Universe that appears’, or “‘the apparent individuality” or “the thought of I” is a mere makeshift, since</p>
+<p>Universe’, in the sense of some illusion! But here, on the this ahamkara is by no means the ego itself, nor does it imply contrary, Mayd is God’s creative and miraculous Power. If the that God, or the soul,is not an “I”; ahamkara is that principle mind, with its feeble vision, permits itself to be deluded, then by virtue of which the spiritual ego relates objects to itself,</p>
+<p>Maya is indubitably a “‘deceiver”’, since it appears under the especially the body that is connected with it, in this way attributveil of the gunas. For even while God sets the play of the gunas ing them ‘“‘to itself’? and saying “I’’ and ‘“‘my”’ with reference to into operation, He also conceals Himself behind it; and thus for them. More specifically, it is the (spurious) identification of the him who is “deluded” Nature becomes a larva Dei. In this body, thus “personified”, with the spiritual subject, as such.</p>
+<p>sense the doctrine of God as Mayin, and of Maya as the deceiver, This factor of appropriation “‘to the ego” is regarded, together is valid from even the realistic-theistic point of view; ef. Ndradawith the senses, understanding and reason, as an independent paicaratra, Wl. 1, 22:-— factor and organ. For the present author, as also in the doctrine</p>
+<p>“One only is the Lord always, in all and in each, All of mature philosophical qualified Monism (V7sishtadvaita), jiva</p>
+<p>(beings) have come into existence by His action: but they are is identical with the diman; it is the possessor of j#ana and, at deceived by His Maya.” the same moment, the vital principle in all that is bodily.<sup id="fnref:p147-1"><a class="footnote-ref" href="#fn:p147-1">7</a></sup><sup id="fnref:p147-2"><a class="footnote-ref" href="#fn:p147-2">8</a></sup> This is a massive Realism, and yet the Mayda is a “deceiver”,</p>
+<p>“He who imagines that ‘I am the body’ falls a prey to Still clearer is v. 350-36:—</p>
+<p>Maya. Seven veils has Mayda, which constitutes this World- “The Vishnu-Mayd, the eternal, the sublime, impersonates egg (the Universe); and with these it embraces him who (divine) reason and embraces in its Being all (divine) powers, postulates ahamkdra with regard to his body. But whoever It is difficult to apprehend, (for) through it all are deceived is free from this identification of himself with his body (and —except Krishna’s bhaktas.”’</p>
+<p>its carnal interests), and whoever realizes himself as belonging Maya becomes deceptive mainly through ahamkadra—because to Brahman, attains to Brahman.” man regards the body as being his own self, or considers created vil. 19: ‘‘Vasudeva is all”: for the theistic Bhakti theologian things as his own and then directs his senses to them as objects this is in fact the highest formula. God “‘is’ everything. But of enjoyment. If the body and the things of sense are conceived this in no sense implies that Universe and God are interchangethus, then they are “Maya”, as is the hay crop that is swiftly able ideas. The Brihadbrahma Samhita, which is strictly over—worthless, fraud, deception. So again The Brihadbrahma personalistic, gives the following very subtle definition in 2, 25:— Samhita, 3, 35:— sarvam eva aham evam ca; na ca aham aham eva ca:—‘‘T am both “Tf a soul, being what is veiled by the curtain of Maya, all thingsand Iamnot I”. God says:—‘Iam not merely 1’’ (but because of ahamkéara is an enjoyer of Maya things, instead. of at the same time I include in My Being the Being of the Universe). seeking its salvation in God: if it is stricken by the arrows of</p>
+<p>It immediately adds:— Maya, is without God and directs itself towards Maya: if,</p>
+<p>“In so far as, and because, the Universe has its foundation forgetful of its Brahman nature, it becomes entangled in the in Me alone, I am, as the One Who has no second, the Highest; three ‘snares’, becomes defiled and so participates in evil:</p>
+<p>precisely because the Universe has its place solely in Me, I then, although it originally shares My Being, it must suffer am everything.” in samsava. But if it realizes that the whole Universe, both</p>
+<p>So too as regards the relation of the individual soul to God. spiritual and non-spiritual, and what is compounded from</p>
+<p>When (in 4, 26) the soul has reached the highest throne, God these, exists in Brahman, and so has its Being in Me alone, as asks it :— in the (Highest) Self, then it overcomes the darkness of ignor-</p>
+<p>“Who art thou then?” ance, attains My own Being and comes to Me, since it takes</p>
+<p>In quite orthodox terms the soul replies :— its refuge in Me alone (instead of in the creature). Such a</p>
+<p>“Brahma asmi”:—“T am Brahman.”; one hews apart the Mayda consisting of the three (Nature-)</p>
+<p>“Then how canst thou be Brahman, since thou art after all gunas, ascends the path of the ray, efc., and attains the state but a gesha—a remnant, a worthless thing?’ of the (supermundane) sattva-guna—that is of Suddha-sattvam,</p>
+<p>It answers again :— which is also the Bhavd of God.’’!</p>
+<p>“T am a predicate; thou art he who bears and sustains me vir. 15: The “deception” is based on the fact that God is as predicate.” concealed behind the apparently independent play of the gunas;</p>
+<p>This Brahman existence is still further explained :— nevertheless it arises just because men, owing to “an asuric</p>
+<p>“Without thee I could not exist in any way; thou art my (diabolical) nature”, permit themselves to be deprived of the preserver, my patron, my impeller, who givest me all my capacity to see beyond this guna play. The “asuric nature” is understanding. Therefore am I Brahman—-I am _ nought constituted by everything which is contrary to good conduct whatsoever in myself.” (sad-dcara), but especially and always the ahamkava with respect</p>
+<p>And this Brahman existence culminates thus :— to the body and the enjoyment connected therewith; cf. once</p>
+<p>“Thine am I, thine am I, thine am I (and nothing more); more The Brihadbrahma Samhita, 3, Q:—<sup id="fnref:p148-1"><a class="footnote-ref" href="#fn:p148-1">9</a></sup> is allin all. It is a consciousness of humility towards God, Who this is the preceding line:—‘‘Krishna’s prana (life) is directed is everything, and is myself also, and Who alone truly is. So to his bhaktas, as the bhaktas’ prana is directed to Krishna. too in the formula:—“ Vasudeva is all.”</p>
+<p>Krishna ‘lives’ in his bhaktas, and the bhaktas ‘live’ in Krishna’’.? 1x. 8: “Directing My own Nature’, Sridhara.</p>
+<p>Both expressions are synonymous with intimate reciprocity 1X. 11: Here the sense is the same as in VII. 24: avyaktam based upon Bhakti. This meaning of dhyana recurs in the vyaktim dpannam: “the imperceptible having become percepcontroverted v. 12: such dhyana is just the “devout mind” which tible.”</p>
+<p>is “more excellent’ than all lofty jana and all irksome technique</p>
+<p>(abhydsa); while from a pious attitude of this kind there easily x. 9: This Gloss presupposes an already fully developed social life of the bhakia sect, together with the customs peculiar to it follows the renunciation (otherwise so difficult) of all the fruit of and the intimate mutual intercourse between the faithful that action, as v. 12 teaches. Similarly in Navada Pafcaratra, 1. 3, 39, is emphasized here as one means of salvation. The community dhyayate is synonymous with bhajate.. itself, still further, becomes a “church”, and life in this church a x1. 9: of. Brihadbrahma Samhita, 3, 6: yoga-abhydasa-prabhanecessary condition for salvation. With reference to this we vatas, by virtue of Yoga discipline.;</p>
+<p>xu. 10 f.: Abhinavagupta confirms my own interpretation of find in Narada Paficaratra, U. 2, 2 ff.:— this passage as a Treatise on Prapatti:—(z). He regards matkar- “It is the sangha (the community) of the Krishna-bhaktas that, in the first place, makes Bhakti perfect. As the tender mani as equivalent to bhagavatkarmani as piya, japa, svadhyaya, shoots of trees and shrubs sprout in the rain showers but dry homa, etc.:—worship, muttering prayers, private study and up in the sun’s heat, even so do new branches grow on the oblations. tree of Bhakti owing to the intercourse of the bhaktas and</p>
+<p>(2). If this is too difficult for anyone, because he is a layman and uneducated—‘‘because he is ignorant of what the canonical wither through dealings with non-bhakias. Hence the prudent man always cultivates the society of bhaktas, but avoids books say, and knows not the systematic recitation of the tradition (krama), then leave all that to Me, trusting thyself absolutely communication with non-bhaktas as he eschews the snake.”</p>
+<p>to Me”. The latter is his explanation of madyogam asrita, which x1, 17: The bearer of the crown, mace and discus is Krishna, always in his human form; but these expressions do not denote</p>
+<p>Sridhara also equates to “taking refuge in Me alone’. He God as seen in His supernatural manifestation. As in Arjuna’s continues:—‘In this sense I have already written the following words:—“‘He who is known to me as the bearer of the crown, verses in my Laghu-prakriya’’—The Easy Way to Salvation—</p>
+<p>“However I have heedlessly digressed from the path the mace and the discus, I now perceive in wholly different guise, that is suddenly, like a colossal light” (out of which, of true insight, mayest thou pardon me, O Lord of all, who evidently, the spectacle described in vv. 19 ff. gradually develops).</p>
+<p>art full of compassion, for though I was certainly foolish, yet At the same time, however, v. 17 depicts the natural beginning was I thy bhakta and ‘troubled in spirit’ (aria, repentant). of Arjuna’s experience—the vanishing of the crown-, mace- and</p>
+<p>Bringing to thee such praise, (anena stotra-yogena), I trust discus-bearer behind the newly emerging form of the Lord myself to thee. But not thus would I try to account myself (répam atsvaram); and in that case vv. 13, 15 and 16 are inone who deserves thy grace.”</p>
+<p>In the “divine books” (paramesvareshu siddhanta-Sastreshu, apposite, and presumably a Gloss, while v. 16 clearly anticipates vv. Ig and 23. The latter, nevertheless, occupy their rightful which obviously included Prapatti-Bhakti doctrines), this is the position within a consistent account, which vv. 15 and 16 fail sense of “‘to trust oneself to”; and thus in these works the term to do.</p>
+<p>dima-nivedana (offering oneself to the Deity) must have taken xi. 6: Here dhydyantas certainly means not “to meditate”</p>
+<p>the place of Prapattt. in the technical sense, but “to bear piously in mind”; cf. Narada</p>
+<p>(3). Further, he interprets jianam, in v. 12, simply as dvesa Péficaratra, 1. 2, 36:—“The vaishnavas keep Krishna in mind, as Krishna also keeps the vaishnavas in his mind”. Parallel with<sup id="fnref:p149-1"><a class="footnote-ref" href="#fn:p149-1">10</a></sup></p>
+<p>itself; the latter is the Kaivalyam (ecstatic isolation) of the</p>
+<p>Ziman released from Prakriti by the discriminative process of towards God, while dhyana is oe him Theaeavatmayatant the (Apte’s Dictionary, devotedness), the directin iri being full of God, or a spirit that is filled with God. Hence thought.</p>
+<p>xIv. 3: ef. Moksha-dharma, 8509!:—‘‘When Iévara awakes, when night ends, he once more transforms the Akshavam Brahma jnanam is “better” than abhydsa, since the latter is only the and lets it go forth from himself... .” Although this passage means to the former; dhyana, again, is “better” than jidna wt aan completed only in the pious spirit’s possession of God is more ancient than our own it resembles it, since here too</p>
+<p>Brahman is regarded as being subordinate to Ivara, and as</p>
+<p>Nature, fashioned by the Lord as Ruler. - On the use of Brahman abandonment of the fruit (phala-tyaea) to dipanat not mn the (4). Thus, in v. 12, he correctly interprets the relati as equivalent to Prakriti cf. Otto Schrader in Festgabe fir sense of “better than’, which is meaningless, but as being th vesult of the renunciation of reward by the “devout mind” se</p>
+<p>H. Jacobi2</p>
+<p>Xv. 16: This is a very free use of the word Purusha. We may, XU. 20: “Dharmya-amritam idam’’: literally, that is, “this however, compare M. ohksha-dharma, 8678, where the term diman nectar corresponding to the dharma’, or “this sacred nectar”</p>
+<p>is even more freely employed. In the present instance the two But since a ‘“‘nectar’’ cannot be “followed’’, the term must be forms of Prakriti itself, both as developed and as undeveloped, are called “the two atmanas’’; of. again 8672. intended as a Title for this short Bhakti-Sdstram; a §dastram (treatise) can be “followed”. Writers liked to give their Treatises xvi, 18: According to Sankara, ‘“‘as witnesses of their evil life’. But this can hardly be correct. Rather does the writer such ornate and pompous Titles; thus Saddharma Pundarika of this Treatise evidently share the view that God, abiding in means “The Lotus of the True Religion’.</p>
+<p>His own and some other body, is Himself affected by the torments . At the close of The Narada Pdfcardiram, v. 11, 28, we find:— Thus have I proclaimed ‘this jf#ana-amritam’ on the Earth afflicting the body. They who study this sastram and practice it, etc.” This too is xvi. 1: This is a clumsy attempt to combine (A) and (B).?</p>
+<p>In what precedes there has been no reference to the three gunas, meant as a kind of Title; and in 11. I, 14, again, jaidndmritam is nor any occasion to enquire about them. The succeeding evidently employed as the Title of a treatise (Sdstvam) that wa taught at the very beginning of creation. ° passage, however, contains not a single syllable in answer to the question as to what becomes of him who possesses “faith xu. 28: We find here a further example of the method adopted by the Glossographers of immunizing, 7m advance, by their own without works’. special interpretation, some term that occurs later on in the</p>
+<p>Xvul. 2: This expression is obviously no reply to the question of v. I, since “faith without works”, about which Arjuna osten- Text. By the expression “sees truly” in v. 29, the writer of the sibly enquired, could be of only the vajas type. It is, on the Treatise means simply the typical Sankhya-viveka—the Sankhya discrimination. But the author of the Gloss anticipates this other hand, clear that there begins here an entirely new and independent catalogue of virtues, with faith at its head. expression and inserts in it his own mystical viewpoint, so as equen o effect an i iati ith i xvul. 20: This is certainly not the Prakriti of the sankhyas, And his reader falls into the trap! sssocrazion wah 1s since to behold this could not possibly be of sattva type, but the</p>
+<p>One real (sad eva ekam), which evidently appertained to the XII. 33: The Epistemology of Sankhya: only “illumination”</p>
+<p>ancient doctrine of the three gunas; and these are in fact typified by means o Jnana converts the activities of the senses, of manas in the sixth Prapathaka of The Chandogya Upanishad. Our the objeots of ‘mowedeea of knowledge, and the objects into uadht, into j i author is a naive monist; cf. Xv1. 18.</p>
+<p>xvi. 34: Dharma, as associated with pleasure and gain (kama xl. 34: In this Sa-I§vara-Sankhya, as in Sa-[évara- God is only the helper to the goal, but obviously not the goal<sup id="fnref:p150-1"><a class="footnote-ref" href="#fn:p150-1">11</a></sup><sup id="fnref:p150-2"><a class="footnote-ref" href="#fn:p150-2">12</a></sup><sup id="fnref:p150-3"><a class="footnote-ref" href="#fn:p150-3">13</a></sup> and artha) is not law, but desert (meritum), in view of which</p>
+<p>BIBLIOGRAPHY OF DR. OTTO’S WORKS man hopes for a heavenly reward. xvi. 36: The sage’s serenity is attained by prolonged discipline in strenuous self-control. This begins by being bitter,</p>
+<p>Gottheit und Gottheiten der Aner. schon Goltesmysiik but the result is sweet. Further, it is a stable condition which</p>
+<p>Vishnu-Narayana: Texte zur inarschen Gowesm, ae</p>
+<p>Siddhitraya des YVamuna-munt: in Logos, 1928 ; Zeitschrift fir no pain can ever interrupt, and in which pain is thus actually</p>
+<p>Religionspsychologie, 1929; Zeitschrift fiir Theologie un obliterated, while on the other hand, after every sensuous delight it returns anew.</p>
+<p>Kirche, 1929. xvult. 50: The preceding Treatise was a Wisdom Treatise;</p>
+<p>Siddhanta des Rimanwja. here jfidna is to be understood as in XVI. I.</p>
+<p>Dipika des Nivdsa. Xvi, 51 ff: The ideal depicted is not that of the average</p>
+<p>Das Gefiihl des Uberweltlichen. bhakta, but of the Bhakti-sadhu (saint) who, actually, is a</p>
+<p>Mysticism East and West. a sannyasin.</p>
+<p>India’s Religion of Grace and Christiamty. XVIII. 53: Here the “Brahman state’ is obviously a preliminary stage. It denotes the “miraculous condition” of those who have overcome sense and the world, and dwell in the serenity of passionless spiritual peace. Xvill. 55: In this passage, Bhakti too remains a preliminary phase, while the real ultimate means of salvation is j@dna; in v. 56, however, this relation is reversed in the sense of the resultant Prapatti-Bhakti. xvi. 60: “the Power of Destiny”. Nature and Karman reciprocally condition one another; out of one’s Karman proceeds his nature, and out of his nature new Kayman:—backwards and forwards, therefore, in endless causal sequence. xvi. 66: “The laws’, that Arjuna had defended in 1. 40, 41, 43, 44; “the sins’ that he had feared in 1. 36; the “sorrow” which, in 1. 8, was withering his senses and whose effect upon himself he did not realize. This conclusion of Krishna’s speech does not prescribe any general doctrines of salvation for everyone, but reverts almost pedantically to the specific durgani of Arjuna’s concrete vishada, based as this is on the actual situation.!<sup id="fnref:p151-1"><a class="footnote-ref" href="#fn:p151-1">14</a></sup></p>
+<p><em>Scan pages 140–151 of the <a href="https://archive.org/details/TheOriginalGita">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p140-1">
+<p>; Havivaméa, 4004 ff.; cf. ante p. 240. P. 14; (Stuttgart, 1930; referred to throughout as K). Brahma-Bhava, siddhi, samsiddhi, stddhatva, or other symbols of&#160;<a class="footnote-backref" href="#fnref:p140-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p141-1">
+<p>Deussen, p. II. 2 of, Chapter Vil, p. 239</p>
+<p>, 239. transcendence.&#160;<a class="footnote-backref" href="#fnref:p141-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-1">
+<p>6f. my Vishnu-Ndarayana, p. 43. 2 op. cit., p. 8.&#160;<a class="footnote-backref" href="#fnref:p143-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-2">
+<p>Deussen, op. cit., p. 13.&#160;<a class="footnote-backref" href="#fnref:p143-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-3">
+<p>cf. Chapter vi, p. 231.&#160;<a class="footnote-backref" href="#fnref:p143-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-1">
+<p>by obviously seeking to save the old Sannydsa ideal and patch</p>
+<p>(b). And of the yogin, 23, 27-29.</p>
+<p>it up. It has in view the stage of the Parivrajaka, a religious v. 1: The term Karma-Yoga has a double meaning:—in the</p>
+<p>community which, even more than Yoga, abandons all action more general sense of Yoga, as exercise or practice, it may denote</p>
+<p>and by no means only interest in action and reward. In order simply the practice of works in general; this, quite naturally,</p>
+<p>to adapt itself to, and immunize in advance, the approaching Krishna does not praise, but extols the doing of works as a</p>
+<p>term Yogariidha, it introduces the distinction between desiring yogin. In this its strict implication Karma-Yoga is the Yoga</p>
+<p>to rise and having risen (@rurukshu and avadha), and asserts which, as distinct from the intellectual procedure of the sankhya,</p>
+<p>that only he who ascends acts, but that he who has already entails the Nirvikaram Karma of technical Yoga discipline</p>
+<p>ascended acts no more. together with severe schooling of the will, and which (on the</p>
+<p>vi. 6: Or Satrutve (sati): “since there exists enmity on the other hand) authenticates the latter in and by accomplishing</p>
+<p>part of the not-self (against the self), let the self behave as the works.</p>
+<p>enemy (of the not-self)”. vy. 2: Here the sannydsin of the ordinary type continues to be</p>
+<p>vi. 7: Here, as the second line of the stanza plainly shows, tolerantly admitted as being on the path to salvation; but the</p>
+<p>samahita (concentrated) should be divided into sama-ahitanext Treatise unmistakably corrects this tolerance as excessive.</p>
+<p>“firmly directed to equality”: cf. Petersburger Worterbuch, adha i, v. 19: Or “‘Has already gained the whole world”.&#160;<a class="footnote-backref" href="#fnref:p145-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p147-1">
+<p>Pp, 216,&#160;<a class="footnote-backref" href="#fnref:p147-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p147-2">
+<p>cf. p. 300 On XIII, 33. this is ever true.” ;; This means that the knowledge that one is Brahman is identical&#160;<a class="footnote-backref" href="#fnref:p147-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p148-1">
+<p>cf. pp. 73, 180, 221. with the realization that oneself is nothing at all, but that God&#160;<a class="footnote-backref" href="#fnref:p148-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-1">
+<p>cf. The Gita, X. 9.&#160;<a class="footnote-backref" href="#fnref:p149-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-1">
+<p>of. pp. 186 ff.&#160;<a class="footnote-backref" href="#fnref:p150-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-2">
+<p>Deussen, p. 335- 2 Pp. 272 ff.&#160;<a class="footnote-backref" href="#fnref:p150-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-3">
+<p>Calcutta, 18</p>
+<p>utta, 1865. 2 cf. p. 294 On [Skt.] 4.&#160;<a class="footnote-backref" href="#fnref:p150-3" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-1">
+<p>On durgani cf. p. 142.&#160;<a class="footnote-backref" href="#fnref:p151-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="bhakti-contrasted-with-sankhya-yoga.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: “BHAKTI” CONTRASTED WITH “SANKHYA” &amp; “YOGA”">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+“BHAKTI” CONTRASTED WITH “SANKHYA” & “YOGA”
+</div>
+</div>
+</a>
+<a href="index-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: INDEX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INDEX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

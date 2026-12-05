@@ -1,0 +1,732 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-theoriginalgita-text/index-2.html">
+<link rel="prev" href="concluding-notes.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=bcf0ac274d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INDEX - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#index_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INDEX
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Original Gita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-original-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE ORIGINAL GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="authors-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+AUTHOR’S PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-despondency-of-arjuna.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE DESPONDENCY OF ARJUNA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-song-of-the-supreme.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE SONG OF THE SUPREME
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yoga-and-the-yogins.html" class="md-nav__link">
+<span class="md-ellipsis">
+YOGA AND THE YOGINS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-original-form-of-the-bhagavad-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE ORIGINAL FORM OF THE BHAGAVAD-GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-doctrinal-treatises-of-the-second-part.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE DOCTRINAL TREATISES OF THE SECOND PART
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-treatises-of-the-first-part.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE TREATISES OF THE FIRST PART
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-god-of-the-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE GOD OF THE GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhakti-contrasted-with-sankhya-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+“BHAKTI” CONTRASTED WITH “SANKHYA” & “YOGA”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="concluding-notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONCLUDING NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INDEX
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="index-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index_1" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index_1" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="index">INDEX<a class="headerlink" href="#index" title="Permanent link">&para;</a></h1>
+<h2 id="index_1">INDEX<a class="headerlink" href="#index_1" title="Permanent link">&para;</a></h2>
+<p>Bhakia, Bhakti, 9, 12 f., 61, 67 f., Action, 48f/., 55f., 58f., 91, 96,</p>
+<p>73, 76, 78f. 90f., 97f 105f., 109 f., 113, 131, 171,</p>
+<p>113 f., 130, 143 f., 148, 154 f., 188 f., 194, 206 f.</p>
+<p>162f., 168f., 172f., 177f. Acyuta, 22, 33, 36, 116, 255</p>
+<p>185f., 195f. 199, 200f., Adhibhita, Adhibhitam, 7of.,</p>
+<p>213f., 219f., 223, 228f,, 21g f.</p>
+<p>234 f., 264 f., 273 f., 291 f. Adhidaiva, Adhidaivam, 7of.,</p>
+<p>Bhakti-marga, 168 f., 211 21g f. Adhiyajiia, Adhiyajiias, 70f.,</p>
+<p>Bhakti-Y oga, 80, 129, 195</p>
+<p>Bhishma, 21 f., 35f., 86, 132, 136, 219 f. Adhyatmam, Adhyatman, 40,70f.,</p>
+<p>140 139 f., 146, 154, 160, 219 f.</p>
+<p>Brahma, Brahma, 48, 50, 61f.,<sup id="fnref:p152-1"><a class="footnote-ref" href="#fn:p152-1">1</a></sup></p>
+<p>Meditation, 62 f., 174</p>
+<p>Karma-marga, 66, 130, 172 f.,</p>
+<p>Grace, 114 f., 142, 145, 176, 193,</p>
+<p>Moksha, 109 f., 154 Destiny, 11, 33, I10, 114, 143,</p>
+<p>204 f.</p>
+<p>214, 287</p>
+<p>Moksha-dharma, 132f., 157f. 188, 302</p>
+<p>Kayma-Y oga, 43 f., 96, 124, 130,</p>
+<p>Gunas, 9, 44, 49f. 54, 68/., Deussen, 183, 190, 192, 205/f.,</p>
+<p>182, 186 f., 281 f., 301</p>
+<p>195, 204 f., 290 o5f., 98f., 105 f., 110, 122,</p>
+<p>Monism, 177f., 184 f., 191, 223, 234, 241, 249, 293, 301</p>
+<p>Karna, 13, 21, 35, 86, 136</p>
+<p>162f., 178f., 183, 187/f,, Devas, 27, 79 f.</p>
+<p>K: Kashmir Recension, 39, 47)</p>
+<p>294</p>
+<p>193 f., 212, 216 f., 231, 282, Dharma, 74f., 113, 143f., 168,</p>
+<p>Mountains, 239, 244 f., 255</p>
+<p>52, 60f., 64, 69, 73, 98, 102,</p>
+<p>Mysticism, 166, 214 fe, 234 175, 301 f.</p>
+<p>295</p>
+<p>105, 108, 112, 314, 115, Dharmyamritam, 90 f., 162, 167,</p>
+<p>280 f.</p>
+<p>Nara, 239, 245f., 256f., 261 f.</p>
+<p>Happiness, 61, 64 f., 100, 105 f., 175, 300</p>
+<p>Kauravas, 10 f., 34 f., 132 Dhritarashtra, 10, 21 f., 34 f.</p>
+<p>L12, 182, 194, 228</p>
+<p>Narasimha, 239 f., 250, 256</p>
+<p>Knower, Knower of the Field,</p>
+<p>Narayana, 9, 12, 151, 230f., Diet, 106 f., 193</p>
+<p>Hari, 9, 28, 84, 116</p>
+<p>93 f., 190, 200 f., 212</p>
+<p>256f., 260f., 265f,, 269 f.,</p>
+<p>Harivamésa, 123 f., 154, 196, 206, Doer, 111, 188, 194</p>
+<p>Knowledge, 52f., 56, 60, 67f.,</p>
+<p>243 f.. 249f. 253f5 257f. Dualism, Duality, 74/., 103 f.,</p>
+<p>280 f.</p>
+<p>74f., 92f.,. 105f., 110,</p>
+<p>259 f., 262 f., 268, 270, 280</p>
+<p>Nature, of. 49f. 59f 67f, 186 f., 222</p>
+<p>113 f., 116, 166, 174, 177 fs Duryodhana, 1of.,, 21f., 34f.,</p>
+<p>Hill, 13, 44, 51, 66, 82, 110,</p>
+<p>75f. 95, rorf,, 118, 122,</p>
+<p>184 f., 188 f., 194, 202, 208,</p>
+<p>127, 146, 184f., 205, 261 f.,</p>
+<p>117, 183 242</p>
+<p>212, 226, 231 f. Duty, 113, 143, 168</p>
+<p>274 fr, 302</p>
+<p>Krishna, of. 15, 34f. 43f+ Dovaita, 74 f., 217, 222 f.</p>
+<p>Nature of God, 53f., 67f.. 75 f+</p>
+<p>58f., 79f., 88, 116, 132f.,</p>
+<p>Ignorance, 60, 95, 116</p>
+<p>139, 212 f., 217, 226, 294 f.</p>
+<p>142f, 147, 152f. 58f-</p>
+<p>Immanence, 186, 223, 242, 254, Equanimity, 65, 114</p>
+<p>New Testament, 9, 120</p>
+<p>163 f., 176, 194f., 211, 221,</p>
+<p>272 Equanimity-Yoga, 47, 229, 282,</p>
+<p>Nirvana, 48, 61, 63, 77; 21of.,</p>
+<p>227 f., 235f 239f. 242f-</p>
+<p>Indra, 35, 38, 49, 77, 82, 125, 152, 285</p>
+<p>240, 243, 247, 260 f., 280</p>
+<p>219, 282</p>
+<p>253f., 258f., 262f., 266 f., Eschatology, 212 f., 221 f.</p>
+<p>Non-Being, 77, 88, 95, 118</p>
+<p>280 f., 298 f.</p>
+<p>Igvara, 12, 43, 47, 93, 102, 117, Evil, 52, 55, 70, IOI, 113, 181 fs</p>
+<p>Non-Duality, 65, 151, 174, 177f.</p>
+<p>125, 129f. 137f. 150f,,</p>
+<p>Krishna-Arjuna-samvadaa, 12, 164</p>
+<p>216 201, 230</p>
+<p>154f., 161, 166, 170, 186,</p>
+<p>Numen, 166, 234f., 241f., 250, jovxle, 47, 197</p>
+<p>196, 208, 210, 211, 217, 220,</p>
+<p>Law, Laws, 11, 24, 37, 54, 100,</p>
+<p>221, 227f., 269, 272, 292,</p>
+<p>I15, 134, 182, 186 f., 192, 213</p>
+<p>255, 270 Faith, 66, 105 f., 113, 116, 178 f.,</p>
+<p>Lord, 12, 43, 53, 67f.. 79f. 79S»</p>
+<p>301</p>
+<p>Oldenberg, 145, 228, 249, 262, 192 f., 213, 219</p>
+<p>84f.,96f., 100 f., 199, 224 fo Field, 93 f., 190, 200 f.</p>
+<p>Janaka, 50, 121, 230</p>
+<p>270</p>
+<p>273 f., 288 Fig tree, 82, 100 f., 251</p>
+<p>Old Testament, 120, 269</p>
+<p>Luther, 119, 218</p>
+<p>Jitana, 52f. 57f., 61, 76, 04 f., Firmness, 105 f., 111 f.</p>
+<p>OM, 67, 72 f., 76, 82, 108</p>
+<p>98, 102, 116, 166, 174f.,</p>
+<p>Omnipotence, 119, 137, 141, 148, Freedom, 113, 128, 193, 213, 288</p>
+<p>Magic, 117f., 128 f., 151 f., 183,</p>
+<p>177f., 181, 105f., 199 f.,</p>
+<p>160</p>
+<p>204, 232, 238 f., 288 f., 299 f.</p>
+<p>196, 218, 232, 241 Garbe, 13 f., 85, 95, 148f., 154,</p>
+<p>Judgment, 105 f., 111, 194</p>
+<p>Mahabharata, 10, 74, 132, 147, 165 f., 182, 185, 191, 193,</p>
+<p>Pairs, 40, 44, 55, 58, 63, 70, 101</p>
+<p>152 f., 155 f., 249, 256</p>
+<p>Pandavas, 10f., 2tf., 34f., 83, 201, 207, 210f., 213f., 216f,,</p>
+<p>Mahdimyam, 140, 160, 226, 236</p>
+<p>Kaivalya, Kaivalyam, 61, 139, 218, 220 f., 226, 233, 269,</p>
+<p>Majesty, 139 f., 160, 226, 236</p>
+<p>132, 152</p>
+<p>199, 207 f., 273, 292, 301</p>
+<p>Peace, 77, 115, 156, 204, 207, 281, 2905</p>
+<p>Manas, 63 f., 82, 94, 101, 205 f.,</p>
+<p>Kala, 30, 87, 135, 149, 281 Glosses, 14 f., 76, 208</p>
+<p>211</p>
+<p>237 f.</p>
+<p>Kant, 120, 238 God, 9 f., 14, 53, 69, 73, 76 79 f+</p>
+<p>Person, 71, 84, 100 f.</p>
+<p>Manu, Manus, 27, 53, 79, 138;</p>
+<p>Kavma, Karman, 43f4 49f+</p>
+<p>Power, 27, 33, 53, 68f., 75 80 f., 84f., 91, 115, 122, 127f.,</p>
+<p>160, 270</p>
+<p>53h. 57, 66, 70f., 78, 113, 136f., 40f., 149, 153f.</p>
+<p>84f., 88, 92f., 114, m7 f.,</p>
+<p>Matter, 75, 94, 146, 178 f., 185</p>
+<p>124, 127f., 143, 188, 193,</p>
+<p>139, 143, 151, 156, 160, 158 f., 163f., 177f., 184f,</p>
+<p>Maya, Mayin, 68 f., 117 f., 143,</p>
+<p>205 f., 210f., 220, 229f.</p>
+<p>173, 196, 200f,, 218, 223f., 197, 210f., 214f., 222f.,230f,,</p>
+<p>153, 216 f., 245, 288, 295</p>
+<p>283, 286 f., 302 235, 260, 277, 288, 204 f. 232, 230f. 247f 251 f-,</p>
+<p>Tapas, 54, 57, 117, 194, 251, Prasna, 74</p>
+<p>Sanatsujataparvan, 82, 183, 283,</p>
+<p>288 f. Saiva, 241 260 f., 270, 277, 295, 302</p>
+<p>287 f.</p>
+<p>Sankara, 41f., 45, 68, 77, 82,</p>
+<p>Tat, 108 Svetagvatava, 151, 166 Prajapati, 49, 88, 269</p>
+<p>89f., 115, 215, 283 f., 301 Prajna, 46, 229</p>
+<p>Tativas, Tattvavidas, 40, 57, Prakriti, 59 f., 75, 98, 146, 180 f.,</p>
+<p>Sankarshana, 152, 157, 245,</p>
+<p>183 f., 205 f., 233, 279</p>
+<p>Vasudeva, 9, 32, 69, 83, 89, 116,</p>
+<p>265 f. tor f., 199 f., 206, 217, 224,</p>
+<p>Tejas, 196, 251</p>
+<p>151, 156f., 164, 196, 219,</p>
+<p>Sankhya, Sénkhyas, 9, 38 f., 49 f.,</p>
+<p>Theophany, 11 f., 141, 148, 151 f., 269, 301</p>
+<p>226f., 239f., 253f 257) Prapatti, 167, 173 f., 178, 299</p>
+<p>57f.,67, 96 f., 104, TIO, 129,</p>
+<p>265 f., 269, 297</p>
+<p>234</p>
+<p>145, 162f., 177f., 187f., Prapatti-Bhakti, oof., 162f.,</p>
+<p>Thomas, E. J., Dr., 17, 50, 149</p>
+<p>Vedanta, Vedantic, 10, 94, 102, tg1 f., 199, 204 f., 208 f., 217,</p>
+<p>Thought, 43, 60, 204 f., 237 f. 168 f., 299</p>
+<p>148, 151, 179, 200 f., 214</p>
+<p>227f., 233, 273 f., 300 Prapatti-Y oga, 195</p>
+<p>Transcendence, 76, 120, 128, 156,</p>
+<p>Vedas, Vedic, 10, 13, 32, 44&gt;</p>
+<p>Sannyasa, Sannyasin, 49 f., 78, Purusha, 41, 60, 71f., 80, 146,</p>
+<p>233 f.</p>
+<p>49f., 56f. 66f., 72f- 76f.</p>
+<p>92f., 105 f., 108 f., 113, 130, 181, 189f., 1990f., 205/f,,</p>
+<p>81 f., 89f., 100 f., 108, taif.,</p>
+<p>Treatise—</p>
+<p>171,175, 188 f., 193 f., 203 f., 248, 262, 271, 276, 301</p>
+<p>I, 90f., 164 f., 273</p>
+<p>143 f-. 154, 157, 183, 220,</p>
+<p>208 f., 285, 290 f.</p>
+<p>Il, o7 f., 177f., 198 f.</p>
+<p>226 f., 232, 240, 246, 253f.</p>
+<p>Santi, 156, 204, 207 f., 229 f., 202 Rajas, 52, 65, 68, 98f., 1o5f.,</p>
+<p>Ill, 103 f., 186 f., 282</p>
+<p>266, 289</p>
+<p>Santiparvan, 189, 208, 256f., 109 f., 189 f.</p>
+<p>IV, 93f., 198 f.</p>
+<p>Vedic Hymns, .50, 149 Ramanuja, 69, 115, 159, 170, 184,</p>
+<p>V, 58 f., 203 f., 208</p>
+<p>Vishnu, 9, 72f., 81, 86f., 151,</p>
+<p>259, 270</p>
+<p>Sapientia, 46, 83 IQQ, 215, 226, 281</p>
+<p>VI, 62 f., 181, 208 f., 233</p>
+<p>156, 164f., 196, 230 fi,</p>
+<p>Sa-Sankhya-Bhakti, 97f., 162,</p>
+<p>VII, 43f., 203 f., 227 f. Rapture, 127, 174, 210</p>
+<p>248f., 253, 257f. 26, Reality, 113, 156</p>
+<p>177f.</p>
+<p>Vill, 67f., 80f., 217, 233f.</p>
+<p>268 f., 272, 287 Rebirth, 66, 72 f., 100, 171</p>
+<p>Sat, 108 f.</p>
+<p>295 f.</p>
+<p>Vishnu-dharma, 274 f.</p>
+<p>Sattva, Sattuam, 68, 98f., 105f.,</p>
+<p>Treatises, 14, 132 f., 162 f. Redemption, 9, 154, 179f., 187,</p>
+<p>Vigishtadvaita, 177 f., 184, 209,</p>
+<p>109 f., 187 f., 193, 282</p>
+<p>Tree of Evil, 182 f. 199</p>
+<p>223 f., 291, 294</p>
+<p>Schrader, 47, 60, 266, 280 f., 287, Renunciation, 49 f., 58/., 62, 78,</p>
+<p>Tyaga, Tyagin, 108 f., 188 108 f., 175</p>
+<p>292, 301</p>
+<p>Wholly other, The, 156, 224</p>
+<p>Self, 60, 64 f., 69 f., 84, 96 f., 102, Resolution, 78, 121 f.</p>
+<p>Universe, 149f., 177f-, 184f.</p>
+<p>Will, 65, 120, 128 f., 144, 168,</p>
+<p>IIO, 121, 125, 139 f., 143f., Roy, 153, 182, 189, 208 ai2f., 221f., 225, 231f.,</p>
+<p>204 f., 208, 224, 288 Rudra, 152, 156f., 164f., 241,</p>
+<p>160, 210</p>
+<p>250f., 254f., 260f., 270f,,</p>
+<p>Siddha, Siddhas, Siddhi, 29f., 248, 253</p>
+<p>274, 295 f.</p>
+<p>Vajita, 54 f., 76, 231f- 288 f.<sup id="fnref:p154-1"><a class="footnote-ref" href="#fn:p154-1">2</a></sup></p>
+<p>HEGELIANISM AND ADVAITA by P. T. RAJU, M.A., PH.D. Demy 8v0. Ios. 6d.</p>
+<p>“This book deals with the problems of an idealist philosophy one by one: thé infinite, the individual, negation, difference, truth and reality, the self and the mind. Dr. Raju’s aim is to criticize Hegel from the standpoint of Bradley, and Bradley from that of Sankara.”—Church Tomes</p>
+<p>CAUSALITY AND SCIENCE by NALINI BRAHMA Cr. 8vo. 6s.</p>
+<p>This book is at the same time an examination of the scientific concept of causality and a discussion of the metaphysics of the problem. It questions some of the fundamental assumptions of</p>
+<p>IS RUSKIN science and raises several important philosophical issues. In particular the Indian concept of causality is explained, examined GEORGE ALLEN &amp; UNWIN LTD and compared with corresponding Western views. The author Lonpon: 40 MusrumM STREET, W.C.1 Lerpzic: (F, VoLtckmar) HOosPiraLstr. 10 endeavours to show the reconciliation between freedom and Cape Town: 73 St. GEORGE’S STREET mechanism, spirit and nature, religion and science by explaining TORONTO: QI WELLINGTON STREET, WEST BompBay: 15 GrawamM Roap, Bartrarp Estate that determinism in the effect is quite consistent with indeter- WELLINGTON, N.Z.: 8 Kines Crescent, Lower Hutt minism in the cause. The ever-puzzling doctrine of Maya or the Syvpney, N.S.W.: AusTRALIA House, WyYNvYARD SQUARE theory that the world is an illusion is here given an intelligible explanation.</p>
+<p>RELIGION AND THE GOOD LIFE</p>
+<p>ZOROASTRIANISM by R. P. MASANI, M.a. Cr. 8vo. 6s.</p>
+<p>“It serves a useful purpose in providing a concise popular and instructive exposition of the Zoroastrian religion both as it was in the time of its founder and as it is practised to-day.” —I nquiver THE PHILOSOPHY OF THE UPANISHADS Demy 8vo. Revised 2nd Edition. Cloth 5s.; Stiffened Paper 3s. 6d. “The chief value of the work lies in the effort that is made in it to interpret the early philosophy of India in relation to modern European thought.” —Mind, “He has the gift of writing clear and forcible English, and he is thus admirably equipped to be an interpreter of the philosophy of India to English readers.”’—Oxford Magazine THE HINDU VIEW OF LIFE La. Cr. 800. 5th Impression. Cheaper Edition. , . Cloth, 38. 6d., Stiff Paper 2s. 6d. “It should be studied by missionaries and others who have the high and responsible task of representing our culture in the East. . . . An admirable exposition of Aryan philosophy.”’—Sfectator “If what he describes in such masterly English and in such a scholarly and lucid way really be Hinduism, then there are many thousands of Friends who belong to that religion, though they call themselves Christians.’’—Friend</p>
+<p>All prices ave net LONDON: GEORGE ALLEN AND UNWIN LTD</p>
+<p><em>Scan pages 152–156 of the <a href="https://archive.org/details/TheOriginalGita">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p152-1">
+<p>f., 85, 88, 100, 123, 152, Advaita, 65, 148, 151, 163f., 168 f., 174, 177 f., 182, 195,</p>
+<p>181, 218, 230</p>
+<p>Brahma-bhava, 14, 62, 151, 182, 214 f., 235, 293</p>
+<p>195 f., 229, 282 Agni, 82, 88, 152</p>
+<p>Brahma-Nivvdna, 14, 182, 199, Ahamkara, 141f., 154f., 160f,, 168, 183, 198, 278, 294 f.</p>
+<p>219, 282 f., 293</p>
+<p>Brahman, 10, 13f., 50, 55fi Aisvara, Aisvaryam, 122 f.,224 f.,</p>
+<p>sof. 65f. 70f. 74f 80, 284</p>
+<p>9of., 95f., loo f., 108, 114, Ajiidna, 60, 95, 98</p>
+<p>122 f.,129 f., 151, 155, 165 f., Akshavam, 71, 85, 88 f., 170, 218,</p>
+<p>180 f., 188, 195 f., 200, 208 f., 285 f.</p>
+<p>218 f., 228, 232f. 230f., Almsgiving, 105 f., 193</p>
+<p>253, 285 f.. 289, 207 An-Isvara, 61, 130, 208 Anugita, 15, 157, 183, 190f.,</p>
+<p>Brahman-Atman, 96, 170, 234</p>
+<p>Buddht, 43f., 48f., 79, 94, III, 205 f., 289, 293</p>
+<p>138, 183, 207, 228, 237/f., Arjuna, tof., 15, 21f., 34f., 134f., 144f., 158, 168f,,</p>
+<p>284</p>
+<p>Buddhi-Yoga, 80, 114, 227f., 176, 196, 203, 231 f., 242 f.</p>
+<p>238 f., 283 f. Asat, 108 Asceticism, 54 f., 105 f., 117, 193</p>
+<p>Caste, 113, 193 f. ASvattha fig tree, 82, 100 f.</p>
+<p>Causation, 276 f. Ataraxia, 47, 128</p>
+<p>Character- Yoga, 128, 163, 187, Atman, 50, 60, 81, 96, I10, 125,</p>
+<p>204 f., 209, 239, 287 140, 146f., 155, 166, 184f., 220, 238 f.</p>
+<p>Cow of desires, 49, 82</p>
+<p>Creation, Creator, 53, 75, 80/f., Autumn, 260 /., 267 f.</p>
+<p>88, 216, 223 Being, 71f.,77, 88, 95, 100, 108, 118, I2I, 140, 149, 180/f., 184 f.,</p>
+<p>Delusion, 68/7. 76, 99f., 136,</p>
+<p>142, 212f. 197, 221, 224, 254, 260, 275 The Original Gita&#160;<a class="footnote-backref" href="#fnref:p152-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-1">
+<p>f., 82, 86f., 98, 122, 125,</p>
+<p>Upanishads, 94, 101, 108, 146,</p>
+<p>193 f., 210, 219, 277, 284</p>
+<p>Yamunamuni, 184, 215, 226</p>
+<p>Sacrifice, 32, 40f., 54f., 76f.,</p>
+<p>154, 215</p>
+<p>Yoga, Yogin, 9, 43f 49f+</p>
+<p>Sin, Sins, 115, 134</p>
+<p>82, 89f., 105f., 116, 163,</p>
+<p>Brihadaévanyaka, 74, 285</p>
+<p>53f 57f» 62f. 67 71h.</p>
+<p>193 f., 231 f., 246 f., 289 f.</p>
+<p>Soul, 67, 127, 184</p>
+<p>Brihad-Jabala, 241</p>
+<p>78f., or f., 96, 102, 116 f,,</p>
+<p>Spirit, 73, 81, 95/., 102, 127,</p>
+<p>Sa-[svara-Sankhya, 93f., 163,</p>
+<p>Chandogya, 74, 268, 282, 301</p>
+<p>145, 162 f., 166, 174, 177 fs</p>
+<p>146, 178f., 184 f., 211, 235,</p>
+<p>_Ig9, 300/f.</p>
+<p>Isa, 214</p>
+<p>187 f., 195, 204 f., 208 f., 218,</p>
+<p>248 f., 276 f., 292</p>
+<p>Sa-Iévara-Yoga, 43f., 61, 80,</p>
+<p>Katha, 42, 100, 121, 205</p>
+<p>Sridhara, 71, 218, 286 f., 293, 298</p>
+<p>224f. 227f 233, 273f.</p>
+<p>125 f., 130, 163, 209 f., 214,</p>
+<p>Kaushitaki, 234</p>
+<p>277, 288 f.</p>
+<p>Srivatsa, 274 f.</p>
+<p>228, 291 f., 300f.</p>
+<p>Narisimha, 241</p>
+<p>Stoicism, 128, 228</p>
+<p>Salvation, 58, 66, 113, 128, 176,</p>
+<p>Suddha-sattvam, 73, 221, 296</p>
+<p>180f., 190, 199f., 208f.,</p>
+<p>Suka, 119 f., 187, 205</p>
+<p>212 f., 275</p>
+<p>Svadharma, 105 f., 112, 193 f.</p>
+<p>Samadhi, 127, 229</p>
+<p>Samsara, 9, 44f., 49f., 68, 75f.,</p>
+<p>Tamas, 68, 98 f., 105f., 100f.,</p>
+<p>toof., 116, 121, 142, 171,</p>
+<p>189 f.</p>
+<p>180f., 185/., 193, 200, 212, 287&#160;<a class="footnote-backref" href="#fnref:p154-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="concluding-notes.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONCLUDING NOTES">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONCLUDING NOTES
+</div>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
