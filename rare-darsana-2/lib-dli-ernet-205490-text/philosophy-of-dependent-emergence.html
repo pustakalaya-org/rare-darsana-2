@@ -1,0 +1,558 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-dli-ernet-205490-text/philosophy-of-dependent-emergence.html">
+<link rel="prev" href="pursuit-of-truth-through-doubt-and-belief.html">
+<link rel="next" href="knowledge-reality-and-the-unknown.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=bcf0ac274d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>12. PHILOSOPHY OF DEPENDENT EMERGENCE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#121-philosophy-of-dependent-emergence" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+12. PHILOSOPHY OF DEPENDENT EMERGENCE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Contemporary Indian Philosophy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contemporary-indian-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTEMPORARY INDIAN PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-religion-of-an-artist.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE RELIGION OF AN ARTIST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="biographical.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. BIOGRAPHICAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-philosophy-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. HINDU PHILOSOPHY IN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-principles-of-activism.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE PRINCIPLES OF ACTIVISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-concept-of-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE CONCEPT OF PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="common-sense-empiricism.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. COMMON-SENSE EMPIRICISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-pertinence-of-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ON THE PERTINENCE OF PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. INTRODUCTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="intellectual-autobiography.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. INTELLECTUAL AUTOBIOGRAPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atma-vidya-or-the-science-of-the-self.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. ATMA-VIDYA, OR THE SCIENCE OF THE SELF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pursuit-of-truth-through-doubt-and-belief.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. PURSUIT OF TRUTH THROUGH DOUBT AND BELIEF
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+12. PHILOSOPHY OF DEPENDENT EMERGENCE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="philosophy-of-dependent-emergence.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+12. PHILOSOPHY OF DEPENDENT EMERGENCE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121-philosophy-of-dependent-emergence" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 PHILOSOPHY OF DEPENDENT EMERGENCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="knowledge-reality-and-the-unknown.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. KNOWLEDGE, REALITY AND THE UNKNOWN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="realistic-idealism.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. REALISTIC IDEALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-problem-of-truth.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE PROBLEM OF TRUTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="freedom-authority-and-imagination.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. FREEDOM, AUTHORITY AND IMAGINATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="outlines-of-an-emergent-theory-of-values.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. OUTLINES OF AN EMERGENT THEORY OF VALUES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="freedom-through-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. FREEDOM THROUGH KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="suggestions-for-an-idealistic-theory-of-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. SUGGESTIONS FOR AN IDEALISTIC THEORY OF KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-spirit-of-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE SPIRIT OF PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-spirit-in-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE SPIRIT IN MAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-inward-absolute-and-the-activism-of-the-finite-self.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE INWARD ABSOLUTE AND THE ACTIVISM OF THE FINITE SELF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-evolution-of-my-own-thought.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE EVOLUTION OF MY OWN THOUGHT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dialectical-monadism.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. DIALECTICAL MONADISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mans-interest-in-philosophy-an-indian-view.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. MAN’S INTEREST IN PHILOSOPHY: AN INDIAN VIEW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pragmatic-idealism.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. PRAGMATIC IDEALISM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121-philosophy-of-dependent-emergence" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 PHILOSOPHY OF DEPENDENT EMERGENCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-12-philosophy-of-dependent-emergence">Chapter 12: PHILOSOPHY OF DEPENDENT EMERGENCE<a class="headerlink" href="#chapter-12-philosophy-of-dependent-emergence" title="Permanent link">&para;</a></h1>
+<h2 id="121-philosophy-of-dependent-emergence">12.1 PHILOSOPHY OF DEPENDENT EMERGENCE<a class="headerlink" href="#121-philosophy-of-dependent-emergence" title="Permanent link">&para;</a></h2>
+<p>I coME from a family of Eastern Bengal where Sanskritic study especially in literature and medicine continued for upwards of one hundred and fifty years without any break. The family is known by the illustrious title ‘“Kavindra’”’ of one of my ancestors. My father was the only person who broke away from the traditional pursuits of the family, acquired a working knowledge of English and became a surveyor. There were certain occurrences in my childhood which desrve mention in order to throw some light upon my temperamental background. During the ages of five to eight, when I had a very elementary vernacular education and no knowledge of Sanskrit or English, I could, in some intuitive manner, explain the purport of the Sanskrit verses of the Gita. I could also demonstrate the various Yogic postures (asanas) and also give practical instruction to people regarding the complicated: processes of internal and external washings technically known as the dhouti by the Yogins. I could also give pretty satisfactory answers in a simple manner to most questions on Indian philosophy and religion. As a result therefore my house was crowded from morning till night with ardent enquirers seeking instruction on Indian religion and philosophy. English and vernacular papers at the time in Calcutta were always busy in narrating many episodes about me, whom they branded as “‘the wonderful boy.’’ Three saintly persons then living in Calcutta, Bijoy Krishna Goswami, Sibnarayan Paramahamsa and Jagadbandhu of Faridpur, were my special friends and associates. At the age of seven I also delivered a lecture before a large gathering in the Theosophical Society Hall in Calcutta. My occupation at the time was the answering of questions from early morning till late at night, excluding the intervals for meals. I also often spontaneously entered into a<sup id="fnref:p252-1"><a class="footnote-ref" href="#fn:p252-1">1</a></sup> meditative trance condition as I gazed on the Ganges from one of the ghats (landings) or when I sat in front of the temple-deity at Kalighat. I was employed as the senior professor of Sanskrit in the Chittagong College in rgrz, and since then I have worked on Indian philosophy devotedly and also carried on my studies in European philosophy. As I conceived the plan for writing a comprehensive history of Indian philosophy and worked assiduously, it occurred to me that the outlook of Indian philosophy was obstructed in some directions by certain fundamental limitations. The impressions of a super-conscious trance-state which I had in my childhood never left me, and as they were being continually revived in me in my maturer years, it was impossible for me to deny the existence of the mystical state of self-absorption so much referred to in the Upanisads. When I went to Cambridge and worked for a thesis on Contemporary Idealists and Their Critics under the illustrious Dr. McTaggart and came in contact with personalities like Moore and Ward, my mind became more critical not only towards European philosophy but also towards Indian philosophy as a whole. I had thrown off the shackles of Hegel long before I went to England, but Einstein’s theory of relativity, the anekdénia relativism of the Jains, and the realists with whom I came in contact in England, finally drew my mind away from all sorts of Absolutism in philosophy. I was getting sick of Absolutism for a long time but lacked the initiative to make an open revolt. My life in Cambridge invigorated me, and the main fruit that I reaped there was courage. Indian philosophy is like a tropical forest, where almost all types of thought, that have been current in the West since the days of the Greeks, can be found. The writings of the commentators through successive generations abound in logical precision of thought and true philosophical acumen, whch are almost unparalleled. The note of ethical purity, religious contentment and inwardness of mind, with which Indian philosophy cannot be compared with any physical illumination. Q. What is the relation between Prakriti (primordial-nature-cause) and Purusa (the soul)? A. The creation happens spontaneously from the Prakriti under the direction of the Purusa and both are intimately associated with each other, like a lame man sitting on the shoulder of a blind man and directing him. rings, and the practical harmony between life and philosophy that forms the central theme of almost all systems of Indian philosophy, mark them out from systems of European philosophy, where philosophy is looked upon more as a theoretic science than as a science of practice. The chief concern of the philosophers of India in the past was not to conceive a philosophical scheme like a toy-machine to play with, but to make it-a real chariot on which they could ride. But life here on the earth was sorrowful and was only a life of probation. The real life consisted in the ushering in of a life of emancipation, which would absolutely extinguish this life. Philosophy should be brought into practice for conducting this life to that end. Philosophy was never blended in harmony with the present life as we experience it without subordinating the latter to some other higher forms of existence. In this view, philosophy was the guide for the attainment of a permanent state of being from which there is no fall, no change. Indian philosophy, in spite of its magnificent outlook, thoroughness of logical dialectic, its high appreciation of moral and religious values, is closed all round by four walls of unproved dogmas: (I) the dogma of the infallibility of the Vedic wisdom, (2) the dogma of emancipation and bondage, (3) the dogma of the law of Karma, (4) the dogma of rebirth. Of these, the first is the primary dogma which is associated with the corollary that reason is unable to discover the truth—a creed which is almost suicidal to any philosophy in the modern sense of the term. According to this view, reason is only useful for biological or sociological purposes, but is impotent to give us any glimpse of the nature of truth. Reason must always be a hand-maid to scriptural testimony and must always, therefore, be used for discovering the import of such testimony and for persuading us to believe it. A student of Indian philosophy knows well how reason entered into the Vedic circle like the camel in the fable and ultimately practically dislodged the Vedic dogma professing only a lip-loyalty to it. Different interpreters of the Upanisads have always treated the Vedic texts like noses of wax and twisted them differently to suit the convenience of each specific type of reasoning. If reason is the interpreter, the infallibility of the Vedic wisdom becomes only nominal. An ineffable super-conscious state is often described in the Upanisads, and in some passages there is a tendency to regard it as an unchangeable condition or state from which there is no fall. This has often been interpreted as the doctrine of emancipation. It has been argued that, if there be an unconditional state, that must be no state but the pure self as pure consciousness. If that is the only reality, its associations with appearances of diverse contents must be in some sense false or illusory. Relation of identity, or rather the identity itself, is the only reality. The act of relationing implied in identity, which is responsible for the notion of difference, is the nescience (avidy@) somehow subsistent in the identity. So long as the identity remains in the ineffable state, there is no relationing; but as soon as it descends into the knowable, it can only do so through the extraneous association of a relationing implied in its very nature. Relying on the unrelational ineffable state as the ultimate reality, the relationing factor implied in it is regarded as false. Others, however, such as the followers of the Samkhya, while admitting the existence of the unconditioned as the ineffable super-consciousness (the purusas), could not restrict the concept of reality to it alone, and were obliged to admit another order of reality as an indefinite complex (the prakriti), which somehow evolved from itself, varied forms of mutual relations, and through them, qualities and their appearances. They thus admitted the concept of identity-in-difference as determining reality. In the realm of worldphenomena, they admitted a spontaneous evolution of difference and change and the emergence of new categories of existence at different levels. The emergents are not regarded there as mere additive resultants, but as emanations somehow coming into being from the structural complexes. But in the field of knowledge they admitted a different order of causality, that certain mental complexes being there in co-presence with the unconditioned—the self—there was the phenomenon of knowledge. This was a contradiction of the doctrine ex nihilo nihil ju, for if knowledge was not already there, it could not have come into being. It is further unable to explain why in spite of the same co-presence with the unconditioned, the phenomenon of knowledge should cease at emancipation. Thus the assumption of the unconditioned either as the only reality or as a parallel reality made it difficult either to explain change or the return from the change to the changelessness. Had it not been for the dogma of emancipation, the systems would not have been fettered in this way, and a more rational explanation might have been effected. On the moral side, the assumption of the unconditioned as emancipation led to the view that all our experiential states are states of bondage. Bondage, thus considered, has to be regarded as the natural tendency of some mental states to flow towards other mental states (which in the moral terminology is called ‘‘tysya” or desire), and the actual flow of it and its resultants are called Karma. But as the hypothetical emancipation is never experienced by any one of us and as its reality cannot be denied on account of the scriptural testimony, the only way left was its indefinite postponement.Such a postponement necessitated the postulation of a practically endless series of succeeding lives, through which the relational mental structure persisted. The cause of this rebirth is tvsy@.or Karma, which represents the relational tendency and the actualisation of it, which is inherent in the very structure of the mind. The possibility of emancipation necessitated the postulation of the possibility of the destruction of mind and this implied the assumption of an inherent contradiction in mind, such that, while at certain stages in co-presence with the unconditioned it would produce relational groups, at other stages it would cease to produce them. This is the so-called “teleology’’ which appears explicitly in the Samkhya and implicitly in the Vedanta. Without going into an examination of other systems of Indian philosophy, I can say that the principal lesson that I derived from my study of it is that extraneous assumptions of any kind, which do not directly explain experience, but which are brought in from outside, are bound to hamper the progress of philosophical speculations and blur the philosophical outlook. Philosophy, if it is to grow, has to be founded on experience, either direct or indirect. The word experience is very difficult to define. Definition implies that the term to be defined has to be explained by a reference to the underlying relations subsisting between simpler but yet constitutive notions. I do not mean that the constitutive notions are in themselves sufficient for the purposes of definition. But at least the relations subsisting between the constitutive notions should be sufficient to indicate the nature of the emergent idea to be defined. The word experience covers for us all possible mental facts. Facts, again, are not necessarily expressible in propositions. They are the possession of one or more qualities or relations by an appearance or by an existent. By a mental fact, again, I do not mean the mere inward occurrence in the mind, but I mean by it anything that is revealed in the mind either through the inward workings of the mind or by the outward relationing that it may have with the objective world or the minds of others. All senseoccurrences, feelings, desires, willing, the logical and the reflective phenomena, images or the imaginings, a priori faiths, all stock of ideas derived from social intercourse, all promptings of value, hopes and aspirations of men (civilised or uncivilised), psycho- ‘logical experiences of all descriptions, the inheritance of knowledge that we have through the works of other people, are all included within experience. Experience also includes the mystical experiences of religious men, the aesthetic experiences of the artists, the emotional experiences of the devotees and the supernormal trance experiences of the Yogins. Science, in the ordinary acceptance of the word, restricts itself to the study of facts in an inter-related system in special departments of the workings of Nature. As soon as discoveries are made or anticipations achieved, they -become parts of human experience. When the poet, the dreamer or the lover fills his mind with his mental creations, throbbing and pulsating with emotions, with the vague and indefinite wanderings of his mind and with conflicting oscillations of pangs and happiness, we have a field of human experience which has its law and order as much as the experience of an insane person. The fanatic, the contemplating Yogin on the banks of the Ganges at Hardwar, the ecstatic devotee forgetting himself in the divine communion, have all their experiences; and the non-relational or the supra-relational state into which a man slowly passes inward far beyond the threshold of consciousness—a state which is inexpressible by any logical propositions, but can be felt in its uniqueness—is also experience. But all these experiences are concrete occurrences in the human mind, howsoever they may or may not be related with the objective world. But if any philosopher imagines that there is an ultimate experience in which all the special experiences have commingled together indistinguishably like the rivers in the ocean, then since it exists as a philosophical supposition, but is not directly the content of any apperceived concrete human realisation, I would not call it direct experience because it is not a human fact. The Absolute of Bradley, which he describes as ‘‘Experience,” is no experience at all, as it is never felt or realised. The conception of such an Experience, however, is an experience inasmuch as it is a mental fact. If, however, a hypothetical metaphysical entity, such as Bradley thought he discovered, can explain our various concrete experiences in their varied relations, I should admit it as an indirect experience. All that is felt, perceived or realised, forms the content of our individual experience, whereas all that is gathered or learnt from the direct experiences of other people forms the content of human experience in one. The totality of this human experience must always remain unknown to us to a large extent. In acquiring all individual concrete experiences also we are helped in an indirect manner by the experiences of others. For, though. an experience may be concretely realised in us, it may appear like a fleeting phantom on which we are slow to put our reliance, unless its existence in others is somehow demonstrated to us. It is only in the case of experiences, relating to biological self-preservation and race-preservation, that we are primarily sure; but in these cases also the surety of our convictions arises through a long process of other experiences associated with our physical activity and the achievement of the end. This idea appealed to some Indian philosophers to such an extent that they defined right knowledge as that which leads to the fulfilment of objective ends. The cognitive operation is described by them as beginning with an awareness, impelling the person to action and ultimately leading him to the attainment of the object signified or presented by the awareness. Such a definition of experience can only be true to some extent regarding our experiences in relation to the biological satisfaction of ends. The word ‘‘biological’’ is of course used here in a very wide sense. It proves, however, that an experience, appearing in the mind, has to be rehabilitated by a reference to other sets of experiences which cannot be so rehabilitated by a reference to the fulfilment of objective ends. In a major portion of such cases through social intercourse with our fellow-beings, through mutual communication with those around us, by putting ourselves in touch with other minds far removed from us in time and space through the medium of books and through the observation of the behaviour of persons around us, we are always comparing notes about what we feel with the similar ideas and feelings of others, and thereby gravitate towards a common level of experience. In such operations our minds behave more as automatic machines than as free agents responding and reacting in the environment. Language itself is a great machine with which we must work for getting ourselves levelled down to the experiences of our compatriots. In every turn of expression that we use or hear we are forced to adapt ourselves to the thoughts and feelings of others. This forced adaptation, on the one hand, quickly draws us up to the high level of the experience of civilised man, and on the other, looked at from a different angle, it curbs free spontanetity of the mind which has to create anew by reacting on the environment of the mind. The natural result of this process is that we are habituated to take as valid only those experiences of ours which are found in consonance with the experiences of others. Moreover, there grows a tendency in us to shut out and discourage all such experiences as are not likely to be compatible with the experiences of others. Ordinarily the validity that we ascribe to the experiences which we hold in common with others arises out of a sense of a relation of consonance that we feel with regard to our own experiences. The doctrine of self-validity of knowledge that each cognitive state carries with it a sense of its own validity, as preached by some Indian philosophers, is false. Such philosophers draw a distinction between validity and invalidity, and suppose that invalidity arises out of incompatibility, whereas validity is a natural character of all cognitions. This is a misconception of the whole situation. Validity means the consonance of an awareness with what it professes to be. Whenever an awareness refers to a field of experience, related to the objective world or to the objective experience that we have in common with our fellow-beings around us, such awareness carries with it implicitly a history of previous references by virtue of which it automatically asserts its right. This history of references is the average resultant of previous experiences with a predilection towards validity or invalidity, as the case may be. Thus, when on an April noon a motorist perceives water flooding in the Red Road at the maidan of Calcutta, such knowledge does not carry with it any sense of validity. Moreover, it is a matter of common knowledge that an element of doubt is often associated with our sense-experiences regarding the objective. world, unless the history of previous experiences associated with it renders them indubitable. Such doubts are more largely associated with the experiences that we have in social or psychological intercourse with other minds. Our notion of validity in such field of experience is merely the appearance of the apex of a triangle of which the base is at the moment hidden from our view, but is apparent on closer analytic inspection. Regarding the experiences of feelings and emotions, it is only those which proceed from compatible or incompatible inner biological relations of the brute man, that may be said to be somewhat independent of common human experience, woven through mutual intercourse. But most of the other feelings and emotions of a civilised man proceed from the compatibility or the incompatibility of the relations that individual mental states have with the bigger human experience from which they have bubbled up. Our experiences of value, moral, aesthetic or religious, are also largely dependent on this social intercourse. As the horizon of this intercourse gets larger and larger the parochial and the limited characteristics of the experiences, the associated joys and sorrows and the sphere of the value-sense get broader and broader, which may bring a man in conflict with his immediate social surroundings and yet make him confident of the validity of his experiences. Yet we are not entirely bound to the experiences of our immediate social surroundings or to the most distant human horizon of thought; for there is always a scope, in at least some minds, for the creation of new relations and new experiences as newly emergent forms with which they particularly identify their personalities. There they may be absolutely lonely and may come in such a conflict with their immediate social surroundings that they may be smashed into pieces as it were, but still they maintain their confidence in their newly emergent forms of knowledge, feeling or belief. In such cases the validity of their beliefs does not depend upon a previous history of reference, but upon the new forms that have emerged out of such a reference and in their uniqueness possess special history. Their history is dominated by the creative process of their own thought. It will now be seen that there are two forms of validity: (x) that which establishes its right by an implicit or an explicit history of reference to the structure of our experience woven out in association with the experiences of others, (2) that which emerges out by itself borne on the shoulders, as it were, of a previous mental history of a different order. This second form of validity attaches to experiences, which appear in this or that mind for the first time, but later may, through communication, become the common property of human experiences as a whole. Even if they ar incommunicable for their uniqueness, they may yet by sufficient description serve as light-posts for the guidance of others having similar experiences. This applies to various kinds of religious and ecstatic experiences which are often unique and the history of which can only be traced to the temperamental background of the individual. At this point a relevant question may be raised as to whether there is any such concrete reality as the social mind, German mind, English mind or the mind of humanity. To this our answer is at once yes and no. I do not believe in the existence of any experiential whole, the parts of which are not directly amenable to any individual experience. In this sense the word “social mind” or any other like expression is merely a convenient phrase to denote the idea of numerous experiencing individuals working towards a common purpose. But we shall see later on that different relational groups, when they co-operate together in the same direction, may behave like an individual. In that sense it would not be unwise to admit the existence of a separate social mind. Even parts of the social mind may, in this sense, be taken out separately and regarded as an individual having its growth and career towards a particular goal. Thus we may speak of the growth and development of the political mind, or of the religious mind of India. I wish to make it clear that I do not use the word in a figurative sense. I wish to lay stress on the fact that particular relational groups co-operating together behave as an individual. Converting the proposition, in another way, I may say that an individual manifests itself wheresoever the relational groups of one or more different orders co-operate for a harmonious end. It is unfortunate that language should practically be the only mode by which we can express our experiences to others -or in a very large measure deal with them ourselves. Experiences are dynamic, concrete and showing themselves in different shades of tone and colour in association with other experiences, whereas language is static, abstract, definite and lacking in the wealth of reality. The growth of language has hardly been able to keep pace with the ever-growing experiences. In the very structure of language there is a false logic which has to be wedded to experiences of all descriptions, in order to keep going their currency either with us or with others. Even the mathematicians, who deal with merely abstract ideas, had to invent a language of their own for giving precision and perspicacity to theirinvestigations. If this is so in the case of Mathematics, how much more should the difficulty be felt in giving expression to experiences or in pinning them down in our minds with a few inadequate terms. Joy, bliss, happiness, gladness, pleasure are some of the terms to denote the mental sense of elation which occurs in myriads of forms, each one of which has its own specific uniqueness. This difficulty of expression reserves for us to a very great extent the privacy of our individual experiences. It limits the sphere of general communicability to such an extent that in a large measure communication in a proper sense is only possible between individuals having similar kinds of experiences. This makes possible the formation of such new relational groups among like minds, that what is real to them may be false to others. Closely allied with the language difficulty there is a difficulty, associated with the general structural relation of our mental states, which may be designated as the a priori logical mode. It is by no means certain that the facts, which our experience denotes and which our language expresses, obey in all respects the peculiar structures or relations of our experiences. We must, therefore, have to rest satisfied with the anticipation that our experience may not be able to denote facts and relations of all orders. There may be facts and relations of all orders. There may be facts and relations which would for ever remain undiscoverable by human experiences. It has been said above that experiences may be direct and indirect. What we mean by direct experience is similar to what Bertrand Russell means by “knowledge by acquaintance.” Our indirect experience seems to have a wider scope. It means, firstly, knowledge attained by descriptive communication or by inference. Secondly, it also implies the knowledge by implication or of any hypothetical fact or entity which, though not directly perceivable, may be regarded as explaining the phenomena of nature and of mind denoted by our experiences. All scientific theories, and laws of nature explaining the attested facts, and also almost the whole of pure Mathematics and a very large portion of mixed Mathematics, are examples of this indirect experience. The assumption of more dimensions of space than what are directly perceived by us, so necessary for explaining the truths of Mathematics and Physics, may also be regarded as examples of indirect experience. So also meta~- physical assumptions that may serve to explain a philosophical system may be regarded as matters of indirect experience. The validity of indirect experiences is to be tested by their logical cogency in explaining facts or by attestation by direct acquaintance. The aim and purpose of philosophy is to give a connected and systematic explanation of’ all our experiences in their mutual connection and relatedness and, through them, of the phenomena which they denote. Philosophers must, therefore, gather all possible facts in different departments of nature and also the various kinds of relevant human experiences. New facts are being discovered every day, and the discovery of one little fact which may not fit in with a particular philosophical scheme may upset it or endanger its existence. A philosophy which starts from certain a priori notions and seeks to deduce or distort all phenomena according to them, or which merely occupies itself with dealing with one or a few special kinds of experience, does not deserve the name of philosophy in our sense of the word. As an illustration of the former, we can refer to the philosophy of Hegel or of Spinoza, and as an illustration of the latter we can take the philosophy of the Vedanta. But philosophers should not claim to be omniscient, and it will be a training for them in humility if, instead of twisting facts for a supposed explanation, they would simply confess their ignorance where they fail to know, or where the nature of things is such that no knowledge of the situation is possible. By the very nature of our definition of philosophy it would appear that philosophy is a growing science. It is not correct, however, to think that philosophical systems worked out by the great masters of the past are mere fanciful creations. They are genuine attempts to discover the truth, and even though they may have failed in the entirety of their conceptions, they have always made some discoveries, and even in their failures have demonstrated the hollowness of philosophical investigations in particular lines, and have thus forewarned the future traveller. Thus both in their positive and negative results they have aided humanity in paving its way towards its destined goal of progress. The history of science is also a history of errors and misconceptions, and also a history of the discovery of truth which had to be purged of its impurities by the untiring work of later investigators. Both in science and in philosophy, each important investigator has put in a brick by which the temple of knowledge is being constructed. But, while science collects facts only in a particular department of study, philosophy, in its most comprehensive sense, has to collect facts from all possible departments of knowledge, not only of nature but also of mind. All sciences and human experiences—moral, religious, aesthetic, social, psychological, mystic and the like—form the data for the constructive work of philosophy. The data of philosophy increase with the growth of human knowledge and attempts at systematisation may fail at the most crucial points in failing to explain facts. Both philosophy and science have thus to move forward together. It has been the belief of the past philosophers that the purpose of philosophy is to discover the nature of reality, though the term has been used in very different senses by different writers. With me reality means all that can be experienced directly or indirectly, all that appears and the immediate pre-suppositions of such appearances. Philosophy must remain silent about bare dreamy possibilities. With the growth of knowledge new realities may dawn upon our vision which it would be the business of future philosophers to deal with. A dream, a mirage, a hallucination are also reality so far as they are experienced. A dream may be called unreal in the sense that it has no connected relation with other dreams of other days or with the experiences of the waking life. It is this break of connection, the impossibility of relating it with other experiences at other times, that makes us call it unreal. So far as it is an occurrence as an experience at a particular time, it has a definite aeticlogy and is in that way connectible with other facts and experiences, and is thus within the scope of philosophical investigation. Freudian attempts in this direction are an illustration to the point. The older idea that reality can be equated with the non-relational has so well been challenged by many other philosophers, that it is needless to attempt a fresh refutation of it. The belief that reality is something behind the phenomena, behind the experience and behind the relational outlook of things, seems to me to be a positive superstition. If thereare facts, entities or relations behind the phenomena as determinants of them, they are no doubt real. But that does not take away the reality of what is experienced; since we shall have to deal only with what is experienced; that alone has supreme importance for us. It is only through what is experienced that what is not experienced will gradually come in our view in an indirect manner. The view that, because experiences are real and are related, only the relational whole of experiences is the real, is also a gratuitous assumption. Such a totality is never given in experience, and in attempting to affirm the whole as the real the philosopher denies the reality of parts and brands them as illusory. Such a point of view also ignores the most fundamental part of reality and of knowledge consisting in the passage of experience to experience through relations which is the very structure of knowledge. It, therefore, ends in denying the reality of knowledge, feeling and willing which constitute our concrete experience. The method of philosophy is that of science. It analyses experiences and the facts denoted by them, collects them, and arranges them in order, forms hypotheses and theories to explain them in relation to other experiences. It thus uses both the deductive and the inductive methods of science and attempts a systematisation of all known facts and experiences. Its difference from other sciences consists in the fact that while other sciences are busy at the work of systematisation and the discovery of new facts and relations in their own specific departments, philosophy takes the results of those sciences and other facts arising out of human relations and tries to bring them together in such a system of relations that it may discover a common groundplan which holds them all; or if facts in a special universe cannot be harmonised with facts of other universes, philosophy would show the extent to which explanation is possible and what are its natural limits. Thus Physics, Chemistry, Biology, History, Sociology, Anthropology, Aesthetics, moral experiences, psychological experiences, mystic experiences, are all the feeders of the science of philosophy. Philosophy deals with all the objective, the subjective, and the supra-subjective facts in their broad outline of relationships, leaving the study in the specific and special relationships and facts in charge of special departments of science. I cannot leave off here without saying a word about what I mean by explanation. The word explanation is used in a variety of senses. When a fact is subsumed under a general law, or when it is deduced from one or more axiomatic principles, or when the various relevant conditions which invariably precede an occurrence are enumerated, it is said to be explained. When universal laws cannot be discovered, a réference to occurrences of a similar nature may also serve as an explanation. A man gets influenza in October and it is explained by saying that such fevers are very common in October. Again the explanation of an occurrence of a complicated fact of nature, such as the formation of dew-drops, is to be found by a close analysis of the occurrence itself in various fields. Thus we have not only dew-drops in the early morning on the leaves of grass, but on the sides of a glass pane also. It required also a knowledge regarding the presence of moisture in the air and the conditions under which such moisture is retained or given up. By piecing together the various bits of information and by comparing the different occurrences on analogical grounds, an explanation of the occurrences may be available. Explanation of the origin of the biological species is sought in different ways, e.g. the climate, the locality, the environment, the conditions of life, the comparative anatomy and modes of life of analogous animals. Explanation of historical events is sought in the socio-political and the economical conditions of the country, the socio-political and economical history of the people, traditions, customs, religions and other kinds of beliefs, temperamental and the general psychological characteristics of the people together with the exciting events that Jed to a crisis, such as those of the French Revolution. All these events, which are facts of entirely different orders, are connected up in our minds as co-operating towards one final result. Analogies in history fail to be instructive when any of the relevant conditions or facts, positive or negative, is omitted. Explanation of a literary passage has first to clear up the anticipations or allusions which are implicitly contained in it, but, even then, the peculiar charm and emotional suggestions may be entirely missed unless the person to whom the explanation is offered is already initiated in those kinds of experiences. It is needless to multiply examples in such a short paper; but from what has been said, it will be evident that explanation consists in relating a particular fact or occurrence either with kindred other occurrences or with other previous occurrences which more or less invariably precede it or with the component events or facts which give it its structure. When a fact is subsumed under a general law, we also follow the same process, for a law is only a symbolic statement of certain similar occurrences under similar conditions, and, as such, all deductions imply the relating of a particular fact or occurrence with similar other occurrences in a particular and definite manner. Explanation by reference to axioms or @ priori principles also refers to the fact in question as being an instance of the axiomatic statements. Analogy plays a great part in explanations, and the enumeration of causal conditions serves as the vehicle of explanation by a backward reference to history and also by implicitly relating the fact in question to similar other facts limited by similar causal history. The demand for explanation is the most natural demand of the mind which reveals its very nature.: The word “mind” is a symbolic term for what is in reality a process of weaving experiences together in a definite and systematic order, which transforms a denotation of objective presentation into an experience, by associating it with meaning. In one sense, therefore, mind is not an entity, it is a series of relationing processes, not in a lineal order but in a structural order. When anything is presented to the mind it is not introduced at a particular point (using a spatial imagery) but in inter-connected waves and processes of inter-relationing. That being so, anything that cannot fit itself with these inter-relationing processes has virtually to be rejected by the mind. Truth consists in the subsistence or non-subsistence or the affirmation and denial of one or more relationships between determinants and relational complexes or between them and relations or qualitative emergents to the extent or in the order or manner in which such relationships subsist or do not subsist or exist or do not exist (restricting the word “existence” to objects of non-denotative experience and ‘‘subsistence” to objects of denotative experience or their pre-suppositions). Error, however, may be defined as a subject-object polar occurrence which, though denotable in a particular character under proper relations by any dimension or dimensions of knowledge, is not denoted by it or them as such, under the said conditions, though it is denoted by one or more other dimensions of knowledge. Such errors are rejected by the mind, because they could not have a place in the mind. So also the dream-experiences are rejected. It is for this reason that wise instructions or scientific truths may be rejected by a wrongly-bent or prejudiced mind. This relationing activity of the mind may be called the economic activity by which the mind refuses to entertain lonely individuals in their separatedness; these must be bound together in family-ties of relationships and be taken together along with other similar or dissimilar members, in order that they may have a place in the mind. By the expression ‘‘economic activity’? I mean that activity which is pertinent to the mind as a relational complex by which it integrates separate facts into the wave-structure of other facts, and makes them co-operate in unison with them. When facts of the same order are integrated, we have universals; when facts of the same or different orders are integrated in the same time-instant in a specific relation, we have the interpretation of facts as propositions of a factual order; and when different time-instants are involved in an invariable relation, we have what is called causality. When such integration is implicitly mediated by other facts, we have what is called conditions. The super-vention of such a condition modifies the relation of causality. When facts or events that are qualitatively different are integrated together in universal timerelation of occurrence or non-occurrence, we have what may be called laws. The notion of law is, thus, closely related with the notion of causality. In our ordinary notion of causality we apprehend that the cause somehow impels or necessitates the effect. But, as many philosophers. have pointed out, there is no such notion of necessitation involved in causality. It may well be asserted that a causal proposition has no idea of force in it. The application of the idea of universality is also not correct in any scientific sense. The idea of universality is only present in deductions where what was implicit is made explicit, and no new element is introduced. The relation that the whole state of the universe bears to the next instant cannot be definitely predicted even if we could know the whole state of the universe at any particular instant. Causation, thus, ‘is only an approximation of anticipation from a large number of individual instances of the sequence of partial states of the universe with regard to another individual instance, where such a sequence is expected to turn out. If under certain conditions an eclipse is predicted in 1937, it is because under similar conditions eclipses have occurred in all observed cases of the past. It is, thus, merely an anticipation or expectation of one particular event from innumerable series of sequential events that occurred in the past. This expectation may turn out to be true or false, but the affirmation of its probability in all such future cases would be hazardous and unscientific. There is, thus, no causality in a universal sense. Causality, thus viewed, is a relational integration from individuals to individuals. Excepting the case of assertion of causation regarding pure mathematical quantities, where the word “causality” is used in a sense of deduction, making explicit what was implicit, probably no case of cause explains the structural quality of the so-called effect as a mere resultant of it. Causality, thus, is a study in history which explains the aetiology of an occurrence by noting down its fairly large number of invariable antecedents. When causality is used in the sense of analysing the structural components of a qualitative complex, then also it cannot explain the concrete qualitative fact which is more than a resultant of the components. Where the complex is merely a resultant of the components, we have a case of deduction and not causation. No true case of causation, therefore, explains the ‘‘why” of a situation; it merely records the “what” in temporal order. In some Indian systems it has been assumed that the emergence of qualities through a causal process is an inexplicable extraneous affair and emphasis has been laid on the identity of the causal entity with the effect, and the process as such has been denied, whereas in others causal process has been regarded as making explicit what was implicit, and thus causality has been treated as a case of deduction. Others such as the Nyaya and the Buddhist, however, have regarded the effect as a new emergence. The concept of the emergence of new qualities or relational complexes does not involve as a necessary pre-condition that the causal elements or the processes leading to emergence should persist as an integral part of the emergents. The function of the causal conditions in a causal process consists in the fact that they co-operate together towards the appearance of emergent qualities or relations. When causal elements or the diverse relations involved in a causal process lead up to an emergent quality or relation or relational complexes, they may be called, for the sake of convenience, the “basis” of the emergents. The use of this term does not imply that any part of it is a constituent of the emergent qualities or the emergent relational complexes. In a certain class of such emergents the “‘basis’’ may, however, be a constituent of them, but that is not necessarily so. But even when the basis is not a constituent, it may remain as co-operative factor in inducing the emergent qualities or complexes such that the modes of the modification of the basis should have its counterpart in the emergent quality or complex. The relation between the basis and the emergent qualities or the complex may be designated as an emergent relation as distingushed from the analogous resultant or the deductive relations. the emergent relation being a unique and inscrutable relation, the converse relation subsisting between the emergents and the basis should also be regarded as unique and inscrutable, and may be designated as a converse emergent relation. The relation between an emergent and other relational complexes through the medium of the basis may be designated as the translated emergent relation. A basis may also itself be an emergent of other causal complexes. Two emergents may also come in direct relation as two original relational complexes and produce further emergent qualities or relational complexes. The concept of mind and of the ego or the perceiver is indeed a difficult one. Idealists in India and in the West have sometimes maintained that the object of awareness, being given in awareness, is nothing but awareness, and, therefore, that there cannot be an object unless there is the awareness of it. The fallacy of this position was shown by Moore in a brilliant paper in which he showed that awareness and its object are two different things. The Buddhists argued that the two are one since they are given simultaneously. They regarded it as a deduction from a supposed general truth that things realised at the same instant of time are identical in nature. The fallacy is obvious. The image of orange is co-present with the word “orange,” and no one would think for a moment that the word “orange” is identical with the round yellow object. Again, it has been held that the subject and the object are given in and through knowledge. The term in-and-through is ambiguous; for if it means a relation, two terms S and O must be present before the relation can occur; and if it means that knowledge alone exists and the subject and object are both its modes and a sort of extraneous imposition on it, then also the reality of knowledge as such, independent of such bi-polar modification, must be demonstrable to us in experience, and some justification ought to be available as to why such bi-polar modification should occur. It is a peculiar situation that nothing can be denoted or referred to except through knowledge, but yet it is unfortunate that the situation be so exploited that knowledge should be regarded as the only reality. The word “‘knowledge”’ ‘is used in a variety of senses. The knowledge of a blue patch of colour in front of me is very different from the knowledge that I suppose I have of the m-dimensions of space, or the knowledge that I may have of a tense pain, or an ecstatic state which is more or less unrelational. The use of the word “I” is also very ambiguous when used as a subject of the verb “to know.”’ Had it not been for the crude conditions of grammar, the situation might just as well have been described as ‘‘there is a knowledge of such and such.’’ One may as well say ‘‘there is knowledge of such and such at such a centre at such an instant.’ The spatio-temporal limits are just as much necessary for knowledge as for any other event in the world, though on account of the peculiarity of the phenomenon of knowledge its spatial location is not possible. Again, it is said that both the subject and the object are revealed in and through knowledge. In that case the subject, being revealed in knowledge, is as much an object of knowledge as any other object. Unless the existence of pure objectless knowledge is demonstrable, it seems irresistible that there is only knowledge, and object or objects are denoted by it. The existence of subjects as such cannot be proved. The existence of knowledge as such cannot also be proved. Furthermore, there is no characteristic appearance of the subject with which I can directly be acquainted. The knowledge of the subject, if we have it at all, is only a knowledge by description or a fiction of linguistic construction. It is difficult to discover if there is a special content of “I,” the knower, as a mere perceiver, what the Vedantists would call the “Saksi.” ‘If there were such an unchangeable perceiver, this entity would have a character and would be perceived as such. On the other hand, we know that in the consciousness of a new-born babe, who is unaware of a linguistic construction, there is hardly any apperception of “‘I,’”’ and it is extremely doubtful whether his knowledge ever takes the subject-object form. As the individual grows through experience, there are special associations of meaning attached to the “I.” He not only says “‘ ‘I’ perceive”’ but he also says “I am good,” “I am powerful,” “I am the hero in battle-fields,” ‘‘I am unconquerable.” All these expressions point to a growing association of meaning with the “‘I’’ which not only characterises the subject but also the nature of the perceived object. A common man perceives certain symmetries in a picture and a master artist also perceives them, and even others; the perception is common to them both, but yet the two apperceptions are poles asunder. The apperception of the master artist is associated with the whole history of the “I” as the perceiver, as the creator of many beautiful pictures appreciated by his fellow-beings throughout the world. This shows that though we cannot refer to any particular unchanging entity as the “dtman’” or the “‘self’’ as the perceiver, we find that in each case of adult perception the apperception of any particular fact or object refers to a history which it modifies and by which it also is modified. According to our theory (the details of which cannot properly be elaborated and justified in this brief paper), there is no sensation, no image, no appearance, no apperception which appears as a singular unitary atomic fact. It appears in a background of a mental complex which has as its counter-part a pretty large area of physiological happenings and processes. Using physical imagery, I may say that as we grow in experience, the area that is determined by and determines an apperception also enlarges, and the relational processes involved therein also become more and more complicated. This complex area is structurally intimately connected with the entirety of the mental complex; but at any particular time-instant the excitation involved in the mental complex on the occasion of an apperception is in a comparatively limited field. It is these processes excited in a limited field which, being in themselves relational complexes, behave as an indivdual that is referred to as “I’’ in “I perceive.’’ The “T’’ is thus referred to not through indirect acquaintance as such but through implication. This implication involves the operation of a part of the mental whole in relation to the apperceived object. Such a self is neither a bundle of perceptions nor an entity which has perceptions as its body, but is an integrated whole, as a part of the bigger mental whole. It, therefore, not only grows but may change its nature at different times as a result of the mental history, as also on account of environmental influences, and on the occasion of diverse kinds of apperceptions. The mental history is composed of four elements: (1) the original tendency of mutual operations of the mind-complex which is an emergent from the physiological complex, which determines its emergent relations, (2) the environmental history, (3) the history of the manner in which emergent qualities and facts are integrated in the mind-complex, (4) the integrations that have actually been effected. Though the mind-complex is described as a co-relation of diverse relational processes, and though it has been said that there may be groups of relational areas, which may appear to be separable from the rest of the mind-complex and may behave as individuals at different time-instants, yet such a separation takes place only in the interest of the practical activity of the mind, as it is impossible that all relational processes should show themselves at any particular time-instant. But this should not, on any account, be interpreted to mean that any mental field is not connected and integrated with the whole history of the mind complex, or that an individual mind-complex, which has grown in association with other mind-complexes, should be wholly or even largely separable from them. Just as an individual human body can tend to move in one direction at one instant of time, though it has the capacity to move in various directions, so the fulfilment of practical activity requires that the mental history should converge towards a particular area in consonance with the environmental requirements, which would oppose its movements in other directions. The more the mind-complex liberates itself from the environmental conditions and creates for itself more and more stable psychical environments, the more is it possible to have the activities fulfilled more freely and spontaneously in consonance with such an environment. Under proper conditions it may be possible to have glimpses of the mind-complex, as if it were an apperceivable unit separate from the body. Though the mind-complex has been described as a relational complex, such a relational complex must be viewed as one of free and spontaneous activity and, though the activity of any separable field of it may be determined by the operation of the continually evolving mental history, yet ‘it is possible under proper conditions that the activities of any such field should grow so intense that it would not merely be a function of mental history, but, behaving as an individual, it would largely modify the mental history itself. This spontaneous activity may be designated as free-will. It is as much determined: by history, as it may itself determine the history. History is not a static fact but. a fact of continual mutationshistory determining spontaneity, and spontaneity determining history. The history on its cognitive side is the meaning which is the soul, as it were, of any conscious state. No state is conscious which is not referent at least to some history. The greater the reference to history, the greater the meaning and depth of consciousness. Kant conceived a theory in which it was supposed that there were unknown things-in-themselves, the influences of which were interpreted by the minds in spatio-temporal and logical relations for the construction of experiences. Criticisms of such a theory are too well known to be repeated here. But one question naturally arises. Are the spatio-temporal and logical relationing entirely arbitrarily given by the mind or are they determined by the very nature of things-in-themselves? In the case of the latter supposition, the things-in-themselves would not be unknown, but would be entirely of a determinate character. On the former supposition, the orderliness of experience would be merely accidental, a supposition quite impossible to accept. Without the relationing activity of the mind ascribing meaning to every mental occurrence and thereby rendering it a fact of experience, it would be difficult to compute the contribution or modification that is effected by physiological processes, through which a fact of objective nature can be presented in a newly emergent form to the mind-complex. It is, therefore, extremely difficult to believe that knowledge is a relation such that the objective sense-data are present at the same time both in the external world and in the mind, and that the mind is only like a door of ingress. For, in that case, we have to ignore the modificatory contributions of the physiological medium, as also the historical contribution of the mind-complex. We know that there are different avenues of experience which I have elsewhere designated as dimensions of knowledge. There are the five senses and also the sixth sense, the muscular; in addition to these, there are the different kinds of inferential processes, the emotional, the ecstatic, the mystic and the trance-states, omitting the other super-normal processes, such as are found in hypnotism, thought-reading and the like, tegarding which there are many differences of opinion. Our first start in mental life is in association with the six senses of which, again, the ocular dimension is regarded as the most important. If we take into consideration the modificatory contributions, through which the external something is presented to us, say, through our eyes, we see first of all that there is no contact between the eye and the external something. We know that the external something by itself cannot be presented to the eye. What is presented to the eye are certain reflected rays of light, which have been distorted in various manners (inter-molecular or physical) by various objects. Thus, instead of saying that the external something—the object—is presented to us, we may as well say that the external something, commonly called the rays of light, impinge on the eye in a distorted manner, yet holding a special order among them. Both this order and distortion have an orderliness imposed on them by the nature of the object, which leads to the affirmation of ocular phenomena, and the objects denoted by them. At the apex of all these processes (which are known only by scientific investigations of recent times and of which we are not directly aware) there is an emergent quality of colour-sensation, at the basis of which there are sundry physiological processes. This colour, again, in order that we may be explicitly conscious of it, must be integrated in the mental history and be subordinated to the principles of working of the mind-complex. Under the circumstances, we cannot say that the blue patch of colour, that is implicitly projected in the mind or explicitly perceived as such, exists outside of us in the self-same quality. It is an emergent quality which has as its basis the physiological processes acting in unison with certain other physical facts. But it has a certain co-variant relation, firstly, directly with the physiological processes which form its basis, and, secondly, with the physical stimulus which roused the physiological processes. This co-variant relation is a determinate relation of an unalterable nature. Even when the colour-image passes through the fourth order of transformation by its integration with mental history, the co-variant relation remains true to a pretty definite extent. The exact nature of the relationship cannot be determined on account of the fact of new emergence at each of the stages. But, though the nature of the relationship cannot be estimated, the co-variant relation has such definiteness that, howsoever the nature of the external world may vary as related to our experience of it, our awarenesses of it stand in a definite co-variant relation with it, such that our awarenesses may be said to denote real objective facts, and this is the basis of our commerce or intercourse with the external world. This is what I may call the denotative theory of knowledge. Our knowledge does not correspond with the object, nor is it a fact of such a nature that it means a modification of the entire state of the universe, nor is it a mystic history-less illumination or a mere product of co-operating collections, but it is such that we have one to one relation with the so-called external object and also with our mental history. It is a function of them both. The word “orange’’ has no similarity with the round yellow object, though it denotes it by a specified type of relationship; so own knowledge is related to the so-called objects which have no nature in themselves except in relationship with other relational complexes. Relation is a word the connotation of which is ultimate and indefinable. The relations may be of different orders and types. Oue of the distinctions that are observed regarding relations is that they are either symmetrical or asymmetrical; with reference to the relation that holds between the sensory acquaintance and the external fact denoted by it, it may be said that it is asymmetrical, that is, the relation between the external fact and the internal acquaintance is different from the relation between the sensory acquaintance and the fact. It is on account of this fact that while a sensory acquaintance projects itself as an external fact, the external fact co-operates with other data towards the emergence of the sensory acquaintance. The contention of the ultra-idealist that there need not be an external fact but that the mind has the ideas impressed on it, or evolves them by its own activity, would render community of experiences impossible of explanation. If we were to suppose that such a community is possible on a theory of accidental harmony of illusions, it would be merely running the philosophy to bankruptcy. Thus, the external fact has to be admitted. It has also to be admitted that we cannot know it just as it is. But not to know it, just as it is, is not to have no knowledge of it. So long as the co-variant relation between the external facts, which may be regarded as the determinat at the one pole, continues through other determinants in the chain, with the determined at the other pole as the sensory acquaintance, we may say that we know the external fact. When we say that we know the number “z,” all that we mean by it is that we know a number of relations that it has with other real or imaginary numbers. An object is said to be known when we know some of its relations in a variable or invariable order with other relational complexes. It is not given to us that we should know any entity whatsoever in all possible relations, and we should have to be content if any entity or complex is given to us in at least some definite relations with other entities or relational complexes. Knowledge implies the knowledge of relations. Even a sensory impression may be said to be known only so far as its relations with other things-are known. A thing is nothing but a complex of relations. The question about the possible relatum will be taken up in due course. According to the explanation of knowledge given here, it will be seen that even what is called a direct acquaintance and direct experience is in fact only a mediated experience where the terms in the middle are merely jumped over and we have a direct passage from the determinants to the awareness, and vice versa. Awareness of relations may be regarded as the particular mode of the passage of the mind from one term to another or from one item of experience to another. But are awareness of relation and the relation the same? Or do relations exist externally outside the mind? If they do exist, what must be their nature? The position that I have to take is that relations exist as ultimate facts, but their knowledge as imparted to us is through a relation of translated emergence. Since relations are admitted and relation of relations also admitted, and it is also admitted that we have knowledge only of relations, it will be absurd to ask if we can know any relation as it may exist outside of us without any further relation. Knowledge is possible only in the possibility of relational structures emergent from the mind-complex. No single relation per se can yield an acquaintance of it, for acquaintance itself consists in the emergence of certain relations as a qualitative fact in and through a relational structure, which may remain implicitly as the basis of it, but which can be made more and more explicit by a process which can be designated as deliberation. The traditional classification of logical propositions shows that the structure of knowledge consists in relations. When a particular relation is said to be known between A and B, the relation becomes explicit and the terms remain implicit; but all the same, the terms are relational complexes, out of which a particular relation emerges as a qualitative fact, which is commonly designated as acquaintance. The qualitative nature of a fact is nothing but the emergence of one or more relations from relational complexes. When the relational complexes become extremely implicit, we have an instance of abstract logic or Mathematics where direct experience is at its minimum. Since only relational emergents arising in and through relational complexes which are constituents of mind-complex can reveal themselves in acquaintance, knowledge of relational determinants in the external order or in the other mind-complexes can only be through a co-variant order of emergence. Relational complexes or relations existing in external order are designated as relational determinants, as distinguished from our awareness of relations. If we remember that relations can only be known when they beome emergent in the mind-complex, the fear of the vicious infinite vanishes. Relations may become emergent through successive series of other relations or of relational determinants of different orders, and the whole process of such a connected series of mediation may be there without being emergent, in which case we can have no direct acquaintance of them, though we may be indirectly aware of them only as co-variant terms of determinants. Relational emergents of the mind-complex may thus be regarded as the function of other relational determinants of one or more different orders. Relational determinants may in their turn be emergents from other determinant complexes; but they cannot be known since only relational emergents of the mind-complex show themselves in acquaintance. The so-called revelation in knowledge is nothing but the emergence of relations in and through relational complexes. A question here naturally arises whether there are any relata. This is a difficult question. Since relations can only arise in and through relational complexes, we have no experience of relations without there being any relata. But what may be the ultimate nature of relational determinants as apart from all relational emergents must remain for us doubtful. If there are such ultimate relata or terms of reference, relations must be interwoven in their very nature and structure. Thus there is no position where we can get to ultimate terms without involving relations. Even the assertion of the identity of any ultimate term involves the relation of identity; and without asserting the proposition that an ultimate term is what it is, we cannot refer to it even in the most indirect manner. From an analysis of our experience we know that relations may behave as emergent qualities and may thus behave as relata to other relations. The question, therefore, regarding relata and relations becomes only a relative one; and it may be admissible to think that there are ultimate relational determinants which behave among themselves both as the relata and relations. Our ultimate starting-point must therefore be with relations that are determinants. An analysis of our awareness of relation also shows that it consists in the passage of the mind from certain relational complexes to certain others. Such a passage may be designated as a movement of determination. Determination thus is the very nature of relations and is nothing extraneous to it. The world as such is a big mathematical equation in which most of the relations have not taken an emergent form in the mind-complex. The world that we can know is by its very nature only a small fraction of the world that is. Howsoever our knowledge may advance, it has to be admitted that there is always a limit both as regards scope and extent and as regards the ultimate levels, beyond which relational determinants must remain wholly unknown. The limit is the limit of the emergent mind-complex. Relations, in our view, are both external and internal. When they contribute to the projection of an emergent they are internal, and when they do not they are external. In some systems of modern philosophy, space-time has been regarded as the ultimate original in nature. But, in our view, since space-time also is a, relational whole, having definite properties of its own, there must be some level of which it is a product. That level is the level of our ultimate relational terms. I have intentionally used the term “product” in this connexion, as I do not at the present time feel sure whether the space-time has for its component or constituent the ultimate relational terms. When a product is a resultant of some elements, such elements may be said to be components of the latter. But when the product is an emergent fact, the elements that led to its projection may be said to be its constituents. But it seems to me quite possible that it will be gratuitous to suppose that all the determinants in the space-time structure should be emergible in the mind-complex. The mind-complex acts in harmony with our sense-organs and, as such, with the so-called matter. If there is any definite type of space-time structure which is not co-terminous with mass or matter, it is quite possible that we may not have any knowledge of it. Since space-time structure is a relational whole and since mass and force are ultimately reducible to it, the existence of force as a separate determinant cannot be admitted. The force that appears to our mind is only an emergent fact, the datum of which has to be sought in the relational field. Space-time structure being a relational whole, slices taken from it for any consideration must be of a purely relative nature. The space-time structure being the ultimate experiential basis of all emergents, at least some of its characters continue through the series of emergents up to the mind-complex. This explains the fact why mind starts with some vague notions of space-time, which get more and more explicit with training and the history of experiences. When a relational complex leads to the projection of another relational complex, such that only some of its constituent characters are manifest in the latter and the latter has some new characters associated with it, we would call the latter an emergent of the former. It thus appears that in all cases of emergents there is, on the one hand, some loss of old characters, and, on the other, some gain in the formation of new ones; and the new ones are not explainable in terms of the old ones as a resultant of them. Thus the protons, neutrons, electrons and the ions are some of the fairly ultimate facts of the order of matter, the phenomena of which as protons are emergents in the mind-complex and the nature of the determinants of which is being discovered by the mind through complex spatio-temporal relationships of waves, corpuscles and the like. The protons, electrons and the ions are the constituents of all inorganic and organic substances—in fact, of the entire material world. The properties of different inorganic substances are due to the different spatio-temporal structure and the protonelectronic fields in them. These properties, which entitle them to their special existence as different elements, are emergent facts in consonance with our general principle of emergence. But the relational fields of these relational complexes are such that there is no specification and division of functions in them, so that the only ways of their working are in inter-molecular and inter-atomic directions, There is no selective action in them -and no effort to retain their persistency or recover damages wrought on them by environmental conflict by any functional modes. They are thus not true individuals, though in a general sense electrons or protons—though constituted as a commingling point of various relational fields—may, for explanatory purposes, be taken as individual wholes. It is only when we come to life that we come to the peculiar situation where a piece of structural matter distinguishes itself from the rest of the material world by its selective action, effort to persist, attempts at repairing damages and by a peculiar phenomenon, technically called behaviour, and reproduction. In the field of matter, some distant resemblance to selective action in living organisms can be traced in the peculiar responsive action of colloids to ions. Life, whatever it may be, manufactures the material stuff suited for its manifestation by itself from other organic and inorganic substances in a manner and to the extent that no laboratory chemist can ever hope to do. As life advances from the vegetable to the animal and from the lower animals to the highest, the human, we have a gradual advance of a multifold differentiation of functions and activities which all work in a selective harmonious manner leading to the development of the body and the reproduction of similar bodies in it in endless series. In multi-cellular animals, each cell possesses the characteristic of an independent living being and yet merely in the presence and association with other fellow-cells an entirely different individual, the animal, is projected as an emergent. Here we have a relational complex which is of an entirely different order from the relational complexes in the material order. Here we have two emergents, the life-process-complex, and the body-complex, and though body-complex is the basis of the emergent life, the body-complex is itself also an emergent of the life-process-complex. Neither of them can be said to be prior to the other. We have here a peculiar instance of two relational complexes of a different order, mutually determining each other, just as we have in man the mind-complex, determining the life-process-complex and the body-complex. No instance of this order is available in any of the lower levels. It may well be supposed that the crude beginnings of mind-complex must have begun at least with the unicellular animals. The inter-relation of the relational processes subsisting between the relational complexes, mind, the structure of the body, life-functions and the environment, cannot be considered separately except as an abstraction. They are all in one, and one in all. The different constituents that compose the living man are such that each co-operates towards the emergence of other forms in definite directions. We have already noted that in the case of man the presence of other mind-complexes is an important factor towards the development of the mental life in various grades of social life uniting the past, the present and the future. It is impossible for me now to do justice to the many problems that are associated with a study of the biological field, which are not only extremely interesting but which could have thrown a flood of light on the elucidation of the above view. One or two points may be cursorily touched. The distinguishing feature of life is that here the relational modes are of a dynamic nature, such that the reality or existence of any particular mode is dependent on other modes of a different order and vice versa. We have here a situation in which a particular relation-mode or function does not exist per se but through others, and there is thus a mutual dependence of such a nature that it is impossible to start with any one of them as being prior to the other. We have here a circle of revolutions in which any point can be regarded either as the first or as the last. Yet the first is in the last and the last is in the first. If this relationship is such in life, it is still more so with regard to the flowing activity of the mind-complex, which is absolutely unrepresentable by any terms of physical notation, which behaves as an integrated growing whole and yet keeps its co-variant relations with life-processes, the body and the environment. Another point is that even the cellular membrane has a special selective action which attains its highest evolution and development in instinct and human intelligence. The selective action in the case of all animals beginning with the uni-cellular is to be found in the peculiar phenomenon called behaviour, which is the registration in an unknown manner of past experiences. This peculiar phenomenon of behaviour serves to destroy the barrier of time and makes the past, present and the future coalesce at any given instant, and thus starts the history of the individual as personality. In the lower grades of life where the behavour of the individual animal is largely under the control of the body-complex, the term personality may not suitably be used. But as the mind emerges out of the body and begins to assert itself in its spontaneous existence though carrying with it the peculiar body-emergents as appetitive functions, begins to show itself as a true individual, the integrated history of which, having risen above the appetitive functions, begins to reveal itself in accordance with a selective purpose, which is its own emergent as value. The appetitive functions here do not lose their existence but have a transmuted modification in consonance with the value-sense. Here the biological tendencies are not destroyed but their potency, and indeed the potency of the whole life-history, converges towards the achievement of the self-emergent purpose, the value. There is thus here a new ordering of the old existent states of previous history producing by their harmony, contentment and blissfulness associated with the progressive march of the higher man. In the lower order the conflicts between the animal and the environment are annulled by the life-process itself in a very naturalistic manner. With the evolution of mind, mental conflicts of different orders arise through our intercourse with other minds. Such conflicts are natural and obvious; and the life-process instead of annulling them often increases them. But as a new selective purpose as value emerges in man, he sets his house in order. The integrated history behaves as a person and the conflicts are annulled and the whole history becomes a history of self-realisation in the light of the value. Where the emergent value cannot exert itself as the real and constant selective purpose of the man but is in conflict with the biological selective purpose and only inconstantly shows its supremacy from time to time, we have the picture of the ordinary struggling man. The selective action associated with life introduces us to a relational complex, which deals with purpose. The idea of purpose must be conceived as a relational order that makes for the persistence of itself by introducing only such relations into itself as are contributory to its existence and growth. When we say that the world has a purpose, we only mean that it is contributory to our being and development. To say that the entire universe is purposive is probably an exaggeration. Only those relational orders and complexes which are contributory to life may be regarded as fulfilling the purpose of life. There may exist many types of relational complexes which originate in their own law, but which are not contributory to the purpose of life. Thus, if a fragment of the world is purposeful, there is probably another fragment of it which is purposeless. When the mind emerges from the biological basis and feels itself in its integrated history as a self-subsisting unity of relational complexes in commerce with other minds, which being contributory to its development may be felt as its constituent, a new non-biological purpose arises, the whole field of vision of which is raised above the biological level. Minds separately chained to bodies can be held together as consitutents only through loye. Love is thus the fundamental non-biological relationship which can cement together in a common goal of higher relationship all minds of the past, the present and the future. Such a possibility cannot happen unless and until the apperception of value as a self-emergent purpose of the mind-life is enthroned in the dominating position of a queen. The one important fact is that the mind-complex should have such an independent existence that it may transmute the biological tendencies (used in a very wide sense) to its own order under the guidance of the emergent value-forms. When there is a beginning of it we have the beginning of saintliness. Our process, therefore, is not a process of mental annihilation but a richer process of mental growth, where mind assumes its true role of an emergent reality linked to the body as its basis but leading a life which is entirely its own. The emergent orms of value may appear as the beautiful, the good, the realisation in knowledge, the realisation in will, the realisation in higher non-biological emotions turning towards an apex as God or in any other form. The treatment of the emergent forms of value is a very wide subject by itself, and cannot be treated in the present paper. The true God is not the God as the architect of the universe, nor the God who tides over our economic difficulties or panders to our vanity by fulfilling our wishes, but it is the God who emerges within in and through our value-sense, pulling us up in and through the emergent ideals and with whom I may feel myself to be united in the deepest bonds of love. The dominance of value in all its forms pre-supposes love, for it is the love for the ideal that leads us to forget our biological encumbrances. Love is to be distinguished from passion by the fact that while the latter is initiated biologically, the former is initiated from a devotedness to the ideal. When a consuming love of this description is once generated, man is raised to Godhood and God to man. A Study of Patawjali. Calcutta University Press. Yoga Philosophy and its Relation to other Systems of Thought. Calcutta University Press. Yoga as Philosophy and Religion. Kegan Paul (London). Hindu Mysticism. Open Court (Chicago). Indian Idealism. Cambridge University Press. History of Indian Philosophy, Five volumes, four of which are already published by the Cambridge University Press.</p>
+<p>UNKNOWN by D. M. DATTA Born in East Bengal (Mymensingh) in 1898. Educated in Assam and Bengal, graduated from Calcutta University and received special training in Indian and Western Philosophy at the University College of Calcutta under the orthodox Pandits and University professors. After passing M.A. in 1921 did social work in villages for the education of girls and backward classes, and the production of Khadi (hand-spun and hand-woven cloth) for which received special training in the ASsrama of Mahatma Gandhi at Sabarmati. Resuming academic work, worked as senior Research Fellow at the Indian Institute of Philosophy, Amalner, Bombay (1924-25), held Basu Mallik Chair of Indian Philosophy under National Council of Education, Jadabpur, Calcutta (1925-28). Since then at Patna College, as Asst. Professor and then Professor of Philosophy, in Patna, Bihar. KNOWLEDGE, REALITY AND THE</p>
+<p>UNKNOWN</p>
+<p>I. THE FUNCTION OF PHILOSOPHY There is a good deal of controversy now-a-days about the function and utility of philosophy. The best way of settling such issues, it appears to me, is to consult the long history of philosophy and the lives of the great philosophers of different times and places. If we do so, we cannot fail to notice the salient</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0287.jpg" alt="Page 287 of the scan: a picture, a plate or a page with little text." loading="lazy" width="543" height="772">
+<figcaption><strong>Scan page 287.</strong> Page 287 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0289.jpg" alt="Page 289 of the scan: a picture, a plate or a page with little text." loading="lazy" width="543" height="772">
+<figcaption><strong>Scan page 289.</strong> Page 289 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 252–289 of the <a href="https://archive.org/details/dli.ernet.205490">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p252-1">
+<p>1The sorts of questions that I used to answer are as follows. These questions and answers are collected from a daily newspaper of 1894, a copy of which I have been able to preserve. Q. What is the relation between knowledge and devotion? A. It is through knowledge that devotion springs. Q. What is the nature of God? A. He is a spiritual illumination which&#160;<a class="footnote-backref" href="#fnref:p252-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="pursuit-of-truth-through-doubt-and-belief.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 11. PURSUIT OF TRUTH THROUGH DOUBT AND BELIEF">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+11. PURSUIT OF TRUTH THROUGH DOUBT AND BELIEF
+</div>
+</div>
+</a>
+<a href="knowledge-reality-and-the-unknown.html" class="md-footer__link md-footer__link--next" aria-label="Next: 13. KNOWLEDGE, REALITY AND THE UNKNOWN">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+13. KNOWLEDGE, REALITY AND THE UNKNOWN
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

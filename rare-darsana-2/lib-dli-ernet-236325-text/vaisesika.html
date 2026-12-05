@@ -1,0 +1,578 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-dli-ernet-236325-text/vaisesika.html">
+<link rel="prev" href="nyaya.html">
+<link rel="next" href="samkhya.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=bcf0ac274d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. VAISESIKA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-vaisesika" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. VAISESIKA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Philosophical Foundations Of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="philosophical-foundations-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+PHILOSOPHICAL FOUNDATIONS OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. NYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. VAISESIKA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="vaisesika.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. VAISESIKA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-vaisesika" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 VAISESIKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="samkhya.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SAMKHYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. YOGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mimamsa.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. MIMAMSA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kasmir-saivism.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. KASMIR SAIVISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bibliography-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIBLIOGRAPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="glossary.html" class="md-nav__link">
+<span class="md-ellipsis">
+GLOSSARY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-vaisesika" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 VAISESIKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-vaisesika">Chapter 2: VAISESIKA<a class="headerlink" href="#chapter-2-vaisesika" title="Permanent link">&para;</a></h1>
+<h2 id="21-vaisesika">2.1 VAISESIKA<a class="headerlink" href="#21-vaisesika" title="Permanent link">&para;</a></h2>
+<p>other teachings is best illustrated by the classic example of the post and the thief. If we see a tall object in front of us when walking in the twilight, a doubt arises in our mind as to whether the tall object is a post or a thief, and because of this uncertainty we suffer from fear. This is due to the fact that we see only the common property of tallness which belongs to both post and thief. If we had knowledge of the properties which distinguish a post from a thief, there would be no doubt, and, consequently, no suffering of fear. The same condition obtains in regard to all objects in the world around us. When we have knowledge of the distinguishing characteristics of the reality, objects of perception will no longer awaken within us the feeling of attraction or aversion which is the source of all misery. This is why the teachings that reveal to us knowledge of this sort are called Vaisesika. ~</p>
+<p>The founder of the Vaisesika was Kanada, also known as Kanabhuj or Kanabhaksa. These names are merely descriptive of his accomplishment, for his real name appears to have been KaSyapa. The name Kanada is derived from kana, ‘‘atom.”’ and ad, “‘to eat,’’ literally, the “atom-eater.” He is so named because he resolved reality to its smallest possible division, which is called anu in Sanskrit and commonly translated as “atom.”</p>
+<p>The system has also been called Auliika which comes from uliika, “owl.” This name is said to be descriptive of Kanada’s habit of meditating all day and seeking his food during the night like an owl. It is the common practice of yogis to sleep by day and practise by night; so it is quite possible that Kanada followed this routine of living.</p>
+<p>Kanada is not the originator of these teachings, for they have existed in the minds of the enlightened ones from time immemorial; however, he is credited with having given us the first systematic account of them. There is little available historical information on the personal life of Kanada, and there is much speculation as to when he actually lived. The weight of authority places him in the third century B.c.</p>
+<p>PURPOSE</p>
+<p>The purpose of the Vaisestkasiitra is best understood from the story of how it happened to be written. It is told that in times past a group of worthy disciples desiring to throw off the cloak of suffering that shrouds human existence entered the first stage of self-culture known as Hearing (Sravana), which means to acquire information or understanding by merely listening to the teachings of the sacred writings. These are the various Srutis (Vedas or revealed knowledge), Smritis (traditional knowledge, such as the philosophical teachings), Itihdsas (historical literature), and Puranas (teachings of the origin of the universe). After an exhaustive search, they concluded that the fundamental means of escape from human bondage was to attain a direct vision of the reality of the Self. With the need further to elaborate their faith, they entered upon the second stage of self-culture, called Manana, which consists of discriminative understanding, rather than simple belief. With this purpose in mind, they approached the renowned sage, Kanada, beseeching him to reveal to them rationally the means by which they could attain Self-Realization, and thereby be forever released from the coil of mortality. In response to their sincere desire to know the path which leads to Self-Realization, Kanada, full of compassion, set forth the true nature of reality. His treatise, the Vassesikastira, is frequently called a MoksaSastra, because it teaches the doctrine of liberation ; and because it also teaches that Self-Knowledge and Self-Realization are the means of attaining liberation (Moksa), it is sometimes called an Adhyatmasastra, “treatise about the Supreme Spirit.”</p>
+<p>Liberation (Moksa) cannot be attained by the cessation of pain alone, for there is still the memory (Samskara) of past pain and the ever present potentiality (Adrsta) of future pain. This potentiality is the resultant energy abiding in the soul as potential energy in consequence of previous action. This is said to be the cause of all suffering, because it urges the Real Self to seek or avoid the illusive phantoms of worldly existence. It is possible to neutralize this resultant energy by the practice of Yoga, the third stage of self-culture. But the prime prerequisite is claimed to be an intellectual insight into the true nature of reality.</p>
+<p>SCOPE</p>
+<p>The VaiSesika accepts the universe as it is found extended in space and changing in time, displaying a medley of sounds, colours and forms of the phenomenal world. By the process of reason it organizes this chaotic mass into a coherent and intelligible whole, and exhibits a system that sets forth the cosmic plan which shows the interrelation of all its parts into a synthetic whole, operating with such perfection that its very conception is spiritually exhilarating.</p>
+<p>The criterion of truth is the correspondence between the subjective world of thought and the objective world of form. Reality is pervaded by existence ; therefore, to be real is to exist, and to exist is to be knowable; so when there is perfect harmony between the inner and outer world, the truth of reality is said to cast its light.</p>
+<p>As a system of philosophical thought, the Vaisesika is intended only for those interested in the phenomenal world as it pertains to the fulfilment of life’s purpose. The principal question the VaiSesika endeavours. to answer is ‘“‘What are the basic realities of nature?” There is no desire to indulge in intellectual speculations about the origin of things, but only to seek the practical means of philosophical insight. The sole interest is to analyse and synthesize the world of experience, striving to explain rationally the true nature of things.</p>
+<p>Kanada reduces this objective world of infinite variety to nine ultimate realities, beyond which the mind cannot go and without which the objective world could not exist. He removes the illusions of life and lifts the veil of mystery from all forms, leaving reality naked in all its simplicity and beauty. As yarn is shown to be the reality of cloth which is only the appearance of a new form, Kanada discloses the reality behind all the objects of experience, the concepts of thoughts, and all the movement of heavenly bodies. He reveals the workings of the invisible forces of nature and indelibly imprints upon the mind that the diversity of forms is nothing but a reflection of the nine basic realities which, if realized, will enable us to attain the goal of absolute freedem.</p>
+<p>The method of observation by which the characteristics of the nine Eternal Realities can be known is stated in the VatSesikasiitra, as follows</p>
+<p>“The Supreme Good [results] from’ the knowledge, produced by a particular dharma, of the essence of the Predicables [Pad&amp;rthas], Substance [Dravya], Attribute [Guna], Action [Karma], Genus [Samanya], Species [Visesa], and Combination [Samavaya], by means of their resemblances and differences.’’*</p>
+<p>Kanada then shows that Attribute, Action, Genus, and Species exist because of their combination with Substance (Dravya), in which they inhere, These can no more exist without Substance (Dravya) than a shadow can exist without its substance, for they are not reéalities; therefore, they must inhere in something in order to manifest. In the same manner, Combination is shown to be inseparably connected with Substance (Dravya); as heat is associated with fire, one cannot exist without the other. Finally, Substance (Dravya) is shown to be the foundation of the universe and is resolved into the nine Eternal Realities.</p>
+<p>In the teachings of the Vaisesika are to be found references to the laws which have served as the means of all ancient knowledge of the composition and transformation of substances, the action of forces on moving bodies, and the sciences dealing with heat, light, sound, electricity, and magnetism. Even the bases for ethics, sociology, and psychology are intimated ; but it is beyond the scope of this volume to point out the philosophical foundations for these subjects.</p>
+<p>PHILOSOPHY</p>
+<p>The nine Eternal Realities according to the VatSesikasitra are</p>
+<p>“Earth (Prthivi], Water [Apas], Fire [Tejas], Air [Vayu], Ether [Akasa], Time [K4la], Space [Dik], Soul [Atman], and Mind [Manas] (are) the only Substances [Dravyas].’”?</p>
+<p>1Vaisesihashiva, i, I, 4. Sibid, i, I, 5.</p>
+<p>The following discussion will show why the early teachers found it necessary to postulate these nine ultimate realities and no others in order to account for all known phenomena of Nature.</p>
+<p>Paramdanus</p>
+<p>The first four Eternal Realities, Earth, Water, Fire, and Air, are considered together under the term Paramanus, which are the ultimate elements out of which they are composed. Paramanu is a Sanskrit term composed of anu, meaning that beyond which there can be no division, and the superlative prefix parama ; therefore, the term means the smallest possible division of matter, beyond which further division is impossible, or that whole which has no parts. The word has been translated into English as “atom” which does not give precisely the same meaning as Atom is understood to-day ; however, if the definition as given to Anu is held in mind, no harm will be done in using the term “Atom.”</p>
+<p>Logical necessity showed the ancient thinkers that it was not plausible to go beyond the concept of Anu, otherwise a small thing, such as a grain of rice, would be of the same dimension as a large thing, such as Mount Everest ; for both of them would possess an infinite number of parts. And since by logic it is impossible for something to come out of nothing, it was necessary to stop with some existent Reality; so the logical concept of Paramanus was postulated. By definition it is without parts, which means that it was not produced, and cannot be destroyed, since destruction involves the separation of parts; therefore, it is eternal. For the same reason it has no magnitude ; therefore, it does not occupy any space and has no inside or outside. It is super-sensible, that is, transcendental in the same way that light is beyond the range of smell; therefore, it can be conceived only by the mind.</p>
+<p>We do not doubt the actual existence of sensible matter of the objective world, for its very persistence. establishes its existence. The fact that it is something apart from ourselves is proved from the fact that it does not yield to our influence as do ideas and thoughts of the mental world which we can call into being and banish at our will. The objective world is observed only when we come in relation to it, and it reveals the same forms to everyone, as for example, when everyone reports the same form on the observation of a chair ; while the inner forms of ideas and thoughts of the subjective world cannot be observed by others; for example, only one individual can see a dream. If, then, the sensible world exists, it must be made of Paramanus, which are the logical ultimates of all things.</p>
+<p>The emptiness of matter has been proved to-day by our own scientists employing Western methods. They have been able to show us that a block of marble contains more space than it does solid substance. This has been established from the fact that all mass is composed of atoms, that is, the smallest possible division of particles, which physicists have found to be nothing but a microcosmic reproduction of the macrocosm; for each atom contains a nucleus called a proton analogous to our sun, and around this nucleus revolve what are called electrons corresponding to our celestial bodies. The distances between the proton and constituents of an atom are proportionately the same as between the sun and the planets of our solar system.</p>
+<p>There are logical reasons, also, why all sensible matter must contain space. The fact that all mass is capable of being compressed means, by definition, that its parts must be apart in order to be pressed more closely together ; for if its parts were contiguous, it would be solid, which, by definition, is that without an internal cavity, therefore, incapable of being compressed. Then, too, mass must be porous in order to be operated upon by heat, which is said to penetrate the substance in order to produce a transformation. To penetrate means to enter into, which is impossible of a solid thing. Then, too, all mass has magnitude, which is defined as the capacity to increase or decrease, which is impossible of things that are solid.</p>
+<p>If all sensible matter did not contain empty space, we could not accept the axiom that the Universe is pervaded by some cosmic force or power, whether it be called God or Nature. All religions, beliefs, and philosophies are in accord that this cosmic force or power is omnipresent, that is, pervading all space and manifesting itself in all things. If the objective world of diversified forms known to our senses is to be pervaded by this cosmic force, it means that all sensible matter cannot be composed of hard, solid particles of extended matter with magnitude so related as not to have any intervening space. If this were the case, it would be impossible for all sensible matter to be pervaded, which is a principle universally accepted.</p>
+<p>If science has shown us that matter is merely an extension of the invisible, the question arises, how can something of magnitude be produced from something without magnitude ? This can best be illustrated by an example from mathematics, which deals in the realms of abstraction. Through a process of logical reason in the analysis of matter, we arrive at a place beyond which further division would involve us in the fallacy of regressus ad infinitum, which no reasonable person can admit. This ultimate position is designated a point, which is defined as that which has neither parts nor extent, but position only ; therefore, it can be considered only from its position, which is a stress in the universal, all-pervading cosmic force out of which all things come. As such, it occupies no space, has no inside or outside; having no parts, it is not produced and cannot be destroyed, which involves the separation of parts; therefore, it is eternal, and it has no magnitude, that is, no length, breadth, or thickness. This positional reality is what is meant by the Sanskrit word Anu and the superlative of the term, Paramanu.</p>
+<p>If, at least, two points (anus) associate themselves in such a manner as to combine along a common axis, the resultant effect is classified as a binary or a form consisting of two variables. This form is described as a line which is defined as a series of related positions or association of points so co-ordinated to have a single axis. In Sanskrit this binary form is known as a Dvyanuka, and is described as having extended position with length and breadth, but no thickness.</p>
+<p>To produce the third element of thickness necessary for the creation of all visible phenomena having magnitude, it is necessary for, at least, three lines to associate themselves in such a manner that they will combine to form an integral whole, operating and functioning as a single system. This system is technically classified as a ternary form, that is a rational, integral, homogeneous function of a set of three variables. In Sanskrit it is designated as a Tryanuka‘or Trasarenu. To produce this form, three lines must remain apart and relate themselves on different planes so as not to form a more extended line, e.g. In this manner they produce an independent unit, operating as a separate system with its own sphere of influence apart from the individual points from which it is made. This combination of lines gives thickness to the former unit having only length and breadth, and thus produces all visible forms known to us in the objective world, varying only in the degree of intensity of the association forming either vaporous clouds or a glittering diamond.</p>
+<p>In this manner, all the objects of the phenomenal world are produced. So, in the last analysis, everything is but an appearance of an intangible reality ; that appearance is the magnitude called mass, which is only a means of measurement and not an actual reality. These new forms act independently from their fundamental constituent parts in the same way that a gyroscope exerts its own influence when it is operating.</p>
+<p>The paramanus are super-sensible, that is, they are beyond the range of sense perception in the same way that all flavours are beyond the range of smell. Therefore, they cannot be classified according to such standards as weight, measure, shape, size, and such means that are customarily used. Their existence is known only by the manifestation of the attributes which inhere in them ; therefore, they must be classified accordingly. There are certain attributes which they all have in common; for instance, when they are so associated to produce the various forms of the objective world, they are all-impenetrable, therefore, this attribute is called one of their General Qualities (SAmanya Guna). But knowledge of General Qualities which are common to all things of magnitude does not enable us to isolate and comprehend the ultimate variables out of which all things are produced.</p>
+<p>The fact that there is a diversity of forms assures us that there must be several different kinds of ultimate Paramanus ; otherwise, everything would be of the same nature, varying only in form, such as the infinite variety of pottery forms that can be made out of clay. The fact that we perceive things that are made of gold means there must be another material cause. These different kinds of materials out of which things are made have attributes which distinguish them one from another, and these attributes are so intimately associated with their substance that their removal means the absence of their substance. For example, if the attribute of being golden is removed from a gold chain, there can be no chain, for gold is the substance of golden. Attributes of this description are termed Special Properties (Visesds), that is, those qualities which are so inalienably associated with their substance that they cannot be removed without altering the nature of the substance in which they inhere. Therefore, it is by the Special Qualities (ViSesas) that the Paramanus must be classified. There are only four which we can use, namely : 1. Odour (Gandha)</p>
+<p>2. Flavour (Rasa)</p>
+<p>3. Form (Rtpa)</p>
+<p>4. Touch (Spar§&#36;a)</p>
+<p>By means of these four Special Properties (ViSesas) the Paramanus can be classified and in no other way, for these qualities alone show the essential difference between the Paramanus. These four qualities as attributes cannot manifest themselves without a substance, and since they are essentially and basicly different, the substance with which they are inalienably associated must likewise be different. Therefore, to classify the different kind of substances it is necessary to find</p>
+<p>1. That form of matter from which odour (Gandha) cannot be eliminated.</p>
+<p>2. That form of matter from which flavour (Rasa) cannot be eliminated..</p>
+<p>3. That form of matter from which form (Riipa) cannot be eliminated.</p>
+<p>4. That form of matter from which touch (SparSa) cannot be eliminated.</p>
+<p>is a technical term generally translated as Touch, and used to mean the sense of fokag as the impression left on the consciousness rather than its tactual meaning. 1S e As, for example, one is touched by an act of kindness. \~ An examination of the objective world will clearly show us that there are certain forms of matter with which these four Special Properties (ViSess) are so closely allied that, if the quality is removed, that particular form of matter can no longer obtain, in the same way that the removal of fragrance from perfume destroys perfume which is, by definition, a substance with an agreeable odour; and the removal of wetness from water, destroys water, which is wet by its very nature. In each case there is some form of extended matter which is the means by which each particular quality is enabled to manifest. In Sanskrit they have been technically called Prthivi (Earth), Apas (Water), Tejas (Fire), and Vayu (Air). They are collectively called Bhiitas in Sanskrit, “that which has been,” and are considered as compound and produced forms of matter. Only the Paramanus are considered real because they are self-subsisting and unproduced. They may be classified as follows</p>
+<p>1. The Paramanus which originate odour.</p>
+<p>2. The Paramanus which originate flavour.</p>
+<p>3. The Paramanus which originate form.</p>
+<p>4. The Paramanus which originate touch.</p>
+<p>This classification does not mean that several of these Special Properties (ViSesas) cannot manifest themselves in a single form of matter; but only that each class of matter has one Special Property (ViSesa) which cannot be removed without bringing about a radical change in the nature of that particular form of matter.</p>
+<p>The different classes of matter are described as follows</p>
+<p>“Earth [Prthivi] possesses odour [Gandha], Flavour [Rasa], Form [Ripa], Touch [Sparga].”’</p>
+<p>“Water [Apas] possesses Flavour [Rasa], Form [Riipa], and Touch (Sparga] and is fluid and viscid.”</p>
+<p>“Fire possesses Form [Ripa] and Touch [SparSa].”’</p>
+<p>“Air [Vayu] possesses Touch [Spar&#36;a].’”’?</p>
+<p>The classification of these categories shows that the range of each succeeding one is wider and more subtle than the preceding one. This is best illustrated by a concrete example</p>
+<p>1. An apple has odour, flavour, form and touch.</p>
+<p>2. A glass of water has flavour, form and touch, but no odour.</p>
+<p>3. A flame has form and touch, but no odour or flavour.</p>
+<p>4. A gust of air has touch, but no odour, flavour or form. This means that the element Air must be more subtle than the element Earth, for Air is able to pervade Earth as seen from the fact that Earth has Touch; but Earth does not pervade Air, which has only Touch.<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">1</a></sup></p>
+<p>These four categories of matter make themselves known to us by means of special senses which must be made from the same essential ingredients. The truth of this is based on the principle that the material cause can be found in the effect ; for example, a cotton blanket must be made out of cotton. We know that each sense is capable of perceiving only one of the Special Properties (ViSesas) ; for example, the eye can see only forms, it can never smell odours or taste flavours, and, similarly, for the other senses. That which a sense is capable of perceiving is determined by that which it is capable of producing ; for example, artificial pressure on the optic nerve produces light, never odours or flavours; the olfactory nerves always produce odours, never light or flavours; the taste buds always produce flavours, never light or odours. To produce these respective qualities means that they are made of the same ingredients ; therefore, the senses are made from the same Paramanus that produce the respective Qualities. Because of this fact, we are able to resolve the entire objective world of sensible matter down to terms of Odour, Flavour, Form, and Touch.</p>
+<p>Since nothing can be found from the unfathomable depths beyond the starry firmament above to the core of this celestial planet bounded by the four directions that is composed of anything besides these four basic Realities, they are considered as the foundation and ultimate constituents of all things in the objective world ‘of sensible matter.</p>
+<p>Akasa</p>
+<p>The fifth Eternal Reality (Dravya) is called Akasa in Sanskrit which is derived from the root kds, ‘‘to be visible, appear, to shine, be brilliant.” Ak&amp;Sa is that in which things appear, that is, the open space of the sky or atmosphere, the Ether.</p>
+<p>In the S#ras Ether is described as follows</p>
+<p>“These (characteristics) are not in Ether [Ak&amp;éa].’”!</p>
+<p>By “these characteristics” is meant, Odour, Flavour, Colour and Touch, the characteristics of Earth, Water, Fire, and Air.</p>
+<p>AkaSa is postulated to account for the universal phenomenon of sound known to all of us. Perhaps it was observed that sound was not included when speaking of the senses. This was due to the fact that the Special Quality sound is not inalienably associated with any of the four Elements Earth, Water, Fire, and Air. Sound can be produced in any of them, but the removal of sound from any of them does not produce any alteration in their essential nature; therefore, another reality must be postulated in which sound can inhere.</p>
+<p>That sound is an objective phenomenon is known from the fact a single sound can be witnessed by several persons as being something ibid, ii, I, 5. apart from themselves, while a ringing in the head is known only to one individual who feels it to be within himself, that is, his sound.</p>
+<p>The existence of Akasa is proved by another reason. It has been shown that all discrete things are produced by Paramanus, which are pure points, when they stand apart, and which form a co-ordinating system of functioning variables ; therefore, there must be some Reality to serve as the medium in which they unite to produce new forms. Ak&amp;éa is postulated to account for this need.</p>
+<p>Akasa must be a continuum which is in touch with all discrete things, that is, all-pervading ; otherwise it would be made out of Paramanus as all other things, which is impossible, for still another medium would have to be postulated, and so on ad infinitum. Since an all-pervading continuum is an absolute logical necessity for the manifestation of discrete things, Akasa must be assumed to be that medium.</p>
+<p>As a continuum, Ak&amp;ga is absolutely continuous and selfsame, i.e., that of which no distinction of content can be affirmed except by reference to something else. Therefore, it is of infinite magnitude, which means that it has no parts, and is, therefore, indestructible and eternal. It is motionless, because it has infinite magnitude, implying that it is a whole without parts ; therefore, it cannot be expanded or contracted, because all movement necessitates the displacement of parts.</p>
+<p>As a continuum, Akga is super-sensible and cannot be perceived, in the same way that the Paramanus cannot be perceived. This is due to the fact that all things are perceived by some form of contrast, which is impossible of a uniform continuum. However, it has a special property, sound, which is perceived by the special sense of hearing when this sense is conditioned by the Akaéa. As the other senses were composed of the same essential ingredients as were the Paramanus which produced the qualities that the special senses perceived, so must the special sense of hearing be essentially the same as AkaSa.</p>
+<p>The five Realities thus far discussed are collectively called in Sanskrit Bhitas, ‘‘that which has become,”’ or that out of which all things come, the ultimate essence of Nature.</p>
+<p>Kala</p>
+<p>The sixth Eternal Reality (Dravya) is called Kala in Sanskrit. The etymology of this term is uncertain, but, according to one authority, it is said to come from the root kal, ‘‘to calculate or enumerate,’’ that is, a fixed or right point of time; therefore, Kala is translated as ‘‘Time.” In the S#ras, Time is described as follows</p>
+<p>“ ‘Posterior’ in respect of that which is posterior, ‘simultaneous,’ ‘slow,’ ‘quick,’—such (cognitions) are the marks of Time.’?<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">2</a></sup></p>
+<p>The necessity of another reality arises from the notional ideas of present, past, and future produced by the continual coming and going of all manifest phenomena observed in the objective world of sensible matter. We know that some force must be the cause of this phenomenon, and this force must be something that effects all discrete things from the outside. If this force resided within things, there would be no reason for their mutual relations or for the existence of seasonal changes and other such periodic cycles.</p>
+<p>This force must be all-pervading, for it affects all things:at all times. It cannot be Ak&amp;éa, which is all-pervading, because whenever Akasa comes into special relationship with things, the phenomenon of sound, its special quality, is produced ; but there is no manifestation of sound when the force which produces all change is operating, for no one ever heard the coming of the day and night or the passing of the seasons. These changes do not produce sound ; therefore, the force which effects this orderly sequence of eternal events cannot be Akaga. Still another reason why it cannot be Ak&amp;éa is proved by the phenomenon of silence, which would be impossible, for this force is in contact with all things at all times; therefore, if it were Akasa, having the special quality of sound which is manifested whenever it is in special relationship with things, the universe would be in a constant roar, and there could be no silence in the ethereal realms above. Therefore, this force must have no special quality and must be only in a general relationship with all things.</p>
+<p>It must be agreed then that there is some general principle which is the cause of all movement and which has only a general relation with all things, producing the ideas of present, past, and future. This thing is called Time (Kala). It is a reality because we cannot conceive it to be dependent on anything for its existence.</p>
+<p>Dik</p>
+<p>The seventh Eternal Reality (Dravya) is called Dik in Sanskrit. This word is derived from the root dis, ‘‘to point out, show, exhibit.” It is the direction, the quarter, region, or cardinal point, giving rise to the notions of east, west, north, and south. Space (Dik) is described in the Sivas as follows</p>
+<p>“That which gives rise to such (cognition and usage) as ‘This (is remote, etc.) from this,’/—(the same is) the mark of Space [Dik].’’!</p>
+<p>The necessity for this reality arises from the fact that all things are seen to have an orderly relationship in the course of their movement, that is, they hold a relative position. If some force did not hold things<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">3</a></sup> apart during their career of existence, there could be no orderly succession of periodic events.</p>
+<p>Ak4ga cannot be this force for the same reason that Akasa could not account for the phenomenon of Time (K4la), even though it is all-pervading. Here again, it must be some universal force, all-pervading without a special quality, having only a general relationship with things.</p>
+<p>Kala (Time) cannot be this force, because it must operate in the opposite direction to Kala (Time) ; that is, it must held everything apart in order to enable things to have positional relationship with one another.</p>
+<p>Therefore, a separate principle must be recognized to account for these factors, and this principle is Dik (Space). This term is customarily translated as “Space” which is confusing until the concept intended is clearly grasped. We tend to think of Ether (Akasa) as providing the Space in which things manifest. Dik (Space) has reference to that power or force that holds all discrete things in their respective positions in relation to each other as they appear in Space (Akasa). The difference between Ak&amp;éa, as space, and Dik, as position, is the same as a chandelier and the room in which it hangs. The room provides the space (Ak&amp;ga), and the chain which holds the chandelier suspended in the room is the positional force (Dik). In this manner Dik (Space) holds all things that manifest themselves in the all-pervading continuum, Ak&amp;éa.</p>
+<p>Atman</p>
+<p>The eighth Eternal Reality (Dravya) is called Atman in Sanskrit and is translated as “Soul, Self, Principle of Life and Sensation, or Abstract Individual.”’ Its characteristics given in the Sé#ras are:</p>
+<p>“The ascending life-breath [Prana], the descending life-breath [Apana], the closing of the eye-lids [Nimesa], the opening of the eye-lids [Unmesga], life [Jivana], the movement of the mind [Manogati], and the affections of the other senses [Indriya-antara-vikarah], and also Pleasure [Sukha], Pain [Duhkha], Desire [Iccha], and Volition [Prayatna] are marks (Lingani] (of the existence) of the Soul [Atman].’’!</p>
+<p>The necessity for postulating another reality arises from the universal experience of consciousness which is the property of awareness attributed to all animated things. As a property it can have no independent existence of its own; therefore, it must inhere in something.</p>
+<p>Consciousness cannot be said to be a quality of any one of the seven realities already named. Paramanus cannot be its substance, because it does not manifest in the various productions of Paramanus, Earth, Water, Fire, and Air. Ether (Ak&amp;éa) is ruled out by definition, because sound is the only property of Ether (Akasa). There is no manifestation<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">4</a></sup> of consciousness in the operations of Space (Dik) or Time (K4la) ; therefore, they cannot be its substance.</p>
+<p>As a general rule, consciousness is thought of in connection with the body, but the body cannot be its substance because the body is composed out of the four Bhiitas: Earth, Water, Fire and Air, which we have already shown not to be the substance of consciousness. Some thinkers agree to the fact that consciousness is not a property of the Paramanus, Odour, Flavour, Colour, and Touch, or the Bhitas, Earth, Water, Fire, and Air; but they maintain that when these basic elements of Nature combine and form a new thing, this new thing has special properties of its own. This is true, but it does not apply to the body, because the special property of the new thing is contained in every part of the new thing as well as in the whole. For example, alcohol is not found in the grain from which it is produced ; but once it is produced, the property of intoxication is as much in a drop of alcohol as in an entire bottle. But this is not the case with the body, for it is seen that consciousness is not in the parts separated from the body. Then, too, the property of intoxication endures as long as the alcohol endures ; but this is not the case with the body, for consciousness is gone from the body during states of trance, swoon, and at death. Consciousness does not endure with the body as does colour, a property of the body. Even though colour may change, it is always present so long as the body exists. Some critics urge that consciousness changes to unconsciousness, but this clearly is wrong, because unconsciousness is not a positive quality as are the various shades of colour. Unconsciousness is the want of consciousness. So consciousness must inhere in something else which is intimately associated with the body.</p>
+<p>The body cannot be the substance in which consciousness inheres for still another reason. The body is a created thing, and, therefore, must be made for the purpose of something other than itself, in the same way that an automobile is made for the use of man, for it is impossible for an automobile to use itself. It is as impossible for a thing to use itself as it is for fire to burn fire or water to wet water. Therefore, the mere existence of a body implies there must be something to use it.</p>
+<p>To be conscious is to be aware, which necessitates two things, a subject and an object, or a perceiver and that which is perceived. There is no question about the fact that consciousness exists in the subject and never in the object ; therefore, anything that is an object cannot be the abode of consciousness. It is this very inner feeling that enables us to divide the world into the two large categories of object and subject. Another attribute that is always associated with the subject is volition, which enables it to function ; so anything that serves as an instrument means that it has an agent, and that agent is the subject or perceiver. This perceiver or subject gives us the feeling of being a possessor ; for instance when we say, “‘this is My body’; and it is postulated as the Reality to reconcile these conditions in which consciousness dwells. It is called Atman.</p>
+<p>Since the body can be an object, it cannot be the seat of consciousness which is associated with the subject. For the same reason the senses are ruled out, for they, too, serve as objects as well as instruments of the perceiver. Then, too, the senses are capable of perceiving only a single class of objects, but we have the experience of seeing and tasting an apple; therefore, there must be something which has this manifold perception. The mind is in a similar position, for its ideas and fantasies are objects of consciousness, and it can be directed according to our will. The vital processes of respiration, digestion and assimilation likewise cannot be the seat of consciousness, for through the practice of Yoga we can become aware of them and temporarily suspend them, still remaining conscious.</p>
+<p>Still other facts prove the existence of Atman as the perceiver within us. If there was no permanent substratum in us, memory would not be possible, and we could not have the feeling of self-identity throughout the span of a lifetime. From infancy to old age, we pass through many physical and mental transitions, yet we always feel we are the same individual. Physiologists tell us that the cellular structure of the body is completely renewed every few years. If this is the case, there must be something which remains the same and is apart from that which is changing in the same way that a thread strung through rose-petals remains the same, even though the petals wilt and fall away.</p>
+<p>The existence of the Atman offers the simplest explanation of the most mysterious phenomena of human existence. Other explanations which are merely dogmatic assertions or which are thinly veiled with vague and obscure arguments cannot be accepted by a reasonable person in the presence of such a simple principle. Then, too, no one to date has positively proved the non-existence of Atman ; therefore, it cannot arbitrarily be set aside.</p>
+<p>We cannot disregard the universally accepted teaching of Moral Justice which has been the cornerstone of the most far-reaching and farinfluencing creeds followed by man. The principle of Atman reconciles the dogma that every man will reap according to -what he sows, even beyond the grave. The feeling that we have a soul is inborn in every human being, and the doctrine of Atman affords the simplest and most tenable explanation ; so for the same reason that a man is innocent until he is proved guilty, every man must have a Soul until it is proved to the contrary.</p>
+<p>The plurality of Atmanas (Souls) is established by the variety of status which exist amongst human beings, from rich to poor, ha py to miserable, and ignorant to wise. That the ultimate source of Atman must be one, in the same way as is the universal continuum, Akaéa, is demonstrated by the fact that all pleasure and pain experienced by man throughout the history of time is the same, just as all sound is the same, no matter where or when it is experienced.</p>
+<p>That Atman is a universal, all-pervading reality is seen from the fact that it pervades the body as a whole; therefore, it is infinite in scope, without parts, unproduced, incapable of destruction and, therefore, eternal.</p>
+<p>Consciousness inheres in Atman as Sound inheres in AkaSa, that is, it is not essential to it, for Atman can exist without the manifestation of consciousness, as Akaga can exist without the manifestation of sound. Consciousness appears only when Atman is in special relationship with something.</p>
+<p>Manas</p>
+<p>The ninth and final Eternal Reality (Dravya) is called Manas in Sanskrit. This term is derived from man, ‘‘to think, believe, imagine, suppose, or conjecture.”’ It is translated as “‘mind,’’ and is used in the widest sense of the word, for it is applied to all the mental powers, that is, the intellect, understanding, perception, sense, conscience, and will. It refers to the entire internal organ of perception, the faculty or instrument through which thoughts enter or by which objects affect the Soul (Atman). In the S#ras it is described as follows</p>
+<p>“The appearance and non-appearance of knowledge [Jfiana], on contact of the Soul [Atman] with the senses [Indriyas] and the objects [Arthas] are the marks (of the existence) of the Mind [Manas].’2</p>
+<p>The necessity for postulating this Reality arises from the fact that we observe on occasions that the Atman, which is all-pervading, does not perceive an object even though the object is in contact with the sense-organ which is the instrument of perception by which the Atman perceives. Since the Atman is all-pervading, it can be in contact with all senses at all times; therefore, if the sense-organ is in contact with an object, there can be no reason for its lack of perception, unless the Atman needs another instrument with which it can come in contact with the respective senses. This phenomenon of non-perception is a common occurrence, especially when we are deeply absorbed ; therefore, the Reality of Manas (Mind) is postulated to explain this everyday experience.</p>
+<p>The existence of Manas (Mind) is clearly shown from the fact that we can perceive only one thing at a time, and can never have a simultaneous perception of several objects, nor can we taste and smell an object at the same time. Such a phenomenon should be possible if there was a direct contact between the all-pervading Atman and the sense-organs, for, being all-pervading, there is no reason why it should<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">5</a></sup> not receive impressions from all the senses at once. Since the Atman does not and since we know that all perceptions are in succession, there must be an intermediate instrument, the Manas (Mind).</p>
+<p>That the Atman can perceive objects only by means of some instrument of perception is seen from the need of the five sense-organs, which reveal the objects of the external world to the Atman. We know that the Atman perceives objects of the subjective or internal world in the nature of ideas, thoughts, and feelings; therefore, since its nature is to use an instrument for perceiving objects, and since each sense-organ is capable of perceiving only its own class of objects, there must be a sense-organ different from the sense-organs of smell, taste, sight, feeling, and hearing in order for the Atman to perceive this new class of objects, ideas, thoughts, and feelings ; for it would not be reasonable for this to be the single exception ; therefore, the Manas (Mind) is this instrument.</p>
+<p>There is yet another need for some kind of an instrument. The phenomenon of forgetting is a common experience, and so is the phenomenon of remembering. This means that an object which was previously in the presence of the Atman has passed out of the realm of consciousness; and at another time, the Atman has recalled this object or impression that is brought back into the field of consciousness. In other words, the Atman has had to make use of an instrument which must be postulated to be the Manas (Mind).</p>
+<p>The existence of only one Manas (Mind) is proved by the fact that there can be no simultaneous perceptions, which would be possible if there were several Manansi (Minds) to associate the all-pervading Atman with the respective senses all at the same time.</p>
+<p>The fact that there can be no simultaneous perceptions reveals to us two qualities of Manas (Mind). The first is that it cannot be of infinite magnitude, that is all-pervading, for if this were true, there could be simultaneous perception. If it is not of infinite magnitude, the only alternative is the opposite, which means that it has no magnitude, like the Paramanus. The fact that we sometimes feel that simultaneous perception has occurred brings to light the second quality, that it must be of instant motion, which is possible of all things without magnitude.</p>
+<p>Since Manas (Mind) is without magnitude, it can have no parts which means that it is unproduced, indestructible, and, therefore, eternal. It has no special qualities, such as odour, flavour, colour, touch, sound, and consciousness ; therefore, it does not enter into special relationship with “nything, that is, create a new thing by combining with other elements, as do the Paramanus when they combine to form Earth or one of the other Bhiitas. Manas (Mind) has only a general relationship, that is, it comes in contact with the senses only to carry out its function as an instrument of perception.</p>
+<p>Atman (Soul) is the basis of all experience, while Manas (Mind) is” only an instrument for experience ; but there must be as many Manansi (Minds) as there are Atmanas (Souls); therefore, they are infinite in number.</p>
+<p>LITERATURE</p>
+<p>The Vatsesikasiitva proceeds by the method of “enunciation,” “‘definition,’’ and ‘“‘examination,’’ and are divided into ten books, as follows</p>
+<p>Book one discusses the characteristics by which things must be known.</p>
+<p>Book two discusses substance.</p>
+<p>Book three discusses the soul and the inner senses.</p>
+<p>Book four discusses the body and its constituents.</p>
+<p>Book five discusses the various kinds of action.</p>
+<p>Book six discusses the laws of conduct.</p>
+<p>Book seven discusses attribute and combination.</p>
+<p>Book eight discusses the source and manifestation of knowledge.</p>
+<p>Book nine discusses species.</p>
+<p>Book ten discusses the different attributes of the soul.</p>
+<p>Each book is divided into two chapters, and the S#tras are followed by remarks by some of the most outstanding commentators ; but the subject matter is not clear cut in presentation as this outline indicates. The previous discussion attempts to give only an outline of the system and a few of the key-arguments offered for its support.</p>
+<p>From time to time the original treatise has received several additions, which will not be considered here. The greatest contribution has been made by the famed scholar PraSastapada in his Padarthadharmasamgraha (fourth century A.D.) which is an independent work, developing suggestions hinted at in Kanada’s work, rather than a commentary. An outstanding Vaisesika treatise based on PraSastapada’s work is Candra’s DasapadarthaSdstra, preserved for us in a Chinese version (A.D. 648). The four standard commentaries are Vyomasiva’s Vyomavati, Sridhara’s Nydyakandali (a.D. 991),.Udayana’s Kivandvali (tenth century), and Srivatsa’s Lildvati (eleventh century). Two works which belong to this period, but present Nyaya and Vaisesika principles as parts of one whole, are Sivaditya’s Saptapaddrthi and Laugaksi Bhaskara’s Tarkakaumudi. Other works on the VatSesikasiitras worth considering are Sarhkaramisra’s Upaskdra (about 1600), ViSvanatha’s Bhdsdpariccheda (seventeenth century) and the commentary on it called Siddhdntamuk- ‘tavali, Other useful compendiums of the S#ras are Annarh Bhatta’s works, Jagadifa’s Tarkdmrta (A.D. 1635) and Jayandrayana’s Viurtt (seventeenth century). This last work, though based on the Upaskéra, differs from it on certain points. THE Samkhya is the oldest school of Hindi Philosophy, for it is the</p>
+<p><em>Scan pages 44–60 of the <a href="https://archive.org/details/dli.ernet.236325">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p51-1">
+<p>Vatsesthastttva, ii, I, 1-4.&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-1">
+<p>VatSesihastira, ii, II, 6.&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>ibid, ii, II, 10.&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-1">
+<p>Vaisesthastiva, iii, II, 4.&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>Vatsesikashiva, iii, II, 1.&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="nyaya.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. NYAYA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. NYAYA
+</div>
+</div>
+</a>
+<a href="samkhya.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. SAMKHYA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. SAMKHYA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

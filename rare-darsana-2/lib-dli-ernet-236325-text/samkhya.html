@@ -1,0 +1,576 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-dli-ernet-236325-text/samkhya.html">
+<link rel="prev" href="vaisesika.html">
+<link rel="next" href="yoga.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=bcf0ac274d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. SAMKHYA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-samkhya" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. SAMKHYA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Philosophical Foundations Of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="philosophical-foundations-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+PHILOSOPHICAL FOUNDATIONS OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. NYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vaisesika.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. VAISESIKA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. SAMKHYA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="samkhya.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. SAMKHYA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-samkhya" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 SAMKHYA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. YOGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mimamsa.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. MIMAMSA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kasmir-saivism.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. KASMIR SAIVISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bibliography-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIBLIOGRAPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="glossary.html" class="md-nav__link">
+<span class="md-ellipsis">
+GLOSSARY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-samkhya" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 SAMKHYA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-samkhya">Chapter 3: SAMKHYA<a class="headerlink" href="#chapter-3-samkhya" title="Permanent link">&para;</a></h1>
+<h2 id="31-samkhya">3.1 SAMKHYA<a class="headerlink" href="#31-samkhya" title="Permanent link">&para;</a></h2>
+<p>first attempt to harmonize the philosophy of the Vedas through reason. The unique position of the Sarmmkhya in the history of thought is the fact that it expounds by careful reflection the first systematic account of the process of cosmic evolution, which attempts to comprehend the universe as a sum total of twenty-five categories. This exposition is no mere metaphysical speculation, but is a purely logical account based on the scientific principles of conservation, transformation and dissipation of energy. The Sarhkhya is held to be the most notable attempt in the realm of pure philosophy.</p>
+<p>The term Sarhkhya is derived from the word samkhyd, “number.” This name is used because the Sarhkhya enumerates the principles of cosmic evolution by rational analysis; and in the philosophical sense, the term is used because this system teaches discriminative knowledge, which enables us to distinguish between Spirit and Matter.</p>
+<p>The founder of the Samkhya was Kapila. Very little is known of this renowned sage and there is much controversy as to his actual date; however, the weight of authority places him in the sixth century B.c. According to tradition his father’s name was Kardama, and his mother’s name was Devahiiti. His father was an fi (inspired sage), but Kapila is believed to have learned the rudiments of philosophy and the nature of the soul from his mother. A likeness of Kapila is carved in the cavetemple of Anuradhapura in Ceylon. The latter part of his life was passed on an island called Sagara, situated in the mouth of the Ganges river ninety miles from Calcutta. Each year on the last day of the Sanskrit month Magha (January-February) thousands of devotees visit the place where Kapila meditated and gave the fruits of his meditations to his disciples. In this manner the tradition of his life is still kept. Throughout India the memory of Kapila is worshipped as a Great Sage and Philosopher.</p>
+<p>PURPOSE</p>
+<p>The purpose of the Sarhkhya is to provide that knowledge which will forever remove the cause of misery and thereby release the soul from its bondage. According to this system misery is threefold: (1) idhydtmika, i.e., proceeding from intrinsic causes, such as disorders of the body and mind ; (2) adhibhautika, i.e., proceeding from extrinsic causes, such as other men, beasts, birds, or inanimate objects; (3) adhidaivika, i.e., proceeding from supernatural causes, such as the influence of the atmosphere or planets. It is undisputed that misery constitutes the real torment of the soul. The problem arises, how to terminate misery ? If known means were sufficient, there would be no need to seek further, but all known means fail to be absolute. Medicine cannot cure forever, no more than a banquet can banish hunger for all time ; therefore, it is necessary to search for that knowledge which will forever terminate misery.</p>
+<p>The Sarhkhya argues that if misery is an attribute of the soul, there is no need to seek further, but it is universally agreed that the soul is free and devoid of all suffering ; therefore, misery must belong to the body. The misery of the soul is said to be caused by its intimate association with the body. When the true nature of the soul is understood, bondage will no longer exist, and the soul will be forever free from all suffering. Bondage is claimed to be purely an illusion caused by incorrect knowledge of the true nature of things. The release and bondage of the soul depend solely upon knowledge and ignorance ; therefore, it is believed that discriminative knowledge will forever release the soul from all misery.</p>
+<p>SCOPE</p>
+<p>The Sarnkhya deals exclusively with the empirical world which is governed by the rules of reason and can be known. It leaves the more transcendental speculations to other systems, maintaining that questions pertaining to the beginning of things are not conducive to enlightenment, concerning itself solely with the evolution of the existent universe.</p>
+<p>The Sarhkhya teaches that the world-order is reason and is an expansion of the highest kind of intelligence; that there is no part without an assignable function, a value, a purpose ; that there is always an exact selection of means for the production of definite ends; that there is never a random combination of events ; that there is order, regulation, system, and division of function.</p>
+<p>The phenomenal universe is considered as a dynamic order, an eternal process of unfolding, without beginning or end. All has evolved out of an Uncaused Cause which is postulated in order to evade the fallacy of regressus ad infinitum, which is not consistent with a rational solution. The Sarhkhya leaves the Uncaused Cause undefined as being impossible to be conceived by the intellect. This absolute is beyond time, beyond space, beyond thought ; it is without difference, without attribute, and without form. It is forever removed from empirical knowledge, which concerns itself with the phenomenal world.</p>
+<p>True evolution, according to the Sarhkhya system, does not exist in the phenomenal world, but only in the chain of causation from the cosmic substance (prakrti) to the gross elements (mahabhiitas). The manifestations of the physical and biological world, such as insentient “ objects and animal bodies, are only modifications of five gross elements (mahabhiitas) and are not new modes of being. The gross elements (mahabhitas) are classified as evolutes, which means that they are incapable, by definition, of producing a new mode of being. All their effects, from a ball of clay to a cow, are not new modes of being ; they are only modifications of these gross elements (mahabhiitas). All such manifestations are just as gross as the matter from which they come; they are perceptible by the same organs of cognition; they have the common properties of grossness and perceptibility. This is not evolution; it is only modification.</p>
+<p>For the investigation of the causal process, the Samnkhya recognizes three means of correct knowledge: perception, inference, and valid testimony. According to the Sarmkhya, all known means of correct knowledge are comprehended in these three. Which of these means of knowledge is to be used in a particular instance depends solely upon what is to be known. Perception is used for objects which are in contact with sense-organs ; inference is used when only the characteristic marks are known ; valid testimony is used for knowledge of those things that are beyond the perception of the sense and beyond the logical analysis of the mind.</p>
+<p>The Sarhkhya is said to be the philosophical foundation of all Oriental culture, the measuring rod of the entire mass of Hindi literature, the basis for all knowledge of the ancient sages (rsis) and the key to all Oriental symbolism.</p>
+<p>PHILOSOPHY</p>
+<p>For the purpose of study, the Samkhya postulates two ultimate realities, Spirit (Purusa) and Matter (Prakrti), to account for all experience. They exist as logical principles and serve as the source out of which all things evolve. The Sarhkhya views the evolution of matter from its cosmic cause as a process of unfolding, a projection of potentialities into realities according to fixed laws that can be understood and controlled by man. This chain of causation is based on the fundamental tenet of the Sarhkhya that creation is impossible, for something cannot come out of nothing ; change implies something to change; whatever is, always is, and whatever is not, never is.</p>
+<p>For the sake of analysis, the Sarhkhya divides the process of cosmic evolution into twenty-five categories which are classified under four headings</p>
+<p>(1) That which is neither produced nor produces.</p>
+<p>(2) That which is not produced but produces.</p>
+<p>(3) Those which are produced and do produce.</p>
+<p>(4) Those which are produced and do not produce.</p>
+<p>The first is called Purusa (Cosmic Spirit). It is the unevolved which does not evolve, the uncaused which is not the cause of any new mode of being.</p>
+<p>The second is called Prakrti (Cosmic Substance). It is the unevolved which does evolve, the uncaused cause of phenomenal existence.</p>
+<p>The third group consists of seven categories called evolvents which are caused and serve as causes for new modes of being. They are Mahat (Cosmic Intelligence), Aharhkara (Individuating Principle) and five Tanmatras (Subtle Elements).</p>
+<p>The fourth group consists of sixteen categories called evolutes which are caused, but do not serve as causes for new modes of being. They are Manas (Cosmic Mind), five Jfianendriyas (Abstract Knowing-Senses), five Karmendriyas (Abstract Working-Senses), and five Mahabhiitas (Sense-Particulars).</p>
+<p>Purusa</p>
+<p>The first principle postulated by the Samkhya system is called Purusa and is used to mean the soul of the universe, the animating principle of Nature, the universal spirit. It is that which breathes life into matter; it is the source of consciousness. It is frequently identified with the deities Brahma, Visnu, Siva, and Durga.</p>
+<p>By logical implication, Purusa is postulated to account for the subjective aspect of Nature. It is the universal spirit, eternal, indestructible, and all-pervasive ; it is pure spirit, without activity and attribute, without parts and form, uncaused, unqualified, and changeless. It is the ultimate principle of intelligence that regulates, guides, and directs the process of cosmic evolution ; it accounts for the intelligent order of things, why the universe operates with such precision, why there is cosmos and not chaos. It is the efficient cause of the universe that gives the appearance of consciousness to all manifestations of matter; it is the substratum that gives us the feeling of persistence ; it is the static background of all manifest existence, the silent witness of nature.</p>
+<p>The existence of Purusa is supported in the text by the following grounds</p>
+<p>“Spirit exists (as distinct from matter), since collocations serve a purpose of some (being) other than themselves, since this other must be the reverse of (what is composed of) the three constituents [Gunas]</p>
+<p>and so on, since there must be control (of the collocations), since there must be an enjoyer, and since there is activity for the purpose of release (from three-fold misery).’’</p>
+<p>These arguments can be further explained in the following manner</p>
+<p>1. Since everything that is produced is for the use of something other<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">1</a></sup></p>
+<p>universal spirit to use the products of the Cosmic Substance</p>
+<p>(Prakrti).</p>
+<p>2. Since all manifestations of the Cosmic Substance (Prakrti) are objects composed of the constituents (Gunas), there must be, by definition, a knower of these objects, devoid of the constituents</p>
+<p>(Gunas).</p>
+<p>3. Since everything of the objective world is composed of the three constituents (Gunas) there must be something that controls them for the same reason that a car needs a driver. 4. Since the Cosmic Substance (Prakrti) is incapable of experience, «there must be something else to account for universal experience.</p>
+<p>5. Since all scriptures promise release, there must be something that.</p>
+<p>transcends the Cosmic Substance (Prakrti) out of which all things come.</p>
+<p>The characteristics of Purusa described in the text are given as follows</p>
+<p>“And from the contrast with that (which is composed of the three constituents, etc.), there follows, for the Spirit, the character of being a witness, freedom (from misery), neutrality, percipience, and non-agency.””!</p>
+<p>Prakrti</p>
+<p>The second principle postulated by the Sarhkhya system is called Prakrti. This is a Sanskrit word composed of the prefix pra, “before or first,’’ and the root ky, ‘to make or produce.” Here the term means that which existed before anything was produced, the primary source of all things, the original substance out of which all things have come and into which all things will eventually return. It is also called pradhdna, “primary matter,’ and avyakia, ‘‘manifest matter.” In English Prakrti is called Primal Nature or Cosmic Substance.</p>
+<p>Prakrti is established on purely logical grounds. The central argument used by the Samkhya system is that something cannot come out of nothing. This view is technically called satkaryavada and is the distinguishing feature of this system. Upon this principle the material universe is traced back to a first cause. This first cause is Prakrti (Cosmic Substance). To avoid infinite regress, Prakrti is postulated to be an uncaused cause. It is paramount to keep in mind that Prakrti is merely a logical assumption for the sake of analysis. It is only a condition in nature. It is beyond the mind and can never be perceived by the mind, no more than a surgeon can see the soul. It can be understood through reason, but it can be known only through the practice of Yoga.<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">2</a></sup></p>
+<p>The existence of Prakrti (Cosmic Substance) is supported in the text by the following arguments</p>
+<p>“The effect subsists (even prior to the operation of the cause) since what is non-existent cannot be brought into existence by the operation of a cause, since there is recourse to the (appropriate) material cause, since there is not production of all (by all), since the potent (cause)</p>
+<p>affects (only) that of which it is capable and since (the effect) is non-different from the cause.”</p>
+<p>The arguments can be further explained, thus</p>
+<p>I. The effect must have existed in the cause, because whatever does not exist can never be brought into existence; e.g., milk cannot be extracted from sand.</p>
+<p>2. The effect must have existed in the cause, because every effect has its appropriate material cause, e.g., when butter is wanted, milk is sought, and not water.</p>
+<p>3. The effect must have existed in the cause, because there must be a causal relationship between things that exist ; otherwise, any cause could produce any effect, which is contrary to the cause.</p>
+<p>4. The effect must be potentially contained in the cause, because only a particular cause can produce a particular effect ; otherwise, any cause could produce any effect.</p>
+<p>5. The effect must have existed in the cause, because the effect is never different from the cause, e.g., a cloth is of the same quality as the thread from which it is woven.</p>
+<p>Cause and effect are only different states of the same thing, there is only a change of form, never of substance; therefore, the distinction is only the marking of two events in time. The cause is unevolved and the effect is evolved. Both are real. The manifestation of the phenomenal world is only an evolution of the Cosmic Substance (Prakrti), and the dissolution of the phenomenal world is only an involution of the Cosmic Substance (Prakrti). Nothing new is created; all is but a manifestation of what already existed. According to the Sarmkhya system, the eternal process of Nature is without beginning or end.</p>
+<p>The characteristics of Prakrti are described in the text, thus:</p>
+<p>“The evolved is caused, non-eternal, non-pervasive, mobile, manifold, dependent, mergent, conjunct, and heteronomous ; the unevolved is the reverse (of all these).’’* By logical implication, Prakrti (Cosmic Substance) is the uncaused cause; therefore, it is eternal, indestructible, and all-pervasive. It is formless, limitless, immobile, and immanent. It has position but no magnitude;</p>
+<p>ibid, IX. Sibid, X. “its centre is everywhere, and its circumference is nowhere.” It is inanimate and unintelligent. It is an ultimate and not a derivative principle ; it is the root-principle, the seat of all manifestation, the normal cause of the phenomenal world, the potential power of becoming, the instrumental cause of the world, the substance in which all attributes and action inhere. It is not produced, yet it brings everything else into existence ; it is the support of all things, yet it is unsupported ; it absorbs all things, yet it is not absorbed by anything else.</p>
+<p>The Gunas</p>
+<p>Prakrti (Cosmic Substance) consists of three constituents, powers called Gunas. These are postulated to account for the diversified objects of experience. The word guna is derived from the Indo-European base *gere, ‘twirl, wind.” Here the term is used to mean a single thread or strand of a cord, that is, a constituent of Prakrti (Cosmic Substance). The Gunas are as essential to Prakrti as heat is to fire, for one cannot exist without the other. The three constituents are called Sattva Guna, Rajas Guna, and Tamas Guna and each has its characteristic function.</p>
+<p>Sattva Guna is derived from sat, “‘that which is real or existent.” Here it is used to connote that power of Nature that illuminates and reveals all manifestations. It is responsible for the lightness of things, the upward movement of fire, and the blowing across of wind. It is devoid of excitement and is the cause of equilibrium. It has no motion of its own ; therefore, it is incapable of action or reaction. It manifests itself as light.</p>
+<p>Rajas Guna is, according to one authority, derived from rawj, ‘‘to be coloured, affected or moved,” and must be a homonym of rajas, ‘‘darkness.”” Here it is used to connote that power of Nature which affects and moves the other two constituents. It is the activating and exciting potency without which the other constituents could not manifest their inherent qualities. Its function is to move things, overcome resistance, do work. It is responsible for all motion and change that goes on throughout Nature. It gives matter its force and impetus and imparts motion to air and fire. It manifests itself as the force of the winds.</p>
+<p>Tamas Guna means “darkness.” Here it is used to connote the power of Nature that restrains, obstructs, and envelopes the other two constituents by counteracting the tendency of Rajas to do work and Sattva to reveal. It is the restraining and binding potency of nature. Its function is to resist motion. It is responsible for the attraction and downward pull of the earth and the tendency of water to descend. It is the cause of mass, weight and inertia. It makes it possible for us to feel invisible air.</p>
+<p>These three constituents are the sum and substance of Prakrti (Cosmic Substance). They are the root of all change, the foundation of reality, the essence of all things. Before the manifestation of the objective world, they are in a state of perfect balance, equipoise. When this condition of equilibrium is disturbed, the phenomenal world begins to make its appearance. The predominance of one or the other of these three constituents accounts for the various stages in the process of cosmic evolution.</p>
+<p>During the potential condition of Prakrti (Cosmic Substance) three Gunas are in a state of constant motion within themselves without affecting one another. This inherent subtle movement is the nature of the Gunas and exists without effecting any objective result. Because of this inherent movement, no external cause is necessary to upset this triune state of balance. The initial stress in Nature is the result of past action (Karma).</p>
+<p>In the process of cosmic evolution, the three Gumas are never separated ; they co-exist in everything. They never function separately, though one or the other may predominate. They always support one another and intermingle with one another. They are as intimately conjoined as an electron and proton, the constituents of an atom. As all the elements known to science arise from diverse combinations of atoms, so all the manifestations of Nature arise from diverse combinations of the Gunas.</p>
+<p>When the balance of Nature is first disturbed, Rajas Guna is activated and tries to make Sattva Guna manifest, but this is restrained by Tamas Guna. With the first manifestation, Sattva Guna predominates in varying degrees down to a point where it is equalized by Tamas Guna, which then remains in control down to the manifestation of gross matter. Sattva and Tamas Guna interact as expansion and contraction by the power of Rajas Guna. This gives rise to the motion and pause witnessed throughout Nature. It is this interaction of the Gunas that accounts for the diversified objects of the manifest world.</p>
+<p>The three Gunas lose their individual characteristics during the potential condition of Prakrti (Cosmic Substance) when they are in a state of perfect balance ; however, they never coalesce but ever remain potentially ready to emerge as distinct aspects when the conditions for the next manifestation arise. They are never non-existent:nor is their power diminished or altered in any way.</p>
+<p>Purusa (Spirit) and Prakrti (Cosmic Substance) with its three Gunas (Constituents) are the soul and substance of the universe. Actually they do not have any separate existence but co-exist as two aspects of a single entity which are only considered as separate for the sake of logical analysis. All manifestation results from the interaction of these two principles. Neither has independent function. The formless Spirit (Purusa) cannot act by itself because it has no vehicle; the Cosmic Substance (Prakrti) can have no urge to action because it is inanimate; therefore, it is only by the union of Spirit (Purusa) and Matter (Prakrti) that existence can manifest. Both are eternal realities, unmanifest, without beginning or end, all-pervading and omnipotent. These features are the salient points of this doctrine and must be correctly understood.</p>
+<p>The original polarity appears as consciousness and unconsciousness, subject and object, knower and known. Creation is the first logical operation by which consciousness becomes disposed to remain as such on the one hand, and appears to cease to be as such on the other ; however, consciousness never ceases to be, no matter how heavily veiled by cosmic substance. Creation, maintenance and dissolution unceasingly recur as an eternal rhythm of life and death, two phases of a single process,</p>
+<p>As the result of past action (Karma), the great Cosmic Substance (Prakrti) quickens under the influence of the Spirit (Purusa). When the karmic stress appears, the Cosmic Substance (Prakrti) becomes massive as milk becomes massive when it condenses into curd. This is the first manifest condition of Nature.</p>
+<p>Mahat</p>
+<p>The third principle postulated by the Sarnkhya system is called Mahatattva, the “Great Principle,” or simply Mahat. Here the term is used to mean Cosmic Intelligence. In this instance, intelligence is understood as the capacity to expand, reveal, and ascertain. Here there is no ideation, relationship, or individuality.</p>
+<p>Mahat (Cosmic Intelligence) is the first motion that arises in the supreme ideal universe, the first stage away from the original condition, the first product of the Cosmic Substance (Prakrti). It is the first appearance in the universe, the order that fulfils the ultimate destiny of Nature, the first birth of intelligence. It pervades all space and permeates all manifestations. It is the stage when the previously undifferentiated energy determines upon a definite direction, toward a well-defined line of evolution. It is cosmic volition, will, or urge to satisfy a want that has been created by a disturbance of the perfect balance of Nature. It is likened to the swollen state on the surface of the ocean just before the appearance of a wave. It is caused by a spiritual (karmic) stress that upsets the equilibrium of the Cosmic Substance (Prakrti) and sets in motion Rajas Guna, the activating aspect of the causative constituents. This brings into being Sattva Guna which manifests itself as pure light. It is classified as an evolvent, because it is produced and it produces a new mode of being.</p>
+<p>. Ahamkara</p>
+<p>The fourth principle is Aharnkaéra. This term is composed of the personal pronoun aham, “1,” and the root by, ‘‘to do, make or perform.” Here it is used to mean the individuating Principle. It is responsible for the limitation, separation, and variety that come out of harmony. It is the state of active consciousness in which the “I” or illuminating aspect of consciousness identifies itself with the total ‘this’ and forms the dualistic state of the yet unmanifest universe. It is a state of Self- Realization where the universal will resolves to act, a necessary condition before any act can be undertaken. It is classified as an evolvent, because it is produced and it produces new modes of being.</p>
+<p>Manas</p>
+<p>The fifth principle is Manas, derived from the root man, ‘“‘to think.” Here the term is used to mean the Cosmic Mind, the principle of cognition. It is important to understand the distinction between Mahat (Cosmic Intelligence) and Manas (Cosmic Mind). Mahat (Cosmic Intelligence) is classified as an evolvent, that is, it is produced and produces new forms of being ; while Manas (Cosmic Mind) is an evolute, that is, it is produced but does not produce new forms of being.</p>
+<p>Manas (Cosmic Mind) is that state when the ideal universe becomes the object, emerging into view and forming a clearly defined picture. Ahamkara (Individuating Principle) was concerned with the “TI’’; Manas (Cosmic Mind) is concerned with the “‘this’”’ aspect of the universal relationship, “I am this.”</p>
+<p>These three stages, Mahat (Cosmic Intelligence), Aharnkara (Individuating Principle), and Manas (Cosmic Mind), are not marked out in time but arise simultaneously. They are the outcome of the unbalance of the three causative constituents ; they are universal and unlimited by time and space, by name and form. Each step is discussed separately only for the purpose of understanding; but as to content of transcendental experience, they are identical.</p>
+<p>Indriyas</p>
+<p>The next ten principles are called Indriyas, meaning “power, force or capacity.”’ They are divided into two groups, five Abstract Knowing- Senses, or powers of cognition, called Jianendriyas, and five Abstract Working-Senses or capacities for action called Karmendriyas. These powers are evolved to construct the world as a system of purposes or objects of desire. Their function is to give position to the objects.</p>
+<p>The Jfianendriyas (Abstract Knowing-Senses) are the power to Hear (Srota), the power to Feel (Tvak), the power to See (Caksus), the power to Taste (Rasana), and the power to Smell (Ghrana). The Karmendriyas (Abstract Working-Senses) are the power to Express (Vak), the power to Procreate (Upastha), the power to Excrete (Payu), the power to Grasp (Pani),.and the power to Move (Pada). ‘ It must be kept in mind that these Abstract Sense-Powers (Indriyas) are only inherent capacities on the part of the Cosmic Mind (Manas) to cognize in five ways and act in five. They are powers which need instruments through which to function. All the Indriyas (Sense-Powers) arise simultaneously with the Mind (Manas), and are classified as evolutes since they are produced and do not produce new modes of being.</p>
+<p>These ten-fold Abstract Sense-Powers (Indriyas) could have no real existence without objects. For example, the power to hear could have no meaning without something to hear, that is, sound. Similarly, with the other sense powers of feeling, seeing, tasting, and smelling. They must have something upon which to operate. So the moment these ten-fold Abstract Sense-Powers (Indriyas) manifest themselves, their correlated Subtle Elements (Tanmatras) come into being.</p>
+<p>Tanmdatras</p>
+<p>The next five principles are called Tanmatras. This term is composed of the pronoun /ad, ‘‘that,’”’ and the root ma, ‘“‘to measure,’ used here in the word mdtra, meaning ‘‘an element or elementary matter.” Here it is translated as “merely that’’ or ‘‘thatness.’’ They are the Subtle Elements of the Indriyas (Sense-Powers). They are: the essence of Sound (Sabda), Touch (Sparga)!, Form (Ripa), Flavour (Rasa), and Odour (Gandha).</p>
+<p>These Subtle Elements (Tanmatras) are the fivefold extensions of the formless manifestation of energy, the first conceivable division of matter, the subtlest form of actual matter, without magnitude, super-sensible, and perceived mediately only through particular objects. They are classified as evolvents, for they are produced and produce new modes of being. From these the universe comes forth, continues, and finally disappears.</p>
+<p>Through a further increase of the restraining aspect of the Tamas Guna, there is produced in the five Subtle Elements (Tanmatras) an accretion of mass which forms the five Sense-Particulars (Mahabhitas).</p>
+<p>Mahdabhiitas</p>
+<p>The last five principles of the Sarhkhya system are called Mahabhitas, derived from the root bhu, “to be, to come into being, to exist.” They are the five forms into which Cosmic Substance (Prakrti) differentiates itself, namely: Ether (Akasa), Air (Vayu), Fire (Tejas), Water (Apas), and Earth (Prthivi).</p>
+<p>The five Sense-Particulars (Mahabhiitas) are postulated in order to account for the vehicles through which the Subtle Elements (Tanmatras) manifest themselves : for example the TanmAtra of Sound (Sabda) cannot be heard if it does not have the Mahabhiita of Ether (Akaga) to serve as its vehicle. Each Sense-Particular (Mahabhiita) is conditioned by and evolved from the one immediately preceding it, and has a special property in addition to the general qualities of the others from which it was<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">3</a></sup> evolved. For the sake of discussion, each can best be considered separately.</p>
+<p>The first Sense-Particular (Mahabhiita) is Akasa (Ether), derived from the prefix @ and the root kas, “to appear.”’ Here it is used to mean the principle of vacuity. It has the special property of sound, therefore, it can be heard; but it cannot be felt, seen, tasted, or smelt i.e., a clear sound has no touch, no form, no flavour, no odour. It is beyond the range of the other four senses.</p>
+<p>The second Sense-Particular (Mahabhiita) is Vayu (Air), derived from the root va, ‘‘to blow.’”’ Here it is used to mean the principle of motion. Its function is pressure or impact. It has the special property of touch and the general quality of sound ; therefore, it can be felt and heard: i.e., a gust of pure air has a touch and a sound, but no form, no flavour, no odour; therefore, it cannot be seen, tasted, or smelt.</p>
+<p>The third Sense-Particular (Mahabhiita) is Tejas (Fire), derived from the root #j, ‘‘to be sharp.’’ Here it is used to mean the principle of luminosity. Its function is expansion. It has the special property of form and the general quality of touch and sound; therefore, it can be seen, felt, and heard: i.e., a pure blue flame has a form, a touch, and a sound, but no flavour or odour ; therefore, it cannot be tasted or smelt.</p>
+<p>The fourth Sense-Particular (Mahabhitta) is Apas (Water, derived from the root word ap, “water.” Here the term is used to mean the principle of liquidity. Its function is contraction. It has the special property of flavour and the general qualities of form, touch, and sound; therefore, it can be tasted, seen, felt, and heard: i.e., a glass of pure water has a flavour, a form, a touch, and a sound, but no odour; therefore, it cannot be smelt.</p>
+<p>The fifth Sense-Particular (Mahabhiita) is Prthivi (Earth), derived from the Indo-European base *let(h)e, ‘‘broad, flat, extended.” Here it is used to mean the principle of solidarity. Its function is cohesion. It has the special property of odour and the general qualities of flavour, form, touch, and sound; therefore, it can be smelt, tasted, seen, felt, and heard ; i.e., an apple has an odour, a flavour, a form, a touch, and a sound; therefore, it can be known by the five senses.</p>
+<p>The following outline shows the relation of the five Sense-Particulars (Mahabhiitas) to one another</p>
+<p>Ether has sound</p>
+<p>Air ,, sound and touch</p>
+<p>Fire ,, sound ,, touch and form</p>
+<p>Water ,, sound ,, touch ,, form and flavour</p>
+<p>Earth ,, sound ,, touch ,, form ,, flavour and odour.</p>
+<p>With the manifestation of the Sense-Particulars (Mahabhiitas) the process of cosmic evolution comes to rest ; therefore, these principles or tattvas are classified as evolutes, that is, they are produced and do not produce any new mode of being. All manifestations in the phenomenal world are said to be modifications of these principles and not the creation of anything new.</p>
+<p>LITERATURE</p>
+<p>The oldest account of the Sarhkhya system, according to some authorities, is given in the Samkhyapravacanasitra and the Tattvasamasa. These works are generally attributed to Kapila, but there is no tangible evidence to support this claim. According to tradition, Kapila left no written works but passed his knowledge on to Asuri, who, in turn, taught Paficasikha, the reputed author of the works just mentioned. The Sadmkhyapravacanastitra consists of six chapters, of which the first three are devoted to an exposition of the Samkhya principles; the fourth gives some illustrative stories; the fifth refutes rival views; and the sixth gives a recapitulation.</p>
+<p>The classic textbook on the Sarhkhya system is the Sdmkhyakartka by Isvarakrsna. This is the oldest extant systematic exposition of the Sarkhya system and is the most popular manual used to-day ; and it is the basis for this present account. The Sdmkhyakdarika claims to be merely a condensation of an earlier text called the Sastitantra, leaving out only the parables and the refutation of rival systems. There is considerable controversy over the Sastitantra, and the available data are not sufficient to allow for any definite statement. The two bestknown commentaries on the Sdmkhyakdrikd are Gaudapada’s Bhdsya (eighth century) and Vacaspati Misra’s Sdmkhyatattvakaumudi (ninth century). The commentary of Gaudapada is held to be based on the Matharavytti, but there is able argument to the contrary. Vacaspati is supposed to have based his account of the sixty topics on the Rajavarttika. A commentary based chiefly on the work of Vacaspati Misra is the Sdmkhyacandrika by Narayanatirtha. Some authorities say that it is a treatise on Gaudapada’s work. The Saémkhyakarika was translated into Chinese by Paramartha, a Buddhist monk of the sixth century A.D. The latest commentary is the Sdmkhyataruvasantah by Mudumba Narasirhhasvamin, who tries to relate the Vedanta and the Sarnkhya. The actual date of the Sdmkhyakdrika is not known. Some authorities assign it to the first or the first half of the second century A.D., while others contend that it belonged to the third century a.D., and some place it in the fifth century a.D.</p>
+<p>Other works of interest are: Aniruddha’s Sdmkhyavrtti (fifteenth century A.D.) ; Mahadeva’s Sdémkhyavritisdra (seventeenth century A.D.); NageSa’s Laghusémkhyasitravyiti, of minor importance; and Vijiianabhiksu’s Sdémkhyapravacanabhdasya (sixteenth century A.D.), which is the most important work on the Sdmkhyapravacanasiitra. Vijfianabhiksu</p>
+<p>(eqpuey) = (ese) (edny) (esreds) — (epqrs) (euareyq) (eueuf)</p>
+<p>unodao ANOAVTA “y HOAOL aqnnos NOILOV NOILINDOO</p>
+<p>(taTqig) (sedy) (sefoz) (nha) (eseqy)</p>
+<p>HLUVa AALVM aus Ulv UaAHLA</p>
+<p>SUVINAOILUVd-YSNAS</p>
+<p>SINZWMA1A AZILAGAS</p>
+<p>(seqnyqeqen)</p>
+<p>(sexyguruez) (seAurpuy) HONVISEOAS JINSOD Lialds (nsqerg) (esning)</p>
+<p>HIdIONIYd ONILVOCIAICNI</p>
+<p>‘QNIW OINSOOD</p>
+<p>AONADITIAZINI</p>
+<p>(erequreqy)</p>
+<p>(eqen)</p>
+<p>(seue}q)</p>
+<p>(ederg5) (euesey) (snsqe) (qyeaz) (exj01)</p>
+<p>TITANS aLsv_L aas T ava</p>
+<p>(epeq) (raed) (a4eq) (eqqsedy) (TBA)</p>
+<p>ZAOK dsvao ULAAOXA ULVaAasoUd SSaudxXa</p>
+<p>SYaAMOd ASNAS tries to minimize the differences between the Vedanta and the Samkhya. Other important works by Vijiianabhiksu are Sdmkhyasara, Yogavarttika, Yogasdrasamgraha, and Vijtdnamrta, a commentary on the Veddantastitra. Two later works of philosophical value are Simanada’s Sdmkhyatattvavivecana and Bhavaganesa’s Sdmkhyatattvayatharthyadipana. THE term Yoga comes from the root yuj, “‘to yoke or join.” Here it is used to mean the union of the individual spirit (jivatman) with the Universal Spirit (Paramatman). The art of Yoga is defined as a system of culture for perfecting human efficiency. It claims to destroy the defects and diseases of the body and mind, to establish health and bestow happiness, to develop intelligence and reveal true knowledge of Self, and to extract the nectar of all things.</p>
+<p>The philosophical basis of Yoga is the Sathnkhya. The ancient teachers (rsis) have extended the laws that govern the evolution of the universe to cover the evolution of the individual, showing that the individual is but the microcosm of the macrocosm. The system as it applies to the individual is called the Yoga Philosophy. It is said that there is no knowledge equal to the Sarnkhya and no power equal to Yoga.</p>
+<p>The founder of the Yoga was Patafijali. He did not discover the science of the Yoga, for it is an art that has been used since the beginning of time. Its techniques and teachings have been accumulated through a ceaseless stream of adepts, self-fulfilled personalities, who have handed it down from generation to generation through a group of devoted followers. Patafijali is credited with having given us the present literary form of the Yoga doctrine in his famous treatise, the Yogastitra. However, he indicates that there must have been a previous account by the opening stitra which says, ‘Now a revised text of Yoga.’’ According to the Ydjfavalkya Smyti, Hiranyagarbha was the original teacher of the Yoga; however, Patafijali is traditionally accepted as the founder of the Yoga. Very little is known of the life of Patafijali, and the few fragments that are available are so full of legend that they cannot be relied upon. There is considerable controversy over the identity of Patafijali. Some authorities claim that he is the same Patafijali who wrote the famous commentary called the Mahdbhdsya on the grammar of Panini, but the available evidence is too conflicting to warrant a settled opinion. There is no reliable source to determine the time when Patafijali flourished ; so he is assigned to various periods ranging from the third century B.c. to the fourth century a.D.</p>
+<p>PURPOSE The paramount aim of the Yoga is to free man forever from the</p>
+<p><em>Scan pages 61–75 of the <a href="https://archive.org/details/dli.ernet.236325">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p64-1">
+<p>than itself (e.g., a chair is for another not itself), there must be a</p>
+<p>1The Sdmhbhyahaérikd, XVII.&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>The Sdmhhyakdrthad, XIX.&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>See definition, p. 48.&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="vaisesika.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. VAISESIKA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. VAISESIKA
+</div>
+</div>
+</a>
+<a href="yoga.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. YOGA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. YOGA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

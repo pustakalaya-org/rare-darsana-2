@@ -1,0 +1,570 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-dli-ernet-205490-text/the-concept-of-philosophy.html">
+<link rel="prev" href="the-principles-of-activism.html">
+<link rel="next" href="common-sense-empiricism.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=bcf0ac274d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. THE CONCEPT OF PHILOSOPHY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-the-concept-of-philosophy" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. THE CONCEPT OF PHILOSOPHY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Contemporary Indian Philosophy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contemporary-indian-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTEMPORARY INDIAN PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-religion-of-an-artist.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE RELIGION OF AN ARTIST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="biographical.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. BIOGRAPHICAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-philosophy-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. HINDU PHILOSOPHY IN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-principles-of-activism.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE PRINCIPLES OF ACTIVISM
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. THE CONCEPT OF PHILOSOPHY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-concept-of-philosophy.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. THE CONCEPT OF PHILOSOPHY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-the-concept-of-philosophy" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 THE CONCEPT OF PHILOSOPHY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="common-sense-empiricism.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. COMMON-SENSE EMPIRICISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-pertinence-of-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ON THE PERTINENCE OF PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. INTRODUCTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="intellectual-autobiography.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. INTELLECTUAL AUTOBIOGRAPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atma-vidya-or-the-science-of-the-self.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. ATMA-VIDYA, OR THE SCIENCE OF THE SELF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pursuit-of-truth-through-doubt-and-belief.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. PURSUIT OF TRUTH THROUGH DOUBT AND BELIEF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="philosophy-of-dependent-emergence.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. PHILOSOPHY OF DEPENDENT EMERGENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="knowledge-reality-and-the-unknown.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. KNOWLEDGE, REALITY AND THE UNKNOWN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="realistic-idealism.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. REALISTIC IDEALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-problem-of-truth.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE PROBLEM OF TRUTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="freedom-authority-and-imagination.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. FREEDOM, AUTHORITY AND IMAGINATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="outlines-of-an-emergent-theory-of-values.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. OUTLINES OF AN EMERGENT THEORY OF VALUES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="freedom-through-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. FREEDOM THROUGH KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="suggestions-for-an-idealistic-theory-of-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. SUGGESTIONS FOR AN IDEALISTIC THEORY OF KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-spirit-of-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE SPIRIT OF PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-spirit-in-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE SPIRIT IN MAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-inward-absolute-and-the-activism-of-the-finite-self.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE INWARD ABSOLUTE AND THE ACTIVISM OF THE FINITE SELF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-evolution-of-my-own-thought.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE EVOLUTION OF MY OWN THOUGHT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dialectical-monadism.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. DIALECTICAL MONADISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mans-interest-in-philosophy-an-indian-view.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. MAN’S INTEREST IN PHILOSOPHY: AN INDIAN VIEW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pragmatic-idealism.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. PRAGMATIC IDEALISM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-the-concept-of-philosophy" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 THE CONCEPT OF PHILOSOPHY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-the-concept-of-philosophy">Chapter 5: THE CONCEPT OF PHILOSOPHY<a class="headerlink" href="#chapter-5-the-concept-of-philosophy" title="Permanent link">&para;</a></h1>
+<h2 id="51-the-concept-of-philosophy">5.1 THE CONCEPT OF PHILOSOPHY<a class="headerlink" href="#51-the-concept-of-philosophy" title="Permanent link">&para;</a></h2>
+<p>I. ORIENTATION TO KANT 2. With regard to the knowability of the self as a metaphysical entity, Kant holds that the self is a necessity of thought and is the object of moral faith, but is not in itself knowable. My position is, on the one hand, that the self is unthinkable and on the other that while actually it is not known and is only an object of faith, though not necessarily only of moral faith, we have to admit the possibility of knowing it without thinking, there being a demand, alternative with other spiritual demands, to realise such knowledge. This is practically reopening the entire epistemological question of the meaning of thought and knowledge. 3. In taking the self to be unthinkable, I understand Kant’s Idea of the Reason to be not only not knowledge, but to be not even thought in the literal sense. The so-called extension of thought beyond experience and the possibility of experience means to me only the use of the verbal form of thought as a symbol of an unthinkable reality, such symbolising use not being thinking. I go further and hold that a form of thought as understood by itself in logic and apart from its symbolising use is not literally thought. Some present-day positivists who deny not only metaphysical knowing, but also metaphysical thinking, would not_go so far as to deny logic itself to be a body of thought. They rely in fact on logic, which they take to be pure thinking, in order to deny metaphysical thinking. I take logic to be a philosophical and not a scientific subject: the logical forms are shadows of metaphysical symbolisms and are as such themselves to be understood as symbolisms. 4. On the negative side then I go much further than Kant. On the positive side, however, I would tone down his agnosticism. That the self is believed in and is yet actually unknown is itself to me ground for holding that it is knowable without thinking and has to be so known. The self or freedom is taken to be a moral postulate, but why is a moral postulate formuated at all? Neither morality nor metaphysical theory gains anything by the formulation in theoretic form. A moral postulate is not simply an Idea of the Reason, nor is it a construct of the aesthetic imagination. It appears to me to be formulated for the contemplation of it not as a moral good or as an enjoyable value but as a truth to be known. Such contemplation cannot be a spiritual luxury or make-believe, but must have behind it the faith that it is just the process of reaching the truth without thinking. It is not indeed a duty to contemplate, but the contemplation being already there, it demands fulfilment in knowledge. The contemplation of the self as truth may start from consciousness other than the moral, nor need moral consciousness develop into it. A distinctively spiritual activity comes spontaneously and has no necessary origin. The contemplation of the self as truth demands fulfilment in knowledge only by one in whom this activity has already started. It is an absolute demand co-ordinate with other absolute demands. 5. What applies to the self applies with necessary alterations to other metaphysical entities. Metaphysics, or more generally, philosophy including logic and epistemology, is not only not actual knowledge, but is not even literal thought; and yet its contents are contemplated as true in the faith that it is only by such contemplation that absolute truth can be known.</p>
+<p>II. GRADES OF THEORETIC CONSCIOUSNESS 6. Whether philosophy is knowledge or embodies literal thinking may be open to dispute. But in any case it presents beliefs that are speakable or systematically communicable and is like science an expression of the theoretic consciousness. Theoretic consciousness at its minimum is the understanding of a speakable. What is spoken must be in the first instance believed. What is disbelieved must be, to start with, a believed content. The meaning of a sportive combination of words like the ‘‘hare’s horn” or “‘square circle” is only not believed and cannot even be said to be disbelieved. Nor is such combination said to be spoken except as an example of what is not spoken. To speak is to formulate a belief. Even imperative or exclamatory speech expresses some kind of belief of the speaker, though the belief is not primarily intended to be communicated. A lie which is not believed by the speaker is not felt by him to be informatively spoken, being felt to be spoken only as incorporated in the implied prefix of all speech, viz. the imperative ‘‘believe me.’’ It is believed content that is spoken and it is the understanding of what can be spoken that constitutes the theoretic consciousness. 7. Such understanding may not be knowledge, but it involves belief in something as known or to be known. The belief may not be explicitly an awareness of the actual or possible known-ness, but it can always be made explicit as such. The belief in knowledge may be implied in the explicit awareness of unknown-ness. The agnostic or the anti-rationalist or the absolute sceptic is primarily conscious of unknown-ness, but to be conscious of unknown-ness is to be conscious of known-ness also. They may not be said to know the unknown as such but they believe it and impliedly believe also in something as known, even though it may be speakable only as unspeakable. They are said to present a philosophy so far as they express the theoretic consciousness which implies belief in something as known. 8. All forms of theoretic consciousness as involving the understanding of a speakable are sometimes called thought. Of these, as will appear presently, only one form is literal thought, the others being symbolistic thought which should not be called thought at all. Four forms or grades of thought may be distinguished. They may be roughly called empirical thought, pure objective thought, spiritual thought and transcendental thought. Empirical thought is the theroetic consciousness of a content involving reference to an object that is perceived or imagined to be perceived, such reference being part of the meaning of the content. There are contents that are objective but have no necessary reference to sense-perception and the’ consciousness of such contents may be called pure objective or contemplative thought. The content of spiritual thought is no object, nothing that is contemplated in the objective attitude, being subjective in the sense of being appreciated in a subjective or ‘‘enjoying”’ attitude. Transcendental thought is the consciousness of a content that is neither objective nor subjective, the further characterisation of which will come later. The contents of the four grades of thought may be provisionally called fact, self-subsistence, reality and truth. Science deals with fact, the content of empirical thought. Philosophy deals with the last three, the contents of pure thought in the objective, subjective and transcendental attitudes.</p>
+<p>g. All contents of the theoretic consciousness are speakable. The so-called grades of thought are really grades of speaking. Fact in science is spoken of as information and understood without reference to the spoken form. It is what need not be spoken to be believed. Speakability is a contingent character of the content of empirical thought, but it is a necessary character of the content of pure philosophic thought. In philosophy, the content that is spoken is not intelligible except as spoken. Pure thought is not thought of a content distinguishable from it and is accordingly sometimes regarded as a fiction, philosophy being rejected as a disease of speech. Philosophical contents are indeed believed to be self-evident and the self-evident means what is independent of the spoken belief of an individual mind. This independence of speaking is, however, a part of their meaning. It is not part of the meaning of a scientific content which is understood without reference at all to the linguistic expression of it. ro. Now a believed content that has necessary reference to the speaking of it is not spoken of as information. Self-subsistence or enjoyed reality or truth is not assertable as fact. Belief in it may be expressed in the form of a judgment, but the form would be only artificial or symbolic. Fact is always expressible as a judgment of the form “‘A is thus related to B,” this being the only judgment-form that is literally intelligible. A judgment of the form “X is,” if it expresses belief in a fact of science, is only a periphrasis for a judgment of the above relational form. In “X is,” if X stands for “A as related to B”’, the assertion means either only that A ‘iis related to B or that A that is thus related is related to something else. Fact is always a fact related to facts. If anywhere ‘“X is’ means something other than the relational assertion, it means that X is self-subsistent, real or true, which is only an apparent judgment. The subject is here understood as presupposing the predicate. The predicate does not, as in a judgment proper, amplify or explicate the meaning of a subject that is already believed. The subject is here believed as a self-evident elaboration of the predicate that is already believed to be self-evident. 1x. Philosophy is such self-evident elaboration of the self-evident and is not a body of judgments. The self-evident is spoken, but is not spoken of. Of what is only spoken and contains a necessary reference to the speaking of it there are three forms according as it is spoken in the objective, subjective or transcendental attitude. The difference between the first two forms is the difference between the imports of the apparent judgments “The object (-in-general) is’’ and “I am.” In a judgment proper “A ts thus related-to B,” if the word is by itself means anything, if in other words the assertion means any content more than “A related to B,’”’ the content as isolated would be objectivity. It may be expressed as an apparent judgment ‘‘the relation of A and B is.’”’ In a judgment proper, the word “‘is’’ expresses only the objective attitude of the subject, but in this apparent judgment, “‘is’’ means an objective content which is self-subsistent but not fact. To express or formulate this content is still to retain the objective attitude. The attitude is explicitly dropped in saying “I am.’”’ The content here also is spoken and not spoken of, but it is explicitly understood as not objective and as only apparently objective or symbolised by objectivity. What the word “‘am” means is not contemplated in the objective attitude, but is subjectively enjoyed and only spoken as though it were objectively contemplated. If fact is spoken of and the self-subsistent object is only spoken—both being spoken as meant, reality is spoken not as meant but as only symboltsed. 12. All the three are literally speakable. To say that the object is not the subject and that the latter is symbolised by the former is still to speak literally. The word that is used as symbol is not indeed literally understood, but what is symbolised by it (and that it is symbolised) is literally spoken. The subjective is a positive entity through which the objective is understood. The concept of the object is not reached through a generalisation of the objective facts of science. Were it not for the direct consciousness and speakability of the subject J, the concept of the object would never be precipitated. The first person I is the primary instance of a content that necessarily refers to the speaking of it. It is in fact the spoken that is understood as the same as the speaking function. In “I am” then, the predicate is a symbol of a literally spoken subject. What is taken as self-subsistent or real is literally spoken and understood. What, however, is taken as true is not literally understood. 13. How then is truth as beyond reality spoken? To answer the question, the connection between the notions of fact, self-subsistence and reality has to be further elucidated. The denial of each of these is possible. The judgment “A is thus related to B” may be denied in the form ‘‘that A is so related is not fact,” “That A is so related” is no judgment, but what is nowadays called a proposition. The enunciation and denial of it are possible because we have already a belief in the self-subsistent. If the proposition is understood as not fact, it is because we cannot deny it self-subsistence.1 So we may deny the self-subsistent in the form ‘‘object is not,” meaning “What is other than the subjective is not. a definite or self-identical content for contemplation”—a recognised philosophical view that is not prima facie meaningless. The denial is possible because we already believe in the subjective as enjoyed reality. We may also deny reality in the form “‘I (as individual subject) am not.” This too is prima facie intelligible and it represents a new grade of negation, for the individual subject is understood to be real as subject and not as object though it may be individual through some sort of identification with the object. Even as individual, the J is enjoyingly believed and the denial of such a content is possible because we have already the notion of truth beyond reality. 14. Taking a sentence of the form “‘X is,” it is a judgment proper if ‘‘X,” “is” and their combination (or the judgment-form) are each literally understood. Where X stands for the self-subsistent, both X and 7s are literally understood but the<sup id="fnref:p109-1"><a class="footnote-ref" href="#fn:p109-1">1</a></sup> combination is not, since X is intelligible only through 7s. Where X stands for the (individual) self as enjoyed, it is literally understood, but the word ¢s is only an objective symbolism for enjoyed reality and the combination therefore is also symbolic. Where X stands for the negation of the (individual) self, it is not literally understood, because no positive is understood as equivalent to it. The self is unintelligible except as the subject J or as what the subject J is not. There is no consciousness of an absolute or transcendental self without reference to the subject Z. If such a self is understood, it is only as the implication of the enjoyed JI and never by itself. It is indeed positively believed, but there is no positive formulation of it independent of the notion of J. Thus here X is only symbolically understood and consequently the word zs and the judgment-form also are symbolically understood. “‘Object is” is no judgment, being tautologous as a judgment and “‘I am’’ is no judgment because am is only symbolism, but both are literally spoken because the subject is literally understood as positive. But the sentence “the absolute self is’’ is not only no judgment but is not even literally spoken. Still, it is not meaningless, and symbolises what is positively believed, viz. truth. What is believed and is not literally speakable (and is as such undeniable) is truth. 15. So there are the four grades of speakables. There is the primary distinction between what is only symbolically speakable and what is literally speakable. The literally speakable comprises what is spoken of as information and what is only spoken and not spoken of. Of these, what is only spoken is spoken either as symbolised or as meant. Truth is only symbolically spoken, reality is literally spoken as symbolised and the self-subsistent is literally spoken as meant. None of these are spoken of as information, while fact is spoken of as information. These correspond to what were roughly called empirical, contemplative, enjoying and transcendental thought. It is only what is spoken of as information or fact that is or can be meant literally. In contemplative, enjoying and transcendental thought, the content is not spoken of but is only spoken. If it is put in the judgment form ‘‘X is,” the form is only symbolical. In the first two, X being literally understood, the content though not literally thought is still said to be literally spoken. In contemplative thought, the judgment-form is only symbolical, even in enjoying thought, the word is is also used symbolically. In transcendental thought, X also being symbolical, “‘X is’’ is not only not literally thought but not also literally spoken. 16. A content that can be literally spoken of is the content of a judgment. The content of a judgment is information or fact that is intelligible without reference to the speaking of it. A content that is necessarily understood in reference to the speaking of it is in some respect at least symbolically understood and is not information, fact or content of judgment. Beliefs in science alone are formulable as judgments and literally thinkable. If a content is literally thinkable in a judgment, the belief in it as known is actual knowledge. If it is only symbolically thinkable, it is said not to be known but to be only believed as known. 17. Theoretic consciousness was said to be belief in a speakable content involving belief in a content as known. When the content is spoken symbolically, it may not be believed as known, but is at least understood as pointing to what is believed to be known. In science, the content is spoken literally, and is just the content that is believed to be known and is a such actually known. In philosophy, the content is spoken as at least partially symbolised. The self-subsistent content meant by ‘object is’? where the judgment-form is symbolical is not actually known and demands to be known in absorbed contemplation (or intuited) as simply “object.” The real I similarly demands to be known not only without the judgment-form, but also without the objective intuitive attitude, ie. in pure enjoyment. Yet in all these cases something is literally spoken and there is no demand to know the content without the speaking attitude. Truth, however, which is not literally speakable at all demands to be known without even the speaking attitude. The speaking function is the final form of individual subjectivity and even the pure form of spiritual thought implies it. Transcendental consciousness starts by regarding all speaking as only symbolising, and is accordingly conceived as completed when this symbolising speech also is dispensed with. What transcendental consciousness amounts to and whether it remains consciousness at all when it frees itself from speech or individual subjectivity we do not know, for absolute or impersonal consciousness is only conceivable in a negative way. All that can be said is that truth which consciousness starts by symbolising continues to be believed and becomes more and more self-evident as the symbolising accomplishes its purpose.</p>
+<p>18. Theoretic consciousness is embodied in science and philosophy. Science alone speaks in genuine judgments, the content of which is fact intelligible without reference to speaking and is alone actually known and literally thought. Philosophy deals with contents that are not literally thinkable and are not actually known, but are believed as demanding to be known without being thought. Such contents are understood as self-subsistent object, real subject and transcendental truth. We have accordingly three grades of philosophy which may be roughly called philosophy of the object, philosophy of the subject and philosophy of truth.</p>
+<p>Ill. SCIENCE AND METAPHYSICS 19. The philosophy of the object requires to be further distinguished from science. Both deal with the object understood as what is believed to be known in the objective attitude as distinct from the subjective, enjoying or spiritual attitude. The object in science, however, is understood as fact and not as self-subsistent. By fact is meant what is perceivable or has necessary reference to the perceivable, is speakable in the form of a literal judgment and is believed without reference to the speaking of it. The self-subsistent is an object that has no necessary reference to the perceivable, is not literally expressible in a judgment and is believed only as it is spoken. A speakable is understood in necessary reference either to sense-perception or to the speaking of it. What is believed and understood in necessary reference to the speaking of it is, however, believed as self-evident or independent of the belief of any individual mind. As understood in the objective attitude, the self-evident is the self-subsistent. Fact in science is not believed as self-subsistent, as what would be even if no one believed it. 20. The self-subsistent object is a concept of philosophy, and it is not only not a concept of science, but may be even denied by science. Science has no interest to formulate the concept of the self-subsistent object; and it apparently believes that the object must be knowable or usable. The self-subsistence of the object implies that the object may be in its very nature inaccessible to the mind. To contemplate the object as what would be if there were no subject to know it is to believe that it may be unknowable, that in any case it is not known as of right. Science would not only take this suggestion to be gratuitous but would positively deny it. The notion that truth freely reveals itself and is in itself a mystery or even that it is its very nature to reveal itself would be scouted by science as obscurantist or anthropomorphic. To science, there is nothing in the object to make it known; it is just what is known and though it may be unknown, there is no question of its being unknowable.</p>
+<p>21. The implicit belief of science then is that the object is knowable and usable as of right. This belief is at least questioned in philosophy to which it is an expression of solipsistic self-sufficiency on the part of the subject. In normal practical life, nature is not consciously exploited as a tool but is negotiated in the primitive spirit of sociableness. It is the arrogant exploiting attitude of science towards the object that provokes a self-healing reaction of the spirit in the form of philosophy or some cognate discipline. The spiritual demand is that nature should be contemplated and not merely used or manipulated. Science even as theory is evolved in a practical interest. What is more significant is that its very intellectual method is practical, being the use of actual or ideal contrivances. It is the wrong spiritual attitude of science towards the object rather than the so-called contradictions and problems left unsolved in scientific theory—as imagined by the philosopher but never felt by the scientist—that suggests the need for a speculative theory or the object. The concept of the self-subsistent object is the first corrective that philosophy offers of the predatory outlook of the scientific intellect. Realism is a philosophical faith among faiths: the creed of science, if formulated, would be a pragmatist form of solipsistic idealism, 22. The relation between science and the philosophy of the object may be brought out by a reference to certain problems which have been wrongly taken to be philosophical. There is the problem of piecing together the results of the sciences into a world-view. The synthesis wanted is sometimes imagined to be the generalisation of the primary laws of the sciences into more comprehensive laws. To suppose, however, that it can be accomplished by philosophy without the employment of the distinctive technique and methods of science would be nothing short of a presumptuous folly. If a law as distinct from a loose descriptive concept could be thus established, philosophy might well take in hand the entire work of science. All that can be achieved in this direction is an imaginative description of.the world, which would be not only not actual knowledge, but not even a hypothesis that is intended to be turned into knowledge. Nor could it claim the a priori certitude of a theory of logic or of metaphysics. Philosophical contents, if not known, are at least theoretically believed, but a world-view of this kind cannot even be claimed to be believed. It can be only an aesthetic view, having at best a suggestive value for science and an illustrative value for philosophy. 23. As an example of such speculation, I may refer to what is called evolutionary philosophy as distinct from the scientific account of evolution. Metaphysics may discuss the general concept of evolution which is but the concept of life and its materialistic, spiritualistic or other interpretations. For this, however, it does not require to piece together the results of science, all the data needed—matter, life and mind—being presented in the knowledge of oneself as in the body. The details and specific generalisations of science are utilised in the so-called philosophy of evolution not as evidence but as only illustrative material intended for visualising the metaphysical theory on the subject. The scientific account of evolution is knowledge or hypothesis, the metaphysic of life in relation to matter and mind is believed, if not known, but the so-called philosophy ot evolution, so far as it is different from either, is only an organised presentation of the known or supposed facts of evolution as though they constituted the history of a single cosmic life. Cosmic life is not known as a fact, but may still be believed as self-subsisting. The single significant history of this life, however, as rounding off the jagged groupings of facts in science and bridging over the gaps left by it, is only imagined, and is understood to be neither self-evident nor verifiable. The significant story of cosmic evolution then is neither science nor philosophy, but only a species of imaginative literature. 24. There is another problem, viz. the formulation of the postulates or structural concepts of science, which used to ke regarded as a philosophical problem. Pure physics, for example, was taken by Kant as a branch of knowable metaphysic established by deduction from the a priors principles of synthetic knowledge. There is a similar confusion of thought at the present day in the romantic philosophy that has sprung up round the physico-mathematical theory of relativity, although here the confusion is of science with philosophy and not of philosophy with science as in the other case. In both the impassable gulf between fact and the self-subsistent is ignored. The so-called axioms of science are but postulates, the formulation of which is the work of science itself. The postulates are hypotheses of a kind which are intended not for the anticipation of facts, but for the organisation of them into a system. They admit of rival hypotheses and may be rejected though not as contradicted by fact, but only as clumsier and less expeditious to work with than the rival hypotheses. Again there is no passage from a postulate of science to a concept of the object in itself. Whether the real world is four-dimensional or is intrinsically indeterminate in its behaviour can never be determined from the basic conceptual devices that happen to organise the facts of science at the present day. The postulates of science neither lead to nor are deducible from any metaphysical conception of the object.</p>
+<p>IV. PHILOSOPHY OF THE OBJECT 25. What then has philosophy to say about the object? The objective attitude is understood only in contrast with the subjective or enjoying attitude. What is believed in the objective attitude, viz. the object, need not, however, be understood in reference to the subject. Where the reference to the subject is no part of the meaning of the object, the object is called fact and is dealt with in science. Philosophy deals with the object that is intelligible only in reference to the subject. By subject is meant the individual subject or I which is understood in the theoretic consciousness as the speaking function that is symbolised by itself as spoken. The object that has necessary reference to the speaking of it is the self-subsistent object for philosophy. 26. Philosophy formulates and elaborates the concept of the self-subsistent object. What is common to such object and scientific fact is objectivity which is itself no fact, being only the circumstance of being understood in the objective attitude. This is just the form of the object, the self-subsistent form that is elaborated in logic. It is indeed the form of spoken fact, but as it is the form of the self-subsistent object also, it cannot be said to have necessary reference to fact or the perceivable. Logic as the study of this form is thus no science, but a branch of the philosophy of the object. The form is itself a pure object and is also the form of pure object. The pure object of which logic is the form or shadow is the metaphysical object. The two branches of the philosophy of the object then are logic and metaphysics. 27. Logical form or objectivity is not a concept reached by a comparison of the objects or facts of science. The concept of the object is reached in the first instance by contrast with the subject as the self-evident content of the spiritual consciousness. It is in the theoretic consciousness of the spiritual grade that one is first explicitly conscious of the object as such. In the consciousness of “I am,’’ one appreciates the objective attitude of judgment as distinct from the enjoying attitude and understands it to be assumed only as a necessary make-believe. The consciousness of the asserted being (am) or object as such here emerges as the consciousness of a necessary symbol of the subject I. That object is symbol of subject implies that object is not subject. The consciousness of negation as such in fact emerges only in this symbolising consciousness. One ‘may be conscious of the object without being explicitly conscious of the subject, but object has no meaning except as the negation and the symbol of the subject. The symbolism here is necessary, -and hence when the reference to the subject is only implicit, the object appears as the immediacy of the subject, as implicitly real. Thus object is understood as self-subsistent before fact is understood as object. Hence objectivity or the form of the object is intelligible in reference to the object that is taken to be implicitly real or what is called metaphysical object. Logic in this sense presupposes metaphysics. 28. Metaphysics is philosophy of the object and involves theoretic consciousness in the objective attitude. There is properly speaking no metaphysic of the subject. What passes as such is either the metaphysic of the mind understood as a particular type of object or is no metaphysic but a self-symbolising form of spiritual activity. Metaphysics elaborates the concept of the object in reference to the subject. The rationale of any distinction of metaphysical contents is to be found in an introspectively appreciable distinction within spiritual experience. Even the crude division of the object into matter, life and mind is not intelligible as an inductive classification of fact. That these are all that is can at least never be known by induction. The notion of the objective universe is that of an infinite singular and not of a universal; and an exhaustive division of such a singular into items that are all positive can only be reached if the singular self-evidently unfolds itself in them, if in other words each item means every other item or means the entire system. Such a system is self-evident only as the symbol of an introspective or enjoyed content, as the symbolic analysis of the simple or unitary consciousness of oneself living in the body. The analysis is symbolic because the so-called constituents of the content—matter, life and mind—are intelligible not by themselves but only in reference to this consciousness. Their difference is such as is immediately felt and every apparently factual characterisation of them is understood in reference to this feeling.</p>
+<p>29. No metaphysical concept is intelligible without reference to the subject or spirit which itself goes beyond metaphysics. The characteristic abstractions of metaphysics which are supposed on the one hand to be of an “‘extra high grade,” and on the other to be only diseases of speech are really symbolic meanings which derive their whole value for belief from the spiritual experiences that they symbolise. There are no judgments, accordingly, in metaphysics and, paradoxical as it may sound, the metaphysical beliefs are not reached by inference. The elaborate parade of deductive proof in metaphysics is only a make-believe, unless proof is taken, as it is sometimes taken, as the exposition of an unperceived tautology. Metaphysical reasoning is only the systematic exposition of symbolic concepts, concepts that are implicitly taken as symbols of contents that are enjoyingly believed.</p>
+<p>30. Fact and the self-subsistent are both literally spoken and in both the believed content is figured by being spoken. Fact is understood as independent of this figuration while the self-subsistent is presented as constituted by it. What is common to these spoken contents is this speech-created form. There are accidental forms of speech, but there are also certain structural forms that are unavoidable in the communication of belief and which are believed to belong to the understood content and not to the speech only. When a fact is spoken, there is a peculiar dualism in the understood content of the meant and the believed, the latter being meant as beyond meaning or as perceivable. When a self-subsistent is spoken, the dualism lapses, the meant and the believed being coincident. The unavoidable forms of speech are constitutive of the meaning. Logic presents a system of speech-created forms of meaning. There may be alternative systems, for logic presupposes metaphysic which presents alternative theories. The fundamental disputes in logic are unavowed metaphysical disputes. Apart from the question of accidental inconsistency within a logical system, whether one logical system is better than another is settled not by logic but by metaphysic. Metaphysical dispute, however, is not settled by logic, for apparently every metaphysical system has its distinctive logic. 31. The suspicion that the subject is not believed in in the same sense as the metaphysical object does not arise within metaphysics. Metaphysics is unaware of the distinction between the self-subsistent and the real. There seems to be nothing wrong, for instance, in the characterisation of matter or mind as real. The distinction is suggested by a contrast of logic with metaphysics. The forms of meaning as discussed in logic are a kind of entity that must be said to be believed in, but it would be absurd to say that they are real. They are believed in as not real and yet not nothing or. in other words as self-subsistent. If logical form or objectivity is self-subsistent, has the object of metaphysics any higher status? The distinction of abstract and concrete has meaning only within fact and hence the object cannot mean anything more than objectivity. The metaphysical object is defined, in contrast with fact, as objectivity or self-subsistent meaning. Metaphysic defines itself into logic.</p>
+<p>Vv. PHILOSOPHY OF THE SPIRIT 32. The suggested distinction of self-subsistence and reality is explicitly verified in the spiritual or enjoying consciousness of objectivity as a symbol of the real subject. As already pointed out, in “I am,” am meaning self-subsistent being as understood in the objective attitude is the symbol of I as understood in the subjective attitude. Enjoying understanding of a content in fact is the consciousness of it as symbolised by an objectively contemplated meaning. Without such a symbolism, the subject ‘would be enjoyed but not enjoyingly understood. It is not only understood like the self-subsistent in necessary reference to the speaking of it: it is understood further as symbolised by its spoken form. This enjoying understanding is what. we mean or should mean by introspection. Introspection proper is a form of the theoretic consciousness that implies an abjuration of the objective attitude. Its content is not understood as objective fact nor even as self-subsistent object. The content is not the “imterior’ of the body which is fact nor is the “‘mental’’ which as unintelligible without reference to the speaking of it is a self-subsistent object. The content is J or implies J, and although it is spoken as though it were an object, it is understood as what object is not, as the speaking subjectivity. 33. To introspect is actually or ideally to speak in the first person. To speak in the first person may not be to be explicitly conscious of the J as what the object is not. When it involves such consciousness, it amounts to introspection. Again introspective speaking may or may not involve the explicit consciousness of being what is spoken. When it involves such consciousness, it may be called spiritual introspection. The consciousness of being what is spoken (J) is itself a new achievement of the subject, its realisation or deepening of being. All introspection involves such achievement: introspection cannot be like the knowledge of objective fact, which leaves the fact unaffected in being. But there is a form of introspection which apparently leaves the content thus unaffected, where really there is an alteration of subjective being which is enjoyed only in the non-theoretic way. This may be taken to be an implicit form of spiritual introspection. Sometimes there is a conscious suspension of theoretic consciousness about such alteration, a deliberate exclusion of it from introspection. In such a case, introspection tends to degenerate into objective consciousness of the mind as distinct from the J—-what is ordinarily called psychological introspection. 34. The subject J is never accepted by itself in spiritual introspection. Something else is always enjoyed along with the subject and enjoyed in reference to it. This may be of three grades. There is in the first place the explicit consciousness of the subject as wnaccountably embodied, this being the same as the consciousness of the subject as what the object including the mind is not. Next there is the consciousness of personal relation to other selves. Lastly there is the consciousness of the over-personal self. The over-personal self is enjoyingly understood not only in reference to the subject J but as implying the specific experience of communion, the felt form of identity with the I. Such enjoying identity is what is called concrete identity or identity-in-difference, a relation that is unintelligible in the objective attitude. Identity in the philosophy of the object is conceived as abstract identity of the form ‘“‘A is A” and there is no place for the relation of identity in the sphere of fact. The consciousness of the over-personal self as thus one with the J is the religious form of the spiritual consciousness. The study of all contents enjoyed in explicit reference to the subject J may be called the philosophy of the spirit. 35. Spiritual consciousness is not mere consciousness of reality but is reality itself. Except in the specifically, religious form of it, however, it involves some consciousness of reality as distinct from what may be called empty subjectivity. In the enjoying consciousness of the self as embodied or symbolised by the object, the object is conceived not as self-subsistent, but only as a shadow or symbol of the J, the consciousness of the shadow as such being said to be empty. In the consciousness of personal relations—the moral consciousness, for example—J and the other person are each not the other, each the symbol of the other, there being an alternation of symbolisms. The other person is to me ‘‘another Z’”’ which taken literally is a contradiction through which alone, however, he is understood. Or I (first person) am aware of being ‘‘this person” (third person) to him, which too is symbolising by a contradiction. Each alternative is real in being but contradictory or empty in meaning or theory. The experience of religious communion or worship is the consciousness of the over-personal reality as symbolised by 7. The conscious symbolising by J is a non-theoretic experience of self-abnegation: it is consciously being nought and not consciousness of J as nought. What emerges to theoretic religious consciousness is the overpersonal reality alone. In this sense the religious consciousness is said to outgrow all empty subjectivity and to be the enjoyed fulness of being. 36. Religious experience as conscious fulness of being is simple and admits of no variation within itself. There is, however, an infinite plurality of unique religious experiences. Their relation is determined by themselves and not by any external reflection. Each experience by its self-deepening gets opposed to or synthesised with other experiences. One experience may enjoy another as a stage outgrown or as in absolute conflict with it, where a third experience may emerge as adjusting them to one another. There is no possibility of systematising them by secular reason and so far as they systematise themselves, they present themselves in many alternative systems. Each experience in fact is a revelation and we believe in a system only so far as it is actually revealed. Extensive internally coherent systems with indefinite boundaries are actually revealed, though there is no @ priori necessity of a system and still less of a system admitting of no alternative systems. The Hegelian notion of a single and exclusive gradation of religions would appear from this stahdpoint to be intrinsically irreligious. 37. The theoretic form of a religious system is a philosophy of religion, there being as many forms of this philosophy as there are religious systems. This form expresses itself in the lower grades of philosophy—in the theory of the sub-religious spirit, in the metaphysic of the object and even in logic. Every system of religious philosophy has its distinctive theory of the spirit, metaphysic and logic. The fundamental differences within logical theory are, as has been suggested, implicitly metaphysical, those in metaphysic are implicitly spiritual and those in the theory of the secular spirit are implicitly religious. Religions may indefinitely multiply and indefinitely get synthesised. So is there indefinite scope for differences and syntheses in philosophical theory in general. There is no question of philosophy progressing towards a single unanimously acceptable solution. All philosophy is systematic symbolism and symbolism necessarily admits of alternatives.</p>
+<p>VI. PHILOSOPHY OF TRUTH 38. In religion, there can be no theoretic denial of the subject J. In worship, indeed, the subject abnegates itself but the abnegation is there an affair of enjoyed being and not of theory. There is, however, a theoretic consciousness of “I am nought,” of the possibility at any rate of the subject or the individual self being unreal. The denial of the J is possible because we already believe that the absolute is. The absolute is not the same as the overpersonal reality that is enjoyed in religion. It means what the subject J is not, but the reality of religious experience while it is enjoyed and symbolised by J does not mean such theoretic negation of J. What is called the absolute is a positively believed entity that is only negatively understood. It is an entity that cannot be understood as it is believed, and is speakable only by way of symbolism. Reality as apprehended in religion is indeed symbolised by J, but so far as it is expressed as a self, it is expressed literally. The positive character of the absolute, however, is expressible only by the negation of I (or more accurately by ‘‘what I am not’) and as such is not literally expressible at all. If then we say that the absolute is, we mean by is not reality but truth. Reality is enjoyed but truth is not. The consciousness of truth as what is believed in but not understood either in the objective or in the subjective attitude, as not literally speakable at all but speakable only in the purely symbolistic way, is extra-religious or transcendental consciousness. 39. What is believed in and understood as literally unspeakable may be said to be self-revealing. Reality is still literally speakable and may be taken to depend on the speaking for its revelation, though the speaking (which means the J) is not there empty subjectivity. Truth is believed or revealed as independent of it, as self-revealing, what is true being spoken as what the speaking I is not. At the same time, to be even symbolically spoken, it has to be believed as a distinct. As a positive to which even the I is but a symbol and therefore nought in itself, it has nothing to be distinguished from and is absolute. If, then, truth as absolute is distinguished, it can only be distinguished from itself. The self-distinction of the absolute cannot mean self-identity as it appears in the religious consciousness in which the identity-indifference is conceived to be necessary. There is no necessity in this self-distinction. The absolute may be truth or it may be what truth is not or it may be their mere distinction without any unity in the background, which means their indeterminate togetherness which cannot be denied to be either of them. What truth is not and is yet positive is the absolute freedom beyond being (the absolute freedom of the will) and what is indeterminately either truth or freedom is absolute value. There is no sense in speaking of the absolute as the unity of truth, freedom and value. It is each of them, these being only spoken separately but not meant either as separate or as one. The theoretic consciousness of truth, then, is the consciousness of truth as distinct from itself as freedom and from this identity-less self-distinction or value. The absolute as transcending the enjoyed reality of religion is positive being (truth) or positive non-being (freedom) or their positive indetermination (value). The absolute is conceived rigorously as truth in (Advaita) Vedanta. What is loosely called nihilistic Buddhism apparently understands the absolute as freedom. The Hegelian absolute may be taken to represent the indetermination, miscalled identity, of truth and freedom which is value. All these views belong to what may be called the transcendental grade of philosophy. 40. This triple absolute is apparently the prototype of the three subjective functions—knowing, willing and feeling. These functions are primarily the self-distinction of the transcendental consciousness. The distinction of the functions does not emerge in the spiritual consciousness. Spiritual experience is simple and integral in its very nature. The consciousness of J is not only not the consciousness of a complex unity of these functions, it is not even the consciousness of a unity revealing itself in each of them. It not only does not analyse itself: it supplies no motive for such analysis. The tripartite elaboration of consciousness is not introspective but transcendental. The absolutes reveal themselves and the J appears trinal only as their shadow or symbolism. As the absolutes are not related into a unity, neither can their subjective shadows be said to be related. The simple J has no enjoyed elements or aspects to be related. Nor are the so-called functions intelligible as pure acts or interests of the I. They cannot be defined in subjective terms nor can they be taken as unique subjective experiences, being not presented as distinct to introspection at all. Their whole meaning is derived from the self-revealed absolutes. 41. The theory of truth is the theory of the other two absolutes also. At the same time it recognises the possibility of elaborating a primary theory of each of them in reference to the other absolutes. We have shadows of these primary theories in the lower grades of philosophy. The theory of truth, for example, as conceived in its explicit transcendental form has its shadow in the theory of knowledge which belongs to the philosophy of the spirit and in the theory of objective categories which is somewhere intermediate between metaphysics and logic in the philosophy of the object. Born March 4, 1894. Professor of Philosophy, Government College,</p>
+<p>Lahore</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0125.jpg" alt="Page 125 of the scan: a picture, a plate or a page with little text." loading="lazy" width="543" height="772">
+<figcaption><strong>Scan page 125.</strong> Page 125 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0126.jpg" alt="Page 126 of the scan: a picture, a plate or a page with little text." loading="lazy" width="543" height="772">
+<figcaption><strong>Scan page 126.</strong> Page 126 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0127.jpg" alt="Page 127 of the scan: a picture, a plate or a page with little text." loading="lazy" width="543" height="772">
+<figcaption><strong>Scan page 127.</strong> Page 127 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 104–127 of the <a href="https://archive.org/details/dli.ernet.205490">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p109-1">
+<p>‘The term self-subsistence instead of subsistence is used because we mean only in reference to a belief. The believed subsistent is the self-subsistent as meant. A meaning that is not a believed content of one grade is a believed content of a higher grade.&#160;<a class="footnote-backref" href="#fnref:p109-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-principles-of-activism.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. THE PRINCIPLES OF ACTIVISM">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. THE PRINCIPLES OF ACTIVISM
+</div>
+</div>
+</a>
+<a href="common-sense-empiricism.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. COMMON-SENSE EMPIRICISM">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. COMMON-SENSE EMPIRICISM
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

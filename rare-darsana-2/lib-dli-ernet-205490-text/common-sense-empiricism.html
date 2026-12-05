@@ -1,0 +1,545 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-dli-ernet-205490-text/common-sense-empiricism.html">
+<link rel="prev" href="the-concept-of-philosophy.html">
+<link rel="next" href="on-the-pertinence-of-philosophy.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=bcf0ac274d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. COMMON-SENSE EMPIRICISM - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-common-sense-empiricism" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. COMMON-SENSE EMPIRICISM
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Contemporary Indian Philosophy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contemporary-indian-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTEMPORARY INDIAN PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-religion-of-an-artist.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE RELIGION OF AN ARTIST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="biographical.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. BIOGRAPHICAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-philosophy-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. HINDU PHILOSOPHY IN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-principles-of-activism.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE PRINCIPLES OF ACTIVISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-concept-of-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE CONCEPT OF PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. COMMON-SENSE EMPIRICISM
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="common-sense-empiricism.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. COMMON-SENSE EMPIRICISM
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-common-sense-empiricism" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 COMMON-SENSE EMPIRICISM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="on-the-pertinence-of-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ON THE PERTINENCE OF PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. INTRODUCTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="intellectual-autobiography.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. INTELLECTUAL AUTOBIOGRAPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atma-vidya-or-the-science-of-the-self.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. ATMA-VIDYA, OR THE SCIENCE OF THE SELF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pursuit-of-truth-through-doubt-and-belief.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. PURSUIT OF TRUTH THROUGH DOUBT AND BELIEF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="philosophy-of-dependent-emergence.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. PHILOSOPHY OF DEPENDENT EMERGENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="knowledge-reality-and-the-unknown.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. KNOWLEDGE, REALITY AND THE UNKNOWN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="realistic-idealism.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. REALISTIC IDEALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-problem-of-truth.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE PROBLEM OF TRUTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="freedom-authority-and-imagination.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. FREEDOM, AUTHORITY AND IMAGINATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="outlines-of-an-emergent-theory-of-values.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. OUTLINES OF AN EMERGENT THEORY OF VALUES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="freedom-through-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. FREEDOM THROUGH KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="suggestions-for-an-idealistic-theory-of-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. SUGGESTIONS FOR AN IDEALISTIC THEORY OF KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-spirit-of-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE SPIRIT OF PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-spirit-in-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE SPIRIT IN MAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-inward-absolute-and-the-activism-of-the-finite-self.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE INWARD ABSOLUTE AND THE ACTIVISM OF THE FINITE SELF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-evolution-of-my-own-thought.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE EVOLUTION OF MY OWN THOUGHT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dialectical-monadism.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. DIALECTICAL MONADISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mans-interest-in-philosophy-an-indian-view.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. MAN’S INTEREST IN PHILOSOPHY: AN INDIAN VIEW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pragmatic-idealism.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. PRAGMATIC IDEALISM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-common-sense-empiricism" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 COMMON-SENSE EMPIRICISM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-common-sense-empiricism">Chapter 6: COMMON-SENSE EMPIRICISM<a class="headerlink" href="#chapter-6-common-sense-empiricism" title="Permanent link">&para;</a></h1>
+<h2 id="61-common-sense-empiricism">6.1 COMMON-SENSE EMPIRICISM<a class="headerlink" href="#61-common-sense-empiricism" title="Permanent link">&para;</a></h2>
+<p>AFTER some twenty years during which one’s main intellectual concern has been the study and teaching of Philosophy, one should have thought that one would have worked out a fairly complete and well-rounded system of Philosophical beliefs. When I take stock of my philosophical knowledge, I find that I have nothing like a complete and systematic Philosophy to offer, but instead only a few disconnected and disjointed bits of doctrine, which perhaps can hardly be strung together into a common fabric, and which in any case will leave large gaps and openings through which the cold blast of doubt, and the frost of scepticism, can easily penetrate my philosophic soul. This lack of anything like a philosophical system is not the outcome of mere indolence of spirit and temperamental inaptitude, but is largely the outcome of the course of philosophical study and training I have undergone, and the general trend in which philosophical doctrines themselves have tended to move during the last twenty years that I have been interested in them. But more than anything else it is the experience of my own life and of the world in which my daily lot has been cast, which has helped to shape and mould my attitude on general philosophical problems. In my early days of philosophical study I was attracted to Pluralistic Theism under the influence of James Ward and William James. Later the study of Bradley’s Appearance and Reality made me a convert to the doctrine of the absolute, and I was an adherent of this school when at the age of 2r I went to Trinity College, Cambridge, and came under the influence of the great triumvirate of Cambridge, McTaggart, Moore and Russell. Of these three McTaggart was my director of studies for three years and I naturally saw a great deal of him. These were the years of the Great War in which McTaggart seemed to be immersed in intellectual coma, induced by excess of patriotism. He was more concerned to perform his duties as a special constable with zeal and so contribute his share to the national endeavour than to pursue either his own speculations about the nature of existence, or to encourage the youthful philosophical enquiries of a young disciple. McTaggart’s mental apathy, more than amply compensated for by his later Nature of Existence which came out soon after the war, sent me with a rebound to the opposite camp of Moore and Russell, who, each in his own way, seemed to uphold for me the ideal of ‘philosophical integrity. Moore seemed to be wholly unconcerned with the war, and went on investigating the status of sense-data with a meticulous care which made you doubt that there was a great war in progress, or that only last night a contingent of German aeroplanes had passed over the hooded lights of Cambridge on their way to London. Russell on the other hand was as much absorbed in the war as McTaggart was, only in a different way. He was publishing his essays on Justice in War Time, organising the Union of Democratic Control, championing the cause of conscientious objectors, and in a hundred other ways bringing his philosophical learning and analytical genius to the study of social problems, and allaying the fever of patriotism which seemed to threaten the mental balance of war-time England. It was thus that my young soul was weaned from Philosophical Idealism to Realism, for in actual practice the Idealist’s Philosophy seemed to me less concerned with ideal ends than the Realist’s, and the future not only of Philosophy but of a better life for the individual seemed to lie with them. The loyalties then engendered have never been shaken, for though I no longer believe that Moore’s defence of common sense is either very common or very intelligible, or that Russell’s Logical Atomism is anything but a series of barren formulae, I can never return to a faith in a timeless Absolute whose logical perfection can lull us to a spirit of happy acquiescence in the intellectual, social and moral muddle in which man from his finite point of view appears to be involved. This brief sketch of my own philosophical development is only appended here in order that it may help to throw some light on the all too incomplete fragments of my own Philosophy which I wish now to introduce to my readers. What, then, are the cardinal principles of my own Philosophy? Philosophy, I believe, springs from some abiding human need or purpose. There is some deep-laid desire, need or craving in man to reflect upon the. world and his experience, and to form some sort of a general intelligible plan or explanation of it. By this I do not mean to posit any so-called philosophical instinct in man, nor do I suggest that all men need to be, or even attempt to be philosophers. The prime need or function of life is living itself. At first man is so occupied with the mere maintenance and continuance of life, that he cannot be supposed to squander any of his fitful intelligence on solving the problem of the universe or on his place and destiny in its midst. But as he advances and does not need to spend all his waking hours in the search for food, or sexual satisfaction, or clothing and warmth, he has periods in which his mind is no longer occupied with practical concerns, and he turns his intellectual powers to two main pursuits, Art and Philosophy. Art is the product of the free imagination, Philosophy that of the freed intellect. Between these there is no hard-and-fast distinction or separation, for in Art the imagination makes subsidiary use of the intellect, and in Philosophy the intellect frequently seeks the aid of the imagination. But they are different in their goal or purpose chiefly, for Art seeks to create the beautiful, whereas Philosophy seeks to apprehend the true. Philosophy, as I understand it, is thus a natural activity of man which springs from the actual conditions of his being and which is intended to satisfy some abiding and permanent need of his nature. This need is theoretical, the need to know and understand himself and the world of which he is a part, and is different from other needs which are practical in chatacter or spring from the free play of imagination. If this be accepted, it follows that Philosophy cannot divorce itself from life, without risk of becoming a series of sterile formalisms, the indulgence in which becomes mere mental gymnastics. The most fruitful periods of philosophic thought have been those in which Philosophy has remained in intimate contact with life, as witness the great days of Greek Philosophy, whereas Philosophy has always fallen into disrepute wherever it has divorced itself from the real problems of life and devoted itself to artificial subtilities of the intellect, as in the scholasticism of Mediaeval Europe. Much of modern philosophic thought seems to me to be a species of barren formalism, which has no bearing whatsoever on the essential task of Philosophy, which is to reflect upon life and seek to guide and illumine it. I believe that Philosophy is more and more called upon to fulfil this purpose as traditional faiths decline and customary morality loses its hold on the new generation. The foregoing remarks must not be interpreted as implying any Pragmatic or Humanistic standpoint in Philosophy. I believe that Philosophy is essentially theoretic activity. It is human need and human interest which set the problems which Philosophy must attempt to solve, but any consideration of the nature of the need or interest, and of what will most satisfy that need, has no bearing upon the actual solution of its problems. Philosophy begins in concrete experience, and must return to concrete experience in the character of guide or mentor, but in the actual solution of its problems it must remain unbiased by considerations of utility or subjective satisfaction. I believe that experience is not only the starting-point of Philosophy, but in a certain sense it is also the criterion and touchstone of every Philosophy. By experience here and elsewhere I mean the actual concrete experience of some finite individual or subject of experience and primarily the philosopher’s ‘own and not some Absolute or Universal experience, to the assumption of which he may be led from an analysis and examination of his own experience or by some abstract process of logical construction. Even if such an absolute experience is posited by Philosophy, it is my contention that the starting-point for such an hypothesis is the philosopher’s own experience, and the test and criterion of its validity is again his own immediate experience. For if such an hypothesis implies that something which is an actual experience of mine cannot really be what I experience it to be, but something totally different, I contend that such an hypothesis is thereby finally condemned and declared unwarranted. Philosophy cannot legislate to reality, for its business is to examine and investigate the nature of reality, not to create it, out of some supposed imperative of Reason. I reject the Hegelian dictum that the Real is the Rational, if this dictum is interpreted to mean that by examining the supposed requirements of Reason we can arrive at any solution of the problem as to what reality actually is. Hegel calls his Metaphysical system Logic, implying thereby that it is an a priort system, built up through the sole force of Reason. My contention is that Logic supplies the skeleton into which any metaphysical system must be fitted, but that it cannot supply the material, the body of metaphysics, which experience alone can yield. While I believe that my own experience supplies the raw material for my philosophical speculation and also acts as the criterion or test by which my philosophical constructions have to be finally judged, I do not for a moment believe that my experience is itself the sole Reality, or even that Reality itself can consist of nothing but experiences or physical matters of fact. In other words, I am neither a subjective nor an objective idealist. I believe that Reality does not consist solely of my own experience, because my experience itself is sufficient warrant for the belief that there are other realities besides itself. Every experience that I have is related to some object other than itself, and in the absence of such another could not be what it is. If I am perceiving, or remembering, or desiring, or having an emotion, there is always something that I perceive, or remember, or desire, or have an emotion towards. My experiences are not self-contained or self-generated, but directed towards some object other than themselves, with which they are related by the subject-object relation. I believe that such a theory as that of Hume, which resolves all reality into a flux of immediate experiences, is totally false to experience itself, for every immediate experience contains a reference to something outside itself, in the absence of which the experience itself could not be what it is. What exactly that object or entity is with which each concrete experience of mine brings me in contact, varies with the nature of each individual experience, and it is the business of Philosophy and scientific enquiry to examine and explore the nature of those varied realities. But that such extra immediate realities do exist is warranted by each and every experience. The objects that I cognise, which stir me emotionally, or towards which I strive or aspire, are not constituted by the acts of my cognising, feeling or striving. For if this be denied, then I can neither cognise nor feel, nor strive after, and my experience cannot possess the character which it does, as a matter of fact, actually possess. If I am perceiving a blue patch of colour, then the analysis of my perpetual experience cannot merely consist of the actual content of my act of awareness, for in that case I would not be perceiving a blue patch of colour, but my awareness of it, which is a totally different thing. Further, I can never express the difference between my perception of a blue patch of colour and a red patch of colour merely in terms of awareness. The difference between those two acts lies, not in the nature of character of the acts themselves but in the objects to which each is directed. If there are no patches of blue and red colours, but merely my awareness of them, then I can never have an experience of now perceiving blue, now red, and now some other colour. What distinguishes one act of perception from the other is not the mental processes involved but the variety of objects to which they are directed. Perception thus itself implies the existence of extra-immediate entities or objects. What I have attempted to demonstrate about perception can equally be demonstrated with regard to other forms of experience, but I will take specially the case of feeling, as it is chiefly to this form of experience that self-sufficiency and immediacy have generally been ascribed. For example, Bradley and others who have admitted the duality of subject-object have urged that this is a peculiar defect of the finite consciousness, and have in fact employed it as a ground for rejecting that consciousness aS a Mere appearance and not an ultimate reality. They have posited an Absolute consciousness in which the distinction of subject and object has disappeared, and to which they have ascribed a state of consciousness analogous to feeling in ourselves, in which they contend that subjectivity or immediacy is practically obliterated. I do not know what feeling as experienced by the Absolute may be like, but as experienced ‘by myself I am absolutely certain that it is invariably directed towards an object, and in the absence of such an object it simply could not exist. In the first place I would like to urge that philosophical discussions about feeling are generally directed towards some abstract feeling of pure pleasure or pure pain, which it has not been my privilege to experience. All the feelings that I experience are usually extremely complicated and confused, and though they may have elements of pleasure and pain mixed up in them, are never solely constituted by what is called pure feeling tone. I prefer, therefore, to speak of emotions rather than of feelings. The emotions I experience are very varied in range, extending from the primitive instinctive emotions of fear, anger, disgust and so on, to highly complex and derivative emotions such as those which are generally described as aesthetic, moral and religious emotions. In every case, whether the feelings be primitive or derived, there is always some object in relation to which I have that emotion, and in the absence of which I could not continue to have that emotion. If I am angry, it is always someone or something which has made me angry, and if you could only convince me that such a person or thing does not exist, my anger must of necessity evaporate. If I could only believe that no person or circumstance is obstructing the gratification of my wishes, the consummation of my ambitions, anger would be a passion wholly unknown to me. Similarly, if there was nothing besides my own immediate consciousness, I could experience neither love nor hate, nor aesthetic appreciation, nor moral indignation or fervour, nor religious ecstasy and devotion. Such a consciousness would indeed be an evaporation of experience itself, an absence of consciousness, a state of nothingness, ‘‘a dreamless sleep and a forgetting,’ which indeed I am told is the goal and ambition of many a mystic especially in the East, but which at any rate I have never experienced, and which, if it does exist, must indeed be mute, unutterable, unponderable, and that of which Philosophy can have no cognisance. It is not for me to deny the existence of such obscure and abnormal experiences, whether generated artificially by the administration of certain drugs, or the practice of certain religious exercises and rites, or occurring spontaneously without external aid, but I would urge that unless such experiences can be brought under the scope of scientific psychology for investigation and explanation, they cannot be cited as evidence in support of any particular theory of the general nature of reality. Philosophy at the present moment can only take into account such experiences as are the common possession of ordinary humanity, and it is on the basis of such experiences alone that any rational or scientific theory of the world can be constructed. Experience then gives us sufficient warrant to escape from the coils of solipsism, or subjective idealism. On the basis of my experience I am entitled to believe that a world extraneous to my own consciousness exists, for at each point of my consciousness this larger world of external reality breaks in upon the chamber of my inner consciousness, disturbs and determines its flow, and it is towards this that my own emotions and strivings are constantly directed. What is the nature of this trans-subjective world, and in what manner the world of my own subjective experience is related to it, is the essential problem of Philosophy. A little earlier in this paper I made two denials, firstly that reality consists solely of my own experience, and secondly that the world of external reality consists solely of other psychical matters of fact. It is to this second denial that I must now turn. No theory has been so generally held in Philosophy as the theory of Idealism, which holds that Reality is essentially spiritual in character, and that nothing but spirits and their experiences exist. Such Idealistic theories have been either singularistic, like those of Hegel, Bradley and others, or Pluralistic, such as that of Leibniz, while others seem to have adopted a midway position difficult to define, such as Lotze and Ward, who have attempted to build a bridge between Singularism and Pluralism. Into the various controversies between the different schools of Idealism I do not propose to enter, since what I am concerned to deny is the assumption which all schools of Idealism make in common, namely, that reality is mental, or psychical matter of fact and nothing which is not mental can ever be real. Arguments urged in support of this view in the past were generally directed against the doctrine of materialism as held by eighteenth-century mechanical science. These may be called negative arguments for Idealism. There are also certain positive arguments for Idealism which do not merely rely upon the alleged non-existence of matter, but also bring forward certain positive considerations in favour of the belief that nothing but mind can exist. Most Idealists, however, make use of both types of argument, and in what follows I shall make no hard-and-fast distinction between them. We may take the arguments used by Berkeley as typical of one school of Idealists. He urges that what I directly know in perception are merely sensations, and sensations being mental, I have no direct knowledge of any supposed physical reality which may be accepted as their cause. He admits that sensations are not spontaneous or self-caused, but holds that their cause cannot be a non-mental material substance which Locke had described as a ‘“We know not what,’’ but must also be mental, viz., ideas in the mind of God. He does not deny an objective world order but holds that this order and arrangement is nothing, but the ideas which God is presenting to finite minds. But Berkeley’s argument if strictly enforced leads to Hume’s Phenomenalism and not to his own pan-psychism. It starts with a fundamentally wrong analysis of perception, namely that any act of perception is to be simply analysed into a mental content and implies no reference to an object external to itself. It is true that Berkeley contradicts himself when he proceeds to posit an external cause or source of sensations, even though he regards this cause to be mental. Against his view I can only urge that when I perceive a blue patch of colour, what I am perceiving is a patch of blue colour, and that this is quite different from my act of perceiving, and also totally different from any act of perception on the part of any other being. I do not perceive, as Berkeley seems to imply, an idea of a blue patch of colour in the mind of God. I have ideas myself, and I am sometimes aware that other people also have certain ideas. But neither my own ideas nor those of other people when known to me appear as “‘this patch of colour’ which I am now seeing, “this hard surface’? I am now touching, and so on. It is conceivable that a Being such as God exists, it is conceivable, further, that God has experiences similar to my own, but if God perceives the world, I would contend, as I did in the case of my own experiences, that God could only do so if the world as a fact extraneous to his act of awareness of it actually existed. If the world of nature is identified with God’s act of perceiving it, then it follows that there is no world which he can perceive, and consequently there cannot even be the act of perceiving it, and-so God’s mind is empty, which contradicts the assumption from which we began. Berkeley’s argument, therefore, fails to prove that the world of nature which I perceive is really mental. Certain other philosophers, such as Hegel, and, following him, Bradley, Taylor and others, have urged that Reality must be mental or spiritual, because the very concept of matter, space, time and other categories in terms of which we try to interpret an extra-mental reality are self-contradictory. These contentions seem to me unconvincing, because not only are the contradictions pointed out by these philosophers largely of their own invention, but what is more, they condemn with equal emphasis the categories in terms of which we seek to interpret mental and spiritual phenomena in so far as they come within the range of our own experience. Bradley, for example, by pointing out contradictions in our concept of time, of discursive reasoning, of self and not-self, good and evil, and so on, arrives at the conclusion that finite experience and the finite self also are mere appearances. I consider, therefore, that in his Philosophy Matter and Mind are really on a par, and the Absolute which he posits is no more a spiritual or psychical Being than he is a chunk of boundless space. I have already urged that I am not prepared to accept any such hypothesis which constrains me to regard my own experience as an illusion and to substitute in its place some supposed reality for which I can find no warrant in my experience. In the present connection I would only urge that Absolute Idealism is not a Pan-Psychical theory but one which is indifferent alike to Materialism and Idealism, and really more akin to what Mr. Russell calls Neutral Monism. My denial of Idealism must not be interpreted as implying any adherence to the opposed doctrine of materialism. I believe that experience reveals to me in Perception that external nature exists, but that the very variety and richness of this experience also implies a plurality of attributes in the objects of nature, which cannot be reduced either to my own ideas or to those of some other mind or minds, nor merely to qualitatively simple atoms behaving in accordance with simple mechanical laws. The determination of the exact properties and laws of external nature I believe is the task of Physical Science, and Philosophy has no direct concern with it. Philosophy is concerned with Physical Science only in the sense in which it is concerned with each and every science. This concern is twofold: firstly in a formal respect, since every science must conform to certain logical standards, which standards are arrived at after philosophical analysis of the concepts and categories employed by a science, and secondly in a more material respect, since Philosophy must interpret the generalisations and conclusions of every science in terms of the actual experience from which their scientific investigation first originates. Each phase of my concrete experience, therefore, gives rise to certain scientific as well as to certain philosophical problems. In every phase of my experience Iam in contact with some reality extraneous to my own experience, and it is the business of the several sciences to investigate in detail the nature of these realities, and the business of Philosophy to interpret the conclusion of each individual science, as well as to form a synthesis of the conclusions of the different sciences so as to form some consistent and harmonious theory of my experience as a whole. The philosophy of Nature, therefore, is really the Philosophy of Physical Science, and can only be built upon the body of detailed knowledge which physical science is accumulating from day to day. Since scientific knowledge is itself progressive and unstable, any Philosophy of Nature which we build upon this foundation must itself be tentative and capable of adjustment to new discoveries. What I have said with regard to external nature applies equally to the world of Mind. Just as perceptual experience reveals that there exists a world of nature extraneous to itself, so do I know through experience that other selves similar to my own exist, influence my experiences, and in turn are influenced by what I experience. The knowledge of other minds has involved Philosophy in difficulties even greater than those connected with external nature. It has been urged that if I know nature at best at second-hand, my knowledge of other minds is still more remote, for I know them only through their bodies, which are part of the already doubtful world of external reality. The problem has become still more complicated by difficulties with regard to the relation of body and mind, for it has been urged that since body and mind are totally divergent from each other, and interaction between them inconceivable, it is still more impossible that the knowledge of my neighbour’s body could convey to me any knowledge with regard to his mind. I believe, however, that all those difficulties are of the philosopher’s own making. I will begin by admitting that so far as my experience goes, my knowledge of other minds is dependent upon knowledge of their bodies. Your bodies are the media through which I know that you are here, that you are listening to me, approving or disapproving of what I say. It is true that if there was a remitting apparatus here, others whose bodies I cannot see could be “listening in’ to what I am saying. But in this case also the communication of one mind with another is through some bodily organ or other, and through the aid of some external agents. It is my lips which utter my thoughts, the air waves which communicate the movement to the transmitting and receiving apparatus, and the listener’s ears which in the last resort convey my thoughts to his mind. It has been urged that there are instances in which one mind can communicate with another without the intervention of any bodily media, such as is claimed in telepathy or alleged communications received from disembodied spirits. Such phenomena, however, are admittedly outside the range of normal everyday experience, and still await the verdict of scientific psychology. At any rate, they do not afford any solution of our ordinary knowledge of other selves, for we all claim to possess such knowledge, while we do not lay any claim to telepathic or other forms of supernatural contacts with living or departed spirits. If we believe that we know other minds we must admit that we know them through our own and their bodies and consequently that minds can act upon bodies and vice versa. I believe, therefore, that the difficulties urged against interaction of body and mind are imaginary, and result from false abstractions with regard to the nature of body and of mind, and a misconception with regard to what is really meant by interaction in this connection. I contend that we ought to make our start from the fact of interaction of body and mind and so proceed to conceive of body and of mind, as to permit of such interaction. In other words, the experience of body and mind relation is the datum from which we should start and proceed to form our notions of the living body and the human mind. Why philosophers have found the Body-Mind problem insoluble, is because they have started from an abstract conception of what physical bodies are and what mind is, and have so defined each of them, that their interaction is made impossible. At all grades of its manifestation, mind so far as it comes within human ken, be it the mind of a frog or that of a philosopher, seems to be embodied, and it is only through the medium of its body that it can communicate with other minds or receive communications from them. I believe that the hypothesis of Emergent Evolution does enable us to approach the problem of body-mind interaction in a more hopeful attitude than under the guidance of the oldfashioned theories of materialism or Idealism. If we conceive of nature as a procession of events beginning with simple elements, we can conceive how, at different stages of nature’s evolution, new characteristics should emerge in complex wholes which were not discernible nor predictable from a mere consideration of the simple elements, of which such wholes are composed. We can then regard life as an emergent property of inorganic nature and mind as an emergent property of organic nature. Such a view of nature is fully in harmony with the teachings of modern Physics, which no longer conceives of matter as inert homogeneous stuff distributed at various points in space, possessing indestructible properties, to which time can bring neither dissolution nor change. In place of this static world, modern science conceives of nature as a realm of ceaseless activity, with no passive substratum, composed of self-identical bits of matter. Instead of a space which is empty, and time which is irrelevant, it regards nature as a progression of events in space-time, which may be isolated for purposes of observation and abstraction, but which are woven together in an indissoluble stream pressing forward to eternity. Science merely takes cross sections of this eternal stream of moving events, isolating a set of agitations which betray a superficial stability and in the observation of which it can ignore the influence exerted upon them by environmental conditions. Emergence of new attributes is a common feature of our everyday experience. The butterfly emerges from the cocoon, the completed house from the bricks and mortar, ‘the finished symphony from the conflicts and struggles of the composer’s soul. Here is indeed the creative evolution of Bergson, but not conceived as a process of pure change somehow entangled in an illusory matter, but more after the pattern of Aristotle where form is something which emerges in matter, and without matter would remain unrealised and merely potential. I use the concept of emergence as descriptive rather than explanatory. That new and unpredictable properties emerge in nature through the intermingling of previously known elements is a conclusion forced upon us by the facts observed in experience. But as to why such properties as life and mind should emerge in the evolutionary progression of nature, we are not in a position to explain. It is true that Lloyd Morgan and others who have introduced the conception of Emergence and emphasised the creative element in nature have used it as an argument for the teleological character of the universe as a whole, and have urged that such a universe must necessarily imply the existence of a Creator who is himself outside the evolutionary process, but whose purpose the universe embodies. Such a conclusion seems to me very inadequately grounded on the extremely narrow range of phenomena actually observed, and further to gloss over fundamental difficulties inherent in the very conception of a timeless reality, which is yet indissolubly bound up with the spatio-temporal order. Given the Deity eternal and immutable, there seems no reason why the world of finite experience should exist at all. The inevitable consequence of such an assumption is the rejection of my own immediate experience as illusory, thus destroying the very foundation on which all philosophical construction must necessarily rest. The concept of Emergence, while it does not close the possibility of some form of Theism as a possible hypothesis of the origin of the universe, does not logically imply any Theistic assumptions, and in any case would involve a complete recasting of Theological Dogma, just as it requires a modification of the categories of Physics and Psychology. In what manner the theory of Emergent Evolution requires us to modify our previous notions of space, time, matter, mind and evolution are problems of supreme importance which cannot be touched upon here. I give preference to it only because, unlike its alternatives, it does not require me to reject the verdict of my experience, but merely to modify the concepts in terms of which I have been wont to explain that experience.</p>
+<p>The detailed study of Mind is the subject matter of Psychology, just as the detailed study of nature is the subject of Physical Science. Psychology I regard as an independent science, but one which gives rise to philosophical problems similar to those of other sciences. But Psychology is in a sense more intimately connected with Philosophy, since its subject matter is that experience which is also the starting-point of philosophical reflection and the criterion of philosophical construction. But Psychology cannot take the place of Philosophy, for it deals merely with the mental life of the individual, while experience implies realities beyond and outside that experience and of which Philosophy must take note. I turn now to a third aspect of the world of my experience, the aspect of value. My experience not only convinces me that there is an external nature which I contemplate, and other selves with whom I communicate, but I also approve or disapprove of things which I experience, persons whom I know,-acts which I perform, or observe others performing. This attitude of appraisement is quite distinct from the attitude of contemplation or cognitive awareness. When I ask does ““X”’ exist, I am asking a question which is quite different from the question, ought “X&amp;” to be, or is “X’’ good or bad. The attributes of value in terms of which I appraise things are moral as well as aesthetic. I attribute goodness to certain things, badness to others, beauty to certain things, ugliness to others. With regard to these value judgments of mine, there are two points which I wish to make clear from the very beginning. In the first place I do not believe that value is in any way derivative from existence. That is, I do not believe that if a thing really exists it follows from the fact of its existence that it is good or beautiful. Conversely, I also believe that existence is not derivative from value. If I hold that something is good, and rightly hold that it is so, it does not follow from this that therefore that thing necessarily exists. If I believe that ‘“X’” exists, it does not follow from this that ““X’’ is good. If on the other hand I believe that ‘“X’’ is good, it does not follow from this that ““X”’ necessarily exists. To take a concrete illustration, Mill believed that all men do as a matter of fact always desire pleasure. He proceeded to infer from this that therefore all men ought to desire pleasure. But because all men do actually desire pleasure, it does not follow that they ought to do so. I can admit the first part of Mill’s so-called proof of Hedonism, while totally denying his conclusion. Following Professor G. E. Moore, we may call this kind of fallacy the Naturalistic Fallacy. But many philosophers have committed an opposite fallacy, which is to infer existence from goodness. That is, they have tried to show that such and such a conclusion about reality is very good if true, and have proceeded to assume that therefore reality must actually be so, or that such and such a conclusion about reality is extremely bad, and must therefore be false. Thus it has been argued that if human life does not survive after death, the world would be a very bad place, and therefore we are entitled to believe that human. life does survive after death. The attempt to ground existential conclusions in value premises is parallel with the Naturalistic Fallacy and might be called the Ethical Fallacy. Just as moralists have often committed the Naturalistic Fallacy, so have metaphysicians frequently committed the ethical fallacy. The second point which I wish to make clear is that when I attribute goodness or beauty to anything, the goodness or beauty is not something in my mind, but in the object which I judge to be good or beautiful. That is, I believe that value is an objective and not a subjective property. Many philosophers have held that value is subjective, in the mind of the person who makes the judgment and not in the things which he values. Many kinds of arguments have been used by philosophers in support of this view, but they have chiefly relied upon the variability of Ethical and Aesthetic standards. That a Zulu’s idea of what ought to be done or not done, what ought to be admired or not admired, is very different from that of a civilised man, is too obvious to be denied. But even in the same age and clime, and what is more, very often with the same individual, judgments of taste and approval show considerable variations. But this variability of value judgments does not prove that value is merely a subjective attitude, and connotes no objective properties in things. It is admitted that man’s Ethical and Aesthetic consciousness undergoes a process of evolution, just as his sensory consciousness has been gradually evolved through his prehuman ancestors. But just as the colours I see, the sounds I hear, are not merely mental contents, but objects apprehended by me, so also the goodness I approve of, or the beauty I admire, are not mere subjective feelings, but objective realities. To reduce value to a subjective state or feeling of the mind is to contend that valuation is an illusion, and that there is no sense in saying that Jesus Christ was a better man than Nero, or the Taj Mahal of Agra more beautiful than the latest excrescence of commercialised architecture. Such a theory seems to me wholly false to that individual experience which I hold to be the starting-point and the criterion of all philosophising. It has been urged that value is something which belongs to consciousness alone, and nothing but some experience, or person as the subject of experiences, can in the last resort be judged to be good or bad. Obviously such a theory cannot apply to beauty, for beauty is frequently ascribed to corporeal things, such as pictures, statues and other objects of art. It is, therefore, goodness alone which it is intended to confine to sentient experience. The question is to some extent purely academic, for I believe that the things at any rate of great intrinsic value are all connected with experience or are the subjects of experience, but at the same time I hold that the mind is itself embodied, and if the corporeal aspect of mind is divorced from it, I believe that the value of such wholes would greatly diminish if it did not altogether disappear. For example, I believe that love between persons is one of the greatest good, but all the persons whom I love have a body, and I cannot myself differentiate between my love for their bodies and my love for their spiritual personalities. That I should love a person’s spiritual being and - at the same time hate or be indifferent to that person’s physical being seems to be an impossibility. The analysis and examination of men’s evaluating experiences I regard as the subject matter of the sciences of Ethics and Aesthetics, and conceive the relation of these sciences with Philosophy on lines analogous to those I have already indicated with regard to the other sciences. I will conclude with a brief reference to man’s religious experience. By religion I mean the attitude which the individual adopts with regard to the ultimate reality of which he conceives himself to be a part, and with which he is related in all aspects of his being, be they cognitive, conative or affective. The object of Philosophy and of religion is the same, but whereas Philosophy is merely my theory of Reality, Religion is the total response of my whole personality towards this same reality. This definition would include every positive religion, for all religions have a credal element, that is, consist of dogmas with regard to the nature of reality, inculcate an emotional attitude towards that ultimate reality, and evoke a particular conative attitude in relation to it. It would include also the attitude of many of those who while not adhering to any positive religion, yet claim that they have a religious life of their own. It would, however, exclude all people whose religion merely consists of conformity to certain traditional ritual and social practices, but whose thoughts, feelings and emotions are in no way deeply affected by such observances. There are many who believe that religion can provide a short cut to reality which enables us to dispense with the devious and uphill path to which Philosophy points. In religion, it is claimed, we have an intuitive and immediate knowledge of that ultimate reality which Philosophy seeks. Such a claim may rest either on a direct experience of the protagonist of this view, or a claim on behalf of a religious leader or founder, to whom such truths are said to be revealed. I do not myself believe in the validity of such claims. I admit the place of intuition in my apprehensions of reality. But intuition is the starting-point for philosophical reflection, not its culminating and completing point. Perceptual experience is thus an intuition of external reality, and communication between minds an intuition of other selves. But such intuitions need to be analysed by the respective sciences of Physics and Psychology, and then interpreted by Philosophy before man’s theoretic interest in the external world or in the world of mind can be satisfied. So also with religious intuitions. That there are specifically religious experiences which are genuine, must be admitted by all unbiased observers, but that the interpretation placed upon those experiences by the person experiencing them is necessarily valid is an extravagant claim which every adherent of any particular religion himself denies to all his rivals. I place religious experience on a par with the other aspects of human experience, so far as-it claims to bring me knowledge of a reality extraneous to itself. It supplies the raw material of scientific and philosophical knowledge, but cannot dispense with their aid, any more than perception can dispense with the aid of physical science or a philosophy of nature. Religious experience, according to my view, is thus a fit subject for psychological study and investigation, after which the findings of the psychology of religion must be fitted into our synthetic view of reality as a whole, as in the case of the other sciences. What then is the religious attitude I can maintain consistently with the Philosophy I have been advocating? Taking my start from my own experience, I have contended that experience brings me in contact with three phases of objective reality, which I have called external Nature, other Minds and Values. I have urged that our knowledge of these is the problem of special sciences, which themselves are incomplete, and that their interpretation and synthesis, which is the special task of Philosophy, must therefore itself be tentative and progressive. Our Philosophy must therefore be lacking in finality, for while rejecting certain theories as most decidedly irreconcilable with the dicta of experience, it can only express a provisional pre~ ference in favour of others which seem more in conformity with that experience. Thus we cannot offer any explanation of the origin, destiny and future of our own lives, or of that of the universe of which we are a part. Our knowledge is everywhere incomplete, and both the world of inner experience, as well as the world of external nature, are like great books, of which humanity has as yet only scanned a few scattered pages somewhere in the middle. The cardinal dogma of our religion must therefore be a suspense of judgment on final issues, an ardent search for the advancement of that little knowledge of the great unknown which we already possess, and a determination to hold fast to whatever of truth we have perceived, whatever of goodness or of beauty our souls have grasped. Ours is but a little day, for out of the great unknown we come, and into a still vaster unknown we pass away. But in our little fitful day the gods have given us the gift of laughter, of human friendship, and the vision of beauty both in Nature and in Art. What if we ourselves are mortal, our laughter but the prelude of tears, love’s brief transport the herald of approaching doom, and beauty but the echo of a dying song? Shall we refuse the gifts which the gods bring us, for brief must be the time in which we can enjoy them and mortality the fate of all we prize! Shall not our own mortality teach us to treasure all the more the good things that life brings us, and the very niggardliness of fortune enhance the value of its gifts? And if sorrow, or grief, or loss be our portion these also we shall bear with what of fortitude we can summon, for these also are but transitory, and in any case rebellion and false expectation will but enhance our own afflictions. And if we have wooed with any ardour that coy maid, Philosophy, she also will come to our aid, and by teaching us to lose the personal in the impersonal pursuit of remoter ends, help us to preserve that sanity and forbearance, in the face of good fortune or ill fortune alike, which has been from times immemorial her reward to her devotees. ON THE PERTINENCE OF PHILOSOPHY Born 1877, in Ceylon, of an English mother and Hindu father (the late Sir Muthu Coomaraswamy). Educated in England, graduated at London University (D.Sc. in botany and geology), Fellow of University College, London; was Director of the Mineralogical Survey of Ceylon, 1903-6, and for the last seventeen years a member of the staff of the Museum of Fine Arts, Boston, being now ‘‘Fellow for Research in Indian, Persian and Muhammadan Art,” and also a Vice-President of the India Society, London, the Indian Society of Oriental Art, Calcutta, and of the American Oriental Society, U.S.A., and a correspondent of the Archaeological Survey of India. “Wisdom uncreate, the same now as it ever was, and the same to be for evermore.’’—St. Augustine, Confessions, ix. 10. “Primordial and present Witness.’’——-Prakasananda, Siddhantamuhtavali,</p>
+<p>I. DEFINITION AND STATUS OF PHILOSOPHY, OR WISDOM To discuss the “problems of philosophy” presupposes a definition of “philosophy.” It will not be contested that ‘‘philosophy”’</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0149.jpg" alt="Page 149 of the scan: a picture, a plate or a page with little text." loading="lazy" width="543" height="772">
+<figcaption><strong>Scan page 149.</strong> Page 149 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 128–149 of the <a href="https://archive.org/details/dli.ernet.205490">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-concept-of-philosophy.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. THE CONCEPT OF PHILOSOPHY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. THE CONCEPT OF PHILOSOPHY
+</div>
+</div>
+</a>
+<a href="on-the-pertinence-of-philosophy.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. ON THE PERTINENCE OF PHILOSOPHY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. ON THE PERTINENCE OF PHILOSOPHY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

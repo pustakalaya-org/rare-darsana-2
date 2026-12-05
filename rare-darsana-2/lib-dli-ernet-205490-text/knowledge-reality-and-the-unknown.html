@@ -1,0 +1,572 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-dli-ernet-205490-text/knowledge-reality-and-the-unknown.html">
+<link rel="prev" href="philosophy-of-dependent-emergence.html">
+<link rel="next" href="realistic-idealism.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=bcf0ac274d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>13. KNOWLEDGE, REALITY AND THE UNKNOWN - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#131-knowledge-reality-and-the-unknown" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+13. KNOWLEDGE, REALITY AND THE UNKNOWN
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Contemporary Indian Philosophy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contemporary-indian-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTEMPORARY INDIAN PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-religion-of-an-artist.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE RELIGION OF AN ARTIST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="biographical.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. BIOGRAPHICAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-philosophy-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. HINDU PHILOSOPHY IN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-principles-of-activism.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE PRINCIPLES OF ACTIVISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-concept-of-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE CONCEPT OF PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="common-sense-empiricism.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. COMMON-SENSE EMPIRICISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-pertinence-of-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ON THE PERTINENCE OF PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. INTRODUCTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="intellectual-autobiography.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. INTELLECTUAL AUTOBIOGRAPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atma-vidya-or-the-science-of-the-self.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. ATMA-VIDYA, OR THE SCIENCE OF THE SELF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pursuit-of-truth-through-doubt-and-belief.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. PURSUIT OF TRUTH THROUGH DOUBT AND BELIEF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="philosophy-of-dependent-emergence.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. PHILOSOPHY OF DEPENDENT EMERGENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+13. KNOWLEDGE, REALITY AND THE UNKNOWN
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="knowledge-reality-and-the-unknown.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+13. KNOWLEDGE, REALITY AND THE UNKNOWN
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131-knowledge-reality-and-the-unknown" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 KNOWLEDGE, REALITY AND THE UNKNOWN
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="realistic-idealism.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. REALISTIC IDEALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-problem-of-truth.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE PROBLEM OF TRUTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="freedom-authority-and-imagination.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. FREEDOM, AUTHORITY AND IMAGINATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="outlines-of-an-emergent-theory-of-values.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. OUTLINES OF AN EMERGENT THEORY OF VALUES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="freedom-through-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. FREEDOM THROUGH KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="suggestions-for-an-idealistic-theory-of-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. SUGGESTIONS FOR AN IDEALISTIC THEORY OF KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-spirit-of-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE SPIRIT OF PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-spirit-in-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE SPIRIT IN MAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-inward-absolute-and-the-activism-of-the-finite-self.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE INWARD ABSOLUTE AND THE ACTIVISM OF THE FINITE SELF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-evolution-of-my-own-thought.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE EVOLUTION OF MY OWN THOUGHT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dialectical-monadism.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. DIALECTICAL MONADISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mans-interest-in-philosophy-an-indian-view.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. MAN’S INTEREST IN PHILOSOPHY: AN INDIAN VIEW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pragmatic-idealism.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. PRAGMATIC IDEALISM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131-knowledge-reality-and-the-unknown" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 KNOWLEDGE, REALITY AND THE UNKNOWN
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-13-knowledge-reality-and-the-unknown">Chapter 13: KNOWLEDGE, REALITY AND THE UNKNOWN<a class="headerlink" href="#chapter-13-knowledge-reality-and-the-unknown" title="Permanent link">&para;</a></h1>
+<h2 id="131-knowledge-reality-and-the-unknown">13.1 KNOWLEDGE, REALITY AND THE UNKNOWN<a class="headerlink" href="#131-knowledge-reality-and-the-unknown" title="Permanent link">&para;</a></h2>
+<p>and common points that can be taken as the peculiar characteristics of philosophy. The chief among these are the insight and far-sight, the disinterested and comprehensive view of things in which persons known as philosophers have excelled others and by which they have made their lives worthy ideals for their fellow-beings. Confucius, Janaka, Buddha, Socrates, Plato, Aristotle, Sankara, Al Farabi, Al Ghazali, Spinoza, Kant, to mention only a few, illustrate this truth and at the same time remind us of the high esteem philosophers have enjoyed in human society. These facts remove also, to some extent, the doubt about the utility of philosophy. By their insight philosophers have tried to distinguish between the real and the unreal, and grasp the inner and ultimate natures of things. By their far-sight they have tried to distinguish eternal values from transitory ones and have led their own lives and guided others accordingly. By considering all available data they have tried to form a comprehensive view of the universe. The world still needs, perhaps more urgently than ever, such persons for performing these important functions. Unfortunately, however, there are, in modern western philosophy, three undesirable tendencies—mostly born of an undue and uncritical respect for science—which would seem to challenge this view. We shall briefly consider them here. The first of these is the anti-metaphysical tendency, found chiefly in Logical Positivism. It tries to show that the attempt of metaphysics to know the nature of reality underlying the phenomenal world and beyond sense experience, is a meaningless task. Because, it points out, the meaning of a sentence depends on its verifiability and, therefore, any metaphysical question or statement regrading trans-empirical reality cannot be verified. The pursuit of metaphysics is thus a nonsensical affair. But this view of the positivists has evoked much criticism.1 The chief objections raised are (1) that sense-experience is not the only kind of experience, (2) that the meaning of a statement is not the same thing as its verifiability, (3) that according to this criterion of meaning the criterion itself, being unverifiable by sense-experience, would be nonsensical and so also must be those statements of science which deal with imperceptible entities like atoms, electrons, energy, ether, force, laws, etc. Under the pressure of such criticism the logical positivists have modified their original position several times and begun to differ among themselves, in such a way that their attack on metaphysics has proved all but abortive, and it has been diverted to a part of science with which metaphysics would sink or swim. In fact, the very human inquisitiveness which led scientists to penetrate beneath the superficial and limited views of things by inventing microscopes and telescopes and to supplement perception by imagination and supposition, has also led philosophers to go still deeper into the heart of the universe and imagine the nature of reality behind and beyond sense-experience. Another undesirable trend in modern western philosophy is to question the rationality of the attempt of philosophers to construct a comprehensive view of the universe as a whole. This attitude is mostly due to a dissatisfaction felt against the systembuilding efforts of Hegel and his followers. It is found first in British realists like Russell and Moore and their followers, the American realists. But it develops into an extreme view again in the Logical Positivists who hold that the business of philosophy is nothing but the logical analysis of scientific statements. On the whole, then, it is held by many important thinkers in the West now that the business of philosphy is analysis rather than synthesis. I admit that analysis is very useful for philosophy. Without analysing facts, ideas and particularly the meanings of words and 1] have dealt with this subject in several papers read before the Ind. Phil. Congress and published in its Proceedings and the Phil. Quarterly. sentences that constitute philosophical questions, we cannot arrive at any precise and accurate conclusion. But it is going too far to suggest that analysis is the only or the main business of philosophy. The aim of every branch of knowledge, and particularly that of science and philosophy, is to construe facts and ideas found by analysis and understand what they mean when put together. This is but the product of the basic tendency of the mind which Bosanquet calls the ‘“‘wholing’’ tendency which is exhibited in perception, imagination and reasoning by the irresistible inclination to complete the idea of the whole when only a few parts are given. This is also shown in the undeniable monistic tendency of science to string together many facts by one law, and the many laws into more and more general laws and also in its attempt to bring all material substances under 92 chemical elements and all these again under one electrical energy of positive and negative characters. It is but natural and reasonable, therefore, that there should be an attempt, in philosophy, to discover the most universal characters present, in material and non-material phenomena and to form, with their help, some idea of the universe as a whole. “One great defect of one-sided dependence on analysis is that it often exposes us to the fallacy of composition in so far as we are apt to lose sight of the whole as a whole and think that what is found in the analysed parts is all that can be found in the whole. Another defect is that one can never feel sure that the parts found by analysis are the only ones; nothing has been left over. It must be admitted, of course, that the finite human mind cannot form an exhaustive and adequate view of the entire universe. But in this, as in other matters, man has to be satisfied with so much as he can achieve by his best efforts. It will be instructive to bear in mind in this connection that.we do not possess exhaustive knowledge of even so called finite things like a speck of dust, as sub-atomic physics is more and more bringing home to us; and yet we do not give up our effort.to know. It is natural and reasonable, therefore, that man should try to form, in philosophy, as comprehensive and adequate idea of the universe as is humanly possible and should also plan, unlike lower animals, his entire life in the light of this idea. The third undesirable tendency in modern western philosophy, I want to point out, is the divorce between philosophy and practical life. Philosophy has become a mere intellectual game, like pure science and pure mathematics. The satisfaction ot intellectual curiosity and the attainment of truth are no doubt very laudable ideals. But mere intellectual satisfaction cannot satisfy the whole of man. The origin of intellectual curiosity itself may be directly or indirectly traced to some practical problem, as western pragmatists and others, who realize the biological significance of the intellect as a means to better practical adjustment, have begun to admit. Moreover, it is doubtful whether truth itself can be attained by reason without practical moral discipline of the passions and prejudices which warp human judgment. Ancient Indian philosophers rightly recognize these points and lay down courses in practical moral discipline, contemplation of philosophical truths and re-orienta-~ tion of life in the light of these for the complete realization of philosophical truths. Again, in the domain of science, also, there is a growing tendency now in the West to encourage investigation more on the side of applied science than on that of pure science, to base life on science. By a closer contact with practical life philosophy can regain the prestige it once enjoyed in the ancient world. And in a world where pride, prejudice and passions of narrow-minded political leaders have created so much of hatred, strife and misery, the influence of philosophers who have moulded their lives rationally in the light of philosophical truths and who possess the widest outlook and deepest insight, would be a great asset for society.</p>
+<p>II PHILOSOPHICAL DIFFERENCES The differences among philosophers have often been utilized for ridiculing philosophy and proving its futility. The basic presupposition behind such hostile criticism is that truth must be one, and, therefore, different philosophies about the same world cannot be true. The proposition, truth must be one, is ordinarily accepted by all almost as self-evident and, therefore, very little explanation and justification are found in its support. By saying that truth must be one it is perhaps meant that two contrary or contradictory propositions cannot be at the same time true of the same subject. Without entering into elaborate discussion it is possible to show the falsity of this view by showing only a few exceptions. A man seated in a car is moving and not moving at the same time with reference to outside objects and the seat respectively. He is fair and not fair, warm and not warm, tall and not tall, etc., etc., as compared with different persons and things. He is again both hard and soft in respect of different parts of his body, kind and cruel in respect of different persons. In short, what we commonly regard as the same logical subject is not the same in every part, aspect, respect and relation. It presents, on analysis, a multiple structure justifying opposite assertions, as has been recognised by Jaina logicians in ancient India. In the West, Russell has criticised the ordinary simple notion of things as the “billiard ball notion” and the neo-realists have called it the ‘‘brick-bat notion” and both have held like the Jainas that we must take a more inclusive, comprehensive view of things. The Jainas have gone further to elaborate a system of logic advocating multiple truth. It should be clear from this that if there be alternative possible and valid judgments about what is called a single thing, the vaster and more complex the subject-matter, greater chances are there for differences of opinions. Consequently philosophy which has to deal with the entire universe in all its intricacies would admit of the greatest variation in accordance with the innumerable possible standpoints that philosophers can occupy and the different aspects of the universe which they may select for consideration in accordance with their differing interests created by divergent influences of place, time, society and personal inclinations. Even in sciences we find rival theories advocated by different scientists. The undulatory and the corpuscular theories, the theories of determinism and indeterminism in physics, the many alternative theories of evolution and extinction, in biology, astronomy, geology, etc.,may be cited as examples. David Hilbert, the great German mathematician, conceives the possibility of many alternative systems of physics equally capable of explaining the physical world. In the light of these facts, it will be realized that differences among philosophers are the necessary consequences of the great complexity and vastness of the subject-matter of philosophy and that the many alternative doctrines do not necessarily falsify one another. On the contrary if a particular system is true to its own point of view, that is, if it gives a consistent and faithful account and explanation of things as they appear from its particular standpoint it may be quite acceptable. Such different accounts may, therefore, be regarded as supplementing one another. It should not be supposed that I am trying to maintain here that truth is altogether subjective and there is no sense in which truth must be one. On the contrary what I have been trying to maintain implies that if two persons can consider the same subject from the same standpoint, in the same aspect, respect or relation, then there ought to be unity of judgment regarding the matter and that judgment may be regarded as the only true one from that standpoint, in that aspect, etc. If, again, two persons can judge the same subject from all points of view, in all aspects, etc., then also they must agree and then their total judgments must give the total truth about the thing. When we argue and try to convince one another we try tacitly or explicitly to make the opponent judge the subject from the same standpoint, etc., and in simple matters such agreement is roughly attained. But with the increase of complexity and vastness of the subject it becomes increasingly difficult to effect unanimity by this process. The attainment of complete unanimity remains only an ideal which we feel compelled to pursue, but fail completely to realize. Philosophers are tantalized by this ideal and the whole history of philosophy in different lands may be regarded as a series of repeated and varied attempts to reach this ideal. The different self-consistent systems may thus be regarded as supplementing one another. Notwithstanding this predicament in which the philosopher finds himself it should be his attempt to look at things from as many points of view as possible, so as to make his philosophy as comprehensive and acceptable as he can. But the acceptability of a philosophy, I believe, largely depends also on the practical lead it can give to life and the happiness it can cause to the individual and society in the circumstances in which they are at the particular time and place. The views expressed hereafter on the major philosophical issues of the day are the outcome of an attempt to assimiliate Indian and Western ideas and unite them on a broad basis. To me they have been also a source of inspiration in life. But it is too much to hope that they will appeal to all.</p>
+<p>Ill. THEORY OF KNOWLEDGE Knowledge. It is customary to describe knowledge as the relation between the mind and something else and the mind as being unconscious before such relation. This description is quite true, in fact it is a truism, if by knowledge is meant consciousness of a particular thing and “unconscious’’ means unconscious of that ‘“‘thing’’. But a more important question that arises here is whether the mind is altogether unconscious (like a table or a chair) before a thing is related to it for knowledge. The customary answer is that consciousness always involves a relation between some subject and object and, therefore, it cannot precede such relation. The reason adduced here, namely, that consciousness is always a subject-object relation, may be either taken as a self-evident truth or established by induction based on observation. The first alternative is possible, so far as I can see, only if the proposition is taken as an analytic one, that is, only if it is assumed that consciousness connotes subject-object relation. But that is begging the very question which is to be solved. The attempt to prove by induction the proposition that conciousness involves a subject-object relation, will be to point to several cases of consciousness, of table, chair, pen, etc., in each of which both the subject and the object exist. But this method of simple enumeration cannot give us any certain conclusion. We cannot claim that all kinds of cases have been exhausted. This doubt becomes more definite when we consider cases like self-consciousness, knowledge of knowledge itself, and dreamless sleep. If the mind can even partially know itself then the gulf and distinction between the knower and the known, the subject and object, vanishes in substance and becomes only a verbal distinction or at most a distinction between two different aspects of the same mind; and the idea that consciousness requires something other than the mind is found to be false. If again it is admitted that knowledge can reveal itself we have another exception to the supposed rule. If dreamless sleep is really experienced, as is implied by the memory of a person who reports after awaking that he enjoyed a dreamless sleep, then we have another case, the consciousness of a blank, that is, objectless consciousness. Space does not permit the consideration of the many objections that have been raised against the interpretation of such cases of objectless consciousness. But I can only say that it seems to me that having, by the method of simple enumeration, generalized from the vast majority of cases, where the subject-object relation exists, that this must be good of all cases of consciousness, attempt is made afterwards to retain this fallacious belief by explaining away all cases which were previously overlooked and are now presented as exceptions. To come back to the question whether mind can be thought to be conscious in any way before any object is presented to it, we find then that the objection that it cannot be so, because consciousness implies a necessary relation to an object, is not insurmountable. On the contrary if consciousness is altogether absent previously its sudden appearance, out of the unconscious antecedents, is extremely difficult to understand. Before I can perceive an object presented to me I must attend to it, otherwise there would be no consciousness of the object. But attention is scarcely possible without some consciousness, some inclination to know the object. This would imply a kind of consciousness before there is consciousness of that particular object. Freud’s theory of the preconscious and unconscious is not incompatible with this position. His unconscious is only the lack of conciousness of specific objects; but is full of cravings and inclinations which seek fulfilment and direct the overt behaviour of persons to specific ends. The unconscious, moreover, retains all past experience. So the so-called unconscious mind is not unconscious like a table or chair. In short, I think we can better understand the phenomenon of knowledge by accepting the pre-existence of a general consciousness which, by a gradual and continuous process of inclination, attention and selection, is directed towards specific forms and specific objects, than by thinking of the sudden appearance of consciousness out of non-conscious conditions. Leibnitz, Bergson as well as the Advaita Vedantins of India, have emphasized the continuity among the different degrees of consciousness, and different aspects of experience and admitted some general con sciousness common to all. The distinction between subject and object is one of office or function. After a particular knowledge arises we may analyse it and distinguish the knower and the known. But this distinction is neither universal nor fundamental. In self-consciousness, we have seen, the subject is not different from the object. It is only artificially, and in false analogy with ordinary consciousness, that two aspects of the self are distinguished, in such a case, as subject and object in a proposition like “‘The self knows itself.” In ordinary cases also there may similarly be at first one undivided experience, a deep enjoyment of a landscape, for example, without any distinction being made between the subjective and the objective aspects of it. If we start with two fundamentally different entities, like subject and object it is difficult to understand their subsequent inter-relation. But if they are conceived as separated aspects of one previously undivided experience or consciousness we can understand their relation more easily. In general, then, I believe that specific knowledge of any thing may be understood as the precipitation or concentration of a pre-existing general consciousness in a particular direction. This can be understood from the following examples. I have a general awareness of my mind and by successful concentration of attention in a particular direction I may have the specific awareness or knowledge of a particular mental content, a sorrow, a disappointment, a desire, a memory image. I have a general awareness of my body and by concentration in a particular direction I may feel a tooth-ache, the existence of my little toes, a strain on the abdominal muscle, the movement of the right eye-lid. Ina similar way I have first a diffuse and general awareness of the world around me and by successful attention, through the necessary organic mechanism, I become aware of a particular colour, sound, smell and the like. Continuity of the knowledge-field. Our conception of the world and its relation to us is based mainly on visual perception which presents the world as an extended spatial field in which objects appear outside our bodies and outside one another. This generates also the vivid notion of the separateness of the knower and the objects known. It is useful for the nice adjustment of our bodies to the environment and animals possessed of vision have, therefore, a greater chance of survival. But the visual knowledge of things generates the misleading idea of the discontinuous and discrete character of the world, and makes it difficult for us to understand their underlying unity, continuity and inter-relatedness. If we shut our eyes and suppress, if we can, the deep-rooted visual image of the world, and then try to explore the world with touch, taste, smell and sound we can feel qualitatively different touches, tastes, smells, sounds, etc., but they are not felt as away from us. Even sounds coming from different distances of the extended visual field are felt to be only louder or lower but they give no suggestion of differences in distance if we can suppress successfully their visual meanings. -There is thus an intermingling mass of different. experiences into which also enter qur somatic feelings. Our bodies do not stand out separate from objects, nor do objects from one another. There is a felt continuity and interpenetration of the different kinds of experiences.; Vision comes very late in evolution and most animals have no visual experience. There is no reason, as Whitehead points out, why we should not believe our non-visual experiences and base our philosophical conception of the world on them if we can avoid thereby the many difficulties that metaphysics experiences as a result of accepting the discontinuous and isolated existence of things on the testimony of vision. Realism versus Idealism. 1 can briefly indicate here also my attitude towards this great controversy in present day epistemology. Twentieth century realism is a revolt against the epistemological idealist—the subjective idealist like Berkeley—who reduces objects to ideas and refuses to distinguish between the two. The German realist Brentano opposes this idealist theory by showing that knowledge involves two distinct factors, the mental act (perceiving, thinking, etc.) and an object towards which it is directed. Moore and Russell, at an early stage, accept this two-factor theory of knowledge and point out that knowing (or the mental act) does not know itself but something else, and therefore, the object known cannot be identical with the idea or the mental act. The American neo-realists follow the British lead in refuting the idealistic reduction of objects to ideas of the mind. But some of them (e.g. Holt) go to the other extreme of denying, like the behaviourist, ideas or consciousness altogether and, therefore, give up the two factor theory in favour of, what Lovejoy calls, pan-objectivism and they understand knowledge as a relation between two objects—the knower’s body and the object perceived. With all these realistic thinkers I agree to hold that when I perceive an external object, a table for example, the object is distinct from the act of perception or the idea of the object. Even in illusion this distinction between the act of perceiving and the object perceived outside should be admitted. [he reason for this view is that the object is immediately perceived as being outside me, and we cannot disbelieve immediate consciousness so long as it is not contradicted. But we must also admit that there are perceptions like those of pleasure, pain, tooth-ache} where there appear no external objects apart from the perception, and the distinction between the act and object is not certified by immediate consciousness. If in such a case a distinction is still to be made, as it is done by most realists, it would only be a verbal one, based on the analogy of external perception. Many realists are not satisfied with merely holding that the object of perception is distinct from the perceiving act, but they also hold that (x) it is independent of the mind and (2) it possesses real existence. But none of these views is certified by immediate consciousness, neither can they be proved satisfactorily by any argument. To prove that the object is independent of the mind one must prove that no character that appears in the object, and no element that enters into the constitution of the object is in any way derived from past experience or from any @ priori mental form or category. This is more than one can show; on the contrary, it is unlikely that at least things like the depth and solidity of a material thing, the hard look of stone, the soft one of cotton, etc., would appear to be there in the object without mind’s interpretation and previous experience.<sup id="fnref:p300-1"><a class="footnote-ref" href="#fn:p300-1">1</a></sup> If by ‘‘the object’s independence of the mind” is meant that at least something of the object exists even when no mind perceives it, the contention is equally difficult of proof. From the nature of the case, it is not known what happens to the object then. As I have tried to show in a paper on Stace’s Refutation of Moore’s Realism, both the idealist and the realist commit fallacies by making assertions, negative and positive, in a case of lack of knowledge like this, the idealist by thinking that the existence of the unperceived should be denied because it cannot be proved, and the realist by thinking that the existence of the unperceived should be admitted because it cannot be disproved. Only two considerations are there which can enable us to break this suspense and decide in favour of realism. The first is, as Hume pointed out, ‘‘ practical convenience’’, and the other is, as Russell once said, ‘simplicity of hypothesis”. On these grounds in every day life we believe that objects continue to exist even when they are not perceived. The veal existence of the object perceived does not follow from the mere perception of the object, for the simple reason that there are so many objects we perceive, the mirror image, the bent stick phenomenon, the flatness and small size of the sun, the position of the sun above the horizon during twilight and the like, which we do not admit to be existing really as such. This shows that objectivity (i.e., the character of being an object of perception) is not the same as reality. The American neo-realists are forced to admit this. Holt says, for example, that his realism does not pretend to show the reality of objects, but only their subsistence. The American critical realists more frankly admit that what we perceive, the datum, is only essence, and not existence, and that on perceiving an object’s essence directly we also believe that it exists, only (as Santayana following Hume says) by ‘‘animal faith’’ that makes life possible. It should be noted then that most of contemporary realism, in spite of its great revolt against idealism, does not prove the reality of the object but only its subsistence or essence, and, therefore, realism is reduced to a misnomer. It can be more accurately described as objectivism, that is, the position that objects that are present to any mental act or consciousness are<sup id="fnref:p301-1"><a class="footnote-ref" href="#fn:p301-1">2</a></sup> distinct from the latter. This is, so far as I can see, what is held by most of the present day realists including Moore, the neorealist and the critical realist. I admit this position as reasonable. I may add that whenever any object appears to any mental state, imagination, conception, perception, illusion, hallucination it must be accorded objectivity. But the pan-objectivity of some neo-realists who try to deny the mental altogether is an unbalanced reaction against subjective idealism, and as untenable as the latter. All kinds of consciousness, we have seen previously, do not present objects to which the former can be reduced; and even where they do, consciousness is immediately felt and it can be denied only by the suppression of attention to the background of objective experience. Moreover, by the reduction of knowledge to mere physiological processes within the knower’s body, these realists fail to explain how the knower can know the external world, the past and the future. From mental solipsism there is thus a recoil into physiological solipsism. Realism is thus undermined. Perry’s famous criticism against subjectivism on the ground that it takes an unfair advantage of the ego-centric predicament is quite pertinent. But he and his pan-objectivistic colleagues fall into the opposite error, which may be caricatured by his opponents as fallacy of arguing from the object-centric predicament. For, from the predicament that knowledge usually centres round some object two conclusions are fallaciously drawn by these realists; namely (xr) that ali consciousness must have some object, and (2) that the object is the only thing in knowledge and the latter can be reduced completely to the former. The obvious fallacy in the first conclusion is generalization from most cases to all; and that in the second is to treat the obvious factor as the only one. The attempt to deny consciousness and take the object as the sole thing in knowledge would be like denying light and thinking that only objects (lighted) exist.</p>
+<p>IV. THE NATURE OF REALITY Does reality mean objectivity? Objectivity in the most general sense is the character of being an object of any kind of conciousness; and it cannot in this meaning be said to be a sign of or synonymous with reality. Objects of imagination (e.g. a golden mountain) and those of dream (e.g. a flying horse) are not regarded as real by any one. In a narrower sense ‘‘objectivity”’ is used to signify the character of being an object of sense-perception. Ordinarily what is present to sense is regarded as real par excellence. But unfortunately enough one may very vividly see a pink rat or hear a sound, or smell a smell which others may perceive otherwise or not at all, and one thus doubts or disbelieves the reality of even sense objects. There is a third meaning, the narrowest, in which objectivity implies the character of an object which is public, that is present to all minds or senses. It is believed by many that such a thing must be real. But as we already saw, a mirror image, the flatness of the sun, its motion and small size, etc., are equally perceived by us all, yet, they are not accepted as real. The meaning of reality. It is found from these examples that objectivity can neither mean, nor necessarily imply, reality. What then is the meaning of reality? The meaning of an already current word cannot be arbitrarily fixed. It must be found out inductively from usage. If we collect, compare, contrast and analyse the many instances where the words real and unreal are used, we may find out what they actually connote. The comparison of tables, chairs, trees, which are ordinarily called real, with objects of dream and illusion, brings out by contrast the fact that while both kinds are present to some kind of consciousness and belief is present in both, belief in the latter is contradicted by some stronger experience, whereas the belief in the former is not. Unreality may thus be regarded as that the belief in which is contradicted. Reality may be said to be that the belief in which is not contradicted. It should also be noted that mere non-contradiction does not constitute reality, as some writers seem to suggest. With this negative character there is found, in what is called real, a positive and more important factor that generates belief, namely its manifestness or presence to consciousness, which is immediate in the cases of perceived objects, but mediate in the cases of entities like electrons, energy, the centre of the earth, etc., which we can conceive and believe but do not perceive. Lest it should be wrongly generalized from this, as is sometimes done, that only objects can be real, we should remember that subjective states such as one’s perceiving, imagining, thinking, are also believed as real. Belief in such states may be either based on indirect knowledge, such as inference, authority, reasonable supposition or on immediate and non-objective consciousness if the states are one’s own, so that they manifest themselves. What is common to real objects and real subjective states and what generates belief in both cases—is manifestness or obviousness, epithets which we use to characterize the nature of entities whose reality we do not doubt. Reality thus can be said to manifest itself. The hierarchy of the unreal and the real. The self-contradictory, the square-circle, the son of a barren mother, etc., lack this power of manifesting themselves in any kind of consciousness; they cannot even appear to be. An object of conscious imagination, e.g. a golden mountain, appears before the mind, but does not claim reality and no belief is placed in it. An object of illusion appears and claims reality and there is temporary belief, but it is withdrawn when it is contradicted. In some cases the illusory object ceases to appear, in other cases (e.g., the bent-stickphenomenon, the flat appearance of the sun) it continues to appear in spite of contradiction and disbelief. The objects of normal perception, tables, chairs, etc., manifest themselves and belief in them is not actually contradicted, but it is possible to doubt, and actually many competent minds have doubted, whether they also may not be falsified by some future experience just as the objects of illusion and dream are. As there is no guarantee against such a future possibility we cannot repose absolute trust even in objects of normal perception. It is seen then that nothing can be said to be absolutely real which is not manifest and is not beyond actual as well as possible contradiction. But have we any acquaintance with such absolute reality? In reply it may be pointed out that even in cases where belief in reality is contradicted or challenged, we notice that it is only the claim of the thing as possessed of a specific kind of existence that is disbelieved or doubted, but that there is some existence cannot be denied. When the illusory snake or the dream object is denied, the existence of some substratum, external or internal, is not and cannot be denied. Similarly, if the objects of normal perception be abolished by some subsequent experience, it is the tablehood or chairhood or at most its externality that can be abolished, but some substratal existence, even if it be a mere idea of the mind, must remain behind, in order to make the perception possible. An utter unreality, a square circle, as we saw, cannot appear even for a moment. It is found thus by the critical examination and evaluation of different kinds of experience that existence must be universally present in every case, and that existence is an undeniable reality. In other words if we judge any experience that it reveals pure existence, not existence of any specific character but existence as such, our judgment. would be beyond actual and possible contradiction.; Pure existence real par excellence. Pure, unqualified existence is then found, by the irresistible logic of contradiction, as that belief which is not only not contradicted, but cannot be conceived to be capable of contradiction. This, therefore, can be accepted as real par excellence. The diverse specific forms in which existence reveals itself are either actually falsified (e.g., illusory phenomena), or falsifiable (e.g., objects of normal perception). But yet in so far as they are present to consciousness and free from self-contradiction we cannot class them with the square circle, the utterly unreal. In between the absolutely real and the absolutely unreal we can, therefore, distinguish these two orders of relative reality—the contradicted appearance of existence and the not-yet contradicted but contradictable appearance. We are thus led to. recognise different grades of reality.</p>
+<p>Existence, the absolute reality, is at the same time the most universal feature present in all kinds of experience. It is what unifies the internal and the external by showing the continuity between the two. Mental states exist and manifest themselves; and so also do the external objects. Manifestation is regarded as the essence of consciousness, in its different forms. So we can say that existence in both the internal and external world possesses the essential character of consciousness as possessing the power of manifestation. The basic and primary thing in every knowledge is revelation. We can see this in exclamations like, “A beautiful idea,” “A lovely sky.’’ The idea and the sky are manifest in these cases. But in some cases after the revelation we split up this total, undivided presentation, into the two aspects, the subjective, and the objective, and say “I have this idea’, ‘‘I see the sky’. This intellectual act of differentiation of the knower and the known and also of the known into different objects and the inter-relation of the differentiated are.very necessary for practical life, for the successful adjustment of the organism to the environment. Bifurcation of existence. So long as the practical attitude does not begin to dominate we can perceive, and aesthetically enjoy, one continuous, harmonious revelation of existence, the diverse forms and aspects of which intermingle and interpenetrate. Under the pressure of the bodily needs we isolate ourselves by a kind of withdrawal from the whole of revelation to a part of it, roughly delimited by our body, identify ourselves with it and treat the rest as external to us. Yet we cannot live for a single moment without the world from which we have separated ourselves. Even the body weeds air, food, water, temperature, the constant pull and push of the environmental forces. There is thus a series of hankerings, which really are the different attempts to be reunited with the whole from which the self is separated but without which it cannot live. Impersonal description of this process would be that the one all pervasive Existence reveals itself in multiple form and tries to re-unite the many. The three moments of unity, diversity and synthesis are found in our personal experience as well. The (one) wish to speak bursts forth into different successive words and then we understand them by re-uniting the word-meanings into that of a sentence. An impulse to draw a picture gives birth to a series of strokes outside one another, but when completed they make one picture. We have here also the clue to the birth of succession and extension, the schemes of time and space, out of what is non-successive and non-extended. Body, Self and Moral Progress. Though the self of man is ordinarily identified with the body by interest and love, its range is by no means fixed, as the Vedantins and James rightly point out. One can and does identify oneself, with one’s dress, property, family, community, country, and so on; and one even sacrifices one’s body for the sake of any of these. On the othe hand, it is instructive to note that man is not equally interested in and identified with every part of the body even. Moreover, his will has control over only some parts of the body, some of the most vital processes and organs are altogether beyond his conscious control, whereas he can control by some of his organs and by his thought, advice and love respectively, material objects and human beings apparently separated from his body by vast spaces and long periods of time. By the necessary practice man can develop, again, control over many muscles of the body not ordinarily subject to his will.</p>
+<p>All these facts taken together disprove the identity of the self and the body and show the possibility of the self’s expansion as well as contraction. This last tact again points to the underlying unity of the self with the rest of existence. Our visual perception, as we saw previously, though exceedingly useful for practical life, particularly for the preservation of the body, gives us a discrete, isolated and externalized view of things. The body, as we see it, is confined to a position among other objects forming the extensive spatial field of vision. But this is not the only way in which the body is and can be known. If we close our eyes we can-still experience the body by its different feelings—the so-called somatic feelings. This body as inwardly felt thus is not felt to be outside the environment, but continuous with it. The visually distant and external objects of the environment mingle with the bodily experience through sounds, smells, tastes and touches, and together they form an interpenetrating and intermingling whole of experience in which the idea of our separation from the world is lost, if the visual images can be successfully prevented from interfering with this experience. The extended, bounded, solid body revealed by vision ts, by this process, dissolved into a mass of sentient experience, from which the environment is not excluded. If the former set of characters seen is called material and the latter mental, we see here clearly (x) that what is material from one point of view is mental from another; (2) that there is no fundamental opposition between the two ; (3) that it is possible to realize even through the body our inseparability from the so-called external world. Such an experience, if rightly utilized for re-orientating our ordinary superficial, visual conception of the body and the material world, can enable us to realize the inseparable unity of outer and inner existence. If again we shift our point of view from the experiential to the behaviourist one, the body is found to be a power-house of inclinations, tendencies, cravings—sarhskaras—which find expression in the different kinds of activities. These form a set or system of forces by which one person can be distinguished from another just as they can be distinguished by their (visual) appearances. Ordinarily all the activities of a person aim at the preservation and well-being of his own little isolated bodily existence. But experience teaches him that even the preservation of his limited existence is not possible without rationalizing and socializing his cravings and activities—that is, without sacrificing his narrow self for a wider one in which the interest of other persons is harmonized with his own. Moral progress is not possible, then, without a gradual expansion of the self by overcoming the barriers that separate the self from others. Philosophy which can reveal the identity of the self with the rest of existence is, therefore, a great aid to morality. On the other hand the philosophical view of the unity of all existence cannot be fully realized and made effective without a practical moral life of constant contemplation of the truth and without guiding all action in its light. Love and good will are the outcome of such a moral endeavour. The Indian systems of philosophy, in spite of great differences in theory, are almost unanimous in their moral programme. Desisting in thought, speech and action, from ill-will, hatred, injury, to all beings, and attitude of love to all, man should liberate himself from the misery that the mistaken notion of his self causes to him. This difficult moral path can be traversed only step by step; but every successful step, the removal of every bit of misconception, anger, hatred, jealousy brings its own reward, that is inward peace. This encourages the aspirant to push on until the goal is reached—the self is identified, in thought, speech and action, with entire existence; and perfect peace is attained. It is scarcely necessary to mention that this philosophy of existence and the moral path inspired by it can harmonize not only individuals with individuals, but also societies with societies, and nations with nations.</p>
+<p>But it should be noticed that the basic philosophy and moral discipline remaining the same there can be different alternative formulations of reality and different alternative mental attitudes of the individual to life and reality.</p>
+<p>To surmount, for example, its limitation to the body and its cravings, the self, instead of widening its range of identification to other forms of existence, may withdraw from all limited appearances of existence including the body. It may thus try to temain as a disinterested witness of all appearances and rise above personal limitations. Egoism can be overcome by this method as also by the one of expansion of interest by love, charity and goodwill to other beings, described above.</p>
+<p>V. RELIGION It is also possible to cast the philosophy of existence into a religious frame by identifying the pure self-manifesting existence, which underlies all inner and outer forms of existence, with the God of religion who is also believed to be the ground of all beings. The manifestation of the inner and outer phenomena in a systematic manner, and in many cases by series of means and ends, enables us to identify it with creation of things by God according to law and purpose. But we understand to a greater extent the mystery of creation by looking at the phenomena within our mind and body than by looking outside. We can perceive how the existence in us rises from a state of complete detachment and forgetfulness in sleep gradually to an awareness of subtle objects in dream and thence to a wakeful life of full awareness of objects, and becomes interested in them and tries to obtain them with will and purpose ; and how again it retires to sleep every day and relaxes its clutch over objects obtained by toil and greed. Here we experience the possibility of the formless and impersonal assuming forms and personality and also renouncing them. This also enables us to understand how the transcendent absolute may be the personal God of religion. By witnessing how a mere wish to speak generates a succession of different ideas and words, and how these again take shape in a co-existent system of written symbols, we can understand how that which is itself non-successive or timeless and non-extended or spaceless can express itself in time and space. But all these inner experiences also show the different aspects of the self as of God, and we can feel in them the manifestation of God through the self. Thus by identifying God with existence which underlies both the inner and the outer we realize that the self in us is one with the self of Nature. God thus becomes as dear as the self. By considering again the fact that we have so little knowledge of, and control over, the bodily processes, of the brain, the senses, nerves and muscles, etc., by which our wishes are carried into actions and by which the most vital functions of breathing, circulation of blood, digestion of food, speaking, etc., take place, we feel our ignorance and helplessness and feel awe and gratitude towards the inner principle of our life which guides and regulates these activities on which our life depends. Thus the impersonal existence becomes the God of Religion and the object of different religious emotions. By self-surrender or surrender of the will of the self, constituted by ignorance into a separate entity, to the will of God the devotee can overcome his egoism and all attachment to selfish ends, and become a tool of the Divine Will. Thus the path of religion and that of morality have similar effects on the inner life of man. They can supplement other other.</p>
+<p>VI. THE UNKNOWN Philosophy, like every other branch of knowledge, must necessarily be limited to the discussion of what falls within consciousness, immediate and mediate. Our notion of existence is derived from what is manifest in perception, inference, imagination, etc., ie. from the known, in the widest sense of the term. Our notion of reality is obtained, as we saw, by a further sifting of the known with the criterion of non-contradiction. Yet it will be dogmatic to conclude that the known is all. Our curiosity about the unknown remains and goads us to increase the bounds of knowledge. Some philosophers point out that there is nothing beyond knowledge and that what is called the unknown or the unknowable must also enter the domain of knowledge in order that it may be so referred to. The reply to such a puzzling argument would be that in order to be able to refer to the unknown it is sufficient if it is known that it is not known. In other words we must at least distinguish between the knowledge of something as unknown from the ordinary knowledge of something as known, and widen thus the ordinary meaning of ‘‘knowledge’’. This wider knowledge, the consciousness of the known and the unknown, can, therefore, be regarded as the matrix out of which definite knowledge emerges. It is not reasonable, therefore to deny the unknown. The unknown must be recognised as somehow marking the limit of every definite knowledge. If we carefully attend to the emergence of positive consciousness we can realize that our ideas take definite shape out of an indefinite background. Like a search-light our positive attention reveals things out of a surrounding gloom, that is, the unknown, about which we cannot make any assertion, except that it is beyond grasp. Now, if ‘‘absolute” be the name that we may like to give to the all-inclusive that covers the known and the unknown, we cannot say that it is wholly amenable to the categories of thought. In so far as this enters the logical pale of definite and systematic thought it assumes a logical character; but even the whole of what enters definite consciousness is not logical or real, as we have previously seen. Philosophy tries to know reality by reasoning that obeys the laws of logic. But it should only bear in mind the limits of human knowledge and logical thought. The moral effect of such an attitude on philosophy would be humility that would prepare the mind for new and unexpected revelations of the absolute and remove cocksuceness which more than anything else stands in the way of the attainment of truth. As in religion so also in philosophy the self, as a knower and reasoner, has to recognise its limitations and helplessness, and ultimately surrender itself to the Absolute for sharing as much of it as the Absolute chooses to reveal.</p>
+<p>PRINCIPAL WRITINGS</p>
+<p>BOOKS: The Six Ways of Knowing (A critical and comparative study of Vedanta Epistemology). George Allen &amp; Unwin Ltd., London, 1932. An Introduction to Indian Philosophy (in collaboration). Calcutta University, 1939. The Chief Currents of Contemporary Philosophy (European, American and Indian). Art Press, Calcutta.</p>
+<p>PAPERS: “Objective Freedom’’. International Journal of Ethics, Chicago, 1922. “Testimony as a method of knowledge’. Mind, 1927. “The conceptions of Self and God in Berkeley’. Philosophical Quarterly, Amlaner, Bombay, 1931. “The Objective Idealism of Berkeley’. The Monist, Chicago, 1933. ‘“‘The Main Currents of Contemporary Indian Philosophy’. Aryan Path, Bombay, 1935. “The Moral Conception of Nature in Indian Philosophy”’. International Journal of Ethics, Chicago, 1936. “The Revolt against Metaphysics’. Address to Indian Philosophical Congress, Delhi, 1936. “The Windowless Monads’’. The Monist, Chicago, 1936. ‘JYdealism Versus Realism—a criticism of Dr. Stace’s ‘Refutation of Realism’’’. Philosophical Quarterly, 1936. “Kant and the objectivity of Space and Time”. Philosophical Quarterly, 1939.; “An Argument for the Unknown”. Philosophical Quarterly, 1948. “The Psychology of Culture conflict in the light of the Psychology of Insanity”. Symposium, Indian Science Congress, 1947; published in Calcutta Review, 1948.</p>
+<p>REALISTIC IDEALISM ; Born 1865 M.A., Ph.D., Calcutta University Late Professor of Philosophy in the University of Calcutta</p>
+<p>Sometime George V Professor of Philosophy</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0313.jpg" alt="Page 313 of the scan: a picture, a plate or a page with little text." loading="lazy" width="543" height="772">
+<figcaption><strong>Scan page 313.</strong> Page 313 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0315.jpg" alt="Page 315 of the scan: a picture, a plate or a page with little text." loading="lazy" width="543" height="772">
+<figcaption><strong>Scan page 315.</strong> Page 315 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 290–315 of the <a href="https://archive.org/details/dli.ernet.205490">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p300-1">
+<p>A case where, even Moore now thinks, esse and percipi are inseparable.&#160;<a class="footnote-backref" href="#fnref:p300-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p301-1">
+<p>Philosophical Quarterly, 1936.&#160;<a class="footnote-backref" href="#fnref:p301-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="philosophy-of-dependent-emergence.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 12. PHILOSOPHY OF DEPENDENT EMERGENCE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+12. PHILOSOPHY OF DEPENDENT EMERGENCE
+</div>
+</div>
+</a>
+<a href="realistic-idealism.html" class="md-footer__link md-footer__link--next" aria-label="Next: 14. REALISTIC IDEALISM">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+14. REALISTIC IDEALISM
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

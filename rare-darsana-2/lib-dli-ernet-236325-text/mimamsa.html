@@ -1,0 +1,569 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-dli-ernet-236325-text/mimamsa.html">
+<link rel="prev" href="yoga.html">
+<link rel="next" href="vedanta.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=bcf0ac274d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. MIMAMSA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-mimamsa" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. MIMAMSA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Philosophical Foundations Of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="philosophical-foundations-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+PHILOSOPHICAL FOUNDATIONS OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. NYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vaisesika.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. VAISESIKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="samkhya.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SAMKHYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. YOGA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. MIMAMSA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="mimamsa.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. MIMAMSA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-mimamsa" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 MIMAMSA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kasmir-saivism.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. KASMIR SAIVISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bibliography-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIBLIOGRAPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="glossary.html" class="md-nav__link">
+<span class="md-ellipsis">
+GLOSSARY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-mimamsa" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 MIMAMSA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-mimamsa">Chapter 5: MIMAMSA<a class="headerlink" href="#chapter-5-mimamsa" title="Permanent link">&para;</a></h1>
+<h2 id="51-mimamsa">5.1 MIMAMSA<a class="headerlink" href="#51-mimamsa" title="Permanent link">&para;</a></h2>
+<p>MIiMAMSA is classified under the third division of Hindi Philosophy. The term is derived from the Sanskrit root man, “‘to think, consider, examine, or investigate.” Here the term, etymologically meaning ‘‘desire to think,” is used to signify a consideration, examination, or investigation of the Vedic Texts. Because it provides an insight into the Veda, the Eternal Truth, it is classified as a DarSana, the Indian term for philosophy, meaning a view of the Truth.</p>
+<p>Mimiarhsa is divided into two systems, viz., the Purvamimamsda and the Uttaramimadmsd. The adjective pirva means “earlier”; therefore, that which deals with the earlier part of the Vedas. The adjective uttara means “latter”; therefore, that which deals with the latter part of the Vedas. Both are based on the Vedas ; both use the same logical method of handling their problems ; both use the same literary form; but each has its own limited sphere of interpretation. Purvamimamsd interprets the actions enjoined in the Vedas, leading to freedom of the soul; Uttaramimamsa interprets the knowledge revealed in the Vedas, leading to freedom of the soul. When these two systems are referred to in this light, they are respectively called Karma Mimarhsa and Jiiéna Mimamsa, but their popular names are simply Mimarnsa and Vedanta. Other terms used for Vedanta are given in the next chapter, where this system is discussed.</p>
+<p>The founder of Mimarhsa was Jaimini. He did not originate the teachings but for the first time reduced to writing the traditional interpretations that had long been in the memory of man. Very little is known of his life, aside from the tradition that he was a pupil of Badarayana, founder of the Vedanta System. His actual date is quite unknown; however, the style of his writings assigns him to the Siitra period, which extended from 600-200 B.c. The word siitra, “‘thread,” is derived from the root siv, “‘to sew.’’ Here the term is used to mean that which like a thread runs through and holds everything together. A siitra is a short, pithy, mnemonic sentence used to facilitate learning. It is the style used for all philosophical literature.</p>
+<p>PURPOSE</p>
+<p>The purpose of Mimarhsa is to inquire into the nature of Right Action (Dharma). The basic premise of Mim&amp;rhsa is that action is the very essence of human existence. Without action, knowledge is fruitless; without action, happiness is impossible ; without action, human destiny cannot be fulfilled; therefore, Right Action (Dharma) is the spiritual prerequisite of life. ‘All actions are said to have two effects, one external and the other internal, one manifest and the other potential, one gross and the other subtle. The internal effect is eternal, regarded as being, while the external effect is transitory. Actions are, therefore, the vehicles for planting the seeds of life to come.</p>
+<p>On this basic premise, Mimarnsa examines all actions enjoined in the Veda. For this purpose, it divides the Veda into two broad divisions, Mantra and Brahmanas, and classifies its contents under five different headings: (1) injunctions (vidhi), (2) hymns (mantra), (3) names (namadheya), (4) prohibitions (nisedha), and (5) explanatory passages (arthavada). It then explains the method of interpreting every grammatical rule and literary device employed, and of analysing all Vedic ritual and ceremonies into their two fundamental sorts, principal and subordinate. Mim4arnsa is, therefore, a general summary of the rules for the interpretation of Vedic texts.</p>
+<p>SCOPE</p>
+<p>Mimarnsa accepts the philosophical concepts of the other systems; it does not enter upon any philosophical analysis of the Ultimate Reality, Soul, and Matter, or the interrelation of one to the other, but its entire interpretation is dependent upon their existence. Its basic premise of right action is proved and defended by the means of knowledge taught by the Nyaya-Vaisesika division ; all the effects of right action would be meaningless without the analysis of the evolution of consciousness taught by the Samkhya-Yoga division ; however, it makes specific use only of those factors that are needed for its special problems. For example, it shows that Verbal Testimony (Sabda) is the only means of right knowledge that can be used to discover the nature of the invisible effects of action, and that all other means of right knowledge are necessary only to refute opponents. Although Mimarhsa does not enter into any philosophical analysis of the universe, it welcomes all philosophical discussion that will further an understanding of right action as enjoined in the Veda.</p>
+<p>The sole concern of MimArhsa is salvation, not liberation. It argues that salvation cannot be achieved by knowledge alone, for the soul must first exhaust its potentialities through action, as a seed fulfils itself through growth. No amount of contemplation will enable man to arrive at the ultimate goal of human destiny; therefore, the emphasis is on the ethical side of life rather than on the philosophical. All arguments are based on the premise that the soul by definition must survive this earthly manifestation. The actions to pursue and the rewards to follow are enjoined in the Veda and interpreted by Mimarsa.</p>
+<p>The importance of Mimarsa is testified by its present-day effect, for no part of the daily life of the Hindi is without the influence of the teachings of Mimarhs&amp;. All rituals and ceremonies depend upon it; all moral conduct is guided by it; all Hindi law is founded upon it. Mimarhsa breathes life into the very superstructure of Indian culture.</p>
+<p>PHILOSOPHY</p>
+<p>The ce..tral theme of Mimarhsa is stated in the opening verse</p>
+<p>“Now is the enquiry of duty (dharma].’! This is the basis for the interpretation of the entire Veda. Dharma is defined in the text</p>
+<p>“Duty [dharma] is an object distinguished by a command.’ The term dharma is derived from the root dhar, ‘‘to hold, maintain, preserve.” It has reference, therefore, to anything that holds, supports, or preserves. When used in the metaphysical sense, it means those universal laws of Nature that sustain the operation of the universe and the manifestation of all things, that without which nothing could be. When applied to the individual, it has reference to that code of conduct that sustains the soul and enables man to fulfil his divine destiny. Here it has reference to the actions, practices, and duties that will benefit man in the world to come; therefore, it is that which produces virtue, morality, or religious merit leading toward the development of man.</p>
+<p>All rituals and ceremonies enjoined in the Veda are said to lead to the enlightenment of the mind and the spiritual evolution of the soul. Therefore, it is necessary clearly to understand their import. On the surface they appear to be fruitless injunctions; therefore, Mimarnsa endeavours to show how they are all based on dharma and lead to the spiritual welfare of man. Mimarhsa interprets the Veda on the basis that eternal happiness is attained by the correct performance of rituals founded on dharma, whereby seeds of virtue are stored up to fructify in the next life.</p>
+<p>Knowledge of dharma, according to Jaimini, can be obtained only by Verbal Testimony (Sabda). The six means of knowledge employed by the other systems are not infallible when dealing with the invisible<sup id="fnref:p88-1"><a class="footnote-ref" href="#fn:p88-1">1</a></sup><sup id="fnref:p88-2"><a class="footnote-ref" href="#fn:p88-2">2</a></sup> effects of ritual; therefore, Jaimini accepts only Sabda, or The Word. To support his position, he lays down five propositions</p>
+<p>1. Every Word (Sabda) has an inherent power to convey its meaning, which is eternal.</p>
+<p>2. The knowledge derived from the Word (Sabda) is called Upadega</p>
+<p>(teachings).</p>
+<p>3. In the invisible realm, the Word (Sabda) is the infallible guide.</p>
+<p>4. In the opinion of Badarayana, the Word (Sabda) is authoritative.</p>
+<p>5. The Word is self-sufficient and does not depend upon any other for its meaning; otherwise, it would become involved in the fallacy of regressus ad infinitum.</p>
+<p>Jaimini refutes several objections raised against the eternal character of the Word (Sabda) : (1) The objector contends that the Word (Sabda) is a product of verbal utterance ; therefore, it cannot be eternal. Jaimini asserts that only the pronunciation is the product of effort ; the Word (Sabda) must have existed previously, otherwise it could not have been pronounced. (2) The Word (Sabda) vanishes after it is pronounced; therefore, it is not eternal. Jaimini points out that only the sound disappears ; the Word (Sabda) still remains as does the drum after the sound is produced. (3) The verb ‘‘make”’ is used in connection with the Word (Sabda) ; therefore, it cannot be eternal. Jaimini explains that the verb “‘make’’ has reference only to sound which manifests the Word (Sabda) ; the Word (Sabda) existed previously, and the pronunciation only made it audible. (4) Since the Word (Sabda) is heard simultaneously by several people standing at an equal distance, there must be many sounds and not one; therefore, it is not eternal. Jaimini contends there is only one sound, as there is only one sun, even though seen by many people ; therefore, it is eternal. (5) The Word (Sabda) undergoes modifications ; therefore, it cannot be eternal. Jaimini answers that changes of letters are not modifications of the Word (Sabda) ; they are new words, and the original Word (Sabda) still exists. (6) When several people utter a sound, there is an increase in volume; therefore, it is not eternal. Jaimini argues that the Word (Sabda) never increases ; only the sound which manifests the Word (Sabda) increases; therefore, the Word (Sabda) is eternal.</p>
+<p>After establishing the eternal character of the Word (Sabda), Jaimini proceeds to show that the words in the sentences of the Veda have a meaning just as they have in ordinary language. Then he defends the divine origin of the Veda. It is beyond the scope of this chapter to present all these details, for they would obscure the purpose of this volume, which is to provide a working basis for further study.</p>
+<p>The method of interpretation of the Vedic texts used by Jaimini is best shown by an outline of the terms used at random throughout the text. For this purpose, the contents of the Vedas are classified under five heads : (1) Vidhi (Injunctions), (2) Mantra (Hymns), (3) Namadheya (Names), (4) Nisedha (Prohibitions), and (5) Arthavada (Explanatory Passages). These are further subdivided I. VIDHI—a command, precept, or order.</p>
+<p>A. Utpattividhi—lays down a command with a certain object;</p>
+<p>thereby creating a desire.</p>
+<p>B. Viniyogavidhi—lays down the details of a sacrifice.</p>
+<p>1.Six accompaniments for the interpretation of procedure enjoined by the texts.</p>
+<p>(a) Sruti—primary sense of a word or collection of words, not depending upon any other word for its meaning.</p>
+<p>(1) Vidhatri—indicated by the verb form—lin.</p>
+<p>(2) Viniyoktri—on hearing which one immediately sees the connection of the subsidiary and the principal.</p>
+<p>(a) Vibhatrirtipa—indicated by an affix of a declension.</p>
+<p>(b) Ekabhidhanariipa—denoted by one word.</p>
+<p>(c) Ekapadartipa—indicated by one pada or sentence.</p>
+<p>(3) Abhidhatri—indicates the material used in the sacrifice.</p>
+<p>(b) Linga—the secondary sense of a word inferred from another word or collection of words.</p>
+<p>(c) Vakya—when the meaning of a word or collection of words is indicated by the sentence in which it is used.</p>
+<p>(d) Prakarana—when the meaning of a sentence or a clause depends upon the context in which it is used.</p>
+<p>(1) Mahaprakarana—when the context relates to the rewards of the principal part of the sacrifice.</p>
+<p>(2) Avantaraprakarana—when the context relates to the rewards of the subordinate part of the sacrifice.</p>
+<p>(e) Sthana—when the meaning depends upon the location or word order.</p>
+<p>(1) Pathasadesya—equality of place in the text.</p>
+<p>(a) Yathasamkhyapatha—‘‘relative enumeration,”</p>
+<p>arranging verbs with verbs, and subjects with subjects.</p>
+<p>(b) Sannidhipatha—regulated by the text which is near</p>
+<p>(2) AnusthanasadeSya—the quality of place according to the performance.</p>
+<p>(f) Samakhyaéa—when it is necessary to break compound words up into their component parts in order to ascertain their meaning. 2. Two kinds of actions enjoined by Viniyogavidhi.</p>
+<p>(a) Principal—that which produces the transcendental fruit</p>
+<p>(Apitirva), the invisible result to mature in another life.</p>
+<p>(b) Subordinate—that which leads up to the completion of the principal action. These are called Anga, and are two kinds;</p>
+<p>(1) Siddharfipa—an accomplished thing, and consists of class, material number, and the like, and has a visible effect.</p>
+<p>(2) Kriyartipa—this is action.</p>
+<p>(a) Pradhanakarma—the primary action.</p>
+<p>(x) Sannipatyopakaraka—actions enjoined with respect to the substance. They produce visible and invisible results.</p>
+<p>(2) Aradupakaraka—actions which are enjoined without any reference to any substance or divinity. It leads directly to the ultimate result.</p>
+<p>It is the essence of the sacrifice.</p>
+<p>(b) Gunakarma—the secondary action.</p>
+<p>(x) Sannipatyopak4raka.</p>
+<p>(2) Aradupakaraka. C. Prayogavidhi—the injunction that lays down the order of performance of the subsidiary or minor parts. The succession or order (Karma) is of six kinds 1. Srutikrama—the order determined by a direct text. (a) Kevalakramapara—a text indicating an order or sequence only. (b) Tadvisista padarthapara—indicating the order or sequence in the course of laying down certain other things. 2. Arthakrama—the order determined by the object. 3. Pathakrama—when the order of the execution or things is governed by their order in the text. It is in two kinds (a) Mantra—text—to be explained later. (b) Brahmana—text—to be explained later. 4. Sthanakrama—the transposition of a thing from its proper place by reason of being preceded by another thing which is followed by another. 5. Mukhyakrama—the sequence of the subsidiaries or the subordinate parts according to the order in the principal. 6. Pravyttikrama—the order of a procedure which, once begun, will apply to others as well. D. Adhikaravidhi—an injunction which creates a right in a person. II. MANTRA—a text which helps one to remember the procedure of a sacrifice.</p>
+<p>A. Apiirva—when a text lays down a new injunction for the attainment of an object which one cannot know by any other means.</p>
+<p>B. Niyama—the restrictive rule—when the text lays down one mode of doing a thing that could be done in several ways.</p>
+<p>C. Parisarnakhya—an implied prohibition.</p>
+<p>1. Srauti—directly stated by some text.</p>
+<p>2. Laksaniki—inferred prohibition. III. NAMADHEYA—a proper noun used in defining the matter enjoined by it.</p>
+<p>A. Matvarthalaksanabhayat—a figure of speech in which the matup affix is used.</p>
+<p>B. Vakyabhedabhayat—the splitting up of a sentence.</p>
+<p>C. Tatprakhya—a conventional name given to a particular sacrifice, the description of which is given elsewhere in a separate treatise.</p>
+<p>D. Tadvyapadesa—the name given to a sacrifice by reason of its resemblance to another from which it derives its name. IV. NISEDHA—the opposite of Vidhi. A negative precept which prevents a man from doing a thing which is injurious or disadvantageous to him.</p>
+<p>A. Paryudasa—a negative precept that applies to a person who is undertaking to perform a sacrifice.</p>
+<p>B. Pratisedha—a negative precept of general applicability. V. ARTHAVADA—passages in praise or blame of a Vidhi or Nisedha.</p>
+<p>A. Gunavada—a statement made by the text that is contradictory to the existing state of the affair and means of proof.</p>
+<p>B. Anuvada—a statement made by the text which is in keeping with the existing state of facts.</p>
+<p>C. Bhutarthavada—a statement made which is neither against the existing state of facts nor is it in conformity with it. Jaimini’s defence of the utility of the Veda will illustrate the way he interprets the Veda. Nine objections are raised against Vedic mantras. The objections are 1. Vedic mantras do not convey any meaning because they stand in need of other passages to explain and support them.</p>
+<p>Jaimini contends that all Vedic words have a significance just as they do in ordinary language. 2. Vedic mantras are held useless because they depend upon a complicated system of orthoepy and grammar in order to understand them.</p>
+<p>Jaimini says that Vedic sentences have a subject, predicate, and object which are governed by the same rules of grammar as ordinary language. . Vedic mantras are held useless because they teach what is already known.</p>
+<p>Jaimini says that the repetition of things already known is for the purpose of Gunavada (new qualities), Parisarnkhya (implied prohibition), or Arthavada (explanation). It is also to produce an invisible effect (Apiirva). . Vedic mantras are held useless because they describe what does not exist. For example, ‘It has four horns, it has three feet, two heads, it has seven hands,; the bull, being tied threefold, cries the great god entered amongst the mortals.”</p>
+<p>Jaimini explains that such descriptions are figurative speech, technically called Catvari Spiga. For example: ‘The sacrifice is compared with a bull by reason of its producing the desired effect ; it has four horns in the form of four kinds of priests ; its three feet are the three libations (Savanas) (performed three times a day) ; the sacrificer and his wife are the two heads ; the chhandas (desires) are the seven hands. Being tied up by the three Vedas, viz., the Rik, Yajus, and Sama, it resounds with the roaring sound uttered by the priests ; this great god in the form of the sacrifice is amidst the mortals.’’? . Vedic mantras are held to be useless because they are addressed to inanimate objects as if they possessed life.</p>
+<p>Jaimini says this is to extol the sacrifice and induce the adherent to practise it. The principle used is technically called Kaibhutikanyaya. . Vedic mantras are held to be useless because they have many self-contradictory passages.</p>
+<p>Jaimini explains that these passages are descriptive of subordinate qualities. . Vedic mantras are held to be useless because they are learned without understanding their meaning.</p>
+<p>Jaimini explains that this is no fault of the Veda, which deals only with the performance of sacrifices. It is assumed that the meaning will be learned. . Vedic mantras are held to be useless because there are many mantras the meaning of which cannot be known.</p>
+<p>Jaimini says that every mantra has a meaning. Our ignorance is due to carelessness and indolence.<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">3</a></sup></p>
+<p>g. Vedic mantras are held to be useless because they mention transitory things.</p>
+<p>Jaimini explains that the common nouns used in the Veda were subsequently used by men for proper nouns. For the interpretation of substantives, Jaimini mentions three principles</p>
+<p>1. Ridhi A word, not compounded with any other word and with a conventional meaning which must be learned from past authorities, such as Panini, the most eminent of all Sanskrit grammarians. It has the inherent power to convey a sense.</p>
+<p>2. Yaugika A derivative word, made up of two or three words.</p>
+<p>It is a compound word and is used in the sense conveyed by the component parts of which it is made.</p>
+<p>3. Yogartidhi A compound word which has its own conventional sense.</p>
+<p>Jaimini explains that substantives never convey the intention of the speaker. This requires the use of a verb, which always denotes action. He classifies action into two kinds</p>
+<p>1. Pradhana or Principal—it is that action which produces an invisible effect called Aptirva, such as the attainment of heaven.</p>
+<p>The recitation of mantras in prose and poetry at the performance of a sacrifice is said to produce Aptirva, an invisible effect;</p>
+<p>therefore they are the principal action. 2. Guna or Subordinate—it is that action which produces visible effects, such as the use of materials in the sacrifice, e.g., kindling of fire, preparing of cakes, or the pounding and threshing of rice. For the application of these rules, the Veda is divided into two broad divisions, Mantra and Brahmana, which are further subdivided. For example</p>
+<p>I. Mantra or Sarhhita—This is the mandatory portion of the Veda.</p>
+<p>It is a collection of hymns that regulate, define, and create a right, impelling men to action. It has three parts.</p>
+<p>1. Rig-veda a collection of verses which have a metrical arrangement to convey meaning.</p>
+<p>z. Sama-veda a collection of verses which are sung at the end of a sacrifice.</p>
+<p>3. Yajur-veda is in prose and has no metre. It is of two kinds:</p>
+<p>(a) Nigada—those which are pronounced aloud.</p>
+<p>(b) UparhnSu—those which are pronounced silently. II. Br&amp;dhmanas:</p>
+<p>1. Hetu—reason.</p>
+<p>Nirvacanam—explanation.</p>
+<p>BDAAHAARL YS</p>
+<p>Ninda—censure.</p>
+<p>Prasansa—praise.</p>
+<p>Sathsaya—doubt.</p>
+<p>Vidhi—command.</p>
+<p>Parakriya—the action of one individual.</p>
+<p>Purakalpa—the action of many individuals or anation. These are the historical descriptions of one individual or many individuals, and are indicated by the particles 1, dha, or ha.</p>
+<p>g. Vyavadharanakalpana—interpretation of a sentence according to its context.</p>
+<p>io. Upamana—comparison.</p>
+<p>The principles which are merely outlined here are used throughout the Mimamsdsitra in the interpretation of the many sacrifices that are enjoined for the benefit of man.</p>
+<p>LITERATURE</p>
+<p>The Mimdmsdstitra of Jaimini consists of twelve chapters (adhyaya), divided into four parts (padas) each, with the exception of chapters three, six, and ten, which have eight parts (padas), making a total of sixty parts (padas). Each part (pada) is further subdivided into sections (adhikaranas), and each section (adhikarana) is written in siitras. There is a total of 890 sections (adhikaranas) and 2,621 siitras.</p>
+<p>The entire work is bound by the same logical method used by Vedanta. Each section (adhikarana) has five parts: (1) thesis (visaya), (2) doubt (sathSaya), (3) antithesis (piirvapaksa), (4) synthesis or right conclusion (siddhanta), and (5) agreement or consistency (sarhgati) of the proposition with the other parts of the treatise (astra). This final step of consistency (sarhgati) is made to comply with three requirements: (1) consistency with the entire treatise (S4strasarhgati), (2) consistency with the whole chapter (adhyayasarhgati), and (3) consistency with the whole part (padasamgati). There are also rules for the interrelation of each section (adhikarana). They must be logically related according to six sorts: (1) objection (aksepa), (2) illustration (drstanta), (3) counterillustration (pratidystanta), (4) harmony with context (prasangasathgati), (5) citation (utpattisarhgati), and (6) denial (apavadasarhgati). These rules are more strictly applied in the Uttara Mimarhs&amp; or Vedanta.</p>
+<p>Only the first chapter of the Mimdmsdsitra is of any philosophical value. Here Jaimini states the purpose of the S#ra : an inquiry into the nature of Right Action ; he defines Right Action (Dharma) and examines the cause of Right Action, the means of right knowledge to be used, the authority of the Veda, and states the method for interpreting all the actions enjoined. The rest of the book is devoted to the interpretation of specific rituals and ceremonies.</p>
+<p>Besides the twelve chapters in the Mimdamsdsitra of Jaimini, there are four additional chapters which raise considerable controversy as to their rightful origin. They are called the Samkarsakénda. In some instances they are referred to as the Devatakadnda. They are classified by some as the apocryphal portion of the Mimarhnsa, written either by Khandadeva or Bhaskara. It consists of four chapters, composed of four parts (padas) each, but it does not contain any sections (adhikaranas), which are so characteristic of the work of Jaimini. The styles of the stitras are quite different, and meagre in comparison with those of Jaimini, so that it can hardly be considered a supplement to the Mimdmsasiira.</p>
+<p>The early commentators on the Mimdmsdsitra were Bhartrmitra, Bhavadasa, Hari, and Upavarsa. Unfortunately, none of their works has come down to us. They are known only by reference to them in the later commentaries.</p>
+<p>The most outstanding commentator on the S#ra of Jaimini was Sabara. His exact date is unknown ; tradition says that he lived about the first century B.c., but the leading authorities say that he belongs to the period between A.D. 200-500. His work is simply called the Bhdsya (Commentary). The Bhdsya is indispensable for the study of the Mimamsasttra. He does not follow the pattern used by Jaimini but arranges the sections (adhikaranas) to fit his own views, although he makes a very detailed analysis of every siitra. His Bhdsya is the basis for all later commentaries.</p>
+<p>The first school of Mimarnsa was founded by Prabhakara. He wrote the first important commentary on the Bhdsya, called Brhati. There is considerable controversy as to his actual date, but, due to his style and lack of mention of later commentaries, he is generally held to be the first. Important works of this school are Salikanatha’s Rjuvimald, a commentary on Brhati; Prakaranapaficika, a popular manual on the views of Prabhakara ; PariSista, a brief annotation on Sabara’s work ; and Bhavanatha’s Nayaviveka, which deals at length with the views of Prabhakara.</p>
+<p>The second important school of the Mimarhsé was founded by Kumirila (end of seventh century and first half of eighth century a.D.). Some authorities contend that he was the teacher of Prabhakara, but tradition disagrees. Kumirila was an early champion of Hindiism, and argued vigorously for the support of the Vedas upon which all Brahmanical orthodoxy is based. He wrote his commentary (Vdritika) on the Stra of Jaimini and the Bhdsya. His work is divided in three parts: (1) Slokavarttika, which deals with the first part of the first chapter of Jaimini’s Stra; (2) the Tantravarttika, which deals with the material up to the end of the third chapter; and (3) the Tuptikd, which covers the rest of the Siva. The important commentaries on the Varttika of Kiimarila are Sucarita Migra’s Kdasikd, a commentary on the Slokavaritika ; SomeSvara Bhatta’s Nydyasudhd (also known as Ranaka), a commentary on the Tantravarttika; and Venkata Diksita’s Varttikabharana, a commentary on the Tuptikd. Parthasarathi Misra (fourteenth century) wrote Nydyaratndkara, a commentary on the Slokavarttika, Sastradipikd, an independent manual on the Mimarhsa system, and Tantraratna. A follower of Kumarila who wrote two independent works was Mandana Misra, the author of Vidhiviveka and Mimamsanukramant. Vacaspati’s Nydyakantka (A.D. 850) interprets the views expressed in the Vidhiviveka.</p>
+<p>A third school of the Mimarsa is said to have been founded by Murari, but no works have come down to us. Other important writers and their works are Madhava’s Jaiminiya Nydyamdlavistava (fourteenth century), an exposition on the Mimarhsa system in verse, with a commentary in prose; Appaya Diksita’s Vidhivasdyana (1552-1624), an attack on Kumirila ; Apadeva’s Mimamsanyayaprakasa (also known as Apadevit) (seventeenth century), a very popular elementary manual; Laugaksi Bhaskara’s Arthasamgraha, a popular work based on Apadeva’s work ; Khandadeva’s Bhattadipika (seventeenth century), known for its logic, and Mimamsdkaustubha, dealing with the Sara. Minor works are Raghavananda’s Mimamsasitradidhiti ; RameSvara Sivayogin’s Subodhini; the Bhattacintaémani of VisveSvara Bhatta (also called Gaga Bhatta) ; and Vedanta DeSika’s SeSvaramimamsd, an attempt to combine the views of the Mimarhsa and Vedanta, contending that the two systems are parts of one whole. THE Vedanta is technically classified as Uttaramimarhsa. Uttara means “last” ; mimaémsd means “investigation, examination, discussion, or consideration’; therefore, the last consideration of the Vedas. This system of thought is commonly referred to as the Vedanta, composed of Veda and anta, ‘“‘end’’ ; literally, ‘‘the end of the Vedas.”’ Because the central topic is the Universal Spirit, called Brahman in Sanskrit, the names Brahmasttra and Brahmamimamsd are frequently used. Another title is Sdrivakamimamsd, an inquiry into the embodied spirit.</p>
+<p>Tradition attributes the Vedantasiitra to Badarayana, whose actual</p>
+<p><em>Scan pages 86–97 of the <a href="https://archive.org/details/dli.ernet.236325">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p88-1">
+<p>The Mimamsdsiva of Jaimini, i, I, 1.&#160;<a class="footnote-backref" href="#fnref:p88-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-2">
+<p>ibid, i, I, 2.&#160;<a class="footnote-backref" href="#fnref:p88-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-1">
+<p>Introduction to the Mimdrtsd S@iva of Jaimini, XXX.&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="yoga.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. YOGA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. YOGA
+</div>
+</div>
+</a>
+<a href="vedanta.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. VEDANTA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. VEDANTA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

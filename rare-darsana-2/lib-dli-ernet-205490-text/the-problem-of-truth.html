@@ -1,0 +1,593 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-dli-ernet-205490-text/the-problem-of-truth.html">
+<link rel="prev" href="realistic-idealism.html">
+<link rel="next" href="freedom-authority-and-imagination.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=bcf0ac274d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>15. THE PROBLEM OF TRUTH - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#151-the-problem-of-truth" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+15. THE PROBLEM OF TRUTH
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Contemporary Indian Philosophy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contemporary-indian-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTEMPORARY INDIAN PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-religion-of-an-artist.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE RELIGION OF AN ARTIST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="biographical.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. BIOGRAPHICAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-philosophy-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. HINDU PHILOSOPHY IN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-principles-of-activism.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE PRINCIPLES OF ACTIVISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-concept-of-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE CONCEPT OF PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="common-sense-empiricism.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. COMMON-SENSE EMPIRICISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-pertinence-of-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ON THE PERTINENCE OF PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. INTRODUCTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="intellectual-autobiography.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. INTELLECTUAL AUTOBIOGRAPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atma-vidya-or-the-science-of-the-self.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. ATMA-VIDYA, OR THE SCIENCE OF THE SELF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pursuit-of-truth-through-doubt-and-belief.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. PURSUIT OF TRUTH THROUGH DOUBT AND BELIEF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="philosophy-of-dependent-emergence.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. PHILOSOPHY OF DEPENDENT EMERGENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="knowledge-reality-and-the-unknown.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. KNOWLEDGE, REALITY AND THE UNKNOWN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="realistic-idealism.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. REALISTIC IDEALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+15. THE PROBLEM OF TRUTH
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-problem-of-truth.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+15. THE PROBLEM OF TRUTH
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-the-problem-of-truth" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 THE PROBLEM OF TRUTH
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="freedom-authority-and-imagination.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. FREEDOM, AUTHORITY AND IMAGINATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="outlines-of-an-emergent-theory-of-values.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. OUTLINES OF AN EMERGENT THEORY OF VALUES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="freedom-through-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. FREEDOM THROUGH KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="suggestions-for-an-idealistic-theory-of-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. SUGGESTIONS FOR AN IDEALISTIC THEORY OF KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-spirit-of-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE SPIRIT OF PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-spirit-in-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE SPIRIT IN MAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-inward-absolute-and-the-activism-of-the-finite-self.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE INWARD ABSOLUTE AND THE ACTIVISM OF THE FINITE SELF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-evolution-of-my-own-thought.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE EVOLUTION OF MY OWN THOUGHT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dialectical-monadism.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. DIALECTICAL MONADISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mans-interest-in-philosophy-an-indian-view.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. MAN’S INTEREST IN PHILOSOPHY: AN INDIAN VIEW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pragmatic-idealism.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. PRAGMATIC IDEALISM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-the-problem-of-truth" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 THE PROBLEM OF TRUTH
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-15-the-problem-of-truth">Chapter 15: THE PROBLEM OF TRUTH<a class="headerlink" href="#chapter-15-the-problem-of-truth" title="Permanent link">&para;</a></h1>
+<h2 id="151-the-problem-of-truth">15.1 THE PROBLEM OF TRUTH<a class="headerlink" href="#151-the-problem-of-truth" title="Permanent link">&para;</a></h2>
+<p>truth, there is knowledge which is distinguished as either true or false from the common-sense point of view; and we may start by asking what this distinction means. Our answer to this question may not satisfy the ultimate epistemological test, but we need not occupy ourselves with that consideration from the beginning. “Confusion often results,” it has been said, “from proceeding at once to large and complex cases.” If we thus restrict the scope of the enquiry, we shall be simplifying the problem to be solved; and its solution, though it may not furnish the complete explanation of the nature of ultimate truth, may be expected to throw considerable light upon it. We propose to adopt this plan of treatment in the sequel. Let us begin by analysing an act of perception. When a person opens his eyes (say) and sees a table before him, there are, as ordinarily supposed, three elements that can be distinguished in the situation: First, the percipient who sees; secondly the object, viz. the table; and lastly the sense-data or sensa, as they are described—a certain shape, colour, etc., which he associates with the table and regards as its actual characteristics. These sensa he takes as revealing the nature of the table but partly, for, while he may be seeing only its shape and colour, he believes that it has also other qualities like hardness and weight. It may appear that the common man does not distinguish between the last two of the three elements just referred to; the fact, however, is that he only does not attend to the distinction between them particularly but passes over swiftly from the sensa to the object which is what practically interests him. The process has been compared to our overlooking the peculiarities of the print in reading, because it is the meaning of what is printed that interests us.1 This is the<sup id="fnref:p336-1"><a class="footnote-ref" href="#fn:p336-1">1</a></sup> popular notion of the perceptual situation; and it implies belief in (x) the presence of the self (2) the givenness and the direct apprehension of the object and (3) the partial revelation of its character by the sensa, which are likewise given and directly<sup id="fnref:p337-1"><a class="footnote-ref" href="#fn:p337-1">2</a></sup> the fact of the existence of the glass is for some reason or other lost sight of. Here we have, according to this theory, the perception of the conch minus its true colour, viz. white, and the sensation of the yellowness alone of the glass. They are two acts of knowing, but they quickly succeed each other; and we therefore miss the fact that they are two. Each of them is valid so far as it goes, for neither the yellowness nor the conch as such is negated afterwards when we discover the error. But we overlook at first that they stand apart; and it is only this deficiency in our knowledge that is made good later when we find out our mistake. Thus discovery of error only means a further step in advancing knowledge. It confirms the previous knowledge and does not cancel any part of it as false, so that to talk of “‘rectification” with reference to error is a misnomer. In admitting that error is incomplete knowledge which needs to be supplemented, the theory grants that ignorance is involved in it; but the ignorance, it maintains, is purely of a negative character and does not import into erroneous knowledge any element which is positively wrong. In other words, it holds that the mind may fail to apprehend one or more aspects of what is presented, but that it never misapprehends it and that all errors are therefore only errors of omission. There is no need, on this view, to verify any knowledge. All knowledge is true in the sense that no portion of what it reveals is contradicted afterwards; and to question whether it agrees with reality in any particular instance is therefore to question its very nature. But truth being commonly distinguished from error, it is necessary to give some explanation of the distinction. The so-called error may be partial knowledge; but we cannot characterise it as such, for human knowledge is always partial in one sense or another. So another explanation is given, and it is indirect. Though all knowledge is alike incomplete, error is more so than truth. It is relatively incomplete, and its relative incompleteness is determined by reference to an extrinsic standard, viz. a pragmatic one. All knowledge, according to this school, leads to action; and the success or failure of the activity prompted by any particular knowledge is regarded as constituting its truth or error. In other words, that knowledge is true which works; and that which does not, is erroneous. Though this school upholds a pragmatic view of truth, it should be noticed that it is essentially unlike modern Pragmatism. Epistemologically speaking, the latter amounts to a sceptical attitude, for it teaches that absolute truth in any matter is unattainable because it does not exist. Every truth is provisional—true only so long as it furthers human purposes. But here knowledge is admitted to have a logical, apart from a practical or guiding, value. Though it may be false on its purposive side, it is theoretically quite true and never fails to agree with the outside reality which it reveals. If we still speak of knowledge as sometimes false, we mean that it is not useful—thus transferring to it a feature which is significant only in reference to the practical consequences that follow from it. All knowledge in itself being thus regarded here as true, we may say that while current Pragmatism denies truth in the sense in which it is ordinarily understood, the present theory denies error. This theory merits commendation for its simplicity as well as for its complete consistency in explaining the logical character of knowledge. It may be said to represent the extreme form of realism, for it not only upholds that external objects are independent of the knowing mind and are directly apprehended; it even denies error. But it is far from convincing. The indirect manner, for instance, in which it explains the familiar terms “true” and “‘false” is hardly satisfactory. But even waiving this consideration, it must be said that a purely negative explanation cannot account for error which, as a judgment, presents the two elements in it as synthesised though they may be actually unrelated. Its distinction from “‘doubt,” which lacks such synthesis as shown by its alternative suppositions, and is not a judgment but a suspension of it, points to the same fact. In our illustration, the knowledge of the conch cannot accordingly be assumed to arise separately from that of yellowness; there is only a single psychical process, and the resulting knowledge includes a reference to a positive element which is false. Error is therefore misapprehension and not mere lack of apprehension. Such a view, we may add, is implied even in the explanation given by the school of thinkers mentioned above. It will be remembered that, according to that explanation, discovery of error means only an advance from less complete to more complete knowledge. But there may be incomplete knowledge which we do or do not know to be so at the time; and it is only the latter that can be regarded as an error, for surely nobody that knows that his knowledge is incomplete can be said to make a mistake when that knowledge, so far as it goes, is admitted to be right. It will be wrong only when there is an implicit, if not an explicit, identification of it with truth or adequate knowledge. That is, if our knowledge is to be viewed as erroneous, it is not enough for us to be merely unaware of one or more aspects of the presented object; we should also take the knowledge as complete or adequate. And in so far as what is incomplete is taken for the complete or the less adequate for the more adequate, there is misapprehension. Thus the mind may not only misapprehend presented objects, but it invariably does so in error; and all errors are, therefore, errors of commission. Errors of mere omission in the sphere of knowledge are strictly not errors at all. There is, however, this much of truth in the previous view when it insists on the validity of all knowledge, that, so far as its perceptual form at least is concerned (to which we are now confining our attention), it always points to some reality or other, and that there can, therefore, be no complete error. That is, though a part of the content of knowledge may be false, the whole of it can never be so. The outcome of the above reasoning is that there is always in error some element which needs to be recanted later, although it may be only the element of relation as in the above example; and, so far, the contention that no portion of what knowledge reveals is ever negated afterwards has to be given up. Before we enquire into the precise status of this element, it will be desirable to consider another type of error. We have hitherto spoken of errors in which, even after they are detected, the two elements involved, taken separately—or, to state the same in a different manner, the subject and the predicate of the propositions expressing the corresponding judgments—continue to be presented as before. Even the false localisation of the predicate (‘‘yellow’’) persists, though it no longer misleads the person who has seen through the error. But there are other instances in which the predicate is contradicted—and necessarily the relation also along with it—the moment the error is discovered. This happens, for example, when we find out that we mistook a block of crystal for ice on seeing at some distance a certain shape and colour which are common to both.! The difference between the two cases is that in the one the predicative element (‘‘yellow’’) is actually within the field of visual sensation, while in the other it (‘ice’) is not so. What we come to know as false in the latter case, when we fail to find that the given object is neither cool nor moist (say) as we expected, is not, therefore, merely the element of relation but also the predicate. Our perception of “Sce’’ here, as if it were bodily present, when it does not form part of the given situation needs a satisfactory explanation. All that we know for certain is that there is something given, and that the sensa actually apprehended—a certain shape and colour as we have assumed—are of that something,” and not of the object to which they seem to pertain. Two explanations of this “presence in absence’ are possible: (x) It may be argued that the object in question, though not present in the given situation, is still to be reckoned as a physical existent because it is found elsewhere and should have been actually experienced at some other time. While the force of this argument may be admitted so far as it means that only things resembling those experienced before can be seen in such errors, it has to be observed that the question here is not merely about the being of the object but also about its presence at a particular place and at a particular time. In error, it is experienced as here and now; and the experience in this determinate form is contradicted later. The reality of the object 7 itself may be conceded, but it has no bearing upon this fact, and the contradiction, therefore, remains wholly unexplained by it. It may be said that what is meant by the above contention is not that the object is merely external and real but also that it somehow comes to be actually presented, though remote in time and place.? That would be to credit physical objects with what has been described<sup id="fnref:p341-1"><a class="footnote-ref" href="#fn:p341-1">3</a></sup><sup id="fnref:p341-2"><a class="footnote-ref" href="#fn:p341-2">4</a></sup><sup id="fnref:p341-3"><a class="footnote-ref" href="#fn:p341-3">5</a></sup> as “a somewhat surprising mobility.’”’ But even granting the supposition, there is the difficulty of explaining how, if the object be given, its givenness comes to be negated later. The other element, for instance, in the error, viz. the one represented by the subject (“‘this’’)+ in the judgment—‘‘This is ice’’—is also given; but it is not contradicted later. Its presence, on the other hand, at the place where it appears is reaffirmed when we replace the wrong judgment by the correct one—‘‘This is a crystal.”’ The distinction in the way in which the correcting judgment affects the two elements indicates that, although what is predicated may be taken as out there, it cannot be regarded as real in the same sense in which the subject is. The fact is that those who give such explanations confound likeness with identity. They forget that, while the erroneous object may be similar to what has once been experienced, it need not be the same. They are right in urging that knowledge is self-transcendent and always implies a content that is known—-something beyond or other than itself, and that error forms no exception to this rule. But if the reasoning should be free from all prepossession, the only conclusion we can draw from it is that content here is a mere presentation, and not that it is also physically real. (2) If the erroneous content is merely a presentation and not a physical reality, it may be thought that it is either a memory-image or an ideal construction. But this conclusion again clashes with experience. If it were a memory-image, it would involve a reference to past time and to a distant place, and would not, therefore, be apprehended as immediately given. In other words, if the presentation were an ideal revival, one would realise it as such at the time. There being no such realisation here, it cannot be explained as a memory-image. It is not denied, we should add, that the false “‘ice’’ would not have been presented at all, had not real ice been experienced before. The mental disposition left behind by past experience is, indeed, an indispensable condition of the occurrence of such errors; but it only helps to determine the nature of the presentation, and does not, for the reason just stated, make it a memory-image. A similar kind of reasoning<sup id="fnref:p342-1"><a class="footnote-ref" href="#fn:p342-1">6</a></sup> applies to the second alternative of an ideal construction. The “ice” in that case would be experienced as related to the future, or it would appear without any special reference to time at all. In either case, the apprehension of it as a present existence would be inexplicable. The mental attitude, besides, would then be one of supposal and not of belief, as it is here. The considerations which singly or in combination prevent us from accepting the above explanations in regard to the status of the object in error are its felt immediacy, its determinate position in the objective sphere, and its later sublation. Both the explanations possible being thus ruled out, we are obliged to regard it as a presentation which is quite unique. Its uniqueness consists in this, viz. that its nature cannot be fully expressed in terms known to logic or to psychology. A necessary condition of its emergence is that a real object should be apprehended, but only in its general aspects, and that the percipient, while being ignorant of its specific features, should be unaware of his ignorance. A sense of ignorance would perforce prevent the occurrence of error. In the case of “‘doubt,’’ for instance, only the general features of the object presented are grasped; and yet there is no error, for one is conscious at the time that one does not know its distinctive features, as is clear from the wavering of the mind between two alternative possibilities. It is this dependence of the wrong object for its appearance upon a defect characterising an individual percipient! that explains why it is private to him and is not public or open to the view of others. Similarly, it is the position in the outside world of the thing mistaken, or the source from which the sensory stimulus comes, that determines the position of the wrong presentation there. The “‘ice’’ appears where the crystal is; and a change in the location of the thing mistaken would, other conditions remaining the same, result in a corresponding change in the external location of the wrong object. Ignorance, however, is not by itself sufficient to account for error; and it is always found associated in producing it with some fortuitous circumstance or other like the flash of similarity between the given thing and another.<sup id="fnref:p343-1"><a class="footnote-ref" href="#fn:p343-1">7</a></sup> But it is difficult to detail these circumstances, for they vary so much from one instance to another. We can only characterise them generally by saying that, in the matter of giving rise to error, they are altogether subsidiary to ignorance and that their nature is such that the removal of the latter simultaneously renders them inoperative. Thus in the present case, the resemblance between the crystal and the ice is a necessary factor in producing the error; but the removal of ignorance, which means a knowledge of the specific features of the crystal, at once makes it ineffective. The resemblance, of course, continues thereafter, and may remind one of real ice; but it cannot aid the false presentation of it as before. It means that ignorance, as characterised above, is what sustains error; and we shall refer to it alone hereafter, disregarding additional causes like the one just mentioned. Thus in all errors of the kind we are now considering, the subject (‘‘this’’) and some of the sensa that characterise it are actually given; but the predicate (“‘ice’’) and the relation between it and the subject are unique presentations. The content of erroneous knowledge is, therefore, a medley of the true and the false. According to the principle on which we have explained the wrong presentation here, the element of relation in the case of the “yellow conch” also should be reckoned as unique. It is experienced immediately and as actually obtaining between two external objects; it is also later discovered to be false. Thus in both classes of error there is complete correspondence between knowledge and content. This does not imply the acceptance of the view that knowing involves a psychic medium which is like its object. Knowledge, on the other hand, reveals reality directly; and by its correspondence with content, we here mean that no part of what it reveals is ever sheer non-being. There may be disparity in the nature of the elements included within its content, for, while some of them are real, others may be unique in the sense explained above. But the latter, though not physically real, are felt as confronting the mind and cannot therefore be absolute nothing. There is resemblance between the two kinds of error! in other respects also. Both are forms of misapprehension<sup id="fnref:p344-1"><a class="footnote-ref" href="#fn:p344-1">8</a></sup> traceable to ignorance of the actual character of the given objects, and both are private to the erring observer. To an important difference which they exhibit, we have already had occasion to allude. In the case of the crystal mistaken for ‘‘ice,”’ the discovery of error or the knowledge that the given reality it not ice, means the total disappearance of the wrong presentation.* The presentation is due to ignorance and the removal of the cause removes the effect. But in the other case, the knowledge that the conch is not yellow has no such effect, and the relation appears to persist even after it is contradicted. This appearance should consequently be traced to a circumstance other than ignorance which is the source of the error, viz. a particular disposition of the conch and the yellow glass relative to the point of space occupied by the observer. It is a conclusion which is corroborated by the fact that the apparent relation vanshes as soon as the disposition of the objects in question is changed. True knowledge, by contrast, is that whose content is free from such unique presentations. Here also we may, and ordinarily do, go beyond the given as in error; but, on account of the apprehension of the sensa constituting the specific features of the object presented and not its general ones only, our knowledge does not become erroneous. Since sensa, according to what we have stated, are the very basis of our knowledge of the external world, they should be regarded as directly known; and it seems to follow from this that the object, of which they are the actual aspects, is also known directly. But this latter point cannot be properly argued without reference to the question of the ultimate nature of objects, which we are not considering here. According to the description just given, knowledge is true when no part of its content has to be discarded as false. That is, it does not come in conflict with the rest of our experience, but harmonises with it.? This signifies that it is coherence with other experience, and not correspondence with reality, that<sup id="fnref:p345-1"><a class="footnote-ref" href="#fn:p345-1">9</a></sup> makes it true. The rejection of the correspondence hypothesis does not mean the denial of the self-transcendent character of knowledge. It only means that since all knowledge, as we have pointed out, equally satisfies the condition of agreement with an objective counterpart, correspondence cannot be regarded as a distinguishing feature of truth. The conclusion that truth is coherence may be reached somewhat differently by considering the manner in which error comes to be known. Error, as we have seen, is a judgment that is self-discrepant; but its self-discrepancy remains unknown until it is revealed by another judgment which contradicts it. Now while one judgment may confirm or supplement another, it is difficult to see how it can correct or annul it, for there is no reason to prefer either of them to the other. The only circumstance in which it may do so is when it forms part of a body of knowledge which, as a whole, is, for some reason or other, regarded as well established. That is, a judgment can correct another or claim to be true, not by itself, but as belonging to, or as implicated in, a system of judgments. Since without the evidence of such a system, no one can know reality from unique presentations, we may say that error also, like a judgment which is true, becomes intelligible only in connection with a body of coherent knowledge which is taken as the standard of reference. The standard is ordinarily furnished in the case of each individual by the totality of his experience. When, however, any doubt arises and the individual’s experience, even at its widest, is inadequate for settling it, an appeal to the experience of others becomes necessary. It is this collective experience or the common sense of mankind that, in the end, serves as the standard. That knowledge is true which fits into it perfectly; and that which does not, is false. Herein consists the social or general character of truth, as distinguished from error. We share truth with others; and it is therefore public, while error is private. The elements constituting the content of a true judgment are mutually compatible, since all of them are alike public. Error differs from truth in this respect, for it involves a reference not only to an object of common experience but also to unique presentations which are private and are not therefore endorsed by that experience. We have so far assumed that all sensa correctly reveal the character of the object given, if only partially, and are never false. But it does not seem to be always so, for we know. from experience that the precise form in which they appear depends, for instance, upon the point of space occupied by the percipient with reference to the object in question. It shows that sensa are not only partial in their bearing upon the nature. of the object given, but that they may also vary though the object remains the same. A coin, for example, presents a round or an oval shape according to. the position from which it is viewed. Similarly, a change in the position of an object may affect the sensa. A ship, which is seen as but a speck on the horizon, seems to increase in size as it approaches the shore, although there may be no change in the standpoint of the observer or in the objective situation as a whole. It may therefore appear that sensa also, like objects and relations, may be false. These altered sensa, it should be admitted, are not verifiable. A coin, to take one of our examples, cannot be both oval and round. But yet such appearances are not to be regarded as false; for, unlike erroneous presentations, they can be deduced from the actual sensa according to well-known physical laws. These secondary or derivative phenomena, as we may call them, may not literally qualify the object; but, owing to the fact that their altered form is determined by strict laws, they indicate correctly, though only indirectly, the nature of the object to which they refer. It is in this indirect, and not in a literal, sense that we characterise the data in such cases as true. The fact is that they are the result solely of the physical conditions under which normal human perception takes place, and do not in any manner depend upon the idiosyncrasies of the percipient mind to make them erroneous. Hence we should place these presentations on a footing which is quite different from those in error. Seeing a tree stump, which is at a distance, to be smaller than it actually is, is very much different from taking it to be something else (say), a human being. Besides, these phenomena do not commonly deceive us like erroneous presentations. A ship is not understood to undergo actual increase of bulk as it approaches the shore from a point on the horizon. All of them, no doubt, contain the seeds of error, and may therefore prove deceptive. A child may believe that the moon is really only as small as it appears, or that railway tracks actually converge towards a point in the distance. But then the essential condition of error, viz. ignorance of the true character of the objects in question, is also present; and its removal, though it shows the beliefs to be erroneous, does not lead to the removal of the presentations. In other words, they disappear as errors but persist as appearances of the real. These appearances may not, in themselves, be real; yet they are not false in the sense in which erroneous presentations, like the “‘ice’ in our former example, are. For the same reason, the apparent relation also, noticed before in connection with errors of the first type like the “yellow conch,’’ is not to be regarded as false. We may designate these secondary phenomena as “perspectives of the real’”’ or, briefly, “‘perspectives.’’! The distinction between them and erroneous presentations, as already indicated, is that the latter are rooted in ignorance which is a defect of the knowing subject, while the former are purely the result of certain physical conditions under which an object happens to be apprehended. The term “‘perspective,’’ no doubt, implies relation to the standpoint of a particular observer; and, so far, the presentations are personal. The point here, however, is not that the phenomena in question are unrelated to the individual, but that they are in no way due to ‘his oddities. In this latter respect, they are like sensa proper; but, unlike them, they do not directly belong to the objects to which they seem to belong. Hence in determining the true character of any perceived object or objects from such phenomena, we should apply a suitable correction taking into account the nature of the physical context in which they appear. In simple cases we make such corrections ourselves, as, for instance, when we see a coin as oval but interpret it as circular; in more intricate ones, however, the aid of science is necessary as in ascertaining the true magnitude of the moon from its apparent size. The truths so determined are impersonal because they reveal objects as they are in themselves, not as they appear, and are therefore independent of the point of view of the person or persons asserting them. While a part of empirical knowledge may 1This term, which is used by more than one modern philosopher<sup id="fnref:p348-1"><a class="footnote-ref" href="#fn:p348-1">10</a></sup> be impersonal, the whole of science is so, for the one aim of the scientist is to find out the actual features or normal aspects of things. The extent to which this difference affects the correctness of common knowledge, where the phenomena concerned are of a complicated nature, may be very great; and what are only “‘perspectives”’ and, as such, are not literally true, may often be mistaken by us for sensa or actual features of the external world. Hence empirical knowledge, as a whole, stands far lower, in point of accuracy, than the scientific. Its primary function is to subserve the purposes of everyday life, and it does not therefore ordinarily aim at greater accuracy than is needed for their fulfilment. Its value lies in its practical utility, not in its theoretical certainty; and the saying that “thought is the slave of life’ is therefore essentially true here.</p>
+<p>JIT The conclusion thus far reached is that the common-sense analysis of knowledge, with which we started, requires to be modified in two important respects. There are some instances, viz. “perspectives” which only indirectly disclose the character of external objects; and there are others, viz. errors which, while they may reveal reality, also include presentations that are not genuine parts or aspects of it at all. Objects and relations may thus be erroneously presented, but never sensa. It may seem that, if proper allowance be made for these two kinds of discrepancies, the system of common knowledge, taken as a whole, will give us the final or absolute truth sought after in epistemology; but it does not, because it has other limitations. In the first place, it obviously refers only to a small portion of the whole of reality, and is therefore fragmentary. In the second place, it leaves out even from this portion a great deal as not relevant to the carrying out of common human purposes which is its pre-eminent function. Scientific knowledge is without this latter limitation, since it aims at expounding phenomena in terms of the non-human; but even that cannot be regarded as giving us the final epistemological solution, for it also is selective, though in a different way. No science treats of the whole of reality, and each is concerned only with particular aspects of it; and, since it studies these aspects apart from their concrete accompaniments, it may be said to deal more with abstractions than with reality. Moreover science, in spite of the indefinite expansion possible for it, will never arrive at an exhaustive knowledge of reality because its selective method will always leave for it a field which is still to be explored. Although the view of truth formulated above cannot therefore be regarded as final, it will yield the solution which epistemology seeks when its implications are fully worked out. We shall now point out how it does so; but, within the limits of this paper, we can do so only very briefly. The possibility of its furnishing the final solution is contained in the conception of knowledge as a system, and of truth as coherence with it. A strict adherence to this view may seem to lead one to the conclusion that truth is relative. For there may be two or more coherent systems of knowledge which are at variance with one another, and what is true from one standpoint may not be so from another. All our so-called truths may thus turn out to be equally false relatively, not excluding the results of scientific investigation. We have explained the common notions of truth and error, it will be remembered, by reference to the body of knowledge that bears the stamp of social sanction. But it is really only one of the standards by which truth may be distinguished from error; and we should take into account the possibility of there being also other types or systems of knowledge, relatively to each of which a similar distinction can be made. These systems may be many; and every one of them, according to the view taken of knowledge here, corresponds to a self-consistent whole of objective existence—the sphere of reference, which is common to all the judgments making up that system. Hence it is not only the world in the ordinary sense that exists; there may be others also, so long as they are systematic or are wholes constituted of inter-related parts, making it possible to distinguish the true from the false in statements relating to them. The world of Shakespeare’s Othello, for example, is such a system, since it admits of right as well as wrong statements being made about it. It would be false, for instance to represent Desdemona in it as in love with Cassio. As a consequence of such an enlarged view of objective existence, there will be not one type of truth only, but several—each order of existence, constituting the basis for a distinct type of it. “‘Our beds are not stained,” it has been said, ‘by the wounds of dream scimitars’”’; but our dream beds may well be. It may, on such considerations, be held that there is no absolute truth at all and that we may regard any truth as relatively false, if we choose to do so. But it appears that the very notion of relative truth suggests the recognition of an absolute standard by which all knowledge is judged; and we have to accept such a standard, giving up ‘“‘relativist epistemology,” if we are to avoid universal scepticism. Only it is necessary to further define truth, if it should be absolute. This can be done by bringing in the idea of comprehensiveness, when the systematic coherence which is our definition of truth will be perfect. The fulfilment of this new condition means the possibility of conceiving absolute truth as the expansion or development of one of the above truths such that it will, in some sense or other, include within its sphere of reference the whole of existence—not merely objective worlds but also conscious subjects. To leave out any portion of it would be to admit two or more truths, none of which, on account of their mutual exclusion, can be taken as absolute. But it may appear that there is no means of determining which of the relative truths is to be elevated to this rank. If, however, the sceptical position is to be avoided, a choice has to be made; and there is every consideration, short of logical certitude, to recommend common truth for the purpose. We may now divide all the subsidiary truths into two groupsone consisting of those that relate to the everyday world, though they may not all refer necessarily to the same aspects of it; and the other consisting of the rest which relate to the world of fiction or even to the region of dreams and illusions, so far as they are self-consistent. Of these, the former may be viewed as lying on the way to absolute truth; and since they may approximate to it more or less, we may speak of them as representing degrees of truth, a higher degree of it meaning greater completeness in the view it gives of reality. The truth of science as well as that of empirical life is of this kind. They mark relatively higher and lower stages on the path leading to ultimate truth. All such truths are integrated in the absolute one which is self-complete. The others cannot thus be integrated, owing to the divergence in their objective reference. But when we remember that, whether they refer to ideal constructions or to unique presentations, they are dependent for their subject-matter upon the reality which forms the content of the first group of truths, we find that they have their ultimate explanation, through them, in the absolute truth, even though they cannot be said to actually endure in it. They may be described as lower kinds of truth to distinguish them from the degrees of it already referred to. These two groups or classes of truth correspond to two orders of existence, one less real than the other. The world of morals implied by ethical truth, for example, belongs to the common order of existence, because of its direct bearing on actual life. But the world of art, though the truth at which it finally aims may be the very highest, stands lower than that. This is evident, for instance, from the fact that, as observed by A. C. Bradley,1 “we dismiss the agony of Lear in a moment if the kitten goes and burns his nose.’’? It is this absolute truth that is the goal of epistemology; and it yields a unified view of the whole of reality. All the elements of the universe—whether they be knowable objects or knowing subjects—appear in it as internally related; and each of them reveals itself there as occupying the place that rightly belongs to it within the whole. That is, the ultimate truth is entirely impersonal. Further, these elements are seen in it not merely as they are at any particular moment, but in the perspective of their entire history—as what they were in the past and as what they will be in the future. Or rather there can be no distinctions of time in it—‘‘no future rushing to the past,” but one eternal now. A temporal world when viewed in its wholeness, it has been remarked, must be an eternal one. In this concreteness and completeness it differs from scientific truth, though impersonal like it. It also differs from truth as commonly understood by us which is neither comprehensive nor wholly impersonal. There is one important point to which it is necessary to draw attention before we conclude. If the absolute truth should really comprehend<sup id="fnref:p352-1"><a class="footnote-ref" href="#fn:p352-1">11</a></sup> all, it cannot exclude the self of the person that contemplates it. It will not therefore do if he stands apart, regarding himself as a mere knower and therefore distinct from what it points to. He should, on the other hand, view himself as inseparably one with it. The subject and the object would still be distinguished in his view, but there would not be that opposition or disaccord which we commonly feel between them. It means a profound transformation in the ordinary conception of the knowing self and of the objects known. Here naturally arises the question of the precise nature of the transformation in each case; but, as our present concern is with truth rather than with reality, we shall not attempt to discuss the possible answers to it. We shall only make one observation: though we left undetermined ‘at the start the ultimate character of the self and of the object, we assumed that they were distinct. This initial dualism has to be abandoned now, for, according to the final conception of truth at which we have arrived, the knower and the known, though distinguishable, are not separable. Knowledge begins by assuming that they are different, but it culminates in the discovery of a latent harmony between them in which the difference is resolved. It is not merely the notions of the subject and the object that are thus transmuted; the knowledge also which relates them must be of a higher order than any we are familiar with—whether perceptual or conceptual. But this higher experience, which may be described as insight or intuition, is not altogether alien to us, for we get a glimpse of it whenever for any reason we rise above the distractions of personal living. Only it is too faint and fitful to enable us to understand what the exact character of the experience will be when the absolute truth is realised. All that we can say is that for one who attains to such experience, through a proper development of this intuitive power, there will be nothing that is not immediately known and that no part of what is so known will appear as external. What the means of developing intuition are, and whether the ideal of absolute truth can be completely realised, are questions whose consideration lies outside the scope of the present paper. Outlines of Indian Philosophy. George Allen &amp; Unwin (London,</p>
+<p>1932). Naiskarmya-siddhi of Suresvara. Published in the Bombay Sanskrit</p>
+<p>Series (1925). Ista-siddhi of Vimuktatman. Published in the Gaekwad’s Oriental</p>
+<p>Series (1933). Essentials of Indian Philosophy. George Allen &amp; Unwin (London). IMAGINATION</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0355.jpg" alt="Page 355 of the scan: a picture, a plate or a page with little text." loading="lazy" width="543" height="772">
+<figcaption><strong>Scan page 355.</strong> Page 355 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0356.jpg" alt="Page 356 of the scan: a picture, a plate or a page with little text." loading="lazy" width="543" height="772">
+<figcaption><strong>Scan page 356.</strong> Page 356 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0357.jpg" alt="Page 357 of the scan: a picture, a plate or a page with little text." loading="lazy" width="543" height="772">
+<figcaption><strong>Scan page 357.</strong> Page 357 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 336–357 of the <a href="https://archive.org/details/dli.ernet.205490">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p336-1">
+<p>Mind. (1921), p. 389. known. Of these, the ultimate nature of the self or the knowing subject is not relevant to our present purpose. It is a problem for metaphysics. All that we have to remember is that it is a factor which enters into the cognitive situation. The same observation holds true in the case of the final nature of the object also. The points that chiefly matter for us now are the nature of sense-data, their relation to the object and the manner in which they both, viz. the sense-data and the object, come to be known. According to the above analysis, the sensa are actual features or “literal aspects” of objects; and they both are directly apprehended by the self. We should now ask to what extent this analysis stands the test of reflection. It it be correct, it should apply to all perceptual knowledge; but it seems that, though it may be right as an analysis of perception that is true, it does not apply to illusion and error! where we apprehend an object or some aspect of it which is not there. Without prejudging the question, however, we shall try to find out whether errors can be at all explained by assuming that even they do not involve a reference to anything that is not actually given. Such a view was maintained not only in respect of perception but also all knowledge (excepting only memory) by certain thinkers in ancient India,? and it will serve as a convenient starting-point for our enquiry. The illustrations usually given in explaining their theory are those of a white crystal which is mistaken for red when placed by the side of a red flower, and of a conch which is seen yellow by a jaundiced person. We shall select the latter for consideration, but with a slight alteration. We shall suppose that the conch is seen through a Sheet of yellow glass instead of by the jaundiced eye, and that&#160;<a class="footnote-backref" href="#fnref:p336-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p337-1">
+<p>We shall, in what follows, overlook the distinction between errors of perception and illusions, as the only difference between them is that while the judgment is explicit in the former, it is implicit in the latter. Illusions have been described as ‘‘errors in the germ.” ? Prabhakaras.&#160;<a class="footnote-backref" href="#fnref:p337-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p341-1">
+<p>The Prabhakara school, mentioned above, explained this class of errors also on the same principle, the two consecutive mental acts here being the perception of the subject and the recollection of the predicate.&#160;<a class="footnote-backref" href="#fnref:p341-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p341-2">
+<p>This statement requires modification as, for example, in the case of the moon which looks vastly smaller than it actually is. But it will be better to postpone the consideration of this point for the present.&#160;<a class="footnote-backref" href="#fnref:p341-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p341-3">
+<p>As is maintained, for example, in the Indian Nydya-VaiSesika system and, in a somewhat different form, by Professor Alexander (see Space, Time and Deity, vol. ii, p. 254.)&#160;<a class="footnote-backref" href="#fnref:p341-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p342-1">
+<p>As we have already seen, the ‘‘this’’ in such cases signifies not merely present time and proximate place, but also some sensa like shape and colour.&#160;<a class="footnote-backref" href="#fnref:p342-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p343-1">
+<p>Ignorance also might be general or common to all; but the resulting misapprehension would not, in that case, be ordinarily recognised as an error by any one.&#160;<a class="footnote-backref" href="#fnref:p343-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p344-1">
+<p>Other forms of error, like dreams and hallucinations, fall under one or other of these two; or they partake of the character of both.&#160;<a class="footnote-backref" href="#fnref:p344-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p345-1">
+<p>The ‘‘ice” may appear there again, but it only shows that a man may fall twice into the same error. ? Old truths may need to be modified in the light of new experience. But we are not taking such details into consideration here.&#160;<a class="footnote-backref" href="#fnref:p345-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p348-1">
+<p>(e.g. Professor Alexander), is intended here to stand, though not in every detail, for the phenomena underlying what is described as sopadhikabhrama in the philosophy of Sarhkara.&#160;<a class="footnote-backref" href="#fnref:p348-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-1">
+<p>The Uses of Poetry, p. 12. ;; ?This preference, however, implies that we realise at the time the relative status of the two realities. There is such realisation generally in the case of art, but not in illusions.&#160;<a class="footnote-backref" href="#fnref:p352-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="realistic-idealism.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 14. REALISTIC IDEALISM">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+14. REALISTIC IDEALISM
+</div>
+</div>
+</a>
+<a href="freedom-authority-and-imagination.html" class="md-footer__link md-footer__link--next" aria-label="Next: 16. FREEDOM, AUTHORITY AND IMAGINATION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+16. FREEDOM, AUTHORITY AND IMAGINATION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
