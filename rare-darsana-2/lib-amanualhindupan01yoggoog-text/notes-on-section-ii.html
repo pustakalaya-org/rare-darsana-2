@@ -1,0 +1,563 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-amanualhindupan01yoggoog-text/notes-on-section-ii.html">
+<link rel="prev" href="notes-on-section-i.html">
+<link rel="next" href="notes-on-section-iii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=bcf0ac274d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. Notes on Section II - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-notes-on-section-ii" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. Notes on Section II
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A manual of Hindu pantheism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-manual-of-hindu-pantheism.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Manual of Hindu Pantheism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedantasara.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Vedantasara
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-on-section-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Notes on Section I
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. Notes on Section II
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="notes-on-section-ii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. Notes on Section II
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-notes-on-section-ii" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 Notes on Section II
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="notes-on-section-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Notes on Section III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-on-section-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Notes on Section IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-on-section-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Notes on Section V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-on-section-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Notes on Section VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-section-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Note on Section VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-section-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Note on Section VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-section-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Note on Section IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-section-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Note on Section X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-section-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Note on Section XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-on-section-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Notes on Section XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-on-section-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Notes on Section XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-on-section-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Notes on Section XIV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-notes-on-section-ii" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 Notes on Section II
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-notes-on-section-ii">Chapter 3: Notes on Section II<a class="headerlink" href="#chapter-3-notes-on-section-ii" title="Permanent link">&para;</a></h1>
+<h2 id="31-notes-on-section-ii">3.1 Notes on Section II<a class="headerlink" href="#31-notes-on-section-ii" title="Permanent link">&para;</a></h2>
+<p>1. The foregoing shows the compromise made by the philosophers with the pre-existing systems of ritual and devotion. They retained them, but merely, they said, as means of purifying the intellect for the reception of the higher truths,! a process similar to the polishing of a tarnished mirror so as to fit it to reflect an image. “ Whoever, therefore, hearing that the Vedantins believe in Brahma without qualities, infers that they reject Vishnu, Siva, and the rest of the pantheon, and that they discountenance idolatry and such things, and that they count the Puranas and similar writings false, labours under gross error.”2 In fact, itis laid down in Panchada&amp;, vi. 206-209, that any kind of god or demigod, or anything in the animal, vegetable, or mineral kingdom, may be properly worshipped as a portion of [éwara, and that such worship will bring a reward proportioned to the dignity of the object. worshipped. Worship is natural to man; and in making a compromise with the theologians the philosophers merely acknowledged this fact. Their system, however, like that of Buddha, had no object of worship, or indeed anything<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">1</a></sup><sup id="fnref:p41-2"><a class="footnote-ref" href="#fn:p41-2">2</a></sup> It is laid down, however, in Panchadasi, iv. 43-46, that as soon as the knowledge of the truth is obtained, the sacred writings themselves, as a portion of the unreal dualism, are to be abandoned, just as a torch is extinguished when one has no further need of it, or as the husk is thrown away by one who merely wants the grain! The dishonesty of Pantheism is thus clearly seen. For “if it look upon the popular deities as mere fictions of the popular mind, its association with polytheism can only mean a conscious alliance with falsehood, the deliberate propagation of lies. If, on the other hand, it regard them as really manifestations of the Absolute Being, it must believe this on the authority of revelation or tradition,”! the whole of which the Vedantist classes with unrealities ! 2. ‘In this life or in a former one.’ It is this tenet of a succession of births that furnishes the ratson d’étre of the systems of philosophy, as their professed aim is to provide a way of deliverance from them. The doctrine of metempsychosis still prevails in India, Ceylon, Burmah, Tibet, Tartary, and China, and is accepted, therefore, by the larger portion of the human race. It would be a source of much satisfaction to us if we could discover the time and place of its birth. It was not held by the Aryan-family or by the early Indian settlers, for the Vedas recognise the continued existence of the soul after death in some heavenly sphere, and contain no distinct reference whatever to the fact of transmigration.? Its first appearance in orthodox writings is in the Chhandogya and Brihadaranyaka Upanishads, which<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">3</a></sup><sup id="fnref:p42-2"><a class="footnote-ref" href="#fn:p42-2">4</a></sup> are believed by Professor Weber to have been composed at about the same period, the former in the west of Hindustan, the latter in the east. He, however, refers them to a “comparatively recent date,” and tells us that the doctrines promulgated in the latter by Yajnavalkya are “completely Buddhistic.” That being the case, we may justly consider these two treatises to have been post- Buddhistic; and there then remains no ancient orthodox composition which can claim to have set forth the doctrine of transmigration prior to the appearance of Buddha. It is embodied, it is true, in Manu’s Code of Laws, for which avery high antiquity has been claimed ; but there can be no reasonable doubt that the present redaction of it was posterior to the rise of Buddhism, and some would even bring it down to as late a time as the third century before Christ.2 But even if it be true that the doctrine was first publicly taught by Buddha, it by no means follows that he was the originator of it, and that it had not been a matter of speculation long before his time. As a matter of fact, the theory of the transmigration of sow was assuredly not his, for he totally denied the existence of soul. What he taught was the transmigration of karma, that is, of the aggregate of all a man’s actions in every state of existence in which he has lived. According to him, a man is made up of five aggregates (Sanskrit, skandha ; Pali, khanda) of properties or qualities, viz., 1. Ripa, organised body, comprising twenty-eight divisions; 2. Vedand, sensation, comprising eighteen divisions ; 3.<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">5</a></sup><sup id="fnref:p43-2"><a class="footnote-ref" href="#fn:p43-2">6</a></sup><sup id="fnref:p43-3"><a class="footnote-ref" href="#fn:p43-3">7</a></sup> Sanjnd, perception, comprising six divisions; 4. Sanskdra, discrimination, comprising fifty-two divisions; and 5. Vijndna, consciousness, comprising eighty-nine divisions. At death, these five are broken up and dispersed, never to be reunited. But, besides karma, there is another property inherent in all sentient beings, named updddna, or ‘ cleaving to existing objects;’ and these two survive the dispersion of the aggregates and produce a new being. “By updddna a new existence is produced, but the means of its operation is controlled by the karma with which it is connected. It would sometimes appear that updddna is the efficient cause of reproduction, and that at other times it is karma, But in all cases it is the karma that appoints whether the being to be produced shall be an insect in the sunbeam, a worm in the earth, a fish in the sea, a fowl in the air, a beast in the forest, a man, a restless dewa or brahma of the celestial world.” + Such is the Buddhist notion of transmigration; and it would be more reasonable to suppose it to have been an adaptation of the usual theory than to regard the latter as modified from it. The other Asiatic countries named above obtained the doctrine, together with the rest of Buddhism, from India, and can therefore give us no help in our search. Turning to Europe, we find the metempsychosis amongst the philosophy of Pythagoras, who is supposed to have been born some time between 604 and 520 B.c.? His life is “shrouded in the dim magnificence of legends,” amongst which we should doubtless class the theory of his having<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">8</a></sup><sup id="fnref:p44-2"><a class="footnote-ref" href="#fn:p44-2">9</a></sup> visited India. Still the similarity of much of his system to that of Indian philosophers is very curious, and Colebrooke thought that it was borrowed from them.</p>
+<p>With regard, however, to the supposed Eastern origin of much of that philosopher’s teaching, Mr. George Henry Lewes thus wrote: “Every dogma in it has been traced to some prior philosophy. Not a vestige will remain to be called the property of the teacher himself if we restore to the Jews, Indians, Egyptians, Chaldeans, Phcenicians, nay, even Thracians, those various portions which he is declared to have borrowed from them. All this pretended plagiarism we incline to think extremely improbable. Pythagoras was a successor of Anaximander, and his doctrines, in so far as we can gather their leading tendency, were but a continuation of that abstract and deductive philosophy of which Anaximander was the originator.” } But this by no means exhausts the field for inquiry, for Egypt is known to have held the theory of transmigration, possibly before it was taught in Greece; but whether it was introduced from without, or evolved from the inner consciousness of the nation itself, we cannot determine. We have to acknowledge ourselves completely baffled, then, in our search for the birthplace of this important dogma; and whether it originated in the West or in the East, or arose simultaneously in both worlds, it is absolutely impossible to say, and we must be content to leave the question in the thick haze which impenetrably enshrouds it. 3. ‘Reading the Veda,’ &amp;c. The study of the Veda and the practice of its ritual<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">10</a></sup> being prerequisites to the initiation into the higher mysteries, the advantages offered by philosophy were beyond the reach of the masses, and for them something simpler and more attractive was provided. But the real object of the provision thus made, whether for the learned or the ignorant, for the few or the many, was to put forth a counter-attraction to the system of Sakya Muni. When we think of the wonderful deliverance that had been offered by Buddhism to the priest-ridden communities of India, of the vast number of its adherents, and of its great power, which so effectually checked Brahman supremacy for centuries, it seems almost incredible that it should ever have succumbed, and have been driven beyond the Himalayas. Yet so it was. Possibly its very success engendered indolence and inactivity on the part of those who ought actively to have maintained and propagated it;1 or its extreme simplicity and strict morality may at length have proved irksome and rendered it unpopular ;? or the weakness necessarily inherent in a religion without a God to be loved and worshipped may have been at length manifested in it, and so have opened the way for the astute Brahmans, who were ever on the watch for opportunities for recovering their long-lost sway. But be this as it may, the opportunity came, and the means employed for eradicating the heresy were twofold, namely, persecution and the introduction of a sensuous and attractive worship. The former is supposed to have been commenced as early as the third century of our era, but to have been actively<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">11</a></sup><sup id="fnref:p46-2"><a class="footnote-ref" href="#fn:p46-2">12</a></sup> and more successfully carried on during the fifth and sixth centuries. The probability of the persecution of the latter period: is remarkably strengthened by the fact that Buddhism received a fresh impulse in China in A.D. 519, was introduced into the Corea in A.D. 530, into Japan in A.D. 540-550, and into Java during the sixth and seventh centuries, which witnessed the arrival of large numbers of Hindu emigrants.1 We have evidence of the fact of the decline of Buddhism in those early centuries from the diary of the Chinese pilgrim Hiouen Thsang, who camé to India in the year 629 A.D. to study original Buddhist works, and during his residence of fourteen or fifteen years travelled over a great part of the country. He found large numbers of flourishing monasteries, conspicuous amongst which was that of Nalanda (northeast of Gay4), which contained 10,000 resident monks, some of whom were “ visitors from all parts of India, who had come to study the abstruser Buddhist books under its renowned teachers;” but on the other hand, there were vast numbers deserted and in ruins, whilst Hindu temples abounded and ‘heretics’ swarmed in every city.? The struggle was renewed, at the end of the seventh century, by the famous Mimansaka, Kumérila Bhatta, who was regarded as “an incarnation of KArtikeya, the object of whose descent was the extirpation of the Saugatas” (Buddhists), and ended in the complete expulsion — of the latter from the Deckan. The great controversialist Sankara Acharya, too, who lived a century later, is supposed by some to have used sterner weapons than the pen in demolishing heretics; but, on the other hand, his<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">13</a></sup><sup id="fnref:p47-2"><a class="footnote-ref" href="#fn:p47-2">14</a></sup> “mild character” and “uniformly gentle and tolerant” - disposition, as well as the absence from his writings of all mention of the persecution of his opponents, have been brought forward in disproof of the charge.1 Notwithstanding the efforts of their enemies to uproot them, the Buddhists were still found on the Coromandel Coast in the eighth and ninth centuries, and in Guzerat, and on the throne of Bengal in the twelfth century; but after that they were heard of no more, In the fourteenth century they were not found south of Kashmir, and by the sixteenth century they appear to have been rarely met with even there.? The attempt to suppress Buddhism by fire and sword was supplemented, however, by other measures, in order to place reviving Brahmanical supremacy on a firm basis, These, somewhat after the fashion of Balaam’s tactics for the seduction and ruin of Israel, consisted of the introduction of an extremely sensuous and debasing form of Krishna-worship, together with the cults of certain female deities. “The Brahmans saw, on regaining their supremacy after the fall of the rival school, that it would be impossible to enlist the popular sympathy in their favour without some concessions to the Sudras. They accordingly pitched on the well-known, and perhaps already deified, character of Krishna, and set it up as an object of universal worship. And in order to make it the more fascinating to the popular mind, and to give that mind a strong impulse in a direction the very opposite of Buddhism, they invested their new god with those infirmities of the flesh from which Sakya Muni is said to have been<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">15</a></sup><sup id="fnref:p48-2"><a class="footnote-ref" href="#fn:p48-2">16</a></sup> somewhat unnaturally free. The rude mind of the populace, devoid of education, is easily led in the direction of sensuality, and whereas Buddha had observed rigid chastity in the midst of several thousand damsels resident in his own palace, Krishna was represented as the very antithesis of Buddha, deliberately going about to seek, seduce, carry off, or procure by other means many thousands of females from different parts of the country.... Whatever ideas, expressive of the divine majesty, they could themselves imagine, and whatever sentiments, borrowed from other quarters, struck their fancies as suitable for a popular system, they freely received in the construction of their new idol. And thus the very character which had injured so many husbands and stained the purity of so many households, was otherwise described as the Lord of sacrifices, the greatest destroyer of sin, and the deliverer of the world.” The success which attended this scheme was very marked, and continues undiminished to this day. The time of the introduction of Krishna-worship having, however, formed a subject of debate amongst scholars, it 1K. M. Banerjea’s Dialogues on the Hindu Philosophy, p. 520. In Bhagavad Gitd, iv. 8, Krishna is made to speak of himself as appearing in every age for the complete deliverance of the saintly, the overthrow of the wicked, and the establishment of righteousness ; and in xviii. 66 as the deliverer from all sin! The Bhigavata Purina is said to have been related by the Sage Suka to King Parikshit, who, after listening to the account of Krishna’s debaucheries, is said to have inquired how it was that he who became incarnate “for the establishment of virtue” and the repression of vice, and who was “the expounder, author, and guardian of the bulwarks of righteousness,” was guilty of such corrupt practices. The reply to this very proper question was as follows :—‘ The transgression of virtue and the daring acts which are witnessed in superior beings (isvardndm) must not be charged as faults to these glorious persons. . . . Let no one other than a superior being ever even in thought practise the may be well to dwell upon it further. It should be stated at the outset that there is an important difference between the mere deification of Krishna and his elevation to the rank of supreme deity with the sensual worship condemned above. References to the first, that is, to his apotheosis, have been found by Professor Bhandarkar in the Mahabhashya, which he assigns to the second century before Christ ;1 but the latter, the Krishna-cultus proper, according to Weber, is not found before the fifth or sixth century of our era;? and its best authority, the Bhaégavata Purana (book x.), is ascribed by Colebrooke and “many learned Hindus ” to the twelfth century.’ In the Gopalatapani Upanishad, too, we find Krishna, ‘the beloved of the gopés,” set forth as the supreme deity; but this work is justly supposed by Professor Weber to be very modern,‘ and Colebrooke regarded its claim to antiquity as “particularly suspicious.” His remarks on this whole question are worthy of attention. He says :— “Although the Rdmatdpantya be inserted in all the collections of Upanishads which I have seen; and the Gopdlatdpantya appear in some, yet I am inclined to doubt their genuineness, and to suspect that they have<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">17</a></sup><sup id="fnref:p50-2"><a class="footnote-ref" href="#fn:p50-2">18</a></sup><sup id="fnref:p50-3"><a class="footnote-ref" href="#fn:p50-3">19</a></sup> been written in times modern when compared with the remainder of the Vedas. This suspicion is chiefly grounded on the opinion that the sects which now worship Rama and Krishna as incarnations of Vishnu are comparatively new, I have not found in any other part of the Vedas the least trace of such a worship. . . . According to the notions which I entertain of the real history of the Hindu religion, the worship of Rama and of Krishna by the Vaishnavas, and that of Mahadeva and Bhavant by the Saivas and Sdktas, have been generally introduced since the persecution of the Baudhas and Jainas.... The overthrow of the sect of Buddha in India has not effected the full revival of the religious system inculcated in the Vedas, Most of what is there taught is now obsolete, and, in its stead, new orders of religious devotees have been instituted, and new forms of religious cere- “monies have been established. Rituals founded on the Purdnas and observances borrowed from a worse source, the Tantras, have, in a great measure, antiquated the institutions of the Vedas. In particular, the sacrificing of animals before the idols of Kali has superseded the less sanguinary practice of the Yajna; and the adoration of Rama and of Krishna has succeeded to that of the elements and planets. If this opinion be well founded, it follows that the Upanishads in question have probably been composed in later times, since the introduction of those sects which hold Rama and Gopala in peculiar veneration.” } The date of that most important treatise the Bhagavad Gita, in which Krishna is regarded as the Supreme, has not been determined. On account of remarkable resem-<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">20</a></sup> blances in it to some of the ideas and expressions of the Bible, Dr. Lorinser, writing in 1869, asserted that it was probably indebted to the latter for them. He was of opinion that the Brahmans borrowed Christian ideas from the early Christian communities in India and applied them to Krishna The existence of a Christian Church in India in the first or second century, as maintained by Dr, Lorinser, has not, however, been satisfactorily established, According to Dr. Burnell, “the Manichean mission to India in the third century a.D.is the only historical fact that we know of in relation to Christian missions in India before we get as low as the sixth century.”? However this may be, the sudden appearance on the Hindu horizon of bhakti, as distinguished from the older éraddhd8 is a fact the explanation of which is almost impossible if a previous contact with Christianity is denied. Dr. Lorinser’s position has been vehemently assailed by Mr. KAshinath Telang of Bombay, but not, in my opinion, with complete success. It has been disputed, too, by Professor Windisch of Heidelberg, who, while admitting that “some surprising parallel passages” have been adduced, considers “the immediate introduction of the Bible into the explanation of the Bhagavad Gita” to be premature.‘ Professor Weber regards Dr. Lorinser’s attempt as “overdone,” but adds that “he is not in principle opposed to the idea which that writer maintains.”&gt; Indeed this eminent scholar has declared his own belief in the indebtedness of the Krishna-cult to Christianity, as the<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">21</a></sup><sup id="fnref:p52-2"><a class="footnote-ref" href="#fn:p52-2">22</a></sup><sup id="fnref:p52-3"><a class="footnote-ref" href="#fn:p52-3">23</a></sup> following quotation will show: “(1.) The reciprocal action and mutual influence of gnostic and Indian conceptions in the first centuries of the Christian era are evident, however difficult it may be at present to say what in each is peculiar to it or borrowed from the other. (2.) The worship of Krishna as sole god is one of the latest phases of Indian religious systems, of which there is no trace in Varahamihira, who mentions Krishna, but only in passing. (3.) This worship of Krishna as sole god has no intelligible connection with his earlier position in the Brahmanical legends. There is a gap between the two, which apparently nothing but the supposition of an external influence can account for. (4.) The legend in the Mahdbhdrata of Svetadwipa, and the revelation which is made there to Narada by Bhagavat himself, shows that Indian tradition bore testimony to such an influence. (5.) The legends of Krishna’s birth, the solemn celebration of his birthday, in the honours of which his mother, Devaki, participates, and finally his life as a herdsman, a phase the furthest removed from the original representation, can only be explained by the influence of Christian legends, which, received one after the other by individual Indians in Christian lands, were modified to suit their own ways of thought, and may also have been affected by the labours of individual Christian teachers down to the latest times.” } The Mahabharata, in which the Gita lies imbedded, is the work of “ widely distant periods;” and though some portion of it is said to have existed in Patanjali’s time, that is,in the second century before Christ, its present redaction was probably not complete until “some centuries</p>
+<p>1 Indian Antiquary, ii. 285. 2 [bid., i. 350. after the commencement of our era.”!_ Chronology, therefore, furnishes no disproof of the theory advanced above as to the origin of Krishna-worship. 4. ‘The Jyotishtoma sacrifice. This appears to have been a cycle of seven sacrifices, of which one called Agnishtoma was the first. Dr. Haug says that in many places the term Jyotishtoma is equivalent to Agnishtoma, which is the model of all Soma sacrifices of one day’s duration. The ceremonies connected with the Agnishtoma sacrifice lasted for five days, but those of the first four days were merely introductory to the crowning rites of the last day, on which the squeezing, offering, and drinking of the Soma juice took place at the morning, midday, and evening libations. The Soma ceremony is said to have been the holiest rite in the whole Brahmanical service.? 5. ‘ The slaying of a Brdhman,’ There are numerous references in Manu’s code to the awfulness of this crime; and the consequences of even a common assault on his sacred person are something terrific. The following are examples :— “That twice-born man who merely assaults a Brahman with intent to hurt, wanders about in the hell called Tdmisra for a hundred years; whilst he who ‘of malice aforethought’ strikes him, even with a blade of grass, goes through twenty-one different births of a low order” (Manu, iv. 165, 166). “A king should never slay a Brahman, though convicted of every crime under the sun; he should expel<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">24</a></sup><sup id="fnref:p54-2"><a class="footnote-ref" href="#fn:p54-2">25</a></sup> him from the country, unharmed, with all his property. There is no greater crime in the world than the slaughter of a Brahman; a king, therefore, should not even contemplate it with his mind” (viii. 380, 381). “The (unintentional) slayer of a Brahman should make a hut for himself in the forest, and dwell there for twelve years for purification, living on alms, and having the head of his victim set up as a banner ” (xi. 72). “He who, with murderous intent, merely threatens a Brahman with a stick goes to hell for a hundred years; whilst he who actually strikes him goes for a thousand years” (xi. 206). 6. ‘ The Sandhyd prayers.’ “Let him daily, after rinsing his mouth, observe the two Sandhydas, repeating the Savitri in a pure place according to rule” (Manu, ii. 222). Colebrooke says: “The duty of bathing in the morning and at noon, if the man be a householder, and in the evening also, if he belong to an order of devotion, is inculcated by pronouncing the strict observance of it no less efficacious than a rigid penance in expiating sins, especially the early bath in the months of Magha, Phélguna, and Kartika; and the bath being particularly enjoined as a salutary ablution, he is permitted to bathe in his own house, but without prayers, if the weather or his own infirmities prevent his going forth; or he may abridge the ceremonies and use fewer prayers if a religious duty or urgent business require his early attendance. The regular bath consists of ablutions followed by worship and by the inaudible recitation of the Gayatri with the names of the worlds.”? The sacred Gayatri or Savitri is this:<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">26</a></sup> ‘ Tat savitur varenyam bhargo devasya dhimahi dhiyo yo nah prachodaydt, which Colebrooke thus translates: “Let us meditate on the adorable light of the divine ruler (Savitri); may it guide our intellects.” 7. ‘ The Chadndrdyana.’ This, to quote from Professor Monier Williams’ Dictionary, is “a religious observance or expiatory penance regulated by the moon’s age. In consists in diminishing the daily consumption of food every day by one mouthful for the dark half of the month, beginning with fifteen at the full moon until the quantity is reduced to zero at the new moon, and then increasing it in like manner during the fortnight of the moon’s increase.” This kind is called by Manu (xi. 216, Scholium), Pipilikdmadhya, ‘ that which has the middle thin like an ant.’ If, however, the rite commences at the new moon, and goes from zero up to fifteen and then decreases again, it is called Yavamadhya, ‘that which is thick in the middle like a barley-corn’ (xi. 217). There are two other varieties called Yati and Sisu. The former consists of eating eight mouthfuls a day at midday and fasting during the morning and evening for a whole month ; the latter, of eating four mouthfuls in the morning and four in the evening every day fora month. A fifth variety, which appears to have no name, consists of éating 240 mouthfuls during the month, to be divided into daily portions at the will of the eater, Thus, as the Scholiast says, he may one day eat ten mouthfuls, another five, another sixteen, and another none at all, and so on (xi. 218-220). 8. ‘ The system of Sdndilya’ (Sdndilyavidyd). What this was is not known. It was clearly not the doctrine of faith which is set forth in the Sandilya aphorisms. See preface to Professor Cowell’s translation of the latter. g. ‘Longing for emancipation.’ The idea of mukti is not found in the first two divisions of the Veda, and the Svetasvatara is the only Upanishad in which it is fully and unmistakably developed. “The Brahmans had certainly been pondering it for some time before the rise of Buddhism. It was probably they themselves who instilled it into the mind of Sakya. It was perhaps their own aspiration after something better than the degrading pleasures of Indra’s territories that first suggested the futility of rites and ceremonies to the fertile imagination of the young prince of Kapilavastu. But it was the prince himself who appears to have imparted a coherent shape to the doctrine, which, in some of the pre-Buddhistic Upanishads, appears in a chaotic state of disconnected fragments, not unfrequently by the side of the very contrary idea of sensuous enjoyments. SAkya appears to have first separated the two by contending that rites and ceremonies do not contribute to our highest good, and that it was nirwdna?} alone which could secure our final escape from the miseries of sensuous life. In post-Buddhistic writings the notion of emancipation which pervades the philosophy of the NyAya, the Sénkhya, and the Vedanta, appears in a consistent form as distinct from that of heavenly enjoyment. Swarga and apawarga are always contrasted.” 2 10. ‘ The qualified person.’ The text shows that in order to qualify for initiation into the esoteric doctrines, the aspirant had to go through<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">27</a></sup><sup id="fnref:p57-2"><a class="footnote-ref" href="#fn:p57-2">28</a></sup> a long preparatory course. It may be interesting to compare with it that which the pupils of Pythagoras were required to pass through before receiving instruction in his wisdom. “For five years the novice was condemned to silence. Many relinquished the task in despair; they were unworthy of the contemplation of pure wisdom. Others, in whom the tendency to loquacity was observed to be less, had the period commuted. Various humiliations had to be endured; various experiments were made of their powers of self-denial. By these Pythagoras judged whether they were worldly-minded, or whether they were fit to be admitted into the sanctuary of science. Having purged their souls of the baser particles by purifications, sacrifices, and initiations, they were admitted to the sanctuary, where the higher part of the soul was purged by the knowledge of truth, which consists in the knowledge of immaterial and eternal things.” ! 11. ‘Illusory attribution, kc.” (adhydropdpavdda). In order to describe the pure abstraction Brahma, the teacher attributes to him, or superimposes on him, certain qualities which in reality do not belong to him, and then afterwards withdrawing them, teaches that the residuum is the undifferenced Absolute. “When the Vedantins speak of the origin of the world, they do not believe its origin to be true. This mode of expression they call false imputation (adhydropa). It consists in holding for true that which is false, in accommodation to the intelligence of the uninitiated. At a further stage of instruction, when the time has arrived for propounding the esoteric view, the false imputation is gainsaid, and this gainsaying is termed rescission * (apavdda).”<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">29</a></sup> 12. I will conclude the notes on this section with the following extract :—“If these rules of initiation be truthful, then the doctrine of one being is necessarily falsified, for they presuppose the existence of the guru and of all things which are necessary for the performance of the Vedic ritual; and if the rules are themselves illusory, the Vedantic initiation must itself be an illusion; and if the initiation be false, the indoctrination must be false too; for he only gets knowledge who has got an dchdrya. The Vedant will not allow that its grand consummation can be brought about without a qualified tutor. If there be no dchdrya, there can be no teaching; and if the indoctrination is a delusion, the conclusion of this spiritual exercise, 4.¢, mukti, must be the grandest of delusions; and the whole system of Vedantism, all its texts and sayings, its precepts and promises, its dchdrya and adhikdri, are therefore built like a house (as Ramanuja suggests) upon an imaginary mathematical line.” ?<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">30</a></sup></p>
+<p>III. ILLusory attribution is the attributing to the real of that which is unreal; as a snake is imagined in a rope which is not a snake. The ‘ real’ is Brahma, existent, intelligence, and joy, without a second. The ‘unreal’ is the whole mass of unintelligent things, beginning with ignorance. ‘ Ignorance,’ they say, is something not describable as existent or non-existent, an entity, composed of the three qualities, antagonistic to knowledge. [Its existence is established] by one’s own consciousness of being ignorant, and also by the Veda, [which speaks of it as] “ the own power of God, concealed by its emanations”? (Svetdsvatara Upanishad, i. 3).<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">31</a></sup></p>
+<p><em>Scan pages 41–60 of the <a href="https://archive.org/details/amanualhindupan01yoggoog">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p41-1">
+<p>“to elicit and sustain a religious life ;” so they were compelled “to crave the help of polytheism, and to treat the _ foullest orgies and cruellest rites of idolatry as acts of reasonable worship paid indirectly tothe sole and supreme Being.” [Skt.] 1Cf. Mundaka Upanishad, 3. 1. 5. 2 Rational Refutation, p. 195.&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-2">
+<p>Anti-Theistic Theories, p. 389.&#160;<a class="footnote-backref" href="#fnref:p41-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>Anti-Theistic Theories, p. 390.&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-2">
+<p>Wilson’s Essays on Sanskrit Literature, iii. 345.&#160;<a class="footnote-backref" href="#fnref:p42-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>History of Indian Literature, pp. 71, 73, 285.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-2">
+<p>Elphinstone’s History of India, 6th ed., by Cowell, p. 249. The most probable date of the death of Buddha is 477 B.c.&#160;<a class="footnote-backref" href="#fnref:p43-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-3">
+<p>Hardy's Legends and Theories of the Buddhists, p. 164.&#160;<a class="footnote-backref" href="#fnref:p43-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>Hardy’s Manual of Buddhism, p. 409.&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-2">
+<p>Buddha is supposed to have lived eighty years, and so was probably born about 557 Bc. Jbid., p. 366.&#160;<a class="footnote-backref" href="#fnref:p44-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>History of Philosophy, 4th edition, i. 26.&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>Wilson’s Fesays on the Religion of the Hindus, ii. 367.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-2">
+<p>Weber's History of Indian Literature, p. 289 (note).&#160;<a class="footnote-backref" href="#fnref:p46-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>Wilson’s Essays on Sanskrit Literature, iii. 198.&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-2">
+<p>Elphinstone’s History of India, 6th ed., by Cowell, pp. 288-299.&#160;<a class="footnote-backref" href="#fnref:p47-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>Essays on Sanskrit Literature, iii. 191-197. 2 Tbid., p. 225.&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-2">
+<p>Weber’s History of Indian Literature, p. 289 (note).&#160;<a class="footnote-backref" href="#fnref:p48-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>same. ... The word of superior beings is true, and so also their conduct is sometimes [correct]: let a wise man observe their command, which is right. . . . Since Munis are uncontrolled and act as they please, how can there be any restraint upon him (the Supreme Deity) when he has voluntarily assumed a body?” “This passage is followed by an assurance on the part of the author of the Purina that the person who listens with faith to the narrative of Krishna’s sports with the cowherd’s wives, and who repeats it to others, shall attain to strong devotion to that deity, and shall speedily be freed from love, that disease of the heart. A remarkable instance of homeopathic cure certainly !”—Muir’s Sanskrit Texts, iv. 50 f. Bhdgavata Purdna, x. 33, 27-40.&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-2">
+<p>Indian Antiquary, ii. 60. 2 Tbid., p. 285.&#160;<a class="footnote-backref" href="#fnref:p50-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-3">
+<p>Miscellaneous Essays, i. 94. 4 History of Indian Literature, p. 169.&#160;<a class="footnote-backref" href="#fnref:p50-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>Miscellaneous Essays, i. 99-101.&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>Indian Antiquary, ii. 283. 3 Tbid., iv. 182.&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-2">
+<p>Cowell’s Aphorisms of Sandilya, p. viii,&#160;<a class="footnote-backref" href="#fnref:p52-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-3">
+<p>Indian Antiquary, iv. 79. 5 Ibid.&#160;<a class="footnote-backref" href="#fnref:p52-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>Weber’s History of Indian Literature, p. 188; and Muir's Sanskrit Texts, iv. 169.&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-2">
+<p>See Haug’s Aitareya Brdéhmana, i. 59-63, ii. 240.&#160;<a class="footnote-backref" href="#fnref:p54-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-1">
+<p>Miscellaneous Essays, i. 142.&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>See this explained in Childers’ Pali Dictionary, s.v. Nibbdnam.&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-2">
+<p>Dialogues on Hindu Philosophy, p. 325. See also Wilson’s Works, ii. 113.&#160;<a class="footnote-backref" href="#fnref:p57-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>Lewes’ History of Philosophy, i. 22. ? Rational Refutation, p. 209.&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>Dialogues on Hindu Philosophy, p. 421.&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>Literally, ‘by its qualities,’ which SankarAcharya says means “by earth, &amp;e., which are the products of matter” (svagunath prakritikdryabhataih prithivyddibhih).&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="notes-on-section-i.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. Notes on Section I">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. Notes on Section I
+</div>
+</div>
+</a>
+<a href="notes-on-section-iii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. Notes on Section III">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. Notes on Section III
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
