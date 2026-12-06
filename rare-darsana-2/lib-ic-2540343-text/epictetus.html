@@ -1,0 +1,616 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-2540343-text/epictetus.html">
+<link rel="prev" href="chapter-xv.html">
+<link rel="next" href="chapter-ii-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62a26ccba6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>17. EPICTETUS. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#171-epictetus" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+17. EPICTETUS.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Seekers After God (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seekers-after-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+SEEKERS AFTER GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. INTRODUCTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER III.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER IV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER V.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER IX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER X.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XIV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XV.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+17. EPICTETUS.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="epictetus.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+17. EPICTETUS.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#171-epictetus" class="md-nav__link">
+<span class="md-ellipsis">
+17.1 EPICTETUS.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER II. (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER III. (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER IV. (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER V. (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="marcus-aurelius.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. MARCUS AURELIUS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. CHAPTER II. (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. CHAPTER III. (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. CHAPTER IV. (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONCLUSION.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#171-epictetus" class="md-nav__link">
+<span class="md-ellipsis">
+17.1 EPICTETUS.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-17-epictetus">Chapter 17: EPICTETUS.<a class="headerlink" href="#chapter-17-epictetus" title="Permanent link">&para;</a></h1>
+<h2 id="171-epictetus">17.1 EPICTETUS.<a class="headerlink" href="#171-epictetus" title="Permanent link">&para;</a></h2>
+<p>IN the court of Nero, Seneca must have been thrown into more or less communication with the powerful freedmen of that Emperor, and especially with his secretary or librarian, Epaphroditus. Epaphroditus was a constant companion of the Emperor; he was the earliest to draw Nero’s attention to the conspiracy in which Seneca himself perished. There can be no doubt that Seneca knew him, and had visited at his house. Among the slaves who thronged that house, the natural -kindliness of the philosopher's heart may have drawn his attention to one little lame Phrygian boy, deformed and mean-looking, whose face—if it were any index of the mind within—must even from boyhood have worn a serene and patient look. The great courtier, the great tutor of the Emperor, the great Stoic and favourite writer of his age, would indeed have been astonished if he had been suddenly told that that wretched-looking little slavelad was destined to attain purer and clearer heights of philosophy than he himself had ever done, and to become quite as illustrious as himself, and far more respected as an exponent of Stoic doctrines. For that lame boy was Epictetus—Epictetus for whom was written the memorable epitaph: “I was Epictetus, a slave, and maimed in body, and a beggar for poverty, and dear to the immortals.”</p>
+<p>Although we havea clear sketch of his philosophical doctrines, we have no materials whatever for any but the most meagre description of his life. The picture of his mind—an effigy of that which he alone regarded as his true selfi—may be seen in his works, and to this we can add little except a few general facts and uncertain anecdotes.</p>
+<p>Epictetus was probably born in about the fiftieth year of the Christian era ; but we do not know the exact date of his birth, nor do we even know his real name. “Epictetus” means “bought” or “acquired,” and is simply a servile designation. He was born at Hierapolis, in Phrygia, a town between the rivers Lycus and Meander, and considered by some to be the capital of the province. The town possessed several natural wonders—sacred springs, stalactite grottoes, and a deep cavern remarkable for its mephitic exhalations. It is more interesting to us to know that it was within a few miles of Colosse and Laodicea, and is mentioned by St. Paul (Col. iv. 13) in connexion with those two cities. It must, therefore, have possessed a Christian Church from the earliest times, and, if Epictetus spent any part of his boyhood there, he might have conversed with men and women of humble rank who had heard read in their obscure place of meeting the Epistle of St. Paul to the Colossians, and the other, now lost, which he addressed to the Church of Laodicea.*</p>
+<p>It is probable, however, that Hierapolis and its associations produced very little influence on the mind of Epictetus. His parents were people in the very lowest and humblest class, and their moral character could hardly have been high, or they would not have consented under any circumstance to sell into slavery their sickly child. Certainly it could hardly have been possible for Epictetus to enter into the world under less enviable or less promising auspices. But the whole system of life is full of divine and memorable compensations, and Epictetus experienced them. God kindles the light of genius where He will, and He can inspire the highest and most regal thoughts even into the meanest slave :—</p>
+<p>“ Such seeds are scatter’d night and day</p>
+<p>By the soft wind from heaven,</p>
+<p>And in the poorest human clay</p>
+<p>Have taken root and thriven.”</p>
+<p>What were the accidents—or rather, what was “the unseen Providence, by man nicknamed chance”— which assigned Epictetus to the house of Epaphroditus we do not know. To a heart refined and noble there could hardly have been a more trying position. The « slaves of a Roman familia were crowded together in immense gangs; they were liable to the most violent<sup id="fnref:p211-1"><a class="footnote-ref" href="#fn:p211-1">1</a></sup> and capricious punishments ; they might be subjected to the most degraded and brutalising influences. - Men sink too often to the level to which they are supposed to belong. Treated with infamy for long years, they are apt to deem themselves worthy of infamy—to lose that self-respect which is the invariable concomitant of religious feeling, and which, apart from religious feeling, is the sole preventive of personal degradation. Well may St. Paul say, “Art thou called, being a servant? care not for it: but if thou mayest be made free, use it rather.”*</p>
+<p>It is true that even in the heathen world there began at this time to be disseminated among the best and ‘wisest thinkers a sense that slaves were made of the same clay as their masters, that they differed from freeborn men only in the externals and accidents of their position, and that kindness to them and consideration for their difficulties was a common and elementary duty of humanity. “I am glad to learn,” says Seneca, in one of his interesting letters to Lucilius, “that you live on terms of familiarity with your slaves ; it becomes your prudence and your erudition. Are they slaves? Nay,they are men. Slaves? Nay, companions. Slaves? Nay, humble friends. Slaves? Nay, fellow-slaves, if you but consider that fortune has power over you both.” He proceeds, in a passage to which we have already alluded, to reprobate the haughty and inconsiderate fashion of keeping them standing for hours, mute and fasting, while their masters gorged themselves at the banquet. He<sup id="fnref:p212-1"><a class="footnote-ref" href="#fn:p212-1">2</a></sup> deplores the cruelty which thinks it necessary to punish with terrible severity an accidental cough or sneeze. He quotes the proverb—a proverb which reveals a whole history—* So many slaves, so many foes,” and proves that they are not foes, but that men made them so; whereas, when kindly treated, when considerately addressed, they would be silent, even under torture, rather than speak to their master’s disadvantage. “Are they not sprung,” he asks, “from the same origin, do they not breathe the same air, do they not live and die just as we do?” The blows, the broken limbs, the clanking chains, the stinted food of the evgastula or slaveprisons, excited all Seneca’s compassion, and in all probability presented a picture of misery which the world has rarely seen surpassed, unless it were in that nefarious trade which England to her shame once practised, and, to her eternal glory, resolutely swept away.</p>
+<p>But Seneca’s inculcation of tenderness towards slaves was in yeality one of the most original of his moral teachings ; and, from all that we know of Roman life, it is to be feared that the number of those who acted in accordance with it was small. Certainly Epaphroditus, the master of Epictetus, was not one of them. The historical facts which we know of this man are slight. He was one of the four who accompanied the tragic and despicable flight of Nero from‘ Rome in the year 69, and when, after many waverings of cowardice, Nero at last, under imminent peril of being captured and executed, put the dagger to his breast, it was Epaphroditus who helped the tyrant te drive it home into his heart, for which he was subsequently banished, and finally executed by the Emperor Domitian.</p>
+<p>Epictetus was accustomed to tell one or two anecdotes which, although given without comment, show the narrowness and vulgarity of the man. Among his slaves was a certain worthless cobbler named Felicio; as the cobbler was quite useless, Epaphroditus sold him, and by some chance he was bought by some one of Czsar’s household, and made Cesar’s cobbler. Instantly Epaphroditus began to pay him ' the profoundest respect, and to address him in the most endearing terms, so that if any one asked what Epaphroditus was doing, the answer, as likely as not, would be, “ He is holding an important consultation with Felicio.”</p>
+<p>On one occasion, some one came to him bewailing, and weeping, and embracing his knees in a paroxysm of grief, because of all his fortune little more than 50,000/. was left! “What did Epaphroditus do?” asks Epictetus; “did he laugh at the man as we did? pNot at all; on the contrary, he exclaimed, in a tone of commiseration and surprise, ‘ Poor fellow! how could you possibly keep silence and endure such a misfortune ?’”</p>
+<p>How brutally he could behave, and how little respect he inspired, we may see in the following anecdote. When Plautius Lateranus, the brave nobleman whose execution during Piso’s conspiracy we have already related, had received on his neck an ineffectual blow of the tribune’s sword, Epaphroditus, even at that dread moment, could not abstain from pressing him with questions. The only reply which he received from the dying man was the contemptuous remark, “Should I wish to say anything, I will say it (not to a slave like you, but) to your master.”</p>
+<p>Under a man of this calibre it is hardly likely that a lame Phrygian boy would experience much kindness. An anecdote, indeed, has been handed down to us by several writers, which would show that he was treated with atrocious cruelty. Epaphroditus, it is said, once gratified his cruelty by twisting his slave’s leg in some instrument of torture. “If you go on, you will break it,” said Epictetus. The wretch did go on, and did break it. “I told you that you would break it,” said Epictetus quietly, not giving vent to his anguish by a single word or a single groan. Stories of heroism no less triumphant have been authenticated both in ancient and modern times; but we may hope for the sake of human nature that this story is false, since another authority tells us that Epictetus became lame in consequence of a natural disease. Be that however as it may, some of the early writers against Christianity—such, for instance, as the physician Celsus—were fond of adducing this ‘anecdote in proof of a magnanimity which not even Christianity could surpass; to which use of the anecdote Origen opposed the awful silence of our Saviour upon the cross, and Gregory of Nazianzen pointed out that, though it was a noble thing to endure inevitable evils, it was yet more noble to undergo them voluntarily with an equal fortitude. But, even if Epaphroditus were not guilty of breaking the leg of Epictetus, it is clear that the life of the poor youth was surrounded by circumstances of the most depressing and miserable character; circumstances which would have forced an ordinary man to the low and animal level of existence which appears to have contented the great majority of Roman slaves. Some of the passages in which he speaks about the consideration due to this unhappy class show a very tender feeling towards them. “It would be best,” he says, “if, both while making your preparations and while feasting at your banquets, you distribute among the attendants some of the provisions. But if such a plan, at any particular time, be difficult to carry out, remember that you who are not fatigued are being waited upon by those who are fatigued; you who are eating and drinking by those who are not eating and drinking ; you who are conversing by those who are mute; you who are at your ease by people under painful constraint. And thus you will neither yourself be kindled into unseemly passion, nor will you in a fit of fury do harm to any one else.” No doubt Epictetus is here describing conduct which he had often seen, and of which he had himself experienced the degradation. But he had early acquired a loftiness of soul and an insight into truth which enabled him to distinguish the substance from the shadow, to separate the realities of life from its accidents, and so to turn his very misfortunes into fresh means of attaining to moral nobility. In proof of this let us see some of his own opinions as to his state of life.</p>
+<p>At the very beginning of his Discourses he draws a distinction between the things which the gods have and the things which they Aave not put in our own power, and he held (being deficient here in that light which Christianity might have furnished to him) that the blessings denied to us are denied not because the gods would not, but because they cou/d not grant them to us. And then he supposes that Jupiter addresses him :—</p>
+<p>“O Epictetus, had it been possible, I would have made both your little body and your little property free and unentangled ; but now, do not be mistaken, it is not yours ‘at all, but only clay finely kneaded. Since, however, I could not do this, I gave you a portion of ourselves, namely, this power of pursuing and avoiding, of desiring and of declining, and generally the power of dealing with appearances: and if you cultivate this power, and regard it as that which constitutes your real possession, you will never be hindered or impeded, nor will you groan or find fault with, or flatter any one. Do these advantages then appear to you to be trifling? Heaven forbid! Be content therefore with these, and thank the gods.”</p>
+<p>And again in one of his Fragments (viii. ix.) :—</p>
+<p>“ Freedom and slavery are but names, respectively, of virtue and of vice: and both of them depend upon the will. But neither of them have anything to do with those things in which the will has no share. For no one is a slave whose will is free.” -</p>
+<p>“ Fortune is an evil bond of the body, vice of the soul; for he is a slave whose body is free but whose soul is bound, and, on the contrary, he is free whose body is bound but whose soul is free.”</p>
+<p>Who does not catch in. these passages the very tone of St. Paul when he says, “ He that is called in the Lord, being a servant, is the Lord’s freeman: likewise also he that is called, being free, is Christ’s servant 2”</p>
+<p>Nor is his independence less clearly expressed when he speaks of his deformity. Being but the deformity of a body which he despised, he spoke of himself as “an ethereal existence staggering under the burden of acorpse.” In his admirable chapter on Contentment, he very forcibly lays down that topic of consolation which is derived from the sense that “the universe is not made for our individual satisfaction.” “Must my leg be lame ?” he supposes some querulous objector to inquire. “Slave!” he replies, “do you then because of one miserable little leg find fault with the universe ? Will you not concede that accident to the existence of general laws? Will you not dismiss the thought of it ? Will you not cheerfully assent to it for the sake of him who gave it? And will you be indignant and displeased at the ordinances of Zeus, which he ordained and appointed with the Destinies, who were present and wove the web of your being? Know you not what an atom you are compared with the whole ?—that is, as regards your body, since as regards your reason you are no whit inferior to, or less than, the gods.</p>
+<p>O02 For the greatness of reason is not estimated by size or height, but by the doctrines which it embraces. Will you not then lay up your treasure in those matters wherein you are equal to the gods?” And, thanks to such principles, a poor and persecuted slave was able to raise his voice in sincere and eloquent thanksgiving to that God to whom he owed his “creation, preservation, and all the blessings of this life.”</p>
+<p>Speaking of the multitude of our natural gifts, he says, “Are these the only gifts of Providence towards us? Nay, what power of speech suffices adequately to praise, or to set them forth? for, had we but true intelligence, what duty would be more perpetually incumbent on us than both in public and in private to hymn the Divine, and bless His name and praise His benefits? Ought we not, when we dig, and when we plough, and when we eat, to sing this hymn to God? ‘Great is God, because He hath given us these implements whereby we may till the soil; great is God, because He hath given us hands, and the means of nourishment by food, and insensible growth, and breathing sleep ;’ these things in each particular we ought to hymn, and to chant the greatest and the divinest hymn because He hath given us the power to appreciate these blessings, and continuously to use them. What then? Since the most of you are blinded, ought there not to be some one to fulfil this province for you, and on behalf of all-to sing his hymn to God? And what else can J do, who am a lame old man, except sing praises to God? Now, had I been a nightingale, I should have sung the songs of a nightingale, or had I been a swan the songs of a swan ; but, being a reasonable being, it is my duty to hymn God. This is my task, and I accomplish it; nor, so far as may be granted to me, will I ever abandon this post, and you also do I exhort to this same song.”</p>
+<p>There is an almost lyric beauty about these expressions of resignation and faith in God, and it is the utterance of such warm feelings towards Divine Providence that constitutes the chief originality of Epictetus. It is interesting to think that the oppressed heathen philosopher found the same consolation, and enjoyed the same contentment, as the persecuted Christian Apostle. ‘“ Whether ye eat or drink,” says St. Paul, “or whatsoever ye do, do all to the glory of God.” “ Think of God,” says Epictetus, “ oftener than you breathe. Let discourse of God be renewed daily more surely than your food.”</p>
+<p>Here, again, are his views about his poverty (Fragment xix.) :—</p>
+<p>“ Examine yourself whether you wish to be rich or to be happy; and if you wish to be rich, know that it neither is a blessing, nor is it altogether in your own power; but if to be happy, know that it both zs a blessing, and is in your own power; since the former is but a temporary loan of fortune, but the gift of happiness depends upon the will.”</p>
+<p>“Just as when you see a viper, or an asp, or a scorpion, in a casket of ivory or gold, you do not love or congratulate them on the splendour of their material, but because their nature is pernicious yau turn from and loathe them, so likewise when you see vice enshrined in wealth and the pomp of circumstance do not be astounded at the glory of its surroundings, but despise the meanness of its character.”</p>
+<p>“ Wealth is zo¢ among the number of good things; extravagance zs among the number of evils, sober-mindedness of good things. Now sober-mindedness invites us to frugality and the acquisition of real advantages ; but wealth to extravagance, and it drags us away from sober-mindedness. It is a hard matter, therefore, being rich to be sober-minded, or being sober-minded to be rich.”</p>
+<p>The last sentence will forcibly remind the reader of our Lord’s own words, “ How hardly shall they that have riches (or as the parallel passage less startlingly expresses it, “ Children, how hard is it for them that trust in riches to”) enter into the kingdom of God.”</p>
+<p>But this is a favourite subject with the ancient philosopher, and Epictetus continues :—</p>
+<p>“Had you been born in Persia, you would not have been eager to live in Greece, but to stay where you were, and be happy ; and, being born in poverty, why are you eager to be rich, and not rather to abide in poverty, and so be happy ?”</p>
+<p>“As it is better to be in good health, being hardpressed on a little truckle-bed, than to roll, and to be ill in some broad couch; so too it is better in a small competence to enjoy the calm of moderate desires, than in the midst of superfluities to be discontented.” This, too, is a thought which many have expressed. “Gentle sleep,” says Horace, “despises not the humble cottages of rustics, nor the shaded banks, nor valleys whose foliage waves with the western wind;” and every reader will recall the magnificent words of our own great Shakespeare—</p>
+<p>“ Why rather, Sleep, liest thou in smoky cribs,</p>
+<p>Upon uneasy pallets stretching thee,</p>
+<p>And hush’d with buzzing nightflies to thy slumber,</p>
+<p>Than in the perfumed chambers of the great,</p>
+<p>Under the canopies of costly state,</p>
+<p>And lull’d with sounds of sweetest melody?”</p>
+<p>To the subject of freedom, and to the power which man possesses to make himself entirely independent of all surrounding circumstances, Epictetus incessantly recurs. With the possibility of banishment to an ergastulum perpetually before his eyes, he defines a prison as being any situation in which a man is placed against his will; to Socrates for instance the prison was no prison, for he was there willingly, and no man eed be in prison against his will if he has learnt, as one of his primary duties, a cheerful acquiescence in the inevitable. By the expression ot such sentiments Epictetus had anticipated by fifteen hundred years the immortal truth so sweetly expressed by Lovelace</p>
+<p>“ Stone walls do not a prison make,</p>
+<p>LVor tron bars a cage;</p>
+<p>Minds innocent and quiet take</p>
+<p>That for a hermitage,”</p>
+<p>Situated as he was, we can hardly wonder that thoughts like these occupied a large share of the mind of Epictetus, or that he had taught himself to lay hold of them with the firmest possible grasp. When asked, “Who among men is rich?” he replied, “He who suffices for himself;” an expression which contains the germ of the truth so forcibly expressed in the Book of Proverbs, “The backslider in heart shall be filled with his own ways, and a good man shall be satisfied from himself.’ Similarly, when asked, “Who is free?” he replies, “The man who masters his own self,” with much the same tone of expression as that of Solomon, “He that is slow to anger is better than the mighty, and he that ruleth his spirit than he that taketh a city.” Socrates was one of the great models whom Epictetus constantly sets before him, and this is one of the anecdotes which he relates about him with admiration. When Archelaus sent a message to express the intention of making him rich, Socrates bade the messenger inform him that at Athens four quarts of meal might be bought for three halfpence, and the fountains flow with water. “If then my existing possessions are insufficient for me, at any rate I am sufficient for them, and so they too are sufficient for me. Do you not see that Polus acted the part of CEdipus in his royal state with no less beauty of voice than that of CEdipus in Colonos, a wanderer and beggar? Shall then a noble man appear inferior to Polus, so as not to act well every character imposed upon him by Divine Providence ; and shall he not imitate Ulysses, who even in rags was no less conspicuous than in the curled nap of his purple cloak ?”</p>
+<p>Generally speaking, the view which Epictetus took of life is always simple, and always consistent; it is a view which gave him consolation among life’s troubles, and strength to display some of its noblest virtues, and it may be summed up in the following passages of his famous Manual :—</p>
+<p>“Remember,” he says, “that you are an actor of just such a part as is assigned you by the Poet of the play; of a short part, if the part be short; of a loag part, if it be long. Should He wish you to act the part of a beggar, take care to act it naturally and nobly ; and the same if it be the part of a lame man, or a ruler, or a private man ; for ¢4zs is in your power, to act well the part assigned to you; but to choose that part is the function of another.”</p>
+<p>“Let not these considerations afflict you: ‘I shall live despised, and the merest nobody ;’ for if dishonour be an evil, you cannot be involved in evil any more than you can be involved in baseness through any one else’s means. Is it then at all your business to be a leading man, or to be entertained at a banquet? By no means. How then can it. be a dishonour not to be so? And how will you be a mere nobody, since it is your duty to be somebody only in those circumstances which are in your own power, in which you may be a person of the greatest importance?”</p>
+<p>“Honour, precedence, confidence,” he argues in another passage, “whether they be good things or evil things, are at any rate things for which their own definite price must be paid. Lettuces are sold for a penny, and if you want your lettuce you must pay your penny; and similarly, if you want to be asked out to a person’s house, you must pay the price which he demands for asking people, whether the coin he requires be praise or attention ; but if you do not give these, do not expect the other. Have you then gained nothing in lieu of your supper? Indeed you have; you have escaped praising a person whom you did not want to praise, and you have escaped the necessity of tolerating the upstart impertinence of his menials,”</p>
+<p>Some parts of this last thought have been so beautifully expressed by the American poet Lowell that I will conclude this chapter in his words:</p>
+<p>“Earth hath her price for what earth gives us;</p>
+<p>The beggar is tax’d for a corner to die in;</p>
+<p>The priest hath his fee who comes and shrives us;</p>
+<p>We bargain for the graves we lie in:</p>
+<p>At the devil’s mart are all things sold,</p>
+<p>Each ounce of dross costs its ounce of gold,</p>
+<p>For a cap and bells our lives we pay.</p>
+<p>Bubbles we earn with our whole soul’s tasking,</p>
+<p>Tis only God that is given away,</p>
+<p>'Tis only heaven may bi had for the asking.”</p>
+<p><em>Scan pages 209–225 of the <a href="https://www.indianculture.gov.in/rare-books/title=Seekers_After_God/nid=2540343">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p211-1">
+<p>Col. iv. 16.&#160;<a class="footnote-backref" href="#fnref:p211-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p212-1">
+<p>1 Cor. vii. 21.&#160;<a class="footnote-backref" href="#fnref:p212-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-xv.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 16. CHAPTER XV.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+16. CHAPTER XV.
+</div>
+</div>
+</a>
+<a href="chapter-ii-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: 18. CHAPTER II. (2)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+18. CHAPTER II. (2)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
