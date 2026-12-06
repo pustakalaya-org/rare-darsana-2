@@ -1,0 +1,666 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-in-ernet-dli-2015-530277-text/the-semi-scientific-section.html">
+<link rel="prev" href="the-scientific-section.html">
+<link rel="next" href="the-popular-section.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62a26ccba6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>The Semi-Scientific Section - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#the-semi-scientific-section_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+The Semi-Scientific Section
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Yoga-mimansa Vol 2 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yoga-mimansh.html" class="md-nav__link">
+<span class="md-ellipsis">
+YOGA-MIMANSH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-scientific-section.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Scientific Section
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+The Semi-Scientific Section
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-semi-scientific-section.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+The Semi-Scientific Section
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#the-semi-scientific-section_1" class="md-nav__link">
+<span class="md-ellipsis">
+The Semi-Scientific Section
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-popular-section.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Popular Section
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-scientific-section-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Scientific Section (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-semi-scientific-section-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Semi-Scientific Section (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-popular-section-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Popular Section (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-scientific-section-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Scientific Section (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-semi-scientific-section-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Semi-Scientific Section (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-popular-section-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Popular Section (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-scientific-section-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Scientific Section (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-semi-scientific-section-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Semi-Scientific Section (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-popular-section-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Popular Section (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="text.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#the-semi-scientific-section_1" class="md-nav__link">
+<span class="md-ellipsis">
+The Semi-Scientific Section
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="the-semi-scientific-section">The Semi-Scientific Section<a class="headerlink" href="#the-semi-scientific-section" title="Permanent link">&para;</a></h1>
+<h2 id="the-semi-scientific-section_1">The Semi-Scientific Section<a class="headerlink" href="#the-semi-scientific-section_1" title="Permanent link">&para;</a></h2>
+<p>N. B. Instruction in Yogic culture higher as well as lower will he given gratis at the As'rama to every one that earnestly seeks it.</p>
+<p>Following diseases, especially in their chronic condition can he effectively treated by the Yogic methods:</p>
+<p>1 Constipation.</p>
+<p>2 Dyspepsia,</p>
+<p>3 Head-ache.</p>
+<p>4 Piles.</p>
+<p>5 Heart-disease.</p>
+<p>6 Neuralgia, y Diabetes.</p>
+<p>8 Hysteria.</p>
+<p>9 Consumption.</p>
+<p>10 Obesity.</p>
+<p>11 Sterility (certain types),</p>
+<p>12 Impotence.</p>
+<p>13 Appendicitis, &amp;c.</p>
+<p>Therapeutical advice is given gratis at the AsWama to patients coming for consultation.</p>
+<p>Arrangements have been made under the supervision of the Kirama for students and patients to stay on payment of actual expenses, Rs. 45 P- M. For details see P. y of this issue.</p>
+<p>A NOTE ON 3LOOD PRESSURE*</p>
+<p>Blood Pressure may be defined as the amount of pressure exerted by the blood upon the walls of the vessels through which it is flowing. The left ventricle by its repeated contractions is forcing the blood through the arteries, capillaries and veins, back to the right auricle. Every additional quantity that is pushed into these vessels by the left ventricle, exerts a pressure upon the quantity of blood already present therein, and thus a continuous flow under some pressure is maintained throughout the circulatory system. But it should by no means be supposed that the pressure put upon the walls of the vessels by the blood in its course, is uniform all over the system. Nay, it is quite otherwise. Blood pressure is highest in those parts of the arteries that are nearest the heart, and gradually falls along the arterial path, so that it becomes very low in the small arteries. It is lower still in the capillaries and lowest in the small veins, till at last in the large veins near the heart it is found to be negative.</p>
+<p>Let us understand what is meant by negative pressure. If we take a U-shaped glass tube open at both the ends, and if we half fill it with a liquid, say water, we find that the water rises to the same level in both the limbs of the tube, A and B, (Fig. XXXI). This is because the atmospheric pressure is the same upon both the surfaces of water in the tube. Now if we hold the B-end in the mouth and breathe some additional air into the tube, the pressure upon the water surface in the limb B, will be greater than the pressure upon the water suJjrae in the limb A, which is only equal to the usual atmospheric pressure. As a result of this additional pressure, the water level in the limb B will sink and that in the limb A will<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">1</a></sup> proportionately rise, (See Fig. XXXII). As soon as the tube is taken out of the mouth, the additional air breathed into the tube will escape through the free end B, and the two surfaces of water in A and B will again adjust themselves to the same level. If we once more hold the B-end in the mouth, but instead of breathing additional air into the tube, suck up a part of the air already present therein, the opposite result will occur. The water surface in the limb B will rise and the water surface in the limb A will sink in proportion. This is because by removing a part of the air from the limb B, we have decreased the pressure on the water surface in it, which consequently is less than the pressure on the water surface in A which continues to bear the usual atmospheric pressure.</p>
+<p>Now whenever a pressure is greater than the atmospheric, it is called positive', and whenever the pressure is less than the atmospheric, it is called negative. Thus the pressure on the water surface in B as represented in Fig. XXXII, is positive', whereas the pressure on the same water surface, as represented in Fig. XXXIII, is negative.</p>
+<p>Fig. XXXIV gives a diagrammatic representation of blood pressure as it varies in the different parts of the circulatory system. X represents the height of blood pressure nearest the left ventricle. Throughout the arterial portion there is a progressive fall, till Y shows the pressure at the beginning of the capillaries. In these fine vessels pressure continues to fall again, but it is more than the atmospheric, even when the blood enters the veins. In a portion of the venous system represented by cy" it is still positive, when at y" it becomes equal to the atmospheric. Further on in the veins the pressure is negative and falls to the lowest degree nearest the heart.</p>
+<p>From what has been said upto now, it will be readily seen that when we talk of the blood pressure of a particular man, it only means the blood pressure of the man as seen in a particular artery, for the same man would be found to XXXIV have different pressures at different points of his circulatory system.</p>
+<p>Now the question arises as to how this pressure is to be measured and which particular artery is used for recording it.</p>
+<p>One of the early experiments to record blood pressure was tried with the principal artery of the thigh of a horse. A glass tube was inserted in the artery with the help of a cannula* and held at right angles to it. At once the blood rose to the height of 8 feet and kept oscillating there with every heart beat. There was a rise with the contraction and a fall with the relaxation of the heart. Inspiration also led to a rise every time. What was seen in this experiment was this. The blood pressure in the particular artery was sufficient to support a column of blood eight feet high ; or in other words, was equal to the pressure exerted by a 1 blood column of eight feet. If even before the arterial blood got into the tube, an extra quantity of blood filling 8 feet of the tube, would have been poured into it, this extra blood would have kept back the arterial blood, and would not have allowed it to .enter the tube, because the pressure of the arterial blood and the pressure of the extra quantity, being equal, would have balanced each other.</p>
+<p>This experiment proves that the blood pressure at a particular point in the artery is equal to the pressure sufficient to check the blood flow in it at that point. This principle being accepted, it will be readily seen that there is no need of puncturing the artery. The blood flow can" be stopped even by pressing the artery from outside. Now if we can measure this pressure by means of a convenient instrument, we can ascertain the blood pressure of any individual without inflicting the least injury upon him. Such instruments are invented latterly and are being used by medical practitioners in their daily work. These are<sup id="fnref:p94-1"><a class="footnote-ref" href="#fn:p94-1">2</a></sup> called sphygmomanometers, (Sphygmo, pertaining to the pulse; and manometer, measuring instrument).</p>
+<p>We have seen that a column of the blood can be used to counter-balance the arterial blood pressure. Now if we were to substitute mercury for the blood, we would require a much shorter column for this purpose, mercury being far heavier than the blood. As a shorter column has many advantages over a taller one, in sphygmomanometers mercury is used for measuring blood pressure. One millimeter of mercurial column is the unit. Therefore blood pressure is stated in millimeters of mercury, symbolically represented as mm- Hg. Thus when we say that a gentleman’s blood pressure is 135 mm. Hg., it means that a mercurial column of 135 millimeters will be sufficient to counterbalance the arterial blood flow at a particular point in the gentleman’s body.</p>
+<p>Just as mm, Hg. has been fixed upon to represent a unit of blood pressure, so the brachial artery (see Fig. XXXV) has been singled out for taking blood pressure. This artery traversing the arm is not only superficial but is also big enough for being a convenient blood vessel for measuring blood pressure, So when we read records of blood pressure, the figures quoted there represent the blood pressure in the brachial artery only.</p>
+<p>We have spoken of the mercurial sphygmomanometer. There is another type of this instrument which works only by the pressure of air and does not use mercury. Even in these instruments, however, mercurial unit of measurement is kept up, the same artery being used for taking measurements of blood pressure.</p>
+<p>Fig. XXXVI represents such an instrument. No. 3 shows the manometer proper. It is fitted with a circular disc marked with a number of equal parts, say 160, each indicating two mm. Hg. The pressure is read by the excursions of a moving needle. Thus if the needle were to move across 75 parts, it would read mm, Hg. as the blood pressure.</p>
+<p>Fig. XXXV i^’n is.</p>
+<p>f=* Pfc S o8 a cd w bp o fnO</p>
+<p>4C&gt; &gt; 2</p>
+<p>W 55 ea CD 0</p>
+<p>0 CD</p>
+<p>P S S</p>
+<p>♦H 01 CC ra ® 0</p>
+<p>This manometer is connected with a rubber bag, (Vide Fig. XXXVI, No. I), by means of a rubber tube, (No. 4). The bag is fitted with another rubber tube, (No. 7), with an air pump, (No. 5), attached to it at the other end. By working this pump the bag may be distended with air. No. 6 shows the screw which, when loosened, lets out air from the inflated bag. No. 2 represents a long sleeve of cloth holding the rubber bag.</p>
+<p>The purpose of these different fittings will be clear to us when we understand the working of this sphygmomanometer which is as follows</p>
+<p>■ (Vide Fig. XXXVII).</p>
+<p>The sleeve containing the rubber bag is wrapped round the arm so as to keep the former on the brachial artery. Next the pump is worked. The air thus pumped in inflates the bag which presses upon the brachial artery. When the pump is worked for some time, the bag begins to press so much upon the artery that the blood current is completely stopped. All the while the pressure is indicated by the moving needle.</p>
+<p>Now we have already seen that the pressure which is just sufficient to check the blood flow in the brachial artery of an individual, represents his blood pressure. So if we can ascertain the exact pressure which stops the blood current in the brachial, we would get the blood pressure reading. But how are we to ascertain it ? For if I20 mm. Hg. are able to obliterate the pulse, any higher pressure, such as 130 or 150, would do the same ! Again upto now we have not taken into consideration the fact that the blood pressures differ at the same point, in the same artery, at one and the same time. Blood pressure due to the systole of the heart is greater than the pressure felt after the diastole. How are these two types of blood pressure to be determined ?</p>
+<p>There are two methods by which accurate readings of both the systolic and diastolic pressures can be taken. One is the palpation method, and the other is the auscultation method. The latter is more reliable than the former, and lienee was used in our experiments recorded in the Scientific Section. It may be brieflly stated thus.’®^</p>
+<p>The pneumatic bag is securely fastened to the arm by means of the sleeve, (vide Fig. XXXVII). By working the pump the pressure in the bag is gradually raised, till at last it stops the blood current. This is ascertained by listening with a binaural stethoscopef at the bend of the elbow over the artery. No sound can be heard. But if we slowly relieve the pressure by letting out some of the air through the loosened screw, a loud and distinct sound will be audible at each heart beat. The moving needle that must have travelled far in the beginning, will return to a particular point and keep oscillating there indicating the jerky movement of the blood flow. The pressure noted at this point accurately indicates the systolic pressure. This represents the maximal arterial pressure. If we continue to relieve pressure Very slowly, the sound becomes first indistinct and later loud and clear. Finally this third phase becomes inaudible. It is the end of this third phase which indicates the diastolic pressure. This represents the minimal arterial pressure.</p>
+<p>Pulse pressure means the difference between the maximal and the minimal blood pressures, and can be obtained by deducting the diastolic pressure from the systolic.</p>
+<p>We wish to close this note with a few remarks on average blood pressures. The . normal systolic pressure is about 90 mra. Hg. for children under 14 years of age ; lOO to 1 15 mm. upto 21 years of age. From 21 to 65 it is usually 120 to 13 5 mm. In very old age with rigid arteries it is often 200 mm. In women the pressure is 10 to 15 mm.<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">3</a></sup><sup id="fnref:p101-2"><a class="footnote-ref" href="#fn:p101-2">4</a></sup></p>
+<p>XXXVII lower. It is low, moreover, in children and in adults who have been kept in bed.</p>
+<p>In healthy young adults the diastolic pressure is about 65 mm., but varies from 50 to 80 mm. in different individuals. From this it will be seen that the pulse pressure will show variations of from 30 to 50 mm. pressure.</p>
+<p>It must be remembered that the blood pressure is subject to several physiological variations during the 24 hours’ cycle ; thus, exercise raises blood pressure ; the prone position lowers the pressure ; in fact, change of position, mental and physical exercise, emotion, digestion, etc. will each produce an effect one way or the other. It should, however, be noted that these changes are mostly transitory, as may be proved by frequent examinations ; but that if they become more and more permanent they should be regarded with great suspicion, for there is then a strong probability that pathological changes are occurring.</p>
+<p>If it be found that, after several examinations, the systolic pressure persists above 150 mm. Hg. or if it remains in adults below 100 mm. Hg., pathological conditions are certainly present.</p>
+<p>APPENDICITIS &amp; YOGIC REMEDIES</p>
+<p>Appendicitis is the name given to inflammation of the vermiform appendix.</p>
+<p>In order to clearly understand what this discsase is, how it is caused, and how it can be treated by Yogic exercises, we will have first to study its anatomy.</p>
+<p>The appendix is a long and narrow tube starting from the cecum and communicating with it by means of an orifice which is placed below and behind the ileo-cecal valve. Fig. XXXIX shows the cecum and the appendix. The cecum has been drawn upwards and backwards so as to expose the appendix. Being of the shape of a worm this organ is called vermiform. It varies from 2 to 20 cm. in length, the average being 9 cm. The appendix enjoys great mobility; and it may be either upwards behind the cecum, or to the left behind the ileum, or it may hang downwards into the lower pelvis. A small canal runs through the appendix and opens into the cecum through the orifice already noticed. In a large majority of individuals the appendix lies in close contact with the psoas muscles, so much so that it may be said to be resting upon them. [For psoas muscles see Fig. XL].</p>
+<p>The function of the appendix is yet a matter of controversy. But there is some evidence to believe that the organ secretes a fluid which it pours into the colon and thus lubricates it.</p>
+<p>Having thus far defined the anatomy and the anatomical position of the appendix, we now proceed to study the causes that lead to appendicitis.</p>
+<p>One of the principal causes of this disease is cecal constipation. Owing ta the inactivity of the bowels, fecal matter lingers in the cecum for days together. In the colon and especially in the cecum the pressure of such fecal The Cecum and the Appendix.<sup id="fnref:p108-1"><a class="footnote-ref" href="#fn:p108-1">5</a></sup><sup id="fnref:p108-2"><a class="footnote-ref" href="#fn:p108-2">6</a></sup><sup id="fnref:p108-3"><a class="footnote-ref" href="#fn:p108-3">7</a></sup><sup id="fnref:p108-4"><a class="footnote-ref" href="#fn:p108-4">8</a></sup><sup id="fnref:p108-5"><a class="footnote-ref" href="#fn:p108-5">9</a></sup><sup id="fnref:p108-6"><a class="footnote-ref" href="#fn:p108-6">10</a></sup><sup id="fnref:p108-7"><a class="footnote-ref" href="#fn:p108-7">11</a></sup><sup id="fnref:p108-8"><a class="footnote-ref" href="#fn:p108-8">12</a></sup><sup id="fnref:p108-9"><a class="footnote-ref" href="#fn:p108-9">13</a></sup><sup id="fnref:p108-10"><a class="footnote-ref" href="#fn:p108-10">14</a></sup> The Fsoad Masoles. matter is the highest towards the appendix; and for this reason such matter easily gets into this vermiform process, but finds it difficult to come out of it. Very often this matter when lodged in the appendix for a long time, is turned into a hard stony concrement. At times very hard substances swallowed in the food are thrown into the cecum through the small intestine, and these also pass into the appendix. Such foreign bodies set up irritation in the appendix which is consequently inflamed and appendicitis is the result.</p>
+<p>Or prolonged constipation may lead to the inflammation of the mucous membrane of the cecum. This catarrh spreads to the orifice of the appendix and obstructs it, so that the secretions are retained and lead to the distension of the organ. Under these circumstances, the appendix which even in adults is of the size of a slender worm, assumes a comparatively large size and may become as thick as a big thumb. An equally important and frequent cause of appendicitis is the anatomical position of the vermiform process. According to Offerhans, a surgeon in " the Hague Hospital, 62 per cent, of normal men have their appendix in a very close contact with the psoas muscles, so that the former may be said to be resting on the latter. Now in our daily life, there are so many occasions when the psoas muscles would contract and press against the appendix. Running and cycling perhaps exert the greatest amount of pressure. This constant pressure irritates the appendix, its orifice is closed, and disease follows. Owing to this pressure, the blood supply of the organ is also interfered with and pathological conditions are thoroughly established. The degenerated appendix forms kinks with the adjacent viscera and very acute symptoms manifest themselves in course of time.</p>
+<p>There are some other causes which occasionally lead to this disease; but as they are not so important, we prefer to leave them out of consideration.</p>
+<p>This statement of the causes of appendicitis will clearly show us that the disease can best be prevented by YogiC practices. In the first Vol. of the Yoga-Mimansa, it has been conclusively proved that Uddiyana and Nauli are the best preventive exercises for constipation in general and cecal constipation in particular. And if these exercises are capable of preventing cecal stasis, they must equally be capable of preventing appendicitis resulting from it. We are reproducing from the first Vol. two radiographs here. Radiograph I represents the normal condition of the colon contents, when they consist of an ounce of opaque injection; and Radiograph II shows the condition of the same contents during Uddiyana. These radiographs when compared as regards the cecal contents, will show that the cecum can ■ be completely emptied by means of Uddiyana. [For details see Vol. I, PP. 15-24 J. In order to avoid the least possibility of the disease, the Yogic flushing of the colon may be practised, so that no fecal matter would be allowed to linger in the cecum, and thus get an opportunity of creeping into the appendix.</p>
+<p>Now we want to see whether or not Yogic exercises are available for preventing appendicitis resulting from the second cause. In the first Vol. of this journal we have given sufficient radiographic evidence to show that the cecum, and consequently the appendix, can be raised considerably from its normal position by means of Uddiyana. It can be drawn away towards the spine from its normal position in the iliac region, by the exercise of Nauli. The upside down position of the intestines during S’lrshasana and Sarvangasana must also be dislodging the cecum and the appendix from their ordinary positions. Thus all these exercises relieve the appendix from the pressure exerted upon it by the psoas muscles; and help it to get its natural blood supply by removing the mechanical interference of these muscles. Any tendency to kinking would be checked by these Yogic practices, as they bring into play the full mobility of the appendix and the cecum. Fig. XLl Radiograph I<sup id="fnref:p115-1"><a class="footnote-ref" href="#fn:p115-1">15</a></sup></p>
+<p>References To Radiograph I 1 The Iliac Bones. 2 The Sacrum. 3 The Twelfth Ribs. 4 The Twelfth Dorsal. 5, The First Lumbar. Sz) Ss&gt; Sif 5s, The Successive Lumbar Vertebrae upto the fifth. 6 The Cecum. 7 The Ileo-Cecal Valve. 8 The Ascending Colon. 9 The Hepatic Flexure. 10 The Transverse Colon. 11 The Splenic Flexure. 12 The Descending Colon. 13 The Iliac Colon. 14 A Part of the Pelvic Colon,/</p>
+<p>’57283^^)</p>
+<p>References to Radiograph II 1 ; Thei L6ft Iliac Bone. 2 The Twelfth Ribs. 3 The Twelfth Dorsal. 4i The First Lumbar. 4i&gt; 43&gt; 45. The Successive Lumbar Vertebrae upto the fifth. 5 The Upper fourth of the Ascending Colon. 6 The Hepatic Flexure. 7 The Transverse Colon. 8 The Splenic Flexure. 9 The Descending Colon. 10 The Iliac Colon. 11 One Anna piece marking the umbilicus. Radiograph II Fig. XLII</p>
+<p>In this way we can clearly see that Yogic practices can defy appendicitis as no other exercises can. These practices can be easily picked up in young age. and require only a few minutes’ working every day. As will be shown later on, in the pages of this journal, these exercises are also capable of giving the best of mental and physical energy. When all these facts are taken into account, do we not think it desirable for every young man to learn these Yogic exercises, and thus free himself from the danger of appendicitis to which he is more prone than the members of the opposite sex or even old members of his own sex?</p>
+<p>The next question is whether or not these practices are available for people who are already suffering from appendicitis, As far as our own clinical experience goes, we can say that where the disease has become chronic, these Yogic exercises are a great help in curing it. Our readers will find in the Miscellaneous section, a letter from one of the young men who were suffering from chronic appendicitis and who were effectively treated by us according to Yogic methods. Care must be taken not to start exercise before the acute symptoms* have totally disappeared; and even when it starts afterwards, it must do so only under expert supervision. Our researches in the field of Yoga have as yet given us no clue to the treatment of acute appendicitis where suppuration has commenced. Therefore, we gladly recommend a surgical operation to patients in this stage, as neglect at this juncture is sure to be fatal.</p>
+<p>But to-day the medical world believes that only surgical remedies are competent to cure appendicitis, acute or otherwise, and would earnestly advocate an operation in every<sup id="fnref:p120-1"><a class="footnote-ref" href="#fn:p120-1">16</a></sup> case of the disease. Without the least prejudice against the wonderful art and science of surgery, we maintain that this belief is responsible for much iriesponsible work in the actual medical practice.</p>
+<p>We do admit that during the acute stage there is no means of knowing whether the symptoms would subside or whether they would lead to fatal developments. This inability to judge from outside makes an operation desirable, to err on the safe side; and we would pronounce such surgical work as perfectly responsible. But when we take into consideration the extremely small percentage of operations performed during the attack, and the overwhelmingly large percentage of operations that are done after the attack has subsided, we vividly realise the mistaken logic of the medical world I For when the acute symptoms disappear, there is every scope- for . other remedies to be tried. As we have shown above Yogic remedies are certainly available for treating the disease in its chronic condition.</p>
+<p>Generally speaking almost all the people suffering from appendicitis are either suffering from constipation or have an unfavourable anatomical position for their appendix in regard to the psoas muscles. Every one of us can know whether or not he is habitually constipated. Every one of us can also know whether his appendix is going bad for its inconvenient position. If one has to complain of pains in the appendicular region, usually after quick walking or running, and especially after cycling, and at times even without these, one should be sure of the bad position of one’s appendix. So it is within everybody’s power to know whether he is liable to suffer from appendicitis. If just after this knowledge, though not earlier, every one of us starts with the Yogic exercises indicated above, there will be no cause for appendicitis and humanity will be free from this treacherous disease!</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0086.jpg" alt="Page 86 of the scan: a picture, a plate or a page with little text." loading="lazy" width="648" height="1024">
+<figcaption><strong>Scan page 86.</strong> Page 86 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0088.jpg" alt="Page 88 of the scan: a picture, a plate or a page with little text." loading="lazy" width="606" height="1015">
+<figcaption><strong>Scan page 88.</strong> Page 88 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0089.jpg" alt="Page 89 of the scan: a picture, a plate or a page with little text." loading="lazy" width="642" height="1021">
+<figcaption><strong>Scan page 89.</strong> Page 89 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0092.jpg" alt="Page 92 of the scan: a picture, a plate or a page with little text." loading="lazy" width="687" height="1015">
+<figcaption><strong>Scan page 92.</strong> Page 92 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0093.jpg" alt="Page 93 of the scan: a picture, a plate or a page with little text." loading="lazy" width="633" height="1015">
+<figcaption><strong>Scan page 93.</strong> Page 93 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0096.jpg" alt="Page 96 of the scan: a picture, a plate or a page with little text." loading="lazy" width="666" height="1015">
+<figcaption><strong>Scan page 96.</strong> Page 96 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0097.jpg" alt="Page 97 of the scan: a picture, a plate or a page with little text." loading="lazy" width="650" height="1015">
+<figcaption><strong>Scan page 97.</strong> Page 97 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0098.jpg" alt="Page 98 of the scan: a picture, a plate or a page with little text." loading="lazy" width="652" height="1015">
+<figcaption><strong>Scan page 98.</strong> Page 98 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0099.jpg" alt="Page 99 of the scan: a picture, a plate or a page with little text." loading="lazy" width="667" height="1036">
+<figcaption><strong>Scan page 99.</strong> Page 99 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0102.jpg" alt="Page 102 of the scan: a picture, a plate or a page with little text." loading="lazy" width="648" height="992">
+<figcaption><strong>Scan page 102.</strong> Page 102 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0103.jpg" alt="Page 103 of the scan: a picture, a plate or a page with little text." loading="lazy" width="652" height="1004">
+<figcaption><strong>Scan page 103.</strong> Page 103 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0104.jpg" alt="Page 104 of the scan: a picture, a plate or a page with little text." loading="lazy" width="654" height="995">
+<figcaption><strong>Scan page 104.</strong> Page 104 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0105.jpg" alt="Page 105 of the scan: a picture, a plate or a page with little text." loading="lazy" width="652" height="1004">
+<figcaption><strong>Scan page 105.</strong> Page 105 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0109.jpg" alt="Page 109 of the scan: a picture, a plate or a page with little text." loading="lazy" width="652" height="1004">
+<figcaption><strong>Scan page 109.</strong> Page 109 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0110.jpg" alt="Page 110 of the scan: a picture, a plate or a page with little text." loading="lazy" width="648" height="1019">
+<figcaption><strong>Scan page 110.</strong> Page 110 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0111.jpg" alt="Page 111 of the scan: a picture, a plate or a page with little text." loading="lazy" width="652" height="1004">
+<figcaption><strong>Scan page 111.</strong> Page 111 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0114.jpg" alt="Page 114 of the scan: a picture, a plate or a page with little text." loading="lazy" width="648" height="1019">
+<figcaption><strong>Scan page 114.</strong> Page 114 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0118.jpg" alt="Page 118 of the scan: a picture, a plate or a page with little text." loading="lazy" width="678" height="1042">
+<figcaption><strong>Scan page 118.</strong> Page 118 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0119.jpg" alt="Page 119 of the scan: a picture, a plate or a page with little text." loading="lazy" width="623" height="1015">
+<figcaption><strong>Scan page 119.</strong> Page 119 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 86–121 of the <a href="https://archive.org/details/in.ernet.dli.2015.530277">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p90-1">
+<p>BeadetB are [Skt.] bo preface the study of this note by reading our article on the blood and blood oiroalabion given in Y, M., Yol No* 4.&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-1">
+<p># A tube (Dim, of Canna, a tube) used for wibhdeawiDg fluids from bhe body. It) is gener, ally fitted with a pointed rod for puncturing the skin.&#160;<a class="footnote-backref" href="#fnref:p94-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>We have 6o remember here bhab bhe braohit»l artery runs down a libble below bhe bend of the elbow and bUnroateB there into the radial and nlnar arteries. It is the radial that ie used when bhe pulse is felt at bhe wrist. [See ffig, XXXV].&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-2">
+<p>A stethoscope is an insbrnment for ascertaining the condition of tie organs of droulation and respiration by bhe sounds made by these organs. The binaural stethoscope oon« sists of a Y-shaped tube, the flexible branches being applied each to an ear of the listener . At tunes pieces of curved metallic babes are fitted bo these branchea In Fig. XXXVIII the ends a and b are flexible. The end c is placed on the ojegan,&#160;<a class="footnote-backref" href="#fnref:p101-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-1">
+<p>The Liver»&#160;<a class="footnote-backref" href="#fnref:p108-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-2">
+<p>The Hepatic Flexure,&#160;<a class="footnote-backref" href="#fnref:p108-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-3">
+<p>The Gall-Bladder.&#160;<a class="footnote-backref" href="#fnref:p108-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-4">
+<p>Ibe Transverse Colon.&#160;<a class="footnote-backref" href="#fnref:p108-4" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-5">
+<p>The titomach.&#160;<a class="footnote-backref" href="#fnref:p108-5" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-6">
+<p>The Splenic Flexure.&#160;<a class="footnote-backref" href="#fnref:p108-6" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-7">
+<p>The Sigmoid#&#160;<a class="footnote-backref" href="#fnref:p108-7" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-8">
+<p>The Small Intestine*&#160;<a class="footnote-backref" href="#fnref:p108-8" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-9">
+<p>The Cecum,&#160;<a class="footnote-backref" href="#fnref:p108-9" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-10">
+<p>The Rectum. 5^ The Appendix. ( The Cecum has been drawn upwards and backwards so as to expose the Appendix,)&#160;<a class="footnote-backref" href="#fnref:p108-10" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-1">
+<p>Normal Position of the Colon</p>
+<p>with One Pint Opaque Injection,&#160;<a class="footnote-backref" href="#fnref:p115-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-1">
+<p>^ In appendioitia a pabient} ia takea with aevere abdoznlnal pain^ at [Skt.] diffoaed Qvar the abdomen, but soon more prouounoed in the appendionlar region. Ad amount of btklily diaoomfort is experienced, obaraoterised by nausea, yomibing* and slight fever, The tongue is furred, the appetite fails, there is thirst, and the bo^vels are const! pat ed^ The abdomen may be somewhat distended, bub is generally rigid; and there is tenderness in the right iliac region. These symptoms may continue for a few days, the vomiting, pain and tension may disappear under treatment, and the trouble may subside. [ Adapted from Taylor’s Practice of Medicine, PP. 420 A 430]. Complete rest, milk diet, enema and fmnentations are com* potent to cure aoute symptoms of appendicitis where formation of pus has not begun.&#160;<a class="footnote-backref" href="#fnref:p120-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-scientific-section.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: The Scientific Section">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+The Scientific Section
+</div>
+</div>
+</a>
+<a href="the-popular-section.html" class="md-footer__link md-footer__link--next" aria-label="Next: The Popular Section">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+The Popular Section
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
