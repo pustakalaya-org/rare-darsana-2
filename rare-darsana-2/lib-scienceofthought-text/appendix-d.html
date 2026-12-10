@@ -1,0 +1,600 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-scienceofthought-text/appendix-d.html">
+<link rel="prev" href="appendix-c.html">
+<link rel="next" href="appendix-e.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=32fef3d917"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>APPENDIX D - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendix-d_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+APPENDIX D
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Science Of Thought (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nyaya-the-science-of-thought.html" class="md-nav__link">
+<span class="md-ellipsis">
+NYAYA / THE SCIENCE OF THOUGHT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nyaya-the-science-of-thought-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. NYAYA / THE SCIENCE OF THOUGHT (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Chapter V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Chapter VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Chapter IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Chapter X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-xiixiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Chapters XII–XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Chapter XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Chapter XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Chapter XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Chapter XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Chapter XIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-xxxxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTERS XX–XXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Chapter XXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Chapter XXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Chapter XXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER XXV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX B
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX C
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+APPENDIX D
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="appendix-d.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+APPENDIX D
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-d_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX D
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="appendix-e.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX E
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-f.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX F
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-d_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX D
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="appendix-d">APPENDIX D<a class="headerlink" href="#appendix-d" title="Permanent link">&para;</a></h1>
+<h2 id="appendix-d_1">APPENDIX D<a class="headerlink" href="#appendix-d_1" title="Permanent link">&para;</a></h2>
+<p>THE SYSTEM OF SYADVADA. BUS cont) LRT ade - pe yd jay oh aid [Jf the bat’s eye is unable to perceive things during the day ;— What fault therein of the Fou tain of Light in the Sun 2}</p>
+<p>Many people have found fault with the doctrine or system of Syadvada, and even today there are men of education and culture who have not found aught but puerile wriggling and wrangling init. Many of these men who have thus fallen foul of the doctrine are sincere thinkers, so that it 1s not possible to attribute the condemnation of the doctrine to bigotry and religious prejudice in each and every case.</p>
+<p>Yet Syadvada is simplicity itself and an essential element of true metaphysics. Why it has not met with the appreciation its merit entitles it to, is due to two causes in the main, namely, firstly, the lack of exact thought on the part of the thinking men generally, and, secondly, the eccentric vagary of the human mind that delights in the discomfiture and bafflement rather than enlightenment of an opponent, in argument. The system of Syadvada is a peculiarity of the Jaina Siddhanta, but the Jainas do not seem to have done much to remove the confusion of thought from the minds of men concerning the doctrine. The first of these causes will also tend to become accentuated by the natural human tendency to ridicule a pel theory of a rival Faith, and the present tendency of modern culture that encourages expression even at the cost of deliberation is not unlikely to add its venom to a sense of hatred or repugnance for a creed of seeming ‘contraries’ which the Jainas delight in postulating in the most bewildering way, and which appears, at first sight, to be nothing more thana glib denial of definiteness to thought and basic firmness to nature and nature's work</p>
+<p>It is characteristic of the human mind that it is ever prone to condemn what it has not understood or what ts beyond its normal ken. Hence, we are not surprised at the condemnation of the Syadvada by such men even as Prof. S. K. Belvalkar (see the “ Under-currents of Jainism"). As already stated, the modern tendency is to encourage expression rather than reflection and sobriety of thought; and the modern illuminati delight to assert their opinion where the ancients would have hesitated even to open their lips. We are told in the article alluded to above:—</p>
+<p>( 116 )</p>
+<p>“* The dogmatic part of Jain Philosophy..... .is altogether irreconcilable when taken in coujunction with its dialectical part, viz., the famous Syadvada theory. As is well known, this theory denies the possibility of any predication : S may be, or may not be, or may both be and not be P. With such a purely negative or agnostic attitude one cannot afford to have any dogma ; and Shankaracharya lays his finger accurately on the weakest point in the system when he says :—' As thus the means of knowledge, the object nf knowledge, the knowing subject, and the act of knowledge, are all alike indefinite, how can the Tirthankara teach with any claim to authority, and how can Fis followeis act on a doctrine the matter of which is altogether indeterminate &gt;’ ”’</p>
+<p>Such 1s the general expression of opinion of non- Jainas about the value of the Jaina system of Syadvada. We shall try to determine the merit of the doctrine in this article to ascertain whether the fault les in the bat’s eye that is not able to perceive things at noonday sun or whether there be in reality nothing to perceive in the shape of the ‘Glories of Nature.”</p>
+<p>Now, there is a marked conflict between the objects and in our description of them. The main differences are (1) in respect of the entirety of bundles of attributes and qualities which are present in the object all at once, but which human speech can only deal with one by one, and (2) in respect, of the negative qualities which human thought discovers and locates in the object, but which the object refuses to be burdened with. The first of these causes of conflict between the human expression and the object in nature is only too obvious to need any further explanation, for howsoever small or insignificant an object may be, it is nevertheless the repository of an infinity of attributes a great many of which are not even known to man. The second cause needs educidation here.</p>
+<p>That Nature abhors vacuum is a well-known principle of science, and is recognized by all. But it is not generally realized that nature also abhors a a negation, and will not tolerate it on any condition. Of course, nothing but what is endowed with existence can possibly exist in nature ; for really nature only signifies the phases and aspects of existence itself. Hence all things are simply affirmances of existence and in no sense a negation thereof. This is the rigid rule of being, and it does not admit of a single exception. Whoever wishes to philosophise about nature must, therefore, always keep its living aspect in mind.</p>
+<p>( 118 =)</p>
+<p>Human speech and human expression, however, constantly disregard this affirmative aspect of nature, both in ordinary conversation as well as in elegant and philosophical diction. We not only take the object as we find it, but we go farther and clothe it with a number of metaphysical attributes and relations which are pure abstractions formed inthe mind. Some of these mental attributes are of a negative aspect, and cannot, of course, be found inthe concrete object, e. g., a horse is not only a horse for the thoughtful mind ; it is also the negation of the cow, the buffalo, the donkey, the monkey, man, etc., ... till the entire list of things ‘ not-horse ° is exhausted.</p>
+<p>The object, however, does not adapt itself to human thought in this respect, and, by the flat denial it gives to the artificial conceptions of men, by its own eternally affirmative appearance, it is ever ready to overthrow the half realistic half conceptual edifice of human speculation, unless care be taken to guard aginst the calamity from the very outset.</p>
+<p>Besides these causes of disharmony between the object and human speech, there is another which is a constant source of trouble to the metaphysician. For we not only invest the object with abstract andnegative qualities in thought, but also resort to misleading phraseology, which be will altogether unwarranted except for the fact that it is sanctioned by the rules of elegant diction and speech and long-established usage. For instance, we say the pot is not black, though we do not intend to deny existence to the pot, and really only mean the negation of blackness in it. Strictly speaking, we ought to say black is not the colour of the pot, but such metaphysical precision is never attempted in common speech which naturally enough woos variety of expression in preference to the dry bones of metaphysical accuracy. Yet the difference between the two expressions when interpreted with due regard to metaphysical strictness 1s great, and may be the cause of a lot of trouble to shp-shod intruders in the arena of thought. For while in the former expression, namely, the pot is not black, existence is denied to the pot itself, according to the strict rule of interpretation, the negation fixing itself on the nominative; in the latter, that 1s, black is not the colour of the pot, the negation rightly fixes itself on the attribute of blackness and leaves the pot untouched This, however, is a simple case, and difficulty is not likely to be experienced in its interpretation by many men. But it is well-known that the troubles of a metaphysician</p>
+<p>( 120 ) are liable to increase with the advance of abstract thought.</p>
+<p>We have seen how Swami Shankaracharya and Prof. Belvalkar both object to the position of the Jaina philosophy in the passage quoted from the *Undercurrents of Jainism’—‘‘S may be, or may not be, or may both be and not be, P”. The proposition is an eternal puzzle to the untrained mind that has failed to notice the conflict between the concrete object and its description in human speech. Yet, this is the very form in which nature presents herself to the human mind for conceptual thought. Let us see this illustrated.</p>
+<p>Strychnine is one of the things that are fatal to life. It has killed many men, and many persons have taken it to commnt suicide. From their point of view, it is the destroyer of life. Nevertheless strychnine also acts as the restorer of health, and consequently as the preserver of life, and many persons bear grateful testimony to its curative properties. From the point of view of these latter men strychnine is not the destroyer of life. We thus have :-—</p>
+<p>(1) Sis poison when considered with respect to the cases of those that have been killed by it.</p>
+<p>(121)</p>
+<p>(2) S isnot poison when considered with reference to the cases of those who have been cured by it. HENcE,</p>
+<p>S may be P and S may not be P at the same time.</p>
+<p>Whether we consider the value of S with respect to the individuals who have been affected by it or with respect to the doses in which it was administered, the result will remain the same, since in some cases S will be Pand in some not P. This gives us the first two propositions of the Jaina Syadvada.</p>
+<p>The third proposition arises when we wish to define S not with respect to a small number of cases where it has acted as a poison nor with respect to those where it has acted as the preserver of health and life, but with respect to all cases indiscriminately at one and the same time. The question is: what is it to be termed then &gt; Here we are not considering its definition with reference to a particular group of facts where it is known to have killed men, nor with respect to another group of facts where it is known to have acted in a different way, but with respect to all men at one and the same time. If we now answer the question by saying that S is P (Poison), the answer is not descriptive of the entirety of the attributes of S. Similarly, if we say ‘Sis not P’, it</p>
+<p>( 122 ) will not be defining the object of enquiry fully, and will only yield half-truths that might prove to be very dangerous in! certain cases. Thus what was true from a particular point of view, that is with respect to certain cases, is not true from the general point of view of all men. Should we, then, say that in some cases S is P, and in some other cases S is not P? But this is really evading the question, in as much as it gives us the results of enquiry from two limited groups of facts, and does not answer the question that is put from the point of view of all men at once. We know Sis P in some cases, and S is not P in some other cases, but we are not asking that now. What we ask now is what is S generally (that is, in all cases).</p>
+<p>Shall we seek to answer this with the observation that it depends on the dosage whether S is P generally or not, or in some such other way? This again will be an evasion, for in metaphysics we must have a direct answer to a direct question and not a diplomatic shunting off the track.</p>
+<p>Here we are for the first time brought face to face with the short-comings of human speech which has no single word to express the thought that is surging up in the mind in answer to the question as</p>
+<p>( 123) regards the nature of S generally. For while the mind is fully conscious of the nature of the action of S generally, speech fails it completely when its aid is sought to express the notion in words. Whoever will dwell adequately on the question : what is S generally i.e., in respect of all cases—whether it is P. or not P &gt;—will soon understand the third category of the Jaina Metaphysics according to which S may both be and not be P. This is described by a single word, ‘avakfavya,’ which means indescribable. This is precisely what we meant when we sought to shunt off the enquiry with the words ‘* it depends.” The Jaina thinker does not seek to evade the difficulty by stratagem, subterfuge or even by diplomatic evasion. He is ready to give a direct answer to a direct question, but it is no concern of his, if the questioner happens to be good only at putting ques~ tions, and no further.</p>
+<p>“It depends,” and “‘it all depends,” would be very good answers to our direct question, if they did not leave the door open to further discussion. As it is, the questioner is not satisfied and may insist on a direct answer to his direct question, as the cross-examining counsel does at times—‘ answer me with a simple yes or no!"</p>
+<p>( 124 )</p>
+<p>To such a question, put with all the curt brevity of a metaphysical inquiry the Jaina Philosopher gives the one-word answer ‘ indescribable.’ This simply means that the human language knows of no word which may be expressive of both affirmance and negation at one and the same time. Of course we are free to coin any technical term that will express the same object. “ It all depends,” will do equally well if taken as a technical expression, only it is not a single word and fails to express the true difficulty arising from the short-coming of human language which the word “ avaktavya” fully expresses. In other words, it tails to express the real conception at the back of consciousness and tends to divert attention from the exact point by resort to the convenient pharseology of an easier matter of fact life.</p>
+<p>We thus have three simple predications or judgments, viz.,~—</p>
+<p>(1) simple affirmation, eg., *S. is P.<sup id="fnref:p129-1"><a class="footnote-ref" href="#fn:p129-1">1</a></sup></p>
+<p>(125)</p>
+<p>(2) simple negation, e.g., S. is not P.</p>
+<p>(3) simple indescribability—(avaktavya), S. is indescribable.</p>
+<p>By combining these three simple jugdments, in different ways, we get the following seven forms or modes of predication :—</p>
+<p>(1) Affirmation from a particular point of view ( Syadasti) : somehow, S. 1s P.</p>
+<p>(2) Negation from a particular point of view (Syannasti) : somehow, S. 1s not P.</p>
+<p>(3) Indescribability from a particular point of view (Syadavaktavya)</p>
+<p>Somehow S. is indescribable.</p>
+<p>(4) Affirmation +Negation (Syadasti nasti):</p>
+<p>Somehow S. is P. +- somehow S, is not P.</p>
+<p>(5) Affirmation -+ Indescribability (Syadasti avaktavya)</p>
+<p>Somehow S. is P. + how S. is indescribabl</p>
+<p>(6) Negation ++ Indescribability (Syannasti avaktavya)</p>
+<p>Somehow S. is not P. + somehow S. is indescribable.</p>
+<p>(7) Affirmation -+ Negation + Indescribability (Syadasti nasti avaktavya)</p>
+<p>( 126 )</p>
+<p>Somehow Ss. is P. + somehow S. is not P. + somehow S, is indescribable.</p>
+<p>The above are all the forms of human expression, and they mark the limit within which seeming contradicti i are not ily g</p>
+<p>The difficulty with men is that they are ever prone to form an opinion hastily and without exhaustive research. To the bat's eye the glory of the day must undoubtedly be tantamount to total darkness, but then the bat’s eye must be confind to its own little sphere of activity and kept from intruding upon human thought, where only an eye that-is accustomed to light and the glittering brilliancy of the day can be our model and guide and the ideal.</p>
+<p>It is apparent now that the charge of indefiniteness, brought against the doctrine of Syadvada has no foundation of fact any-where. As a matter of fact the system of Syadvada is more exact and determinate than all systems based on one-sided absolutisms. For the man who knows S. to be P. in certain cases, and not P. in certain other cases, and as indescribable in one aspect of its nature, and so forth, is certainly possessed of more definite information concerning it than he who only knows it absolutely as P. or as not P. The supposed contradiction, too, between S. being</p>
+<p>(127 ) P. and not being P. needs no explanation now. It is important to note that there can be no contradiction between statements made from different points of view, and that for real discrepancies, the assertion and the denial of a fact must proceed from one and the same standpoint. Many instances can be given from non- Jaina works of such contradictory statements which can in most cases be easily reconciled to one another with the aid of Syadvada; but not otherwise. Here is a striking instance in point from the Adhyatma Ramayana (Sacred Books of the Hindus series, Chap: 3. verse 23 :-—</p>
+<p>“Though doing {acting] thou art no actor, though going thou art really not going. Though hearing thou art in reality not hearing, though seeing thou art not seeiny.”’</p>
+<p>Here it is quite obvious that the conflicting statements are made from different points of view and do not i real contradicti We thus see that the doctrine of Syadvada is really a harmonizer of conflicts and not the producer of them.</p>
+<p><em>Scan pages 119–132 of the <a href="https://archive.org/details/ScienceOfThought">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p129-1">
+<p>The word somehow {syat m Sanskrit) 1s intended merely as a signpost to draw the attention to the point of view from which the statement may be acceptable. Of course, it would be too tiresome to employ it in ordinary parlance, before every statement or part of a statement to indicate the standpoint of the speaker , but a metaphysician must mentally insert it at the begining of each and every statement of a fact to arrive at an accurate valuation of the information conveyed therein..&#160;<a class="footnote-backref" href="#fnref:p129-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="appendix-c.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: APPENDIX C">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+APPENDIX C
+</div>
+</div>
+</a>
+<a href="appendix-e.html" class="md-footer__link md-footer__link--next" aria-label="Next: APPENDIX E">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+APPENDIX E
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
