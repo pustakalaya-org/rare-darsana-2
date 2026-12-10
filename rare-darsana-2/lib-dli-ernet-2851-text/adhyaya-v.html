@@ -1,0 +1,808 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-dli-ernet-2851-text/adhyaya-v.html">
+<link rel="prev" href="discourse-iv-2.html">
+<link rel="next" href="adhyaya-v-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=32fef3d917"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. ADHYAYA V - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-adhyaya-v" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. ADHYAYA V
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Gautamas Nyayasutras (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nyaya-sutras-of-gautama.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE NYAYA-SUTRAS OF GAUTAMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adhyayas-iiiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ADHYAYAS II–IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. DISCOURSE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. DISCOURSE III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-iii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. DISCOURSE III (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. DISCOURSE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-iv-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. DISCOURSE IV (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. ADHYAYA V
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="adhyaya-v.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. ADHYAYA V
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-adhyaya-v" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 ADHYAYA V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="adhyaya-v-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ADHYAYA V (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-adhyaya-v" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 ADHYAYA V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-adhyaya-v">Chapter 8: ADHYAYA V<a class="headerlink" href="#chapter-8-adhyaya-v" title="Permanent link">&para;</a></h1>
+<h2 id="81-adhyaya-v">8.1 ADHYAYA V<a class="headerlink" href="#81-adhyaya-v" title="Permanent link">&para;</a></h2>
+<p>DAILY LESSON I</p>
+<p>SEcTION (1)</p>
+<p>(Sutras 1—3)</p>
+<p>The Futile Rejoinders consisting in the Unfair Urging of the Fallacy of ‘Neutralisation.’*</p>
+<p>Futile Rejoinder having been defined (in Sa. 1-2-18) as ‘that objection which is taken on the basis of mere similarity and dissimilarity ’, it was described briefly under Si. 1-2-20, where it was pointed out that ‘ there is multiplicity of Futile Rejoinders owing to there being several and diverse varieties of it *; this Futile Rejoinder is now described in detail. The Futile Rejoinders herein described consist of arguments urged in confutation of the argument that has been put forward in demonstration of a certain conclusion ; and their number is twenty-four ; they are as follows :—<sup id="fnref:p523-1"><a class="footnote-ref" href="#fn:p523-1">1</a></sup><sup id="fnref:p523-2"><a class="footnote-ref" href="#fn:p523-2">2</a></sup><sup id="fnref:p523-3"><a class="footnote-ref" href="#fn:p523-3">3</a></sup></p>
+<p>Sitra I</p>
+<p>(1) Parity,* per Similarity, (2) per Dissimilarity, (3) per Augmentation, (4) per Subtraction, (5) per Uncertainty, (6) per Certainty, (7) per Shuffling, (8) per Probandum, (9) per Convergence, (10) per Non-convergence, (11) per Continued Question, (12) per Counter- Instance, (13) per Non-generation, (14) per Doubt, (15) per Vacillation, (16) per Non-probativeness, (17) per Presumption, (18) per Non-difference, (19) per Evidence, (20) per Apprehension, (21) per Non-apprehension, (22) per Non-eternality, (23) per Eternality and (24) per Character of Effect.’—</p>
+<p>When the argument urged in confutation is through similarity, and does not differ in validity from the argument put forward in demonstration, it constitutes ‘ Parity per Similarity ’; the said ‘* non-difference ’ we shall exemplify in the particular instances that we shall cite. ‘Parity per Dissimilarity’ and the other Futile Rejoinders may be similarly described.</p>
+<p>The definition (of these Futile Rejoinders) is as follows :—</p>
+<p>Sitra 2</p>
+<p>(1) and (2)—The original Proposition having been propounded on the basis of similarity and dissimilarity, if the Opponent seeks to prove the contrary of its predicate, also on<sup id="fnref:p524-1"><a class="footnote-ref" href="#fn:p524-1">4</a></sup><sup id="fnref:p524-2"><a class="footnote-ref" href="#fn:p524-2">5</a></sup> the basis of similarity and dissimilarity, we have instances of ‘ Parity per Similarity’, and ‘ Parity per Dissimilarity’.*</p>
+<p>(1) When the original Proposition is propounded on the basis of similarity, if the Opposition to it, seeking to establish the contrary of its predicate, is set up also on the basis of similarity, —and this Opposition does not differ from the argument put forward in support of the original proposition,—it is a case of that Opposition which is called ‘Parity per Similarity’. E.g. The Proposition:having been in the form ‘ The Soul must be active (mobile), —because every Substance is-endowed with qualities conducive to activity,—the clod of earth, which is a substance, is endowed with qualities conducive to activity, and is found to be active,— the Soul also is so,—therefore the Soul must be active ;’—the Opponent sets up the following Opposition to it, also on the basis of Similarity :—‘ The Soul must be inactive,—because every all-pervading substance is inactive,—Akaga, which is an all-pervading substance, is inactive,—the Soul also is so,—therefore the Soul must be inactive.’ And there is no special reason why on the ground of its similarity to active substances the Soul should be regarded as active, and it should not be regarded as inactive, on the ground of its similarity to inactive substances :—so that inasmuch as there is no special reason (which makes one or the other more valid), this is an instance of Futile Rejoinder called ‘Parity per Similarity’. [This is a case where the original Proposition is based upon Similarity, and the Opposition to it is also based upon Similarity.]</p>
+<p>(2) An instance of ‘ Parity per Dissimilarity’ (in opposition to the same Proposition) is the following— The clod of earth which is endowed with qualities conducive to activity, is found to be limited in its extent,—the Soul is not so limited—therefore the Soul cannot be active, like the clod of Earth ;’—there being no special reason why, on the basis of its similarity to an active substance, the Soul should be regarded as active,—and why, on the basis of its dissimilarity to the active substance, it should not be<sup id="fnref:p525-1"><a class="footnote-ref" href="#fn:p525-1">6</a></sup> regarded as inactive ; and inasmuch as there is no such special reason, it is a case of ‘ Parity per Dissimilarity’. [This is a case of the Proposition being based on Similarity, and the Opposition on Dissimilarity].</p>
+<p>(3) The original Proposition being set up on the basis of dissimilarity—' The Soul must be inactive,—because it is all-pervading,—every active substance is found to be not all-pervading, as in the case of the clod of Earth,—the Soul is not so non-all-pervading.—hence it must be inactive’ ;—the following opposition is set up on the basis of dissimilarity :—‘ the AkaSa, which is an inactive substance,-is found to be devoid of qualities conducive to activity,—the Soul is not so devoid of such qualities, —hence the Soul cannot be inactive’ ;—and there is no special reason why, on the ground of its dissimilarity to the active substance the Soul should be regarded as inactive, and why, on the ground of its dissimilarity to the inactive substance, it should not be regarded as active ; thus there being no such special reason, this is an instance of ‘ Parity per Dissimilaricy’. [This is an instance of the Prorosition as well as its Opposition both being based upon Dissimilarity].</p>
+<p>(4) An instance of ‘ Parity per Similarity’ (in opposition to the same Proposition)*—' the clod of Earth which is active, is found to be endowed with qualities conducive to activity,—the Soul also is so endowed,—hence it should be active ’;—there is no special reason why, on the ground of its dissimilarity to the active substance, the Soul should be regarded as inactive, and why on the ground of its similarity to the active substance, it should not be regarded as active ; and there being no such special reason, this is an instance of ‘ Parity per Similarity’. [This is an instance of the Proposition being based upon Dissimilarity and the Opposition on Similarity. ]</p>
+<p>The answer to the above two Futile Rejoinders is as follows :—tf<sup id="fnref:p526-1"><a class="footnote-ref" href="#fn:p526-1">7</a></sup><sup id="fnref:p526-2"><a class="footnote-ref" href="#fn:p526-2">8</a></sup></p>
+<p>Sitra 3</p>
+<p>The proposition would be established in the same manner as the fact of a certain animal being the ‘ Cow’ is established by the presence in it of the class-character of the</p>
+<p>If one were to seek to establish his proposition by mears of mere ‘ similarity ’, or by means of mere ‘ dissimilarity ’,—then there would certainly be the uncertainty (inconclusiveness, urged in the Futile Rejoinder). There is however no such uncertainty when the conclusion is based upon a particular property [such as is invariably concomitant with what is sought to be proved] ; e.gthat a certain animal is the cow is proved by reason only of that ‘ similarity of it to the cow’ which consists in the presence of the particular class-character ‘cow’ (which is invariably concomitant with, inseparable from, all cows),—and not by reason of the presence of such other properties as are different from the presence of the dewlap * [which other properties are not invariably concomitant with all cows]. Similarly the proposition that a certain animal is the cow is proved by reason only of that ‘ dissimilarity of it to the Horse ’ which consists in the presence of the lass-character ‘ cow’—and not that dissimilarity which might consist in a mere diversity of qualities etc. All this has been explained in the section on ‘ Factors of Reasoning’ (in Bhasya on Si. 1-1-39), where it has been pointed out that in the sentence<sup id="fnref:p527-1"><a class="footnote-ref" href="#fn:p527-1">9</a></sup> (formulating the inferential argument), several Instruments of Cognition combine together and conjointly accomplish the common purpose (of proving the conclusion),—and that the uncertainty (that the Futile Rejoinders point out) can apply only to Fallacious Reasonings (and not to valid reasonings).</p>
+<p>End of Section (1)</p>
+<p>SECTION (2)</p>
+<p>(Sitras 4-6)</p>
+<p>Dealing with the six Futile Rejoinders—(3) ‘Parity per Augmentation’ ; (4) ‘Parity per Subtraction’ ; (5) ‘ Parity per Uneertainty ’; (6) ‘Parity per Certainty’; (7) ‘Parity per Shuffling,; and (8) ‘Parity per Probandum’,—which are based upon the diversity of the character of the Subject and that of the Example.</p>
+<p>Sitra 4</p>
+<p>Based upon the difference in the properties of the ‘ Subject’ * and of the ‘Example’ are the Futile Rejoinders named (3) ‘ Parity per Augmentation ’; (4) ‘Parity per Subtraction’; (5) ‘ Parity per Uncertainty’ ; (6) ‘ Parity per Certainty ’; (7) ‘ Parity per Shuffling ’; and based upon the fact of both (Subject and Example) being ‘ objects to be proved’ (by Inference ) is the Futile Rejoinder named (8) ‘Parity per Probandum’.—</p>
+<p>(3) When the Opposer puts forward the contingency of an additional property of the ‘Example ’ subsisting in the ‘ Subject’, itis ‘ Parity per Augmentation’. t E.g. [against the Proposition that ‘the Soul must be active, because it is endowed with properties conducive to action, like the Clod of Earth’] the Opposition is set up—‘ if by reason of the presence of qualities conducive to action, the Soul should, like the Clod of Earth, be regarded as active, then, like the Clod of Earth, it has to be<sup id="fnref:p528-1"><a class="footnote-ref" href="#fn:p528-1">10</a></sup> regarded as tangible also; if it is not tangible, like the Clod of Earth, then it should not be active either; or you should point out some special reason (why it should be regarded as active, and not as tangible). [Here the additional quality of tangibility, which is not existent in the Soul, is attributed to it].’’*</p>
+<p>(4) When the Opposer urges the contingency of the absence of a certain property in the Subject, on the analogy of the ‘Example ’,—It is ‘ Parity per subtraction’; e. g., (against the same Proposition) the Opposition is set up—‘ inasmuch as the Clod of Earth is found to be active and not all-pervading, the Soul also, if active, should be regarded as not all-pervading ; or you should point out some special reason (why it should be regarded as active and not as not all-pervading) [Here the property of all-pervadingness is subtracted from the Soul].t</p>
+<p>(5) and (6) ‘ Varnya’ means ‘khyapaniya’, ‘that which is yet to be known’, hence ‘ uncertain *; and ‘avarnya’, ‘ certain’, is the reverse of that ; these two properties, ‘ uncertainty ’ and ‘ certainty ’ belong respectively to the ‘Subject’ and the ‘Example’ [the presence of the Probandum in the Example being known for certain, while its presence in the Subject is still uncertain ] ; and when, in Opposition, the opposer reverses these qualities (by attributing uncertainty to the ‘Example’, and certainty to the ‘Subject’], we have the Futile Rejoinders, ‘ Parity per Uncertainty’ and ‘ Parity per Certainty ’.§<sup id="fnref:p529-1"><a class="footnote-ref" href="#fn:p529-1">11</a></sup><sup id="fnref:p529-2"><a class="footnote-ref" href="#fn:p529-2">12</a></sup></p>
+<p>(7) The ‘ Example’ being endowed with the property that constitutes the Probans (proving the desired Profosition),—if the Opponent attributes to it some other prorerty, and then urges the fact of this other property teing such as is not invariably concomitant with the properties of the Probandum,—it is a case of ‘ Parity per Shuffling’. E.g. (against the same Profosition) we have the Oprfosition— One thing endowed with qualities conducive to action is found to be possessed of Gravity, as we find in the Clod of Earth (Example),—while another thing similarly endowed is found to be devoid of Gravity, as we find in the case of Air ;—similarly it is possible that while one thing, the Clod of Earth, which is endowed with qualities conducive to action, is active, another thing, the Soul, which is similarly endowed, may be without action;—or you should show some special reason (against this). ”*</p>
+<p>(8) ‘That character is called ‘Probandum’ which is found to be one upon which the whole force of the Probans and the other Factors of the Reasoning is operative ; and when such having the presence of the probandum doubtful ;—and this same character should reside in the Example ; hence the Example also should be one in which the presence of the probandum is doubtful.’’—And the following is the example of ‘ Parity per Certainty’ :—‘*‘ The Example must be one in which the presence of the Probandum is known for certain,—the property in the Example must also reside in the Subject,—hence the Subject also must be one in which the presence of the Probandum is known for certain,—and if the Subject is so, then it loses the very character of the ‘ Subject’, which must be one in which the pretence of the Probandum is only doubiful’’.</p>
+<p>The ‘ Parity per Uncertainty ’ is intended to urge the Fallacy of ‘contradiction ’ and ‘ Parity per Certainty ’ is intended to urge the Fallacy of the ‘ unknown’,—says Udayana.<sup id="fnref:p530-1"><a class="footnote-ref" href="#fn:p530-1">13</a></sup> character is attributed tothe ‘Example’, it is ‘ Parity per Probandum’. E.g., “ If the Soul is to be regarded as active, in the same manner as the Clod of Earth is active, then it comes to this that the Clod of Earth is like the Soul,—and the Soul is the Subject in regard to which the presence of Activity is still to be proved,—hence the Clod of Earth also should be one in regard to which the presence of Activity is still to be proved :—if this is not so, then it is not®* true that the Soul is like the Clod of Earth [ which means that the Example cited is not right].’’t</p>
+<p>The answer to the above six Futile Rejoinders is as follows :—</p>
+<p>Sitra 5</p>
+<p>Inasmuch as the ‘Reaffirmation’ (leading to the conclusion) is only secured on the basis of a particular similarity (between the ‘Subject’ and the ‘Example), there can be no denial of it on the basis of any mere dissimilarity.§</p>
+<p>It is not possible to hide away (i.e. deny) what has been duly established ;—and the ‘ analogy’ (between the Subject and the Example) is duly establiahed, if there is some point of similarity between them; as we find in the case of the well-known analogy ‘ as the Cow so the Gavaya’; this being so, in regard to the cow and the Gavaya, it is not possible to urge that “ there is some difference (of character) between ‘the two (and hence the analogy is not right)” ;—similarly (in the case in question) when on the point of that character which is meant to establish the conclusion, it is found that it is present in the<sup id="fnref:p531-1"><a class="footnote-ref" href="#fn:p531-1">14</a></sup> Example (and in the Subject),—it cannot be possible to deny the conclusiveness of the said character merely by fointing out that there is some difference between the two, consisting in a diversity in their properties.</p>
+<p>Sitra 6</p>
+<p>Further, inasmuch as the ‘Example’ becomes an ‘Example’ only by reason of the indication of the actual presence, in it, of the Probandum [it can never be said to stand on the same footing as the Probandum, which is still to be proved].</p>
+<p>What is indicated (in the Example) is only such a fact as is not incompatible with what is agreed upon by all men, ordinary as well as learned; and since it is only when the presence of the Probandum is so indicated that the Example becomes a true ‘Example’,—there can be no ground for saying that the Example stands on the same footing as the Probandum.*</p>
+<p>End of Section (2)</p>
+<p>SecTION (3)</p>
+<p>[ Sitras 7-8 ]</p>
+<p>Dealing with (9) ‘Parity per Convergence’ and</p>
+<p>(10) ‘Parity per Non-convergence.’</p>
+<p>Sitra 7</p>
+<p>‘The Probans (could establish the Probandum) either by becoming united, or not becoming united, with the Probandum ;—if it becomes united with it, then it becomes non-different from it; while if it does not becomes united with it, it cannot prove it ’’--these arguments constitute (9) ‘ Parity per Convergence’ and (10) ‘ Parity per non-convergence.’</p>
+<p>“Is it by becoming united withthe Probandum that the Probans would establish it ? Or by not becoming united with it ? It cannot establish it by becoming united with it; because by<sup id="fnref:p532-1"><a class="footnote-ref" href="#fn:p532-1">15</a></sup> becoming united with it, it would become non-different from it, and as such could not establish it. When of two things both are existent, and become united,—which could be the ‘ probans’, the ‘ establisher ’, and which the ‘ probandum’ * the ‘ established ’? If, on the other hand, the Probans does not become united with the Probandum,—then (on that very account) it could not establish it; for example, the Lamp does not illumine an object unless it is united with it’. When the Opposition is urged on the basis of ‘ uniting ’ (Converging), it is ‘ Parity per Convergence’ ; and when it is urged on the basis of ‘not-uniting’ (non-converging), it is’ Parity per Non-convergence ’.</p>
+<p>The answer to the above two Futile Rejoinders is as follows :—</p>
+<p>Sitra 8</p>
+<p>The Denials (embodied in the Rejoinders) are not effective ; (a) because we find the Jar and such other objects accomplished (when their causes are in contact with them), and (5) because Killing by magic (is accomplished without the killer coming into contact with the killed person ).t</p>
+<p>The denial is not right, in either of the two forms: (a) Such effects as the Jar and the like are brought about by the Agent, the Instruments, and the Receptacle, only when these are in contact with the Clay (out of which the Jar is made). [So that ‘ Parity per Convergence ’ can have no force] ;—and (6) when trouble (killing) is brought on a person by means of magical spells, we find that the cause brings about its effect without coming into contact with it [So that ‘ Parity per Non-Convergence’ also can have no force].</p>
+<p>End of Section (3)<sup id="fnref:p533-1"><a class="footnote-ref" href="#fn:p533-1">16</a></sup></p>
+<p>SEcTION (4)</p>
+<p>Sitra 9</p>
+<p>Dealing with—(11) ‘Parity per Continued Question’ and (12) * Parity per Counter-instance. *</p>
+<p>Sutra 9</p>
+<p>(az) When the basis of the ‘ Example ’ is not mentioned, itis (11) ‘ Parity per Continued Question ’ and (4) when the Opposition is set up through a counterinstance, it is (12) ‘* Parity per Counter-instance ’.</p>
+<p>(a) When the Opposition is set up in the form of the ‘ Continued Questioning ’—that “ it is necessary (for the propounder of the original Proposition) to roint out the proof forthe Probans also ”—it is Opposition called ‘ Parity per Continued Question ’, E.g., “ You do not mention the reason (basis) for asserting that the Clod of Earth, which is endowed with qualities conducive to action, must be active; and until the reason is mentioned, nothing can be accepted as true”. *</p>
+<p>(b) When the Opposition is based upon a counter-instance, it is ‘ Parity rer Counter-instance’. E.g. the original proposition having been put forward in the form ‘The Soul must be active,—because it is endowed with qualities conducive to action, —like the Clod of Earth ’,—the Opponent sets up a counterinstance—“ AkaSa, which is endowed with qualities conducive to action, is found to be without action [and hence why cannot the Soul be regarded as inactive, like Akasa ?]”. But what is that quality in AkaSa which is conducive to action ? “It consists of contact with Air, which aided by Faculty or momentum (leads to action), as is found in the case of the contact of Air with the Tree.’ t</p>
+<p>The answer to the above Futile Rejoinders is as follows :—<sup id="fnref:p534-1"><a class="footnote-ref" href="#fn:p534-1">17</a></sup><sup id="fnref:p534-2"><a class="footnote-ref" href="#fn:p534-2">18</a></sup></p>
+<p>Sitra 10</p>
+<p>The continued question could come to an end just as it does in the case of the fetching of the Lamp.</p>
+<p>The first party, on being questioned by the Opponent in the manner described in the preceding Sitra, can say (in reply )—- Who are the persons that fetch the lamp? and why do they fetch it? [The Opponent will say]—“‘ It is fetched by persons desiring tosee, and they fetch it for the purpose of seeing the things to be seen.’’ But [the first party will ask again] Why do not people, desiring to see the Lamp (which is a thing to be seen) fetch another lamp ?—“ They do not do so, because they can see the lamp even without the second lamp.” From this, it follows that for the seeing of the Lamp itself, the fetching of another lamp is useless. [Now turning to the case in question] —For what purpose is the Example put forward ?—It is put forward for the purpose of making known something not already known. Why then is the mention of the basis of the Example sought for* (by the Opponent setting up the Futile Rejoinder)? If it is sought for the purpose of making the Example known,—then our contention is that the Example is already known [as, if it were not known, it would not be put forward as Example]; for the Example is that in regard to which there is a consensus of Opinion among all men, learned and unlearned; so that any mention of basis for the purpose of making the Example known would be absolutely useless. ‘Ihis isthe answer to ‘ Parity per Continued Question’.</p>
+<p>The answer to ‘Parity per Counter-instance’ is as follows :—</p>
+<p>Siatra 1]</p>
+<p>If the Counter-instance is an effective reason, the Example also cannot but be an effective reason.</p>
+<p>When the Opponent puts forward the Counter-instance, he does not cite any special reason in support thereof—to show that for such and such a reason the Counter-instance is an<sup id="fnref:p535-1"><a class="footnote-ref" href="#fn:p535-1">19</a></sup> effective reason, and the Example is not so. So that, when the Counter-instance is recognised as an effective reason, there can be no ground for saying that the Example is not an effective reason ;-—and when can it not fail to be effective reason? Only when it is itself not capable of being denied and is capable of proving the conclusion. [So that if it is effective reason, it must prove the conclusion.]</p>
+<p>End of Section (4)</p>
+<p>Section (5)</p>
+<p>(Siitras 12-1 3)</p>
+<p>Dealing with (13) ‘ Parity per Non-generation ’.</p>
+<p>Satra 12</p>
+<p>‘Before the birth (of the Subject), since [what is urged as] the ground [for the probandum being predicated of it] cannot subsist, [the argument can prove nothing], ’’— this is ‘ Parity per Non-generation ’.</p>
+<p>The proposition being stated in the form—‘Sound must be non-eternal because it comes after effort, like the Jar’, the Opponent sets up the following Opposition :—‘‘ Before it is produced, the Sound has not appeared, hence (at that time) the character of coming after effort, which is the ground urged for its non-eternality, does not subsist in Sound ; and since this character does not subsist in Sound, it follows that Sound is eternal ; and that which is eternal is never produced’.—This opposition, based upon ‘ non-generation ’ (or non-production), is ‘ Parity per Non-generation’.</p>
+<p>The answer to the above Futile Rejoinder is as follows :—</p>
+<p>Sitra 13</p>
+<p>Since it is only when it has been produced that the thing is what it is, and since what is urged as the ground (for the Proposition) does then subsist in it,--the presence of the ground cannot be denied.</p>
+<p>Since it is only when it has been produced that the thing is what it is—i.e., it is only when it has been produced that the Sound becomes ‘ Sound’; before it is produced, it is not even ‘Sound ’; and as it is ‘ Sound’ only after it has been produced, and when the Sound has been produced, the character of coming after effort, which is the ground for non-eternality, is actually present in it ; and since the ground does then subsist in it, there is no force in the objection that “ before the birth of the Subject, the ground does not subsist:,in it’’ (urged in the Futile Rejoinder).</p>
+<p>End of Section (5)</p>
+<p>SEcTION (6)</p>
+<p>[Satras 14-15]</p>
+<p>Dealing with ‘ Parity per Doubt’.</p>
+<p>Sitra 14</p>
+<p>The ‘Community’ and the ‘Example’, both being equally perceptible by the senses, [the Opposition] based upon similarity to ‘eternal’ as well as ‘non-eternal ’ things constitutes ‘ Parity per Doukt ’.</p>
+<p>The Proposition being put forward in the form—‘ Sound must be non-eternal, because it comes after effort, like the Jar’, —the Opponent opposes it by casting doubt over it: “ Even though Sound comes after effort, it has this similarity to the eternal ‘ Community’ that both are perceptible by the senses ;— and the same also constitutes its similarity to the non-eternal ‘Jar’ —thus, by reason of its similarity to both ‘ eternal’ and ‘ non-eternal’ things, there must be doubt (as to the real character of Sound). ”</p>
+<p>The answer to the above is as follows</p>
+<p>Sitra 15</p>
+<p>(a) As regards the doubt being raised on the basis of (mere) ‘ similarity’, [our answer is that] there can be no such doubt when the ‘dissimilarity ’’ (to that same thing) has been duly recognised ; (5) if, even on both (similarity and dissimilarity) being recognised, doubts were to arise, then there would be no end to such doubts,--(c) and since mere ‘ similarity ’ is not accepted as an everlasting source of doubt,--the opposition set up cannot be right.</p>
+<p>(a) When, on perceiving the distinguishing feature of ‘Man’ —which constitutes its ‘dissimilarity ’ (to the Pillar)—it has been duly ascertained that the object perceived is a ‘ Man ’,— there is no room for any doubt arising in regard to it on the basis of some ‘ similarity’ between Man and Pillar. Thus, in the case of Sound, the character of coming after effort, which forms its distinguishing feature and dissimilarity to eternal things, having been recognised, its ‘non-eternality’ becomes duly ascertained ; and there can be no room for any further doubt arising on the mere ground of its similarity to eternal and non-eternal things. (b) If such a Doubt were to arise, then, inasmuch as the ‘ similarity’ between the Man and the Pillar would never cease, the Doubt would never come toan end. (c) Lastly, we do not admit that ‘ similarity’ is an everlasting source of Doubt, even when the distinctive feature of the thing has been duly recognised; e.g., when the distinctive feature of Man has been recognised,a mere similarity between ‘ Man’ and ‘ Pillar’ does not become a source of doubt.</p>
+<p>End of Section (6)</p>
+<p>SECTION (7)</p>
+<p>[Sitras 16-17]</p>
+<p>Dealing with ‘ Parity per Neutralisation.’</p>
+<p>Sitra 16</p>
+<p>‘ By reason of Similarity to both, there arises vacillation ’’--(Opposition) based upon this reasoning is ‘ Parity per Neutralistion. ’</p>
+<p>By reason of the similarity (of Sound) to both, eternal and non-eternal things, there is likelihood of the two contrary views [i.e. the original Proposition as well as its contrary] ;—this is what is meant by the term ‘ prakriyd’, or ‘ vacillation’ in the Sitra : One view being—‘ Sound must be non-eternal, because it comes after effort, like the Jar’,—the other view is propounded on the basis of the similarity (of Sound) to Eternal things [* Sound must be eternal, because it is perceptible by the Auditory Organ, like ‘the class-character Sound’]. Thus then, it is found that when the Probans—' because it comes after effort —is put forward as constituting the similarity (of Sound) to non-eternal things, it is not free from the possibility of the contrary view being set up ; and in the face of this possibility, the conclusion sought to be based upon that Probans cannot be established. The same holds good in regard to a Probans that would be put forward as constituting the ‘ similarity ’ (of Sound) to eternal things. The Opposition put forward on the basis of this ‘vacillation ’ constitutes ‘ Parity per Neutralisation ’</p>
+<p>What has been said in this Sitra applies also to the case of Dissimilarity ; and ‘ by reason of Dissimilarity to both, there arises Vacillation,—and Opposition based upon this reasoning constitutes Parity per Neutralisation ’</p>
+<p>The answer to the above is as follows :—</p>
+<p>Sitra 17</p>
+<p>Inasmuch as the said ‘ Vacillation’ can follow only from the counter-view, there can be no denial of it ; specially as that contrary-view must be regarded as established (before the ‘ Vacillation’ can be put forward) .*</p>
+<p>When the Opponent says that—“ by reason of similarity to both there arises vacillation ’’—his assertion comes to this that there is ‘ vacillation ’, because the counter-view is there; it is only when there is (real) similarity to both that one of them can be called the ‘ counter-view’; hence it follows from the statement that the ‘ counter-view’ is an established fact ; and the * counter-view ’ being regarded as established, its denial cannot be right. Ifthe ‘ counter-view’ is established, its denial cannot be right; and if its denial is right, the ‘ counter-view ’ cannot be regarded as established; for ‘the establishment of the counter-view ’ and ‘the right denial of the counter-view’ are contradictory terms.</p>
+<p>When however [ as in the case of the Fallacy of Neutralisation, which also is based upon vacillation ] the ‘ vacillation ’ is due to the absence of definite knowledge (in regard to the subject<sup id="fnref:p539-1"><a class="footnote-ref" href="#fn:p539-1">20</a></sup> in question) [and not to the mere existence of the counter-view ], the ‘ vacillation ’ comes to an end, as soon as that definite right knowledge is attained ; i.e.,as soon as definite right knowledge has been attained, the vacillation ceases.*</p>
+<p>End of Section (7)</p>
+<p>SECTION (8)</p>
+<p>[Sitras 18-20]</p>
+<p>Dealing with (16) ‘ Parity per Non-probativeness’.</p>
+<p>Sitra 18</p>
+<p>‘ Parity per Non-probativeness ’ is based upon the contention that ‘‘ the Probans as such cannot exist at any of the three points of time’’.</p>
+<p>Probans’’ is that which proves; and this could exist only either (a) before, or (b) after or (c) together with, the probandum (that which it is intended to prove). Now, (a) if the Probans is held to exist before the Probandum,—at the time that the Probandum is not there, of what could it be the ‘ probans’, ‘ means of proving’? (b) If it is held to exist after the Probandum,—in the absence of the Probans, of what could there be the ‘ Probandum’ (to be proved) ? (c) If the Probans and the Probandum are held to exist (simultaneously),—since both would be equally existent, which could be the * probans’ (means of proving) of what ? From all this it follows that the ‘probans’ does<sup id="fnref:p540-1"><a class="footnote-ref" href="#fn:p540-1">21</a></sup><sup id="fnref:p540-2"><a class="footnote-ref" href="#fn:p540-2">22</a></sup></p>
+<p>This contention, thus based upon similarity to what is non-probative, constitutes ‘ Parity per Non-probativeness ’, *</p>
+<p>The answer to the above Futile Rejoinder is as follows :-—</p>
+<p>Sitra 19</p>
+<p>It is not true that “ the Probans cannot exist at any of the three points of time ”’, because it is by the Probans that the Probandum can be proved.</p>
+<p>It is not true that “ the Probans cannot exist at any of the three points of time’’ ;~-why ?~-because it is by the Probans that the Probandum is proved. Asa matter of fact, we find that the accomplishing of what is to be accomplished, as also the knowing of what is to be known, is brought about by a cause ; and this patent fact of ordinary perception is an instance in point.f As regards the question-- “ at the time that the Probandum is non-existent, of what could the Probans be the means of proving ?”’--our answer is that [it is the means of proving of what is to be proved ; just as in the cases cited ] the cause is the means of accomplishing what is to be accomplished, and of the knowing of what is to be made known.</p>
+<p>Sitra 20</p>
+<p>Further, [according to the Opponent’s reasoning] there can be no Denial ; from which it follows that what has been denied cannot be denied.<sup id="fnref:p541-1"><a class="footnote-ref" href="#fn:p541-1">23</a></sup><sup id="fnref:p541-2"><a class="footnote-ref" href="#fn:p541-2">24</a></sup></p>
+<p>[Exactly what you have urged against our Probans, we can urge, with equal force, against the Opronent ]——The denial ‘cannot exist, either before, or after, or together with, what is denied \~-and since there can be no ‘ Denial’ at all (of the Probans urged by the first party), it follows that the Probans (being undeniable) is firmly established.</p>
+<p>End of Section (8)</p>
+<p>SECTION (9)</p>
+<p>[Sitras 21-22]</p>
+<p>Dealing with (17) ‘ Parity per Presumption ’.</p>
+<p>Sitra 21</p>
+<p>When the contrary conclusion is proved by means of Presumption, it is ‘ Parity per Presumption’.</p>
+<p>The proposition having been sought to be established by the reasoning ‘ Sound is non-eternal, because it comes after effort, like the Jar’,—if the Opponent seeks to establish the contrary conclusion by means of Presumption,—this is a case of ‘ Parity per Presumption’; it is as follows :—‘ If Sound is held to be non-eternal, on the ground of its coming after effort, which constitutes its similarity to non-eternal things,—then it follows by implication, that Sound must be regarded as eternal, on the ground of its similarity to eternal things, consisting in the fact that it is intangible, like eternal things’.</p>
+<p>The answer to the above Futile Rejoinder is as follows—</p>
+<p>Sitra 22</p>
+<p>(A) If what is not expressly stated can be taken as following by implication, then the renouncing would be taken as following by implication, for the simple reason that such renouncing is not expressly stated ;—(B) and further, ‘ Presumption’ would be indecisive.</p>
+<p>(A) Without showing the capacity (of the words to afford the idea of what is presumed), if what is not expressly stated is held (by the Opronent) to be taken as implied,—then the renouncing by such an arguer of his own view may also be taken as implied, for the simple reason that it is not expressly stated ; and thus inasmuch as the view that ‘Sound is non-eternal’ would be regarded as established (by reason of its being taken as implied by reason of its not being expressly stated by you), this would mean that your own view that ‘Sound is eternal’ has been renounced,</p>
+<p>(B) Further, Presumption would be indecisive ; that is, Presumption would apply equally to both views; for ‘if on the ground of its similarity to eternal things consisting of intangibility, Sound were to be regarded as eternal, like Akaga,--it would be taken as following by implication that, on account of its similarity to non-eternal things, consisting in its coming after effort, Sound is non-eternal ’.*</p>
+<p>Then again, conclusive Presumption does not necessarily follow from mere negation ; for instance, because the solid gravel falls, it does not necessarily follow by presumption that there can be no falling of Water, which is liquid (not solid).</p>
+<p>End of Section (9)</p>
+<p>SECTION (10)</p>
+<p>[Sitra 23-24]</p>
+<p>Dealing with (1 ) ‘ Parity per Non-difference ’.</p>
+<p>Sitra 23</p>
+<p>““ If the presence of a single (common) property were to make the two things non-different,—then all things would have to be regarded as non-different, because the property of ‘ existence ’ is present in all ”’ ;—this contention constitutes * Parity per Non-difference ’.</p>
+<p>The single (common) property, in the case in question, is that of coming after effort ; and because this single property is present in Sound and in the Jar, if these two things be regarded as non-different,—i.e., both be regarded as ‘non-eternal’ ;--then all things should have to be regarded as non-different--Why ?-— Because the property of ‘ existence’ is present in all ; the one</p>
+<p>* This is the reverse of the argument put forward in the Futile Rejoinder, property of ‘existence’ is present in all things ; and since ‘ Existence ’ is present in all things, all things should be regarded as non-different. Such contention constitutes ‘ Parity per Non-differenoe ’.*</p>
+<p>The answer to the above Futile Rejoinder is as follows: —</p>
+<p>Sitra 24</p>
+<p>The above denial does not hold ; because in the case of some (common property) the presence of certain other proparties) of the similar thing is possible, while in the case of others such presence is not possible.</p>
+<p>For instance, in the case where the one common property between the ‘Subject’ andthe ‘ Example’ consists of ‘ coming after effort’, the presence of another property—which constitutes a further ‘ non-difference ’’ or ‘ similarity ’ between them \~-is found possible ; while in the case of the common property among all things consisting of ‘ existence’, the presence of no other common property is found possible ; which could constitute a further ‘ non-difference ’ among them.</p>
+<p>The following might be urged (by the Nihilist, who holds that ‘existence’ is invariably concomitant with ‘ Non-eternality’); —“* Non-eternality would be the other property common to ‘allthings ’, the presence whereof would be indicated by the presence (in them) of the property of existence.”</p>
+<p>(A) Under this assumption, the Proposition would come to be of the following form: ‘ All entities are non-eternal, because they have the property of Existence’ ; and in that case, no ‘ Example’ would be available, apart from what is already included in the Proposition (which includes ‘all things’) ; and there can be no valid reasoning without an Example ; nor would<sup id="fnref:p544-1"><a class="footnote-ref" href="#fn:p544-1">25</a></sup> it be right to put up as ‘ Example’ some thing that is already included under the Proposition ; for what is itself yet to be proved cannot serve as an ‘Example’. (B) Then again, inasmuch as existent things are actually found to be both eternal and non-eternal, they cannot all be regarded as non-eternal (on the ground of existence). From all this it follows that the sentence— “all things would have to be regarded as non-different, because the property of ‘existence ’ is present in all’ (Sa.23) is meaningless.</p>
+<p>(C) Lastly, when the Ofponent alleges, that “ because existence is present in all things, they should be regarded as non-eternal ’’,—he admits that ‘Sound is non-eternal’; so that opposition to this last Proposition is not quite consistent. *</p>
+<p>End of Section (10)</p>
+<p>SECTION (11)</p>
+<p>(Sitras 25-26]</p>
+<p>Dealing with (19) ‘ Parity per Evidence’.</p>
+<p>Sitra 25</p>
+<p>* Parity per Evidence’ is based upon the presence of grounds for both (views).</p>
+<p>“ If Sound is held to be non-eternal, because there is present ground (or evidence) for its non-eternality—there is present evidence for eternality also, in the shape of Intangibility ; so that it may be regarded as eternal also”’. This, being an opposition based upon the presence of grounds for both, ‘Eternality’ and * Non-eternality, is ‘ Parity per Evidence ’.</p>
+<p>The answer to the above Futile Rejoinder is as follows :—</p>
+<p>Sitra 26</p>
+<p>This denial has no force ; because the presence of ground in support (of the original Proposition) is admitted.</p>
+<p>When the Opronent alleges ‘the presence of grounds for both views’ (Si. 25), he cannot deny that ‘Sound is non-eternal, because there are grounds for non-eternality’. If this<sup id="fnref:p545-1"><a class="footnote-ref" href="#fn:p545-1">26</a></sup> could be denied, then it would not be true that ‘ grounda for both views are present’. When he speaks of ‘the presence of grounds for both views’, he admits that there are grounds for ‘non-eternality ’; and having Leen admitted, it cannot be denied. “The denial is due to incongruity.’ But ‘ incongruity’ applies equally (to both views). “* When we fointed out the incongruity :consisting of the fossibility of both eternality and non-eternality, we put forth the denial.’’ But the ‘ incongruity’ applies equally to your own view as well as to that of the other party ; and it cannot establish any one of the two views.*</p>
+<p>End of Section 11</p>
+<p>Secrion (12)</p>
+<p>[ Sitra 27-28 ]</p>
+<p>Dealing with ‘Parity per Apprehension’.</p>
+<p>Sitra 27</p>
+<p>‘ Parity per Apprehension ’ is based upon the fact that what is put forward is found to exist even in the absence of the cause mentioned.</p>
+<p>Even in the absence of the character of coming after effort which is mentioned as the cause (ground) of ‘ non-eternality ’“— this ‘ non-eternality ’ is found in that Sound which proceeds from the breaking of the branches of the tree shaken by the wind [ this Sound not being the Product of the Effort of any person]; —and the Opposition, based upon this fact of the Probandum being found to exist even in the absence of the Probans, constitutes ‘Parity per Apprehension ’.t<sup id="fnref:p546-1"><a class="footnote-ref" href="#fn:p546-1">27</a></sup><sup id="fnref:p546-2"><a class="footnote-ref" href="#fn:p546-2">28</a></sup></p>
+<p>The answer to the above Futile Rejoinder is as follows :--</p>
+<p>Sitra 28</p>
+<p>Inasmuch as the property in question may be due to some other cause,—-the denial has no force at all.</p>
+<p>When the First Party says— [Sound must be non-eternal ] because it is the outcome of effort’, what is meant is that it is produced from some cause ; and it is not meant to restrict the particular product (Sound) to one particular cause only ;-— so that if the property in question, ‘ Non-eternality ’, is found in Sound produced from some other cause,—in what way does that militate against our view ?</p>
+<p>End of Section (12)</p>
+<p>SecTIon (13)</p>
+<p>[ Satras 29-31 ]</p>
+<p>Dealing with ‘ Parity per Non-apprehension ’.</p>
+<p>[ The First Party puts forward the Proposition in the following form ]—‘ It is not true that even before it is uttered, Sound exists and (if it is not heard) it is simply that there is non-apprehension of it ’;—-this is not true—why?—because we do not perceive any covering or obstruction ; that is,in the case of such things as Water (underground) and the like, we find that when they are existent, if there is non-apprehension of them, it is due to the presence of obstruction (in the shape of the surface of the ground under which the water lies) ; in the case of Sound, however, we do not find its non-apprehension to be due to the presence of obstruction or any such causes of non-apprehension; and such cause of its non-apprehension would certainly have been perceived (if it existed ), just as it is perceived in the case of Water etc. ;—as a matter of fact, however, no such cause is perceived (in the case of Sound); hence it follows that when Sound is not apprehended (heard), its condition is contrary (not analogous) to that of the Water etc. [i.e. while Water etc, are existent, Sound is non-existent].’ [And against this the Opponent sets up the following Futile Rejoinder]—</p>
+<p>Siitra 29</p>
+<p>‘* Inasmuch as Non-apprehension of the obstruction is also not apprehended,—-it follows that this Non-apprehension is not-existent ; and this proves the contrary conclusion [i.e. existence of the obstruction] ’’--the opposition bssed upon this contention is ‘ Parity per Non-apprehension ’.</p>
+<p>‘““The ‘ Non-apprehension ’ of Obstruction etc., is not apprehended ;—and from this ‘ non-apprehension of the Non-apprehension,’ it follows that the latter does not exist ; and this “ Non-apprehension ' being non-existent, what has been urged by the First Party as the ‘ Probans’ of his reasoning is found to be non-existent ; all which leads to the conclusion that Obstruction etc., are existent. And since the contrary conclusion is thus proved, the original proposition—‘ it is not true that even before it is uttered, Sound exists, and it is simply that there is non-apprehension of it ’—is not proved.</p>
+<p>Thus it is found that the probans, ‘because Obstruction is not apprehended ’, is equally applicable to the Obstruction, and to the Non-apprehension of the Obstruction. ”’</p>
+<p>This opposition, based upon Non-apprehension, constitutes ‘ Parity per Non-apprehension’.</p>
+<p>The answer to the above Futile Rejoinder is as follows :—</p>
+<p>Sitra 30</p>
+<p>Since ‘Non-apprehension’ is of the nature of negation of apprehension,* the reason urged is no reason at all.</p>
+<p>The reasoning— There can be no non-apprehension of Obstruction, because no such Non-apprehension is apprehended —is no reasoning at all, because Non-apprehension is of the nature of the negation of apprehension ’; that is, because Non-apprehension’ is nothing more than mere negation of apprehension. As a matter of fact, what exists forms the object of ‘apprehension’, and this, by reason of its being apprehended, is asserted to be existent; while of ‘Non-apprehension’ the object is that<sup id="fnref:p548-1"><a class="footnote-ref" href="#fn:p548-1">29</a></sup> which does not exist ; and this by reason of its being not apprehended is declared to he non-existent. The‘ non-apprehension of the non-apprehension of the obstruction’ cannot negate the ‘ non-apprehension’ ; operating as it does upon its own objective, which is ‘Non-apprehension’, it cannot negate that same ‘objective ’;*—-and when the ‘non-apprehension of obstruction’ is not negated, it becomes capable of serving as an effective Probans (for proving the non-existence of the obstruction). ‘ Obstruction ’ can be the object of apprehension when it exists : and if it exists there should be apprehension of it ;—so that when it is not apprehended—there being an absence of the ‘ apprehension’ that would indicate the existence of its own objective—from this “non-apprehension’ (serving as the means of cognition) it is understood that the object in question (which would have been apprehended if it existed) is the object of ‘ Non-apprehension’; i.e. it is non-existent ; + the resultant conclusion being that ‘the Obstruction and such other things, which would have been the cause of (which could have accounted for) the non-apprehension of Sound (before its utterance), are non-existent.’ And the reason for this lies in the fact that what ‘ Non-apprehension ’ -(as a means of cognition) indicates is that there is no apprehension, ~this fact of there being non-apprehension forming the subject of the said<sup id="fnref:p549-1"><a class="footnote-ref" href="#fn:p549-1">30</a></sup><sup id="fnref:p549-2"><a class="footnote-ref" href="#fn:p549-2">31</a></sup><sup id="fnref:p549-3"><a class="footnote-ref" href="#fn:p549-3">32</a></sup></p>
+<p>Sitra 31</p>
+<p>Further, because the presence and absence of one’s several cognitions are clearly perceptible to every person.*</p>
+<p>* Therefore the reasoning put forward in the Futile Rejoinder is no reasoning at all’—this has to be brought in from the preceding Sitra. The presence and absence of the several cognitions that living beings have in the body, are clearly discernible by them ; as is clear from such conceptions as ‘My doubtful cognition exists’ and ‘My doubtful cognition does not exist’; similarly in connection with perceptional, inferential, verbal and reminiscential cognitions. So that in the case in question, when there is ‘non-apprehension of the obstruction’,—ie. the non-existence of its apprehension—it is clearly discernible by the person himself, and he has the conception, ‘My aprrehension of the obstruction is not present’, or ‘Obstruction, or any such thing as would be the cause of the non-perception of Sound, is not apprehended’; from which it follows that what was alleged in (Si. 29)—‘‘inasmuch as the non-apprehension of the obstruction is also not apprehended it follows that this Non-apprehension also is non-existent’”—is not right.</p>
+<p>End of Section 13</p>
+<p>SECTION 14</p>
+<p>Dealing with (22) ‘Parity per Non-eternality’.</p>
+<p>Sitra 32</p>
+<p>“If by reason of ‘similarity’ two things be regarded as having analogous properties, then all things should have to be regarded as ‘non-eternal’,—this contention constitutes ‘Parity per Non-eternality’.</p>
+<p>“When the First Party says that—‘Sound should be regarded as non-eternal, by reason of its similarity to the Jar, which is non-eternal’ ,—he becomes faced with the undesirable contingency of clearly perceptible to every person whether a certain cognition apprehends the Existence or Non-existence of a thing,’ The translation adopts the interpretation of the Nydyamafjari which is more in keeping with the having to regard all things as non-eternal, by reason of their similarity (consisting of existence) to the Jar, which is non-eternal.”—This opposition based upon ‘non-eternality’ constitutes ‘Parity per Non-eternality.’ *</p>
+<p>The answer to the above Futile Rejoinder is as follows :—</p>
+<p>Sitra 33</p>
+<p>If rejection can be based upon ‘similarity’, there should be rejection also of the denial (set up by the Opponent), as there is a similarity between the denial and that which it is sought to deny.*</p>
+<p>The ‘Denial’ is that allegation which is fully equipped with the Proposition and the other Factors of Reasoning, and which, while representing the counter-view, sets aside the original view;t —and the said ‘Denial’ has this similarity to the criginal view that both are equipped with the factors of Reasoning, Proposition and the rest. Now, if there is to be a rejection of non-eternality (of Sound) on the ground of the ‘similarity’ (of all things) with the non-eternal (Jar),—then, inasmuch as this would mean that ‘similarity’ leads to rejection, it would follow that there should be rejection of the Denial also, on the ground of its similarity to what is sought to be denied (i.e. the original view).§</p>
+<p>Sitra 34</p>
+<p>What serves as the Probans is that property which is definitely known to subsist in the Example, as being an infallible indicator of the Probandum ; and since such a Probans can be of both kinds, there can be no non-difference (among all things).<sup id="fnref:p551-1"><a class="footnote-ref" href="#fn:p551-1">33</a></sup><sup id="fnref:p551-2"><a class="footnote-ref" href="#fn:p551-2">34</a></sup><sup id="fnref:p551-3"><a class="footnote-ref" href="#fn:p551-3">35</a></sup></p>
+<p>That property, which is found in the ‘Example’ to be an infallible indicator of the Probandum, is what is put forward as the Probans. This Probans can be of both kinds,-- i.e. it may be similar to certain things, and dissimilar to certain other things; when it is similar, it constitutes the ‘similarity’ (among those things), and when it is dissimilar, it constitutes the ‘dissimilarity’ (among those things). Now, it is only a particular form of ‘similarity’ that constitutes the real ‘Probans’,—and not either mere ‘similarity’ without any qualification, or mere ‘dissimilarity’, What you have urged (under Si. 32)—that, “If by reason of similarity two things are to be regarded as having analogous properties, then all things should have to be regarded as non-eternal, and this constitutes Parity per Non-eternality’’,—is based upon mere ‘similarity’ and mere ‘dissimilarity’; and as such cannot be right.*</p>
+<p>[In addition to what has been said here] all that was said (in Si. 5-1-24) in answer to Parity per Non-difference should be taken as applying with equal force to the present Futile Rejoinder also.</p>
+<p>End of Section 14</p>
+<p>Section (15)</p>
+<p>[ Sitras 35-36]</p>
+<p>Dealing with (23) ‘ Parity per Eternality ’</p>
+<p>Sitra 35</p>
+<p>“* The character of ‘non-eternality’ being eternal, it follows that the ‘ non-eternal thing’ is itself eternal’’,— based upon this contention is ‘ Parity per Eternality’.</p>
+<p>“The proposition is put: forward in the form—‘ Sound is non-eternal’; now, is this ‘non-eternality’ of Sound eternal, everlasting, or non-eternal, evanescent? If it is present in Sound at all times, then, since the property (non-eternality) is everlasting, the thing to which that property belongs ‘(Sound)’ must also be everlasting, so that Sound should be Eternal. If, on the other hand, the said property (‘Non-eternality’) is not present in Sound at all times,—then since (at some time or other) ‘ Non-eternality’’ would be absent in Sound, Sound would be ‘eternal’.</p>
+<p>This opposition based upon ‘ Eternality’, constitutes ‘Parity per Eternality ’.*</p>
+<p>The answer to the above Futile Rejoinder is as follows :—</p>
+<p>Siatra 36</p>
+<p>Inasmuch as the everlasting character of the ‘ non-eternality’ in the subject of Denial (Sound) [is admitted by the Opponent], the ‘non-eternality’ of the non-eternal thing (Sound) becomes established; so that there can be no basis for the Denial.t</p>
+<p>When the Opponent speaks of the character of non-eternality being ‘ everlasting’ in Sound, which is the object whose non-eternality he seeks to deny,—he admits the non-eternality of Sound ;—and when this ‘ non-eternality of Sound’ has been thus admitted, there is no room for the Denial. If, on the other hand, he does not admit the ‘everlasting’ character of the “ non-eternality in Sound’, then for him, the expression,— * because non-eternality in Sound is eternal’,—cannot serve as the Probans (of his reasoning) ;—and in the absence of the Probans, the denial cannot be proved.</p>
+<p>* In this Sitra, the mention of ‘non-cternality’ is meant to include all those specific reasons that may be adduced in support of the non-eternality of Sound. The sense of the definition of ‘Parity per Eternality’ is as follows— When the Opponent puts forward certain exhaustive alternatives in regard to the property put forward by the First Party, and shows that none of these is admissible, and then proceeds to urge that the Subject cannot, on that account, be accepted as having that property ;—this form of Opposition constitutes ‘Parity per Eternality’.—Bodhasiddhi (Udayana). . t The Nyayamafijari reads the Sitra without S142 and with AMAAATITA:, The presence or absence of Sf does not make any difference in the meaning. But from the explanation provided in the Bhasya, the Bodhasiddhi and the Nyadyamafjari, AMAT: is the right reading for fraaraqa:.</p>
+<p>In fact, what is meant by Sound being ‘ non-eternal ’ is that it is produced and ceases to exist on being destroyed; and there can be no question against this; hence there is no room for any such question as—'‘‘ does the non-eternality subsist in Sound at all times or not?’’—Why ?—Because the non-eternality of Sound consists in: its being produced and ceasing to exist on being destroyed ;—it is not right to regard ‘Sound’ as the container (the receptacle) and ‘ non-eternality ’ as the contained; for such a conception would involve a self-contradiction in terms.* Further, ‘eternality’ and ‘non-eternality ’’ are contradictory terms (hence also the Denial cannot be maintained); that ‘ non-eternality ’ and ‘ eternality ’—which are mutual contradictories—should belong to the same Object (Sound) is an impossibility. For these reasons we conclude that what has been alleged by the Opponent—that “ Non-eternality being eternal, Sound must be eternal ’—has absolutely no sense.</p>
+<p>End of Section 15</p>
+<p>Section (16)</p>
+<p>[ Sitras 37-38</p>
+<p>Dealing with (24) ‘ Parity per character of Effect’.</p>
+<p>Sitra 37</p>
+<p>‘ Parity per character of Effect’ is based on the diverse character of the products of effort.</p>
+<p>The original proposition is put up in the form— Sound is non-eternal, because it is the outcome of effort’; now that which is ‘the outcome of effort’ is such as, not having previous existence comes into existence; as is found to be the case with such products as the Jar and the like; that which is ‘non-eternal ’, on the other hand, is such as, having come into existence, ceases to exist. Such being the condition of things, the Opposition is<sup id="fnref:p554-1"><a class="footnote-ref" href="#fn:p554-1">36</a></sup> set up on the basis of the diverse character of the products of effort. ‘Coming into existence after effort’ we find in the case of the jar, etc., and we also find the ‘ manifestation’ of things concealed under some obstruction, by the removal of the obstruction [and this also is the outcome of effort]; and there is no special reason to show whether Sound comes into existence after Effort, or there is only manifestation of it (after effort ); and the Opposition set up on the basis of this fact of both these (production and manifestation) being equally the ‘ products of effort ’,* is ‘ Parity per Character of Effect’.</p>
+<p>The answer to the above Futile Rejoinder is as follows :—</p>
+<p>Sitra 38</p>
+<p>Even though there are several Kinds of Products ,—inasmuch as [in the other Kind of Product] causes of non-apprehension are present, Effort could not be the cause (of mere‘manifestation’ of Sound, in whose case there is no cause of non-apprehension).*</p>
+<p>Even though there are several kinds of Products, there are present causes of non-apprehension,—hence Effort could not be the cause, of the manifestation of Sound. Ina case where there is manifestation as the outcome of effort, it is possible that there may have been some cause, in the shape of obstruction, to which its non-apprehension (before manifestation) was due, so that when, as a result of effort, there is a removal of the obstruction, there comes about the apprehension of the thing, which constitutes its ‘manifestation’. In the case of Sound, however, no such cause of Non-apprehension is possible, by the removal whereof, as following from Effort, there could come about the ‘manifestation’ of</p>
+<p>* The mere fact of Sound being the ‘outcome of Effort’ does not<sup id="fnref:p555-1"><a class="footnote-ref" href="#fn:p555-1">37</a></sup><sup id="fnref:p555-2"><a class="footnote-ref" href="#fn:p555-2">38</a></sup> the Sound consisting of its apprehension, From this it follows that Sound is produced, not manifested (by Effort).*</p>
+<p>End of Section 16</p>
+<p>SEcTION (17)</p>
+<p>[ Satras 39-43 ] Dealing with the ‘Satpaksi’—the six steps of a Futile Discussion.*</p>
+<p>[The first step consisting of the Proposition, ‘Sound must be non-eternal, because it is the outcome of effort, like the Jar’], it is urged against this that the Probans is ‘inconclusive’, and being ‘inconclusive’, it cannot prove the ‘conclusion’—(this represents the second step) ;—[to this the First Party, offers the following wrong answer, which represents the third step]—If my Probans cannot prove the conclusion because it is inconclusive, then—</p>
+<p>Sitras 39 the same fault lies with the denial (by the Opponent) also.—</p>
+<p>That is, the Denial also is ‘inconclusive’; it denies something, and does not deny other things ; and being ‘inconclusive’, it cannot prove the desired conclusion.</p>
+<p>Or, the Opponent having said—“If Sound be held to be non-eternal, there is no special reason why what happens to Sound, after Effort, is production, and not manifestation,’——[he is met by the First Party with the following wrong answer]—if Sound be held to be eternal, then also there is no special reason why what<sup id="fnref:p556-1"><a class="footnote-ref" href="#fn:p556-1">39</a></sup><sup id="fnref:p556-2"><a class="footnote-ref" href="#fn:p556-2">40</a></sup> happens to Sound is manifestation, not production. Thus special reasons being equally wanting in both views, both are equally inconclusive.</p>
+<p>Sitra 40</p>
+<p>The same may be said by the First Party in answer to all (Futile Rejoinders )—</p>
+<p>In connection with all that may be taken as the basis of the Futile Rejoinders—e.g. ‘Similarity’ and the rest—whenever no special corroborative reason may be found,—the contention may be put forward (by the First Party) that both views stand on the same footing.</p>
+<p>Sitra 41</p>
+<p>[Fourth Step] ‘‘With the Contravention of the Denial also would lie the same fault as that which lies against the Denial itself.</p>
+<p>It has been urged by the First Party that the fault of IJnconclusiveness that had been urged (in the Second Step) as lying in the original Proposition, lies also in the Denial (set up by the Opponent). But the same fault lies with this contravention of the Denial. Thus then, the First Step in this Futile Discussion consists in the propounding of the original proposition by the First Party— Sound is non-eternal, because it is the outcome of Effort’ ;—the Second Step consists of the denial or negative argument set up by the Opponent Critic, in the form—-‘‘Since the products of Effort are of several kinds there is Parity per Character of Effect’’ ; this is what is called the “Denial’;—then comes the Third Step—in which the First Party urges that the same fault lies with the Denial also: this is what is called (in the Sitra) Vipratisédha’ (Contravention) ;—then comes the Fourth Step (urged by the Opponent)—‘‘the same fault of Inconclusiveness lies also with the Contravention of the Denial.’’</p>
+<p>Sitra 42</p>
+<p>[Fifth Step]|—The contingency of the same fault lying with the Contravention of the denial is urged (by the Opponent), after admitting the presence of the fault in his own contention ;—and this involves ‘Confession of the Contrary Opinion’.—</p>
+<p>What the Opponent has done (in the Fourth Step) is to confess that the view he had expressed in the Second Step is faulty, and, without freeing his view from that defect, he has admitted it and then has urged that the same fault of ‘Inconclusiveness’ lies also with the Contravention of the Denial in the Third Step;—and on the part of the Opronent this involves a “Confession of the Contrary Opinion’. ‘This is the Fifth Step [in the Futile Discussion].</p>
+<p>Sitra 43</p>
+<p>[Sixth Step]—‘It is after having admitted what has been urged against his own view, that the first party has urged the presence of the same fault (in the Opponent’s view), and has put forward reasons for the same ;—in so doing he has admitted the presence (in his own view) of the fault urged against the Opponent’s view;—so that the fault of ‘Confessing the contrary opinion’ is equally applicable to him also”’.</p>
+<p>‘The fault urged against the original Proposition of the First Party was that ‘there are several kinds of products of effort’ (Sa. 37); and this is what, for the Fitst Party who is propounding reasons in support of that proposition, constitutes ‘Svapaksalaksana’, ‘fault urged against his own view ;—how ?—because it arises out of his own view ;—now what he has done (in course of the present Futile Discussion) is to admit this fault that has been urged against his view, and without refuting it, he has admitted it and urged the presence of the same fault in the words ‘the same fault lies with the Denial also’ (Sa. 39); and he has put forward reasons in support of the same,—in the words ‘the denial is inconclusive’. ‘[hus it being a case where he has admitted what has been urged against his view and urged the presence of the same fault in the Opponent’s view and has put forward reasons for the same,—this means that he has admitted the presence in his own view of the fault he had urged against the Opponent’s view.”</p>
+<p>* The right reading is GUA ATS HATTA wafa as found in C. ‘How so?’ The Opponent had argued that ‘there are several kinds of products of Effort’, by which he meant to indicate ‘the fault of inconclusiveness’ (as lying against the original proposition) ;—without refuting this the First Party has said—‘the same fault lies with the Denial also’ ;—thus he has admitted that the arguments in support of the original proposition are faulty, and then urged the same against the Denial also; by doing so he admits the view of the Opponent, and becomes open to the same charge (of ‘Confessing the Contrary Opinion’). Just as the Opponent having admitted the faultiness of the Denial of the First Party, and having urged the presence of the same fault in the Contravention of the Denial also, has been charged (in the Fifth Step) with ‘Confession of the Contrary Opinion’,—exactly in the same manner, the First Party also, having admitted the faultiness of the affirmation of the original Proposition, and having urged the presence of the same fault against the Denial, becomes open to the same charge of “Confessing the Contrary Opinion’.</p>
+<p>This represents the Sixth Step in the Futile Discussion. Among the six steps, the first, third and Fifth steps represent the assertions of the Propounder of the Original Proposition, and the second, fourth and sixth represent those of the Opponent denying that Proposition. When we come to consider the validity and invalidity of those assertions, we find as follows :— (a) Since there is no difference in the meaning of the fourth and the sixth, they are open to the charge of needless repetition; for what the fourth says is that ‘with the Contravention of the Denial also would lie the same fault as that which lies with the Denial itself’ (Si. 41), which means that the other party is subject to the same fault ;—and again in the sixth we have the assertion that by admitting the Opponent’s view the First Party becomes open to the same charge ; and this also means that the other party is open tothe same fault ; thus there is no difference in the meanings of these two.—(b) The same charge of needless repetition lies also against the third and fifth steps; in the third what is alleged is that the same fault lies with the Denial also, which admits the equality of both views and again in the fifth it is admitted that the denial of the the Denial is subject to the same fault ;—so that the fifth says nothing new.—(c) Again the fifth and sixth also are mere repetitions, there being no difference in what they allege.—(d) The third and the fourth involve the ‘Confession of the Contrary Opinion’.—(e) In the first and the second, no special reasons have been adduced (in support of either view). Thus it is found that in the Futile Discussion consisting of the said six steps, neither of the two views becomes established.</p>
+<p>When does this Futile Discussion with the six steps, take place ?—It takes place whenever the First Party begins the discussion with the contention that the same fault lies with the denial also ; and in this case neither of the two views becomes demonstrated. When, however, the third step (in answer to the Opponent’s denial which is the second step) is put forward by the First Party in the form—‘Even though there are several kinds of Products, inasmuch as in the other kinds of Product causes of non-apprehension are present, Effort could not be the cause of the manifestation of Sound’ (Sa. 38)—then the original view does become demonstrated, that ‘What happens to Sound after Effort is that it comes into existence, and not that it becomes manifested’; and in this case there is no room for the six steps of the Futile Discussion.</p>
+<p>Thus ends the First Daily Lesson of the Fifth Adhydaya of the Bhasya.</p>
+<p><em>Scan pages 523–560 of the <a href="https://archive.org/details/dli.ernet.2851">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p523-1">
+<p>Among commentators there has been a great deal of discussion in regard to the exact character of this Fifth Discourse and its connection with what has gone before. To the end of Adh. IV, we had the Examination,&#160;<a class="footnote-backref" href="#fnref:p523-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p523-2">
+<p>Pariksa ’, of what had been mentioned in [Skt.] 1-1-1 and defined in the rest of Adh. 1; so that the natural subject-matter of Adh. V should consist in the continuation of the same Examination of things ; what we find, however, in this Adhydya are definitions of the several varieties of Futile Rejoinders and Clinchers. Hence the difficulty.</p>
+<p>The Tatparya says—The proper place for the defining of the particular kinds of Futile Rejoinders and Clinchers was just after the general definition of these in Adh. I; yet the author of the Satra intentionally omitted to do it there, in order not to delay the examination of the ‘objects of cognition’, for which the pupils were growing eager ; and having finished all that, he now naturally reverts to the defining of the several varieties of the ‘two categories that he had left undefined. Further, the last part of the preceding Adhyaya having dealt with ‘ Disputation and Wrangling ’, it is in connection with those that the Sage deals with Futile Rejoinder and Clincher, which can occur only in Disputation and Wrangling ; so that the sequence of Adh. V is all right ; its subject-matter arising directly out of what has gone towards the end of the preceding Adhydya.&#160;<a class="footnote-backref" href="#fnref:p523-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p523-3">
+<p>The Parisuddhi enters into a long discussion as to whether Adh. V is meant to be ‘ Definition ’ or ‘ Examination ’ ; and comes to the conclusion that its subject-matter consists of Definition.</p>
+<p>502&#160;<a class="footnote-backref" href="#fnref:p523-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p524-1">
+<p>Udayanacarya in his Bodhasiddhi (Nydyaparisista) thus explains the signification of the term ‘ sama’ occurring at the end of these names.—(1) According to the Vartika, it means ‘ equalising’; i.e., the Futile Rejoinder is put forward for the purpose of counter-poising or neutralising the effectr of the original Reasoning ;—(2) according to the Bhdsya, it means that the Futile Rejoinder is put up with:a view to show that there is nothing in the Original reasoning which differentiates it from what is now put forward; [there is not much difference between these two].—(3) others explain it as meaning that the Futile Rejoinder puts the original reasoner on exactly the same footing as his Opponent putting forward the Rejoinder ;—(4) the&#160;<a class="footnote-backref" href="#fnref:p524-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p524-2">
+<p>Equality ’ of the Futile Rejoinder lies in the fact that while demolishing the reasoning of the first party, it demolishes itself also. [Udayanacarya himself accepts this last explanation. ]&#160;<a class="footnote-backref" href="#fnref:p524-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p525-1">
+<p>Sadharmyavaidhdarmyadbhyam is to be construed with ‘upasamhdré,’ as also with ‘taddharmavi paryayopapatteh, ’—according to the interpretation of the Bhasya. Visvanitha appears to construe it only with the latter term.&#160;<a class="footnote-backref" href="#fnref:p525-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p526-1">
+<p>The words HY [Skt.] wanting in the Viz. text is supplied by the Puri Ms. B. and also Mss. C and D.&#160;<a class="footnote-backref" href="#fnref:p526-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p526-2">
+<p>Udayanacharya in his Bodha-siddhi says—Each of these two Futile Rejoinders is three-fold : (1) Bearing upon a true subject, (2) bearing upon an untrue subject, and (3) consisting of wrong expression. The examples cited in the Vartika belong to the first kind (Sound being really non-eternal), Following is the example of the second kind :—The Proposition being propounded in the form ‘ Sound must be eternal, because it is intangible, like Akaga ’, the Opposition is set up against it that ‘ Sound being cognisable, and as such similar to non-eternal things, it should be regarded as non-eternal’. ‘ The examples cited in the Bhasya belong to the third kind &#36; as the subject thereof is true, it is only the verbal expression that is defective.’ A Rejoinder, even though quite right in matter, if it is put up in wrong form, becomes Futile.&#160;<a class="footnote-backref" href="#fnref:p526-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p527-1">
+<p>The word ‘‘sasnddisambandhat’ as it stands, would mean that the said conclusion cannot be proved by the presence of the dewlap etc. This however would be wrong ; as the presence of the dewlop etc., is as peculiar to, and invariably concomitant with, all cows, as the class-character ‘ cow ’ itself. In view of this, the Tatparya has explained the compound ‘sdsnddi’ as meaning properties other than the presence of the dewlap.&#160;<a class="footnote-backref" href="#fnref:p527-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p528-1">
+<p>‘Sadhya’ says Visvanatha, stands here for ‘paksa’, ‘Subject’. The diverse character referred to are existence and non-existence.</p>
+<p>t The property in question does not really belong to the ‘Subject ’, and the Rejoinder attributes that property to it; thus there is an accession to, a union of the properties of, the ‘Subject’. Hence the name ‘ Parity per Augmentation ’.&#160;<a class="footnote-backref" href="#fnref:p528-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p529-1">
+<p>This Futile Rejoinder is intended to urge the Fallacy of ‘ Contradiction ’—says Udayana,</p>
+<p>t This is intended to urge the Fallacy of the ‘ Unknown ’.</p>
+<p>[Skt.] ‘ Parity per Uncertainty ’, by reducing the Example to Uncertainty, makes it equal to the ‘ Subject’; and ‘ Parity per Certainty ’, by removing uncertainty from the ‘ Subject ’, makes it equal to the ‘Example’. The&#160;<a class="footnote-backref" href="#fnref:p529-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p529-2">
+<p>Subject ’ is that in which the presence of the Probandum is doubtful and is sought to be confirmed by the argument in questirn ; while the ‘ Example ’ is that wherein the presence of the Probandum is known for certain.</p>
+<p>As an example of ‘ Parity per Uncertainty ’ in the generalised form, Viévanatha puts forward the following :—Against any argument that the First Party might put up in support of his Proposition, the Opponent will set up the following Opposition—‘‘ What can prove the Proposition is only that Property which as Probans, subsists in the Subject of that Proposition; —this Probans must in order to be effective, subsist in the Example also ;—. now the principal property that subsists in the ‘ Subject ’ is the character of&#160;<a class="footnote-backref" href="#fnref:p529-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p530-1">
+<p>Here the Opponent attributes to the Example, Clod of Earth, the quality of ‘ gravity ’, and then showe that gravity, one quality of the Example, is not invariably concomitant with the qualities conducive to action (as in Air, we find these latter, but not the former),—and analogously it may be possible that qualities conductive to action, which also belong to the Example, may not be invariably concomitant with activity. Here we havea case of a property (gravity) being found in the Example which is not [Skt.] ably concomitant with the Probans, ‘ qualities conducive to action’. This also includes the case where the property found in the Example is one with which the Probans is not invariably concomitant. This Futile Rejoinder is intended to urge the Fallacy of Inconclusiveness,—says Udayana.&#160;<a class="footnote-backref" href="#fnref:p530-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p531-1">
+<p>This 4 is wanting in the Viz: text; it is found in the Puri Mss. also in C. and D.</p>
+<p>t The Subject, the Probans and the Example must be such as are definitely known from other sources of knowledge, and are not dependent upon the reasoning of which they themselves form parts. That which is to be proved, i.e. the Probandum, is one that-is not so known. If the Example is shown to be one which also is still to be proved, this vitiates the entire reasoning.</p>
+<p>This is meant to urge the Fallacy of the ‘ Unknown ’.</p>
+<p>[Skt.] Invariable concomitance is the essential element, and when we have even one point of similarity which is invariably concomitant with the Probandum, that is enough to prove our conclusion. It is not possible for the ‘Subject’ andthe ‘Example’ to have no dissmilarity at all; that would mean identity. All that is necessary is that they should resemble on certain such points as are invariably concomitant with the Probandum.3;&#160;<a class="footnote-backref" href="#fnref:p531-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p532-1">
+<p>The answer given in Sa. 5, applies to all the six Futile Rejoinders described in Si. 4. What is said in Su, 6, is the answer that is applicable to only three of them—‘ Parity per Uncertainty ’, ‘ Parity per Certainty ’, and ‘ Parity per Probandum ’—Tatparya.&#160;<a class="footnote-backref" href="#fnref:p532-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p533-1">
+<p>It is only what is not already accomplished that can be established; what is united with anything must be an accomplished entity ; hence no such thing can be what is to be established, the ‘ probandum ’; and when two things unite, they become identified ; hence if the Probans and the Probandum become united, there can be no relation of cause and effect between them.—-T4tparya..</p>
+<p>tThe printed Nyayastcinibandha (Bd-Ind.) reads saATT for afrant,&#160;<a class="footnote-backref" href="#fnref:p533-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p534-1">
+<p>The Tatparya thus explains the difference between ‘ Parity per Continued Question ’ and ‘ Parity per Probandum ’.—In ‘ Parity per Probandam ‘the Opponent urges the necessity of the Probans dnd all other Factors of Reasoning being provided in support of the Example, exactly in the same manner as is done in support of the Probandam ; while in ‘ Parity per Continued Question ’, he only wants to know by what means of cognition the Example is known.&#160;<a class="footnote-backref" href="#fnref:p534-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p534-2">
+<p>Contact of Air with the Tree leads to the action of moving in the Tree ; hence the contact of Air in Akdéa also should be conducive to action.</p>
+<p>N. B. 33&#160;<a class="footnote-backref" href="#fnref:p534-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-1">
+<p>The correct reading is aaa as found in Mss. B. C. and D.&#160;<a class="footnote-backref" href="#fnref:p535-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p539-1">
+<p>The term ‘pratipaksa’ ‘ counter-view’, stands for the view of the First Party ; itis called ‘counter-view ? from the Opponent’s point of view—Udayana and Visvandatha. not differ from what is non-probative.”’&#160;<a class="footnote-backref" href="#fnref:p539-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p540-1">
+<p>When the Opponent puts up the Futile Rejoinder based upon the vacillation in regard to the exact character of Sound, on account of its being similar to eternal as well as non-eternal things, —he admits that the proposition that ‘Sound is non-eternal’ is as admissible as that ‘ Sound is eternal ’; that both possess an equal degree of truth; otherwise, if one were more reasonable, that would be definitely accepted and there would be no vacillation. And when he accepts the admissibility of the view that&#160;<a class="footnote-backref" href="#fnref:p540-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p540-2">
+<p>Sound is non-eternal ’, he cannot, consistently with himself, deny it.</p>
+<p>The position of the person urging the Fallacy of ‘ Neutralisation’ is different ; he bases his denial of the conclusion of the first party, not upon any vacillation, but upon absence of true knowledge.&#160;<a class="footnote-backref" href="#fnref:p540-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p541-1">
+<p>This Futile Rejoinder differs from ‘ Parity per Convergence ’ and&#160;<a class="footnote-backref" href="#fnref:p541-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p541-2">
+<p>Parity per Non-convergence ’ on the following points :—(1) In these latter the question raised was in regard to the form of the Probans, while in the present case, it is raised in regard to its causal efficiency ; (2) in the latter two the convergence or otherwise was in regard to the thing denoted by the words of the probans, while here it is the verbal expression that is taken up for enquiry ; (3) there were only two alternatives, while here we have three; (4) those two had the semblance of the contention urging the fact of the qualification of the Probans being untrue, while here the contention urges a reasoning to the contrary—Bodhasiddhj (Udayana).</p>
+<p>t Just as the accomplishing of what is to accomplished is brought about-by a cause, in the same manner the proving of what is to be proved (i.e., the Probandum) must be broght about by a cause ; and this cause is the Probans.&#160;<a class="footnote-backref" href="#fnref:p541-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p544-1">
+<p>Udayana in his Bodhasiddhi, notices a different interpretation of this Sitra by which the meaning is as follows :--‘ The single property that constitutes the Probans is really effective ; so that if the Subject and the Example were taken as possessed of the unqualified probandum, then they would be non-different.in every way,Sarvavisesah ; because their co-existence is well known.’&#160;<a class="footnote-backref" href="#fnref:p544-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-1">
+<p>The Futile Rejoinder was urged against the Proposition ‘ Sound is non-eternal ’ ; and yét this is admitted by the Opponent in setting forth the Rejoindcr.&#160;<a class="footnote-backref" href="#fnref:p545-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-1">
+<p>If you admit the presence of grounds for both views, you admit the truth of the other view also; while if you deny the presence of the said grounds, you deny those for your own view alto. So that the Futile Rejoinder that you urge stultifies itself.--Udayana.&#160;<a class="footnote-backref" href="#fnref:p546-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-2">
+<p>The Bodhasiddhi mentions five kinds of this Futile Rejoinder‘ (1) The Subject existing in the absence of the Probandum, which makes it a case of the Fallacy of ‘ Contradiction ’;--(2) the Subject existing without the Probans,—this being a case of the Fallacy of the ‘ Unknown ’ ;—(3) the Subject existing without both Probans and Probandum,—when there are both of the said fallacies ;—(4) the Probandum existing without the Probans—this being a case of untrue premiss, the Probans not being invariably concomitant with the Probandum ;--(5) the Probans existing without the Probandum, in which case also the necessary invariable concomitance between the two would be wanting. It goes on to cite examples of the Futile Rejoinder based upon each of these five.&#160;<a class="footnote-backref" href="#fnref:p546-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p548-1">
+<p>It is of the nature of ‘ Negation of Apprehension ’--i.e. mere ‘ Negation of Apprehension’, without any further qulification—Bodhasiddhi (Udayana).&#160;<a class="footnote-backref" href="#fnref:p548-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p549-1">
+<p>Non-apprehension ’.&#160;<a class="footnote-backref" href="#fnref:p549-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p549-2">
+<p>This passage is rather obscure.</p>
+<p>We have adopted the explanation given by the Tatparya :--What the Opponent, in putting forward the Futile Rejoinder, does, is to urge that there must be obstruction and the apprehension of this obstruction, because we fail to apprehend the non-apprehension of these. But it is far more reasonable to regard the latter absence of apprehension (of the non-apprehension of obstruction) as bearing upon the obstruction and its apprehension, than upon Non-apprehension. Because as the Nyayamanjari points out, what is negated by a negation must be something positive ; apprehen.- sion proves the existence, and ‘non-apprehension ’ the non-existence, of only positive entities ; hence even the ‘non-apprehension ’, even though of the&#160;<a class="footnote-backref" href="#fnref:p549-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p549-3">
+<p>non-apprehension of obstruction ’, can prove the non-existence only of the obstruction and apprehensions, which are Positive entities, and not of the noxapprehension itself.</p>
+<p>The Bodhasiddhi also explains similarly.</p>
+<p>t The visaya object, the cognition of which is brought about by ‘Non-apprehension’, is the non-existence of the object that would have been appre hended.&#160;<a class="footnote-backref" href="#fnref:p549-3" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p551-1">
+<p>This Futile Rejoinder is described as based upon ‘similarity’; it includes also a similar rejoinder based upon ‘dissimilarity’—says the Bodhasiddhi.&#160;<a class="footnote-backref" href="#fnref:p551-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p551-2">
+<p>The right reading of the Sitra, as shown by the Nyayasicinibandha, the Bhasya, the Vartika, the Tatparya and Bodhasiddhi, is [Skt.]</p>
+<p>[Skt.] an. mfrteanes: ofatereraraia. me&#160;<a class="footnote-backref" href="#fnref:p551-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p551-3">
+<p>The correct reading is TaTqTHA ; with the reading qaqa, the meaning would be—‘which is meant to establish a counter-view’.</p>
+<p>[Skt.] The Tatparya remarks that the answer contained in this Sutra only puts the Opponent on the same footing as the First Party. The real answer comes in the next Siitra. *What can rightly prove a conclusion is only such ‘similarity’ or ‘dissimilarity ’ as is invariably concomitant with the Probandum. While the ‘similarity’ that has been put forward by the Opponent as his ‘probans’ in the proving of the ‘non-eternality’ of all things, is ‘Existence’; and there is no invariable concomitance between ‘Existence’ and ‘Non-eternality’; there being several things that are existent and yet eternal, not non-eternal.&#160;<a class="footnote-backref" href="#fnref:p551-3" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p554-1">
+<p>If ‘non-eternality’ is contained in ‘Sound’, then alone can there be any force in the contention that if the former is eternal, the latter also should be so; as in that case alone could the former not subsist without the latter. As a matter of fact, the relation of ‘container and contained’ does not subsist between Sound and Non-eternality. For such relationship belongs only to positive entities, and Non-eternality is purely negative; and this only qualifies Sound, it does not subsist in it ;—says the Nydyamafijari. necessarily lead to the conclusion that it is non-eternal, it comes into existence, or is destroyed ; for even if it were only manifested, it could be regarded as the ‘outcome of effort’.&#160;<a class="footnote-backref" href="#fnref:p554-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p555-1">
+<p>We have translated the Sitra as it is explained in the Bhasya and read in all manuscripts. The interpretation however is far fetched ; hence the Nydyamafijari has read the Sitra with the last term as aaa fete CaT-&#160;<a class="footnote-backref" href="#fnref:p555-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p555-2">
+<p>and explains it to mean as follows :—‘Even though there are various kinds of Products, —Effort cannot be regarded as the cause (of the manifestation of Sound), as there is not present (in the case of Sound) any cause of its non-apprehension’. This is much simpler.&#160;<a class="footnote-backref" href="#fnref:p555-2" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p556-1">
+<p>The Nydyamafijari remarks that by having selected the ‘non-eternality of Sound’ as the Example, dealt with under all the twenty-four Futile Rejoinders, the author of the Bhdsya has accomplished two purposes: he provides examples of the Rejoinders and also sets aside all possible objections against the Nydya doctrine of the Non-eternality of Sound.&#160;<a class="footnote-backref" href="#fnref:p556-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p556-2">
+<p>Says the Tatparya—It has been shown up to the last Section that when the Opponent sets up a Futile Rejoinder he is met by the First Party with a suitable answer ; and in every such case, the disputants come to an understanding as to the true conclusion. But there are cases where the First Party also meets the Opponent with a wrong answer; in that case no right conclusion is arrived at; and an entirely futile discussion is carried on, to six steps. This is what the author of the Satra proceeds to show, for the benefit of his pupils.&#160;<a class="footnote-backref" href="#fnref:p556-2" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="discourse-iv-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. DISCOURSE IV (2)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. DISCOURSE IV (2)
+</div>
+</div>
+</a>
+<a href="adhyaya-v-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. ADHYAYA V (2)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. ADHYAYA V (2)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

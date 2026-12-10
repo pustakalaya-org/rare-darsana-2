@@ -1,0 +1,581 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-dli-ernet-2851-text/introduction.html">
+<link rel="prev" href="preface.html">
+<link rel="next" href="the-nyaya-sutras-of-gautama.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=32fef3d917"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Gautamas Nyayasutras (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-nyaya-sutras-of-gautama.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE NYAYA-SUTRAS OF GAUTAMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adhyayas-iiiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ADHYAYAS II–IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. DISCOURSE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. DISCOURSE III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-iii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. DISCOURSE III (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. DISCOURSE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-iv-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. DISCOURSE IV (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adhyaya-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ADHYAYA V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adhyaya-v-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ADHYAYA V (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>The Works, of which an English translation has been offered for the first time in the following pages, consist of (a) Nyaya-sitras by Gotama, (b) Nydya-bhasya by Vatsyayana and (c) Nydya-Vartika by Uddyotakara. Vacaspati MiSra’s Tatparyatika, Udayana’s Tatparyapariguddhi and Raghiittama’s Bhasyacandra, have been utilised only in so far as they have been deemed useful for illuminating the more obscure points in the Sitras or in their Commentaries.</p>
+<p>‘The history of NyZya remains still to be written, and it is not known with certainty how and when this system came to be associated with VaiSesika. In the Nydyabhasya, and naturally in all subsequent works based upon it, we find the two systems generally mixed up. The Vaisesika categories are everywhere tacitly assumed in Nyaya, and, though on certain points, metaphysical (e. g. ‘pilupaka’ versus ‘pitharapaka’ ) and epistemological (e. g. recognition of the number of pram{nas, vis. four in Nyadya and two in Vaigesika), the two schools diverge from each other, their general harmony is still very remarkable and would seem to be fundamental.* In the present state of our knowledge it is not possible to discriminate the two systems with any degree of accuracy, except by characterising one as mainly logical and methodological and the other as metaphysical. And besides this-there are other factors to be counted. There have been theological influences at work in the elaboration of the ideas of each school. The allied Jain and Buddhist thought of the age must also have had some effect on the system as awhole. The age in which the early Nydya literature was written was an age of polemics, and until the history of contemporary thought, especially what is revealed in the oldest Buddhist and Jain literature, comes to be written, all speculations regarding the fundamental character of this literature are bound to be more :or less unsuccessful. Then again, there is the almost<sup id="fnref:p7-1"><a class="footnote-ref" href="#fn:p7-1">1</a></sup> insurmountable difficulty of determining, in the case of the Sitras and the Bhasya, whether the whole work proceeded from one author or consists of parts ascribable to different authors belonging to different times. The subject is complicated, and a study of the Bhasya and of the Vartika is calculated to be very helpful in this direction.</p>
+<p>Il.—THE NYAYA SOTRAS AND VATSYAYANA</p>
+<p>BHASHYA.</p>
+<p>(1) Oprnrons oF SCHOLARS.</p>
+<p>(i) On Nyaya Sitras.</p>
+<p>The Nyaya system of philosophy, like every other Indian system, is based uron a body of aphoristic sayings, called ‘Sutras’ which are ascribed by tradition toone Aksapada ( called in Chinese soc-mock, lit. “foot-eye’), more popularly known as Gotama or Gautama. Who this Gotama was and in what time and country he flourished are questions to which no satisfactory answer can be given. Scholars have, of course, attempted to offer an answer, but all in different ways..</p>
+<p>(a) Mahamahopadhyaya Haraprasada Sastri (J. A. S. B., 1905, pp. 177-180) tries to show, on Chinese evidence, that Aksapada, the ‘founder’ of Nyaya, was a pre-Buddhistic’ teacher, but he adds that the Siitras as we have them are comparatively modern, being probably post-Mahayanic in age. He places them in the 2nd Century A. D. - oe</p>
+<p>(b) Mahamahopadhyaya Dr. Satis Candra Vidyabhusana (Introduction to “The Nydya Siatras of Gotama”, S. B. H., pp. v-viii; Bhandarkar Commemoration Volume, pp. 161-162). believes that the author of the Nyaya Sutras, who was identical with the author of Gautama Dharma Sitras and of the Pitrimedha Sutras and was an inhabitant of Mithila, lived in the 6th Century B. C. and was a contemporary of Buddha.. He was the author of the first chapter of the work, the later chapters being subsequent additions.</p>
+<p>(c) Professor Jacobi (J. A.O.S., XXXI, 1911, pp. 2, 13) says that the Sitras and the Bhasya are later than the origin of Sanya Vada (i. e., end of 2nd Century A. D.) and earlier than that of theory and allows an interval of about a generation between the Sitras and the Bhiasya.</p>
+<p>(f) Suali (Joc. cit.) accepts Jacobi’s date for Vateyayana, as already noted..</p>
+<p>' (g) Bodas (Introduction, p. XLI) assigns Vatsyayana to the end of 500:A.D. on the ground that “he preceded the well-known Buddhist teacher, Dinnaga, who is said to have lived in the early part of the 6th Century.”</p>
+<p>(2) REVIEW AND REMARKS.</p>
+<p>We have attempted to give above the views of some of the best authorities on the chronology of the Nyaya Sitras and Vatsyfyana’s Commentary upon them. The time of the Sitras is found to range from the pre-Buddhistic or Buddhistic age to about 600 A.D. So about Vatsyayanathe dates assigned vary from 200 B.C. to about 700 A. D. This wild confusion is a sure indication of the fact that we are travelling on insecure ground. And as a matter of fact it is not possible to be quite precise when the premises are so shaky. The Sitras and the Bhasya do not seem to have yet been studied with that minuteness and thoroughness which their nature demands. A critical edition of the Sitrapatha of Nyaya, based upon a collation of all available Mss. of different recensions and of the Sitras as accepted by the various glosses and commentaries still existing, is the greatest désideratum of the day, and until this is done it is vain to endeavour to determine the siitratva of a particular aphorism. In the translation efforts have been made to determine this, as far as possible. . From the very nature of the present work, the translator has had to rely upon the verdict, direct or implied, of the Bhasya, the Vartika, and the Tatparya, and also upon VAcaspati Misra’s_ Nydyasiicinibandha ; but help was also derived from two old manuscripts, obtained from two different sources.</p>
+<p>The question of Bhasya is even more complicated, as Mss. of this work are comparatively very rare. In these circumstances therefore all such theories as have a bearing more or less direct on the character of the text have to be accepted as only tentative. Then again there is the inevitable danger of a tendency to read modern thought into old words. If there be a passage illustrating an old theory which has died out but which survives in its developed form ina recent but better known Vdda it is very likely that we shall understand it as representing the latter. The early history of Indian thought being not known in detail it becomes really very hard at times to identify a particular doctrine.</p>
+<p>Professor Stcherbatskoi’s theory does not seem to call for any new comments. Jacobi has already treated it at some length and tried to shew that neither the Sitras nor the Bhasya can be proved to contain allusions to Buddhist Idealism, so that they must be earlier than the age of Asanga and Vasubandhu (500 A.D.). Vacaspati’s interpretation of Sitras 4, 2, 26, 35 as directed against Vijfianavada is erroneous. So far it is all. right. But Jacobi, Vidyabhisana, H. P. Sastri and Suali all find in the Sitras and Bhasya traces of Sinyavada. This seems to me problematic. That there is a doctrine much allied to the later. Buddhist Sinyavada need not be gainsaid. But it does not seem. to have yet been established that this doctrine is really the same as the so-called Sinyavada of Nagarjuna’s school. And even if it is there is no necessity to assume a priori that the whole work proceeded from one pen and belongs to one, viz., the post- Nagarjuna period.</p>
+<p>(3) The Age of the Sitras and the Bhashya</p>
+<p>Assuming that all the Nydya-sitras, as we have them to day, are not genuine and that some of them may possibly represent later interpolations,* there is no reason to deny that the general framework of the system is of a much earlier date. ‘here is nothing to contradict Dr. Vidyabhiisana’s view that the Satras belong to 600 B.C. Mm. Sastri’s opinion that Akshapada was pre- Buddhist and was the founder of the &lt;chool is also acceptable, but where is the proof to show that-all:thé Sitras came after the development of the Mahayanic Schooland that even some of: them were not comrosed by Aksapada himself? The suggestion of the Sitras having passed: through several redactions may- be accepted in the main, but this does not militate against the antiquity and genuineness of some parts of the work at any rate.<sup id="fnref:p10-1"><a class="footnote-ref" href="#fn:p10-1">2</a></sup> The introduction of Yoga ina work on Nydya is not altogether inexplicable, if we remember that both Yoga and Nyaya ( including VaiSesika ), as systems of theological philosophy, belonged to the Saiva School. The very word Igvara, (as distinguished from ‘PuruSottama’ of Sankhya which, as Haribhadra points out, was affiliated to Vaisnavism) signifies Siva. Even in later times the Saiva Naiydyika Bhasarvajfia (800 A. D.) introduced Yoga in his Nyaya tract, vig., Nyaya-Sara. The section on Yoga in Gotama’s work (Sitras 4, 2, 38-48) does not bear on it any special mark of later development. The “peculiar character” referred to by the Sastriji is not apparent to me.</p>
+<p>It is interesting to observe that the several doctrines which have been introduced in the 1st Lecture of Chapter IV as Taq: does not refer explicitly either to Sinya Vada or to Vijfiana-Vada. They may well stand for theories so widely current in Buddhistic and post-Buddhistic (but generally pre-Christian) times, and a detailed examination of these in connection with the history of contemporary thought is sure to be highly profitable and enlightening. The Sitras and the Bhagya must be subjected to such an examination before any final opinion regarding their age can be fitly pronounced.</p>
+<p>This is not the right place to enter into a discussion of this kind, but we may just note a word or two here briefly in order to suggest that this line of pursuit is likely to yield valuable results.</p>
+<p>(1) First of all, we may refer to the doctrine as stated in Saitra 3-1-52, which states that as ‘touch’ is the only sense-organ, the other so-called sense-organs being only modifications of it. This is a queer, but a very old view, and we find it as early as 500 B. C. in Greece, where Democritus (and later on Aristotle too) advocated a similar theory. And even in modern Nyaya, though the unity of sense-organs has been rejected as such, the importance of @§ and its distinctive character have been strongly emphasised. The doctrine of taeAATTTT, i.e. the view that relative consciousness is possible only when there is contact between manas and tvak, is based upon the recognition of the fact that the function of @€in our mental life is unique.” But the doctrine as mentioned in the Sitra asserting that F&amp; is the only sense-organ stands by itself. It is unknown to any of the existing systems of philosophy. But we know that it is the old Sankhya theory. Both Ratnaprabha and Bhamati under Ved. Sit. 2-2-10, attribute it to Sankhya. It does not exist in the Karika of ISvarakrsna and appears to be much older than this author, The date of I§varakrsna ‘is uncertain. Dr. Keith (Sankhya System, p. 69) places him about 450 A.D. and Dr. Vidyabhisana’s opinion is very much the same (Med. Logic, p. 83). For reasons into which I cannot enter here I feel inclined to assign a much earlier date to the work. Probably the publication or Mathara Vrtti undertaken by Dr. Belvalkar will help to clear up much confusion on the matter. At any rate it seems probable that the view on 4% was very old and Gotama’s allusion to it is a probable sign of the antiquity of the Sutras.</p>
+<p>(2) Then we may pass in review the various Vadas discussed in the 4th Chapter, Lecture 1. We should remember that these were all extremist theories #t@t: in connection with the origin and nature of the world.</p>
+<p>(i) The first Vada (4. 1. 14-18) which affirms the origin of things from pre-existing WHTa, is as old as the Upanisads and is found in the Pali literature. It amounts to-a denial of what is technically called JaTartaaa</p>
+<p>(ii) The next Vada known as I&#36;varavada (4.1. 19-21 ) declares that the Ultimate Nimitta of production is God and not JRA or FETHRt This ultra-theistic position disavows the efficiency of human will altogether and assigns every<sup id="fnref:p12-1"><a class="footnote-ref" href="#fn:p12-1">3</a></sup> product to the direct intervention of a Divine Resolve. The human will is said to be efficient in subordination to actuation from Above. The Ancient Pali and Prakrit literature is replete with accounts of Similar theories. The statement wqritaisaaraa: Gace: Garaiet wesq ert at eawaa at tt (M. Bht. 4474, 33. 28) says plainly that pleasure and pain, i. e. the fruits ( 5a ), come directly from God and not from human effort, for the simple reason that man as such is ignorant ( 8 ) and impotent (#4t@) in regard to his pleasure and pain. The 5% is God. Such PELE Id exists in the Upanisads,* and we may detect it in some shape in the PaSupata Dar&#36;ana of Madhavacarya’s Sarvadarganasangraha. ‘This is, of course, slightly distinguished from the Isvaravada of which the Svetat Upt (1. 2) speaks.</p>
+<p>(iii) The next Vada (4. 1. 22-24) leads us to a denial of all kinds of nimittas. This is evidently an aspect of eaaraare Cf. ASvaghosha’s Buddhacarita, 9. 52. Here too the freedom of will is repudiated. This doctrine is really the same as Whraa@arrearz described in the Brahmajalasutta of Digha Nikaya. In the Sumangala Vilasini (1.118) Buddhaghoéa explains the term as‘springing up without a cause’, and in the Udana (6. 5) it is said to signify negation of origin from a cause, whether intrinsic ( 4a Sara: ) or extrinsic (Wa Jat: ). This is eaaraare pure and simple, and was an old doctrine, associated, in one of its phases, with the name of Makkhaliputta Gosala who denied not only freedom of will ( afta ) but also all forms of causality tq or 344*, This doctrine is also called WeIHaATT and was one of the three views which the Com. on Dhammasangani characterises as incorrigible and hopeless.</p>
+<p>(iv) Now the rejection of €4¥T4, own nature or individuality of a thing ends in Wataarqg—a doctrine which is discussed in Sitras 4. 1. 37-40, This Wwratatg is the preliminary to the historical Sinyavada.</p>
+<p>(v). This is closely related to the other doctrine, i. e. @@tfaewarata, viz, that everything is impermanent, This is the<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">4</a></sup><sup id="fnref:p13-2"><a class="footnote-ref" href="#fn:p13-2">5</a></sup> logical antecedent of technical aftrearg of subsequent centuries and was an old view. This view is a truism of Buddhist Literature and need not be stated in detail.</p>
+<p>(vi) The opposite doctrine, viz., adfaeaararg (Sitras 4. 1. 29-33 ), was also current very widely in early times. The name RIXAAATT used sometimes to be given to an aspect of this doctrine though of course with a slightly different shade of meaning. The aatferatz, i.e., the belief that ‘Everything Is’, of which the Satkaryavada of Sankhya was a later modification, was the earliest and most general form of this doctrine. Professor Garbe, in his ‘Sankhya Philosophie’, notes that the Sasvata Vada as discussed inthe Brahmajalasitta is the Sankhya view. That Garbe is right would appear from the following declaration in Vyasabhasya (under Yoga Sat. 11.15): TaaMaATeMTA (i. e., on denial of Sea] and ats both) @ weaatare:, Taq arqeqaiArA! And on the other hand we observe thatthe adfaaarg discussion turns on a view which from the very language of its expression we recognise at once to be of the Yogins. Cf. Nyaya Bhasya : Waktyaettargaea aart fradd adarainad, a ag safifrarrantara: aaa aa serequstaarated asa Frade afiagaacaedt] (under Nyadya Sitra 4-1-32).</p>
+<p>(vii) aagrperary ( Suts. 4-1-34-36 ) was also known to the earlier Buddhist literature. This view is intimately connected with J3tatq and therefore with waaqaraafaarg in general. The notion that the whole is a mere aggregate of parts and not a distinct, entity from them, i.e., that X*4@ is only a name given to a definite collocation of gunas, was very old indeed. Away from the Buddhist philosophers it was also partly recognised by Patafijali in his Mahabhasya ( Cf. qorawatat 7247).</p>
+<p>(viii) The URASTVAATT is very mysterious. VatsyZyana’s interpretation is not clear. It was a doctrine of number, propounded to account for the origin or nature of things. The word Gerd implies that it was an extreme view. Could it have any connection with the Vedic notion of 3*%: or with some form of the Pythagorean Theory of Number?</p>
+<p>All this is guess-work, but very probable. At all everits it is plain that the thesis regarding the late origin of some of the Siitras, especially those referring to the several doctrines, is not conclusively demonstrated, though it may be admitted that interpolations do exist in the Sitra and in the Bhasya. The similarity of ideas, and even in some cases of stray words, does not necessarily prove,as Pandit Phanibhisana Tarkavagisa rightly remarks in his introduction (P.34) to his excellent Bengali translation of Nyaya Sitra and Bhasya, reference to any particular theory of later years, unless it is clearly stated. We know from a study of Indian philosophy and Literature that certain stereotyped sayings have come down from ancient times, and though these may be found in different works they need not be ascribed to any of them. By way of illustration it may be said that Nyaya Sitra 4-2-32 reminds one of a similarly-worded saying in Patafijali’s Mahabhasya (under Pan. 4-1-1): Waa aarqourag THqaany wats aeanftaq ava qereaeaasa ati Even this verse which is split up into 4 parts and commented on by Patafijali is apparently older than his own time.</p>
+<p>What is said of the Sitras applies to a certain extent to the Bhasya also. The interval between the two is not known, but it is certain, as Windisch has already established, that the Bhasya was not the immediate successor to the Sitras. There had been a Vartika of which some fragments exist, not only on the 1st but even on subsequent chapters. Cf. the Vartika : gufatare- ALAFATAAT:, ACIRABSUA BETFATATTIA: under Sitra 4-1-21. This piece has been explained by Vatsyayana which practically exhausts the whole Bhasya on the Sitra. Considering this fact a space of 300 or 400 years would not be an unreasonable interval to suppose between the Sitras and the Bhasya. In other words Vatsyayana may be assigned to the 2nd or 3rd Century B. C.*</p>
+<p>This date would not be incompatible with the general style and structure of his language. The peculiar use of certain particles, viz., aff, 14, @Z and more particularly of &amp; would seem to be an indication of the antiquity of the work. The use of @ in prose, which reminds one of the Brahmans and Pali texts, is remarkable and almost decides the question.<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">6</a></sup></p>
+<p>As to the further question of his identity with Kautilya and with the author of Kamasiitra a negative answer has to be given. There does not seem to be any historical evidence in support of this identity. Kautilya’s attitude towards atratfa@t and his style of composition are in direct antithesis to the Nydya Bhasya; and as for the Kamasitra it is decidedly a later composition. The testimony of lexicographers where these names are put together as synonymous does not go far enough.</p>
+<p>III —NYAYA-VARTIKA.</p>
+<p>The date of Uddyotakara, the author of Nydya Vartika, is capable of more exact determination. It is beyond doubt that his Nyaya-Vartika was intended to be a defence of the Bhasya against the attacks of the Buddhist philosopher Dinnaga, whose time is now generally believed to have been the end of the Sth Century A.D. Thus the age of Dinnaga establishes the terminus a quo for the date of Uddyotakara, and the terminus ad quem is furnished by a reference to his name in Subandhu’s Vasavadatta: saraeufatraratrasteteqra (Hall’s Edition, p. 235). Subandhu was unquestionably prior to Bana (705 A. D.) who eulogises on his Vasavadatta in the HarSacarita (e. g. parrraTecaat a ataagqaat ), and probably, as Dr. Gray says ( Introduction to the Eng. translation of Vasavadatta, pp. 8-12), he may have lived in the latter part of the 6th Century or beginning of the 7th Century. From these evidences it would follow that Uddyotakara’s literary activities belonged to a period in 600 A. D.</p>
+<p>The statement of Vacaspati’with reference to the Vartika ( vataseratarafastdtat ayes ) is not however quite intelligible. From what he says it seems that even as late as Vacaspati’s day the Vartika had been an old and antiquated work and apparently fallen into discredit. The expressions @HaWtg and qwveraraagaatata read together imply that the work had been already overloaded with wrong interpretations. All this involves a long interval of time between Uddyotakara and Vacaspati, though the date for Vacaspati as given in his Nydyasiicinibandha be understood to refer to Saka Era (898=976 A. D.), instead of Sarhvat which to me seems the most agreeable assumption. Till Subandhu’s day Uddyotkar’s work had been in the height of its glory, after which some powerful Buddhist Logicians directed their polemic, attacks against it in defence of Dinnaga, and overthrew, its repuation. Who these Buddhist Logicians were we do not know. Dharmakirti might have been one of them and there might have been others from the Buddhist Universities vis., Nalanda and Vikramasila. The Buddhist Logic was in its fullest vigour in those days. But it is certain that in this pretty long interval there arose no eminent scholar* who could come forward and champion the cause of Orthodox Logic—a task which was left for Vacaspati in the 10th Century (or more probably in the 9th Century) to accomplish. The word ufanvatat would therefore imply great antiquity (which though not very great would appear as such on account of the neglect of the text) of the Vartika as well as the unsettled condition to which it was reduced. Udayana informs us that in the work of restoration of Uddyotakara’s text Vacaspati was indebted to (his teacher or f&amp;atgze as Vardhamina says ) Trilocana.</p>
+<p>Dr. Vidyabhishana’s identification of Vadavidhi and Vadavidhanatika with Dharmakirti’s Vadanyaya and Vinita Deva’s Vadanyaya-Vyakhya is not more than an assumption. Dharmakirti was a later writer who did much, it seems, to throw Uddyotakara’s work into disgrace. If Dharmakirti’s date be accepted as 635 A. D. (Med. Logic, p. 105 )—a date which synchronises with the time of Sri-Haréa, the patron of Bana, who refers to Subandhu in whose romance, as we have seen, the name of Uddyotakara occurs asthe author of a Nyaya treatise— Uddyotakara must be pushed back much earlier. The hypothesis that all these famous writers were contemporaries does not rest on any positive basis-+ The two works mentioned in Nyaya- Vartika cannot yet be determined. Pandit Phani Bhisana’s suggestion that Vadavidhanatika might have been a commentary on a work by Subandhu—the Buddhist Naiyayika who had been one of the main objects of Uddyotakara’s assaults—is indeed a happy suggestion} but no definite conclusion can be arrived at from these uncertain data. !</p>
+<p>* Udayana refers to this fact STABTAETSTAT aya Gicican) aya, aa HroaMs Taya Tat. Pari., P. 9.</p>
+<p>+ For Dr. Vidyabhusana‘s arguments see J. R. A. S., July, 1914;<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">7</a></sup></p>
+<p>Uddyotakara was very deeply and widely read in Buddhist philosophy ( post-Mahayanic ), and we find everywhere in his work the unmistakable stamp of a learned and :eloquent personality. ‘There are several quotationsiand hidden allusions to Buddhist literature in the Vartika which are yet untraced, and it will be some time perhaps before any light can be expected to be thrown upon these obscure passages. What for instance was the Sarvabhisamaya Sitra to which the Vartika refers (Ben. Ed. p. 339 ) and from which it has taken an extract? It seems from the language to have been one of the earlier Buddhist Sutras and was devoted to the exposition of Pudgalavada against Nairatmyavada. May it be identical with the well-known ‘Bharahara Sitra’ mentioned in Prajfiakara Mati’s Bodhicaryavatarapanjika (P. 474.) and other Buddhist works ? Cf. Pouosin’s note in J. R. A.S., P. 308.</p>
+<p>IV.—TATPARYATIKA, TATPARYA-PARISUDDHI</p>
+<p>AND BHASYA-CANDRA</p>
+<p>(a) TATPARYATIKA.</p>
+<p>Vacaspati’s age is too well-known to call for any special notice. But the identification of the era mentioned in his Nyayasiicinibandha, viz., 898 (a@*4¢aq ) is an open question still; some hold that it stands for Vikrama Samvat, while others protest against this view and accept the Sakabda. In the former alternative the year corresponds to 841 A. D. and in the latter to 976 A.D. On grounds which I have stated elsewhere at length I should prefer the former equation and assign Vacaspati to the middle of the 9th Century. He was a voluminous author and extremely learned in all the systems of philosophy (orthodox and heterodox), on each of which he is said to have written commentaries.*</p>
+<p>(6) TATPARYA-PARISUDDHI</p>
+<p>Udayana belonged to the latter half of the 10th Century. He himself mentions 906 Sakabda or 984 A. D, ( 7#I@aE) as the year of the composition of Laksanavali. His Tatparyaparisuddhi<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">8</a></sup> is a valuable Commentary on Vacaspati’s work. But he was more than anything else, an intense and original thinker, and it is in such works as the Nyadya-Kusumafjali and Atmatattvaviveka that we can find his genius at its best. Besides the Pariguddhi, in which he had to confine himself to the traditional way of interpretation, Udayana wrote alsoan independent commentary, named @Ttate or FATATIAE on the Sitras of Gotama, which work also has been utilised inthe notes on Chapter V. of the present work.</p>
+<p>(c) BHASYA-CANDRA.</p>
+<p>Not very long ago, Babu Govindadasa of Benares discovered among a heap of manuscripts said to have belonged to the great Vedanta teacher Madhusidana Sarasvati, a manuscript of an entirely unknown commentary on the Nyayabhasya, by one Raghittama. This unique find he made over to the translator of the Bhasya, who has utilised it in his ‘notes’. The manuscript however extends to only the middle of Adhaya III, and as the copy appears to be in the author’s own handwriting, there is no hope of securing a complete copy. Such as it is, it has been published for the Chaukhambha Sanskrit Series, and Dr. Ganganath Jha has supplemented the Candra by his own gloss, which bears the humble title of “KAadyota’ and has been published in the same series.</p>
+<p>V.—CONCLUSION</p>
+<p>The Nyadyabhasya and the Nydya-Vartika are extremely difficult works, not only for obscurity of style and relative frequency of elliptical expressions (specially in the former) but also for the comparative obsoleteness of many of the doctrines which have been therein introduced. The neglect into which the books were allowed to fall during the last millennium, more particularly on the advent of Navya-Nyaya in the 13th or 14th Century, helped only in adding to this obscurity. It is a matter of no small congratulation therefore that we have at last an English translation of these abstruse scholia from the mature pen of a veteran and distinguished scholar, and it may be fairly hoped that the publication of these works, now in their English garb, will bring on a revival of interest in the study of ancient Nydya Sastra of India. GOVERNMENT SANSKRIT LIBRARY,</p>
+<p>BENARES. GOPINATH KAVIRAJ</p>
+<p>PAGE</p>
+<p>PAGE</p>
+<p>Discussion 80 Categories enunciated 3</p>
+<p>Disputation 83 Definition of Pramanas 15 Preliminary Survey of</p>
+<p>Wrangling 85</p>
+<p>Pramanas 16</p>
+<p>The Fallacious Probans 86</p>
+<p>Inclusive Probans 86 Sense—Perception 18</p>
+<p>The Contradictory Probans 88 Inference 25 Analogy 28</p>
+<p>The Unknown Probans 91</p>
+<p>The Belated Probans 92 Word 29</p>
+<p>Casuistry 96 The Pramanas—</p>
+<p>Defects of Reasoning 104 The Objects of Cognition 31 Soul 33</p>
+<p>Clinchers 105</p>
+<p>Detailed Exam. of Doubt 107 The Body 36</p>
+<p>Detailed Exam. of Pramana 117 The Sense—Organ 37 do. do. Perception 139 The Material Substance 38 Things or Objects 39</p>
+<p>Perception same as Apprehension (Buddhi) 40</p>
+<p>Inference 145 The Mind (Manas) 41</p>
+<p>Nature of Composite Activity (Pravritti) 42</p>
+<p>Wholes 150 Defect (Dosha) 43</p>
+<p>Exam. of Inference 163</p>
+<p>Exam. of Nature of Time 167 Rebirth (Pretyabhava) 44 Fruition (Phala) 44</p>
+<p>Analogical Cognition 172 Pain (Duhkha) 45</p>
+<p>Word in General 177 Final Release (Apavarga) 46</p>
+<p>Scripture in General 187 Preliminaries of Reasoning 52</p>
+<p>The Exact Number of Means of Right Cognition 195 Doubt 52 Motive (Prayojan) 56</p>
+<p>Non-eternality of Words 201 Example 37</p>
+<p>Modification of Sound 224</p>
+<p>Words and their Potencies 241 The Basis of Reasoning 57 Doctrine 57</p>
+<p>The Individualiastic Theory 243</p>
+<p>Refutation of Universal Reasoning 61</p>
+<p>Theory 247 Factors Supplementary to</p>
+<p>Soul Distinct from S. Organ 251</p>
+<p>Reasoning 73 Cognition 73</p>
+<p>Soul Distinct from Body 257</p>
+<p>Visual Organ is one only 262 Demonstrated Truth 76 Controversy 79</p>
+<p>Soul Different from Mind 273</p>
+<p>PAGE</p>
+<p>PAGE</p>
+<p>The Development of True Soul is Eternal 276</p>
+<p>Knowledge 495 The Exact Nature of Body 280</p>
+<p>The Guarding of True Sense-Organs and their</p>
+<p>Knowledge 500</p>
+<p>Material Character 291</p>
+<p>The Futile Rejoinders 502 Sense-Organs, One or Many307</p>
+<p>Dealing with Futile Objects of Sense Organs 319</p>
+<p>Rejoinders 507 Transient Character of</p>
+<p>Parity per Convergence 511</p>
+<p>Cognition 332</p>
+<p>Parity per Continued Perpetual Flux 345</p>
+<p>Question 513 Buddhi—A Quality of Soul 351</p>
+<p>Parity per Non-generation 515 Apprehension, Evanescent 379</p>
+<p>Parity per Doubt 516 Consciousness—Not Quality</p>
+<p>Parity per Neutralisation 517 of Body 383</p>
+<p>Parity per Non-probative- Treating of Mind 390 ness 519 Body formed through</p>
+<p>Parity per Presumption 521</p>
+<p>Destiny 393</p>
+<p>Parity per Non-differentia- Activity and its Defects 408 tion 522 Defects divided in Groups 410</p>
+<p>Parity per Evidence 524 Exam. of Rebirth 413</p>
+<p>Parity per Apprehension 525 Sunyavada 417</p>
+<p>Parity per Non-apprehension526 Theism 420</p>
+<p>Parity per Non-eternality 529 Chance Theory 424</p>
+<p>Parity per Eternality 531 ‘All Evanescent’ Theory 427</p>
+<p>Parity per Character of * All Eternal’ Theory 428</p>
+<p>Effect 533 ‘All Diversity’ Theory 433</p>
+<p>Dealing with Satpakshi 535 ‘ All Void’ Theory 435</p>
+<p>Clinchers or Grounds of Exact Number of Things 441</p>
+<p>Defeat 540 Fruition 444</p>
+<p>Four Clinchers 545 Nature of Pain 449</p>
+<p>Clinchers consisting in Final Release 454</p>
+<p>Wrong Presentment 547 Appearance of True</p>
+<p>Repetition—Clinchers 548</p>
+<p>Knowledge 467</p>
+<p>Clinchers denoting Components &amp; Composites 473</p>
+<p>Incompatibility 549 Atom without Parts 481</p>
+<p>Clinchers bearing Flaws 551 Denial of External World 486 THE NYAYA-SUTRAS OF GAUTAMA</p>
+<p>WITH</p>
+<p>THE BHASYA OF VATSYAYANA With notes from the Nya yavartikatatparyatika of Vacaspati</p>
+<p>Misra and the Tatparyaparisuddhi of Udayanacarya</p>
+<p><em>Scan pages 7–21 of the <a href="https://archive.org/details/dli.ernet.2851">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p7-1">
+<p>Cf. in this connection Dr. D, Faddegon’s ‘‘The Vaicesika System,” pp. 48-49,&#160;<a class="footnote-backref" href="#fnref:p7-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p10-1">
+<p>Cf. Faddegon, *‘The Vaicesika System,” pp. 46-47.&#160;<a class="footnote-backref" href="#fnref:p10-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-1">
+<p>It is for this reason that in Susupti or dreamless sleep, when the manas happens to be within the ‘puritat’ beyond the sphere of @@ it enjoys rest and there is abeyance of conscious life altogether. For details see my forthcoming work ‘Nyaya Vaiseshika System of Thought’ (Part III, Section on Psycho-physics, etc.)</p>
+<p>t Probably this was a reaction against the extreme Mimansa theory of Karma. The theory istas old as Buddha’s day. And it is not impossible, though not likely, that the word @T7@j in the phrase ‘ Sat: BIC’ etc. implies material (SQ1@T4 ) as well. In that cate it would be an allusion to the early Brahmavada. In this connection the reader is referred to the notes given in the present translation in loco.&#160;<a class="footnote-backref" href="#fnref:p12-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-1">
+<p>CE. Kaush. Up., 3. 9.&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-2">
+<p>Samanyaphala Sutta in D. Nik., 2. 20; “Uvasagadasa 57.166 (Hoernles Ed., p. 97).&#160;<a class="footnote-backref" href="#fnref:p13-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>Jt must be confessed that this view too, like the others contested, is no better than a tentative assumption, but it works better on the whole. Any definite conclusion regarding the date of these works must be put off till the results of researches into the history of Pre-Christian thought of India are available to us.&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>Bhandarkar Com. Volume, pp. 163-164.</p>
+<p>[Skt.] See his Introduction, p. 39.&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>There isno evidence, as far as I know, to support this tradition. Apart from the Buddhist systems even the Vaisesika has been left untouched. Nor does any indication exist in his other commentaries to show that he wrote on Vaisesika oron the Buddhist philosophy. That he was a master of all the systems aaqdeaARaeA stands of course uncontested.&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="preface.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PREFACE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PREFACE
+</div>
+</div>
+</a>
+<a href="the-nyaya-sutras-of-gautama.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. THE NYAYA-SUTRAS OF GAUTAMA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. THE NYAYA-SUTRAS OF GAUTAMA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

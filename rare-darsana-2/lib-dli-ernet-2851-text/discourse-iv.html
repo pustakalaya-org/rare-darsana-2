@@ -1,0 +1,966 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-dli-ernet-2851-text/discourse-iv.html">
+<link rel="prev" href="discourse-iii-2.html">
+<link rel="next" href="discourse-iv-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=32fef3d917"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. DISCOURSE IV - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-discourse-iv" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. DISCOURSE IV
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Gautamas Nyayasutras (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nyaya-sutras-of-gautama.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE NYAYA-SUTRAS OF GAUTAMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adhyayas-iiiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ADHYAYAS II–IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. DISCOURSE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. DISCOURSE III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-iii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. DISCOURSE III (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. DISCOURSE IV
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="discourse-iv.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. DISCOURSE IV
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-discourse-iv" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 DISCOURSE IV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="discourse-iv-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. DISCOURSE IV (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adhyaya-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ADHYAYA V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adhyaya-v-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ADHYAYA V (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-discourse-iv" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 DISCOURSE IV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-discourse-iv">Chapter 6: DISCOURSE IV<a class="headerlink" href="#chapter-6-discourse-iv" title="Permanent link">&para;</a></h1>
+<h2 id="61-discourse-iv">6.1 DISCOURSE IV<a class="headerlink" href="#61-discourse-iv" title="Permanent link">&para;</a></h2>
+<p>DAILY LESSON I</p>
+<p>SECTION (1)</p>
+<p>Sitras 1—2</p>
+<p>General Examination of Activity and Defect.</p>
+<p>After Mind it is the turn of Activity to be examined.” All that has been said in course of the Examination of the Body as the receptacle of Merit and Demerit may be regarded as constituting the Examination of Activity ;—this is what is asserted in the following Sitra.</p>
+<p>* The Third Discourse has dealt with the first six of the twelve<sup id="fnref:p429-1"><a class="footnote-ref" href="#fn:p429-1">1</a></sup></p>
+<p>Sitra 1</p>
+<p>As Activity has been defined—so has it been examined.*</p>
+<p>It might be urged that after ‘Activity’, there should follow the Examination of ‘Defects’ ; hence the Sitra adds—</p>
+<p>Sitra 2</p>
+<p>So also have the Defectsbeen examined. (A) Inasmuch as they subsist in the same substratum as Apprehension, Defects are regarded as the qualities of the Soul ;—(B) inasmuch as they are the source of Activity and as they have the power of bringing about re-birth, they are regarded as the cause of ‘Samsara’, ‘Birth-Rebirths’ ;—and since this (series of births and re-births) is beginningless, Defects are regarded as operatingf in a continuous series.§ Wrong Knowledge ceases when Right Knowledge is attained ; and on the cessation of Wrong Knowledge, the whole series of Af fections and Aversions drop off ; whereupon follows Final Release ;—and from this it is clear that Defects (i.e, Wrong Knowledge, Affec-<sup id="fnref:p430-1"><a class="footnote-ref" href="#fn:p430-1">2</a></sup><sup id="fnref:p430-2"><a class="footnote-ref" href="#fn:p430-2">3</a></sup> tion etc.) are liable to Appearance and Disappearance ;—all this in connection with Defects has already been explained (under Sitras 1-1-2 and 3-1-25).</p>
+<p>End of Section (1)</p>
+<p>SECTION (2) *</p>
+<p>Sitras 3-9</p>
+<p>Defects divided into three Groups.</p>
+<p>Question :—It has been said in Sa. 1-1-18 that ‘Defects have inciting (causing activity) as their distinguishing feature’; now the feelings of Pride, Jealousy, Envy, Suspicion, Selfishness and the like are all characterised by the said distinguishing feature ; under the circumstances, why are not these enumerated by name ?</p>
+<p>The answer to this is supplied by the following Sitra:</p>
+<p>Sitra 3</p>
+<p>There are three Groups of Defects ;—[all being ‘included under] Desire, Hatred and Illusion, which are distinct from one another.</p>
+<p>Of Defects there are three groups, three types; (I) The Desire-t ype—under which are included Love (for the other sex), Selfishness, Longing for acquiring, in a lawful manner, what belongs to another, Hankering (for Rebirth) and Greed (desire for obtaining, in an unlawful manner, what belongs to another) ;— (11) The Hatred-type-under which are included Anger, Jealousy, Envy, Malice, and Resentment ;—(III) The /llusion-type—under which are included Error, Suspicion, Pride, and Negligence. Thus,<sup id="fnref:p431-1"><a class="footnote-ref" href="#fn:p431-1">4</a></sup> since all defects are included under-one or the other of these three groups, they are not described individually.</p>
+<p>Objection—“ Since all have the same distinguishing feature (of causing activity), it is not right to divide them under three groups. ”’</p>
+<p>Answer :—The division into three groups is certainly right, since ‘ Desire’, ‘Hatred’ and ‘ Illusion’ are distinct from one another [though all are causes of activity, yet each has a distinctive character of its own] ; eg., ‘Desire’ is characterised by attachment, ‘ Hatred’ is characterised by aversion (intolerance), and ‘Illusion’ is characterised by wrong notion; this fact is realised by every man in his own experience: every conscious person knows when Love appears, when he has the feeling that “the quality of Love has appeared in my Soul’; he also recognises the absence of Love, when he has the feeling ‘the quality of Love is not present in my Soul’: and similarly with the other two. As for the feelings of Pride and the rest, these are all found to be included under one or other of these three groups : and hence they have not been mentioned separately.</p>
+<p>Sutra 4</p>
+<p>[Objection|—‘‘What is asserted is not right ; because all three have one and the same thing for their antithesis.’’</p>
+<p>“Desire and the rest cannot be regarded as distinct from one another ;—Why ?—Because they have one and the same thing for their antithesis ; all three have one and the same thing for their antithesis—viz.: that which is known under the names ‘tattvajfanam’, ‘knowledge of truth’, ‘samyanmatih’, ‘right knowledge’, ‘aryaprajia’, ‘truthful cognition’, ‘sambodhah’, ‘right apprehen-</p>
+<p>Sitra 5</p>
+<p>[Answer]—The reason put forward is not. valid, as there is no invariable concomitance.</p>
+<p>The Dark Colour and several such properties of Clay have the same antithesis in the form of ‘fire-contact’, and there are other qualities of it, which, being brought about by baking, have one and the same source ;—</p>
+<p>Sitra 6 of these, Illusion is the worser evil ; each of these three being distinct ;—as for one who is not under Illusion the others do not appear.</p>
+<p>Illusion is an evil; it is spoken of as the ‘worser evil’, by taking the three two at atime.* “Why is Illusion the ‘worser evil’ ?”” Because for one who is not under illusion the others do not appear ,—i.e. unless one is affected by Illusion, Desire and Hatred do not appear; and when a man has become influenced by Illusion, one or the other (of the other two) appear in accordance with the man’s notions ;t when the man’s impressions in regard to a thing are attractive (such as create attachment), they produce in him Desire (for that thing); while when his notions are repulsive (such as create aversion), they produce Hatred. Both these notions are nothing other than ‘Illusion’, which consists of wrong notion. ‘Thus it is that Desire and Hatred have their source in Illusion. When Illusion is destroyed by Right Knowledge, both Desire and Hatred cease to appear ; this is what accounts for their having one and the same thing for their antithesis. It is with a view to these facts that it has been explained under Sa. 1. 1. 2. that, after True Knowledge ‘there is a cessation of each member of the following series—Pain, Birth, Activity, Defect, and Wrong Notion,—the cessation of that which follows bringing the annihilation of that which precedes it, and this ultimately leads to the Highest Good’.</p>
+<p>Objection :—“ If what is said in Su. 6 is true, then there arises the following difficulty :—<sup id="fnref:p433-1"><a class="footnote-ref" href="#fn:p433-1">5</a></sup></p>
+<p>Sitra 7</p>
+<p>“Inasmuch as (between Illusion and the other two) there is the relation of cause and effect, it follows that ‘Illusion’ is something different from the ‘Defects’ ”.</p>
+<p>“ The effect is always different from the cause: hence if Illusion is the cause of the Defects (Desire and Hatred), it cannot itself be a “Defect’. ”</p>
+<p>Sitra 8</p>
+<p>[Answer]—That is not so ; as Illusion is included under the definition of ‘Defects’.</p>
+<p>Defects having been defined as those that have ‘ causing activity’ for their distinguishing feature—Illusion becomes included, by this definition, under ‘Defect’.</p>
+<p>Sitra 9</p>
+<p>Further, since it is quite possible for things belonging to the same class to bear among themselves the relation of cause and effect, the objection (in Si. 7) has no force.</p>
+<p>Among substances, as well as qualities, belonging to the same class, it is found that they bear to one another various kinds of causal relation.</p>
+<p>End of Section (2)</p>
+<p>SECTION (3)</p>
+<p>Sitra 10-31</p>
+<p>Examination of ‘ Rebirth’</p>
+<p>After ‘Defects’ comes ‘ Rebirth ’.* In regard to this the following objection is raised :—‘‘There can be no such thing as<sup id="fnref:p434-1"><a class="footnote-ref" href="#fn:p434-1">6</a></sup> Rebirth, as the Soul is eternal: and no eternal thing is ever found to be born or to die : so that the Soul being eternal, there is no possibility of Birth and Death : and yet it is only these two that constitute ‘Rebirth’ ?’’*</p>
+<p>On this point we have the following statement of the established conclusion :—</p>
+<p>' - Sitra 10</p>
+<p>Rebirth is possible only becauee the Soul is eternal.</p>
+<p>Asa matter of fact, it is the eternal Soul that ‘ departs ’ (praiti),—i.e. abandons the former body, dies,—and having ‘ departed’ (pretya), i-e., having abandoned the former body, ‘comes’ (bhavati)—i.e. is born, takes up another body ; and it is these two (departing—coming) that have been spoken of as ‘Rebirth’, © Pretya-bhava’, under the Sitra—‘Rebirth consists in being born again’ (Si. 1-1-19) ; so that what is meant (by Rebirth ‘belonging to the Soul’) is that it abandons the previous body and takes up another ; and this is possible only when the Soul is eternal. On the other hand, he, for whom ‘Rebirth’ consists of the ‘birth of one entity and destruction of another entity ’, would be faced with the absurdity that one entity would be deprived of the fruits of his deeds, while another would be saddled with the fruits of acts not done by him.t And further, under<sup id="fnref:p435-1"><a class="footnote-ref" href="#fn:p435-1">7</a></sup><sup id="fnref:p435-2"><a class="footnote-ref" href="#fn:p435-2">8</a></sup> the theory that there are causes bringing about destruction (of the Being in the body), the teachings of the sages would be entirely useless [as the Being to whom the teachings are imparted cannot live long enough to profit by them].*</p>
+<p>Question—“In what manner does the production of things come about ?”t</p>
+<p>Sitra 1]</p>
+<p>[Answer]—The (production) of perceptible} things is from perceptible§ things; as is clearly proved by Perception.</p>
+<p>The question being—“in what manner, and from what sort of material cause is the perceptible thing, such as the Body, produced ?’’—the answer is that, ‘from perceptible things’, known as ‘material substances’—i.e. from Earth and the other material substances, in their extremely subtle eternal forms—is produced the ‘perceptible thing’, i.e., the ordinarily known Substances (Earth etc. in their gross form), which appear in the form of the Body, the Sense-organs, the Objects and their appurtenances. with the fruit of the acts not done by him, the former becomes deprived ef the fruit of those acts done by himself. Under the view that the eternal Soul is re-born, it is the same Soul that does the act and experiences its effects.<sup id="fnref:p436-1"><a class="footnote-ref" href="#fn:p436-1">9</a></sup><sup id="fnref:p436-2"><a class="footnote-ref" href="#fn:p436-2">10</a></sup><sup id="fnref:p436-3"><a class="footnote-ref" href="#fn:p436-3">11</a></sup> The term ‘vyakta’, ‘perceptible’, stands for what is cognisable by means of the Sense-organs ; and by reason of similarity to this ‘perceptible’ thing, its cause also is called ‘vyakta’, ‘perceptible’.</p>
+<p>“ What is the similarity ?”</p>
+<p>The similarity (between the perceptible thing and _ its cause) consists in the presence of Colour and other qualities. Hence the meaning of the Sitra is that— out of the eternal substances, Earth etc., which are endowed with the qualities of Colour etc., are produced the Body and such other things, which are endowed with the qualities of Colour etc.’</p>
+<p>[That this is so] is clearly proved by Perception. We actually see that out of such substances as Clay and the like which are endowed with the qualities of Colour and the rest, are produced objects of the same kind (i.e., possessed of the qualities of Colour etc.) ;—and from this fact (perceived in connection with visible Objects) we infer the same in connection with invisible things also; that is, in the case of the Clay etc., we find that the presence of Colour and other qualities is common to the material cause as well as its product ; and from this we deduce the same in regard to the causal nature of the eternal super-sensuous things (Atoms) also.</p>
+<p>Sitra 12</p>
+<p>[ Objection |—‘‘ What is asserted is not true ; as the Jar is not produced out of the Jar.’’</p>
+<p>“This also is a perceptible fact that the ‘perceptible’ Jar is never found to be produced out of the ‘perceptible’ Jar; hence, as we do not see the ‘perceptible’ thing being produced out of the ‘perceptible’ thing, it follows that the cause (of the production) of the ‘perceptible’ (Body etc.) is not a ‘perceptible’ thing.”</p>
+<p>Sitra 13</p>
+<p>[ Answer ]—Inasmuch as the Jar is actually produced out of a ‘perceptible’ substance, the objection has no force.</p>
+<p>We do not say that everything is the cause of everything; what we do say is that whatever ‘perceptible’ thing is produced, it is produced out of a similar (i.e., perceptible) thing; and the substance Clay, which is called ‘potsherd’, out of which the Jar is produced, is ‘perceptible’. One who would deny such a patent fact could never be argued with by any person.</p>
+<p>The truth of the matter is as we have described.</p>
+<p>End of Section (3)</p>
+<p>SECTION (4)</p>
+<p>Satra 14—18</p>
+<p>Examination of the Theory that the Things of the World are produced out of the Void.</p>
+<p>We now proceed to show up the views of philosorhers (of several schools)—*</p>
+<p>Satra 14</p>
+<p>“Entities are produced out of Negation; as no object comes into existence without having destroyed (its cause).”</p>
+<p>“ One theory is that the entity is produced out of negation ;— Why ?—Because things are produced only after having destroyed (something) ; e.g. the sprout is produced only after the seed has been destroyed ; and not till the seed is destroyed. If the ‘ destruction of the seed’? were not the cause of the sprout, then it would be possible for the sprout to come into existence even without destroying the seed.’”’¢</p>
+<p>The answer to the above is given in the following Sutra :—<sup id="fnref:p438-1"><a class="footnote-ref" href="#fn:p438-1">12</a></sup><sup id="fnref:p438-2"><a class="footnote-ref" href="#fn:p438-2">13</a></sup></p>
+<p>Sitra 15</p>
+<p>The reasoning put forward is unsound ; as it involves self-contradiction.</p>
+<p>The premiss— because there is no production without destruction’—is unsound ; as it involves self-contradiction. That which destroys (the cause) cannot be said to come into existence after that destruction ; since it must have been already in existence [in order to be able to destroy the cause ; that which is it. self non-existent cannot destroy anything] ;—and that which comes into existence (after destruction of the cause) was not in existence before, and being non-existent, it could not destroy the cause [consequently the assertion that ‘the thing comes into existence after destroying the cause’ is self-contradictory].</p>
+<p>Sitra 16</p>
+<p>[Not comprehending the purport of the Siddhantin’s argument, in Sa. 15 the Nihilist says|—</p>
+<p>“ What has been urged is not right ; for, as a matter of fact, words denoting the case-relations are applied to past as well as future things.”’,</p>
+<p>[Says the Opponent]—“ As a matter of fact words denoting the case-relations are used in regard to past as well as future things , e.g. ‘ the son shall be born ’?, [where the future son is in the Nominative case ],—-he rejoices at the son to be born’, [where the future son is in the Accusative Case],—‘he appoints the name of the son to be born’ [where the future son is in the Genitive case].— the Jar existed’ [where the past Jar is in the Nominative case],—‘he is sorry for the broken Jar’ [where the past Jar is in the Accusative case],—' these postherds are of the broken Jar? [where the past Jar is in the Genitive case].—Sons, not being born, are a source of anxiety, to the old Father,* [where the future son is in the Nominative case] ;—we find several instances ‘of such secondary (figurative) usage. ‘ What is the primary basis of this secondary usage ??, Immediate sequence is the primary basis : and on this basis of ‘ immediate sequence’ , what the ex-<sup id="fnref:p439-1"><a class="footnote-ref" href="#fn:p439-1">14</a></sup> pression ‘comes into existence after having destroyed’ means ig that ‘ when going to come into existence, the sprout destroys the seed’; and the Nominative character (of the Sprout, not yet born) is purely secondary (or figurative).”’</p>
+<p>Sitra 17</p>
+<p>[ Answer ]—[ Even so] the view put forth cannot be accepted ; because as a matter of fact there is no production out of things destroyed.</p>
+<p>As a matter of fact, the Sprout is not produced ‘out of the destroyed seed. Hence it is not true that “Entities are produced out of negation” (as alleged in Sa. 14).*</p>
+<p>Sitra 18</p>
+<p>In so far as ‘Sequence’ is mentioned,—this we do not deny. ‘</p>
+<p>The fact that the ‘coming into existence’ (of the sprout) is preceded by the ‘destruction’ (of the seed) constitutes their ‘sequence’ ; and in so far as this ‘sequence’ has been put forward (by the Opponent) as the reason (probans) for the proposition that “Entities are produced out of negation” ;—this ‘sequence’ we do not deny ; all that we mean is that, when the composition of the particles becomes disturbed, the previous combination ceases and another combination takes its place ; and it is out of this latter combination,—and not out of negation—that the next substance is produced. What happens is that the component particles of the Seed have aroused within them a certain vibration by reason of some (unknown) cause,—whereupon they abandon their previous combination and take upon another; and it is from this latter combination that the sprout is produced ; in fact<sup id="fnref:p440-1"><a class="footnote-ref" href="#fn:p440-1">15</a></sup> we actually see that the. ‘particles of the seed’ and their ‘composition’ constitute the causes of the production of the Sprout; and unless the previous combination has been destroyed, it is not possible for another combination to come into existence ;— this is all that constitutes the ‘sequence’ between ‘Destruction’ and ‘coming into existence’;—but this cannot prove that “Entities are produced out of Negation” (as alleged by the Parvapaksin). And inasmuch as, for the production of the sprout there is no other cause except the component particles of the seed, it is only right that the seed should be admitted as the cause of the:Sprout.*</p>
+<p>End of Section 4</p>
+<p>Section (5)</p>
+<p>Sitras 19-21</p>
+<p>Examination of the Theory that God is the Cause of the Universe.t<sup id="fnref:p441-1"><a class="footnote-ref" href="#fn:p441-1">16</a></sup><sup id="fnref:p441-2"><a class="footnote-ref" href="#fn:p441-2">17</a></sup></p>
+<p>Another philosopher says—</p>
+<p>Sitra 19</p>
+<p>God is the cause ; because we find fruitlessness in the actions of Men.</p>
+<p>As a matter of fact, we find that Man, desiring a certain thing, does not always obtain the fruit of his desire; hence it is inferred that Man’s acquisition of the fruits of his actions is dependent upon some other person; and that Person upon whom it is dependent is God ; hence it follows that God is the Cause (of the World).*</p>
+<p>Sitra 20 _ [ Objection* ]|—‘‘It is not so3 because as a matter of fact, no fruit appears without man’s action.” Creation’—as is often found re-iterated by the Vartika (e.g. on P. 445 and P. 466, Bib. Ind. Ed.); if there is no beginning, God may be the Controller, the Ruler ; He cannot be the Creator. From the Bhdsya also (under Sa. 21) it seems that God is held to be only the Seer, Knower, Omniscient, All-powerful.<sup id="fnref:p442-1"><a class="footnote-ref" href="#fn:p442-1">18</a></sup></p>
+<p>[Objection] :—“ If the appearance of fruits (of actions) were dependent upon God (entirely), then such fruits could be accomplished even without the desire (and action) of man.”</p>
+<p>Sitra 21</p>
+<p>[Answer]—Inasmnch as it is influenced by Him, there is no force in the reason (put forward).t<sup id="fnref:p443-1"><a class="footnote-ref" href="#fn:p443-1">19</a></sup><sup id="fnref:p443-2"><a class="footnote-ref" href="#fn:p443-2">20</a></sup></p>
+<p>As a matter of fact, God helps the effort of Man; i.e., when Man is trying to obtain q particular fruit,: it is God that accomplishes that fruit for him ; when God does not accomplish it, Man’s action becomes fruitless ;—hence since things are thus influenced by God, what has been urged to the effect that— “because as a matter of fact no fruit appears without man’s action ’’—is no reason at all.</p>
+<p>[The question now arises—What is God? The Bhasya proceeds to answer this question ]—God is a distinct Soul endowed with certain qualities ; as a Being of the same kind as ‘Soul’. He cannot be put under any other category; hence God is defined as a particular Soul endowed with such qualities as—(1) absence of demerit, wrong knowledge and negligence, and (2) presence of merit, knowledge and intuitiveness; and to Him also belongs, the eight-fold ‘ Power ’—consisting of ‘minuteness’ and the rest—as the result of His Merit and Knowledge ;— His ‘ Merit’ follows the bent of his Volition ;—He controls the operation of the accumulated Merit-Demerit subsisting in each individual Soul, as also that of the Earth and other material substances ; and He is Omnipotent in regard to His creation, not however, failing to be influenced by the results of acts done by the beings He creates.</p>
+<p>He has obtained* all the results of His deeds; fand continues to act for the sake of His created beings, because] just as the father acts for His children, so does God also act father-like for His creatures. There is no other category except the category of ‘Soul’ to which God could belong; for (as in the case of Soul so) in the case of God, no other property, save Buddhi, ‘Consciousness, can be pointed out as being indicative of His existence.| From scriptures also we</p>
+<p>* Puri Ms. B. reads SAAHARS instead of 3/H%eq, which latter is the reading adopted by the Tatparya and in our text; this latter also explains ATAReT as BaATWAHoHay ; £0 that the sense remains the same under both readings.<sup id="fnref:p444-1"><a class="footnote-ref" href="#fn:p444-1">21</a></sup> learn that God is the ‘Seer, the Cogniser and omniscient’. If God were not discernible by the presence of Consciousness and such other indicatives of the ‘Soul’, then, as He is beyond the :reach of ordinary Perception, Inference and Words, how could His existence be described and proved by anyone ?</p>
+<p>Lastly, if God acted irrespectively of the effects of acts done by the beings created by Him, then, this view would become open to all those objections that have been urged against the view that “the creation is not due to the acts of Souls”. [ Vide, end of I Daily Lesson, Adhyaya III J.</p>
+<p>End of Section (5)</p>
+<p>SEcTION (6)</p>
+<p>(Siitras 2224)</p>
+<p>Examination of the View that the World is the result of Chance.</p>
+<p>Another philosopher asserts as follows :—</p>
+<p>Siitra 22</p>
+<p>“The production of entities must be without an oferative cause ; as we see such things as the sharpness of the thorn and the like. ”’</p>
+<p>“ The Body and such other entities must be regarded as produced without an operative cause; since we see such things as the sharpness of the thorn and the like ; such things as the sharpness of the thorn, the variegated colour of the minerals found in mountainous regions, the smoothness of stones and so forth are found to be produced without any operative cause, and yet each of them has a constituent cause ;* the same must be the case with the production of the Body etc., also.”</p>
+<p>* ATITATT of the Viz. text gives no sense; the right reading is FITS TATA, which is countenanced by the Vartika, and is found in the</p>
+<p>Sitra 23</p>
+<p>[The EkadeSin’s answer to the Parvapaksa.]</p>
+<p>Since the non-cause is (spoken of as) the ‘cause’, the said production of entities is not ‘without cause’.</p>
+<p>[Some Naiydyikas have offered this as an answer to the Parvapaksa view expressed in Si. 22]. It is alleged (in Si. 22) that ‘ bhavotpatti’, the ‘ production of entities’, is ‘animittatah’; [and since this latter term ends in an affix which has the sense of the Ablative, it can only mean that the ‘production’ proceeds from ‘ animitta’, ‘ non-cause’]; and that from which a thing proceeds is its ‘cause’ ; so that since (from what is said in Sa. 22 it is clear that) the ‘ animitta’, ‘non-cause’, is the ‘cause’ of the ‘production of entities’, it follows that the said ‘ production ’ is not ‘ without cause’ (as is alleged by the Pirvapaksin).</p>
+<p>Sitra 24</p>
+<p>‘ Nimitta ’ (Cause) and ‘ Animitta’ ( ‘Non-cause’ ) being two distinct things, the answer (offered in Si. 23) is no answer at all.</p>
+<p>‘ Nimitta ’, Cause, is one thing, and its negation ( animitta ) (‘ Non-cause ’ ) is another ; and the negation cannot be the same as the negatived ; e. g. when it is said that ‘ the vessel is without water ’, this denial of water is not the same as water. [So that saying that the things mentioned—the sharpness of the thorn etc.—have a constituent cause, and yet they have no operative cause. Thus explained, the present section becomes connected naturally with the foregoing section dealing with God as the operative cause of the world. In their anxiety to connect this section with what they consider the principal subject of the Adhyaya—the constituent cause of the world—the commentators have needlessly confused the issues involved. E.g., the Parisuddhi says—‘‘The Purvapaksin proceeds to criticise the Siddhanta position (put forward under Sa. 4-1-11) that perceptible things are produced out of perceptible causes; and for demolishing this view he begins with the demolition of the operative cause—”; and Vardhamana adds that in reality the Pirvapaksin’s standpoint is to deny all kinds of cause of the world. Visvanatha also says—“‘If things are due to mere chance, then Atoms cannot be the constituent cause, nor God the operative cause, of the World (hence the Purvapaksin insists upon the Chance-theory, and the Siddhdntin controverts it].”’ there is no point in saying, as the Ekades’i in has said in Si. 23, that the ‘ animitta’,‘ non-cause’, is the ‘nimitta’, ‘cause’, of production. ]</p>
+<p>[ The real answer to the Parvapaksa put forward in Sia. 22 is that ] the view therein put forward in no way differs from the view that ‘the origination of the Body etc. is not due to the actions of men’; and being identical with this view, it must be taken as refuted by the refutation of that view, (under Siatras 3. 2. 60-72).</p>
+<p>End of Section (6)</p>
+<p>‘SECTION (7)</p>
+<p>(Sitras 25-28)</p>
+<p>Examination of the view that All Things are evanescent.</p>
+<p>Other philosophers have held the following view :—</p>
+<p>Sitra 25</p>
+<p>“All things must be evanescent ; because they are liable to be produced and destroyed.’’*</p>
+<p>“What is the meaning of being ‘evanescent’? That which exists only for some time is called ‘evanescent’. That which is<sup id="fnref:p447-1"><a class="footnote-ref" href="#fn:p447-1">22</a></sup> liable to be produced is non-existent while it is not produced, and that which is liable to be destroyed is non-existent when it has been destroyed ;* and what this means is that all material things—such as the Body etc.—and all non-material things— Cognition and the rest—both kinds of things are found to be liable to production and destruction; from which ‘it follows that they are all evanescent.”</p>
+<p>Sitra 26</p>
+<p>[The Ekadegin’s answer to the Parvapaksa |—What is asserted cannot be true ; as the ‘evanescence’ itself is eternal.</p>
+<p>If the evanescence of all things is everlasting (eternal), then, by reason of the eternality of that ‘evanescence’, it cannot be true that ‘all things are evanescent ’;—if, on the other hand, the said ‘evanescence’ is not ever-lasting, then while the ‘evanescence’ would be non-existent, all things would be eternal</p>
+<p>Sitra 27</p>
+<p>[ The Siddhantin’s objection to the EkadeSin’s argument in Si. 26. ]</p>
+<p>As a matter of fact, the ‘evanescence’ is not eternal; it is like the destruction of fire after having destroyed the thing burnt by it.</p>
+<p>The said ‘evanescence’ is not eternal. “Howso?’ Just as Fire, after having destroyed the thing burnt by it becomes itself destroyed (extinguished), similarly the ‘evanescence of all things’, after having destroyed all things, becomes itself destroyed. [So that there need be no incongruity in regarding the ‘evanescence’ as ‘non-eternal’.]<sup id="fnref:p448-1"><a class="footnote-ref" href="#fn:p448-1">23</a></sup></p>
+<p>Sitra 28</p>
+<p>[ The Final Siddhanta. ]</p>
+<p>The Eternal cannot be rightly denied ; because the determination (as to a certain thing being eternal or evanescent) must be in accordance with what is actually perceived.</p>
+<p>The theory propounded (in Si. 25) totally denies all ‘eternality ’; but the total denial of ‘eternality’ is not right.—Why ?— Because the determination must be in accordance with what is actually perceived. That is, when a certain thing is rightly found to be ‘liable to be produced and destroyed’, it should be regarded as evanescent,—and when a thing is found to be not so liable, it must be the reverse; and as a matter of fact, the said liability to be produced and destroyed is not perceived by any means of right knowledge, in such things as the elemental substances in their subtle forms, Aka§a, Time, Space, Soul and Mind,—and some qualities of these,—Community, Individuality and Inherence;—hence the conclusion is that all these are eternal.</p>
+<p>End of Section (7)</p>
+<p>SECTION (8)</p>
+<p>(Sitras 29-33)</p>
+<p>Examination of the Theory that All Things are Eternal.</p>
+<p>Here is another sweeping assertion :—</p>
+<p>Sitra 29</p>
+<p>[Piarvapaks2].—“ All things must be eternal ; because the five elemental substances are eternal.”</p>
+<p>“All this, everything in the world, is an elemental substance ; and elemental substances are eternal; the total destruction of any elemental substance being impossible (according to the Naiyayika himself) [ everything must be eternal ].”’<sup id="fnref:p449-1"><a class="footnote-ref" href="#fn:p449-1">24</a></sup></p>
+<p>Sitra 30</p>
+<p>What has been asserted cannot be right; as we actually perceive the cause of production and of destruction.</p>
+<p>BHAYSA</p>
+<p>As a matter of fact, we actually perceive the cause of the production (of things), as well as the cause of (their) destruction; and this would be incompatible with the view that all things are eternal.*</p>
+<p>Sitra 31</p>
+<p>[Objection|—‘‘Inasmuch as all things possess the characteristics of elemental substances, the denial (in Su. 30) is not right.”</p>
+<p>“ The thing, of which you think you perceive the causes of production and destruction, is not found to be anything totally different from, and devoid of the characteristics of, Elemental Substances ; and inasmuch as everything possesses the characteristics of Elemental Substances, it must be an Elemental Substance ; so that the denial (in Sa. 30) is not right.’’t</p>
+<p>Sitra 32</p>
+<p>[A nswer]—What has been urged can not be right ; because as a matter of fact, the cause and production are actually perceived.</p>
+<p>As a matter of fact (in the case of every ordinary thing, such as the Bull, the Jar and the like), the cause is actually perceived ; as also the production of the thing fossessing qualities analogous to the qualities of the cause ; and neither of these can be possible in regard to an ‘eternal’ thing ; nor is it possible to<sup id="fnref:p450-1"><a class="footnote-ref" href="#fn:p450-1">25</a></sup><sup id="fnref:p450-2"><a class="footnote-ref" href="#fn:p450-2">26</a></sup> deny that there is such perception of the ‘cause’ and the “production’ (of the thing); nor again is it possible for a perception to be entirely devoid of a real objective basis; so that on the strength of this perception it is inferred that the product is produced (brought into existence) as possessing qualities analogous to those of its cause ; and it is that product which forms the real objective basis for the said perception. This (the fact of products having qualities similar to those of their cause) accounts for the fact that “ all things possess the characteristics of Elemental Substances” (that has been urged by the Opponent in Sa. 31).*</p>
+<p>Further, as a matter of fact, we find that the effort of the cognitive agent is put forth only when he is urged by a desire for the cause of the production (of what he wishes to obtain) and the destruction (of what he wishes to get rid of). [So that Man’s effort also presupposes the production and destruction of things].</p>
+<p>Thirdly, every composite substance is known to have that character; i.e., it is a well-known fact that every composite substance has the character of being liable to production and destruction.</p>
+<p>Fourthly, what has been urged by the Opponent is not applicable to Sound, Motion, Cognition and such things ; as a matter of fact, the two reasons put forward—(a) ‘‘ because the five Elemental Substances are eternal’? (Sa. 29) and (6) ‘“‘because everything is possessed of the characteristics of Elemental Substances” (Si. 31)—are not applicable to. such things as Sound, Motion, Cognition, Pleasure, Pain, Desire, Aversion and Effort, [as not one of these is either an Elemental Substance, or possessed of the characteristics of elemental substances]; hence the reason is ‘anekdnta’ i.e., inconclusive, because non-pervasive, too narrow).</p>
+<p>[ Says the Opponent ]J—“ Like the cognition of things in a dream, the said perception (of the cause and of Production ) is wrong.’<sup id="fnref:p451-1"><a class="footnote-ref" href="#fn:p451-1">27</a></sup></p>
+<p>The same may be said of the perception of Elemental Substances also. What you mean is that—‘ The perception of the production and the cause of things is of the same character as the cognition of things in a dream’”’; but if that be so, then the same might be said also. in regard to the perception of Elemental Substances ; and the perception of Earth etc. also would have to be regarded as similar to the cognition of things in a dream [so that there would be no justification for regarding even the Elemental Substances as eternal ].</p>
+<p>[ The Opponent says]—“ If there are no such things as the Earth etc., then the practical usages of men would come to an end. ”’</p>
+<p>The same would apply to the other case also ; if there were no real objective basis for the perception of the production and the cause of things, then also all practical usages of men would come to an end.</p>
+<p>Further, to argue that “ the said perception (of production etc.) is as unreal as the cognition of things during dreams’’, is not a right argument at all [i.e., it cannot prove any such conclusion as the Opponent desires to prove, viz., ordinary things like the Bull and the Jar are exactly like the Atoms of Elemental Substances] ;—(a) because Eternal Substances (Atoms) are beyond the reach of the senses (which the ordinary things of the world are not), and (b) because they are not objects of production and destruction (which the ordinary things of the world are).</p>
+<p>‘ What really happens, ” says another philosopher, “ is that the Original Substance remaining constant, one property of it ceases and another property is produced ;—and this is what forms the object (meaning) of the ‘ destruction’ and ‘ production’ of the thing; in fact when a thing is said to be ‘ produced’, it is something that has been already in existence (in the form of the original substance (even before that ‘ production ’); and similarly when a thing is said to be ‘destroyed,’ it continues to exist (in the form of the Substance) even after that destruction [for all that has happened is that one property has disappeared and another has appeared]; andin this manner all things are eternal.” *</p>
+<p>[This doctrine is refuted in the following Satra.]</p>
+<p>Satra 33</p>
+<p>This cannot be accepted ; for (under this theory) there would be no possibility of differentiation.—</p>
+<p>There would be no possibility of any such differentiation as ‘this is birth, and that is cessation’ ; as under the theory put forward what is born and what has ceased to exist are both extant. (A) [In regard to properties also] there could be no differentiation (as to Time), such as ‘this property is born and that property has ceased’, as both are equally extant ;—(B) nor would there be any differentiation as to time,—such as ‘at this time there are birth and cessation, and not at that time’, for at all times things would be equally extant ; (C) nor could there be any differentiation as to relationship, such as ‘there are birth and cessation of this property, and not of that’, for both properties would be equally extant ; (D) nor again, could there be any such differentiation in regard to Time, as ‘this, not yet come, is inthe future, and that is past’; for under the theory all things are always extant, which means that they are always ‘present’ [and as such can never be spoken of as ‘future’ or ‘past’].</p>
+<p>None of these objections lie against the view (held by the Naiydyika) that ‘birth’ (production) consists in the coming into existence (gaining its own nature) of what has not been in existence, and cessation (destruction) consists in the ceasing to exist<sup id="fnref:p453-1"><a class="footnote-ref" href="#fn:p453-1">28</a></sup> (losing its own nature) of what has been in existence. For these reasons we conclude that it is not right to assert, as has been asserted by the Opponent (End of Bhasya on Siu. 33), that— “a thing exists before it is born, and it exists also after it has been destroyed.”</p>
+<p>End of Section (8)</p>
+<p>SEcTION (9)</p>
+<p>[Sitras 34-36]</p>
+<p>The Refutation of the View that all is Diversity, there is no Unity.</p>
+<p>The following is another sweeping assertion (of the (Bauddhas) :—</p>
+<p>Sitra 34</p>
+<p>‘‘All must be regarded as diverse; because the symbols (names) of things refer to diverse entities.’’*</p>
+<p>“All must be regarded as diverse ; there is no single entity.— Why ?—Bhavalaksanaprthaktvat—says the Sitra; the ‘laksana’</p>
+<p>It has been established up to this point that all things are aggregates of-—‘the Quality and the Qualified’, ‘the negative and the positive’, ‘the intelligent and the non-intelligent’, ‘the eternal and the non-eternal’ ;— and it becomes necessary to refute the theory that there is no such thing as the ‘aggregate whole’. This theory has been held in several forms—(1) the theory that there is no unity (refuted in St. 34-36), (2) ‘all is mere Void’ (Sa. 37-40), (3) ‘there is only one thing’, or ‘there are only two things’, and so forth, (Sa. 41-43). All these have to be refuted, because—(1) if there is no unity, no one thing, then of what could there be an aggregate ? (2) If nothing exists, and all is Void, then there can be no aggregate; and (3) similarly there can be no ‘aggregate’ under the theory of absolute Monism.—Parisuddhi.</p>
+<p>The doctrine put forward under this Sitra (34) is thus explained in the Tatparya :—‘‘All things must be diverse, distinct ; because there is no such thing as ‘substance’, apart from colour etc., and colour etc., are distinct from one another ; nor is there any such thing as ‘composite’ apart from the components, and these latter are distinct from one another.’’ Such is the view of the Sautrdntikas and the Vaibhasikas.</p>
+<p>Visvanatha states the doctrine thus—‘‘Such things as the Jar and the like must be regarded as distinct, even from themselves ; because the odour, taste, etc., of these things, as also their component parts, are distinct from one another ; and the ‘Jar’ is nothing apart from these latter.’’ or ‘symbol’ of the ‘bhava’, ‘entity’, is that which distinguishes it, i.e. its name; and the names refer to diverse entities; as a matter of fact, all ‘names of things’ denote combinations; e.g., the name ‘Jar’ is applied to the combination of ‘odour, taste, colour and touch’, (the qualities of the Jar), and also to the combination of the ‘bottom, sides and neck’ (the parts of the Jar) [and these are diverse, distinct from one another ; and the Jar is nothing apart from these qualities and component parts ]. The ‘Jar’ has been mentioned only by way of illustration [the same holds good in regard to the names of all things. ]”’</p>
+<p>Sitra 35</p>
+<p>What is alleged cannot be accepted ; because (as a matter of fact) several (kinds of) things go to make a single entity.</p>
+<p>The compound ‘anekalaksanaih’ should be treated as one that has the middle word eliminated, and as standing for ‘anekavidhalaksanaih’, ‘several kinds of things’. As a matter of fact, it is the single entity (the composite substance, Jar) that comes into existence as related to Odour and other qualities, and to the Bottom and other components; in fact, the Substance is something different from its Qualities, and the Composite is something different from the Components ; both these facts have been already explained by us (under Si. 2-2-33 et. seq.).</p>
+<p>Further,—</p>
+<p>Sitra 36</p>
+<p>The denial cannot be right, as the symbols (of things) are restricted in their application.</p>
+<p>The denial—that “‘there is no single entity’”—cannot be right ;—why ?—for the very simple reason that ‘the symbols of things are restricted in their application’; as a matter of fact, the ‘symbol’ of entities,—i.e. the word that forms their name, is restricted in its application to single entities; as is clear from such expressions as ‘I am touching that Jar which I saw before’, “I am seeing that which I touched before’. Then again, as a matter of fact, we never perceive any mere ‘group of atoms’ as such, and these ‘groups of atoms’ (as composing the Jar) being imperceptible (by reason of their extreme minute. ness), that which is actually perceived must be a single entity (composed of those atoms).</p>
+<p>(A) It has been subsequently urged by the Opponent that— “there can be no single entity, because all things are mere groups (of several things)’’;—but if there is no single thing, there can be no group of things. What the Opponent means is that—‘‘there is no single entity as the names of things apply only to groups ’’ ;—but the fact is that if there is no single thing, there can be no ‘ group’; as the ‘ group’ is nothing more than the conglomeration of several single things ; sothat the allegation— “* There is no single entity etc.”’—involving a self-contradiction, is most incongruous. ‘That is, that (single entity) of which the denial has been alleged, (by the Opponent, on the basis of the premiss), ‘‘ because the names of things are applied to groups”’,—-- becomes admitted by the Opponent when he asserts that “ the names of things are applied to groups’; for the ‘group’ is only a collection of several single entities. (B) Further, in making the allegation—* because the names of things are applied to groups of things” —you admit the ‘group’, and then in the profosition, “there is no single entity ” you deny each comgonent of that ‘ group’ [ for each such component can only be a single entity ] [ and when each component is denied, the group also becomes denied ipso facto]. ‘Thus then, the Opronent’s allegation being beset with a twofold ‘ self-contradiction ’ (A &amp; B), it must be rejected as a frivolous assertion.</p>
+<p>End of Section (9)</p>
+<p>SEcTION (10)</p>
+<p>(Sitras 37-40]</p>
+<p>The Refutation of the Theory that All is Mere Void.</p>
+<p>The following is another sweeping assertion :—</p>
+<p>Sitra 37</p>
+<p>“ All things must be non-entities, because all things are known to be mere negations of one another. ”</p>
+<p>All things must be regarded as non-entities ;—why ?—because all things are known to be mere negations of one another. As a matter of fact, the Bull is ‘ non-existent in the form of ‘ Horse’, and the Bull is only ‘not-horse’; similarly the Horse is ‘ non-existent’ in the form the ‘ Bull’, and the Horse in only “ not-bull’; thus we find that the names of things (“Bull’, ‘Horse’ etc.) are concomitant (co-substrate) with the notion of ‘non-existence’ as also with negation; from which it follows that all things are non-existent or non-entities.”’*</p>
+<p>[The Bhasya offers its own answer to the Nihilistic doctrine put forward in the Satra]—The assertion put forward cannot be right ; because there is contradiction between (A) the two terms of the Proposition and (B) between the Proposition and the Statement of the Probans</p>
+<p>(A) The term ‘all’ signifies several things without exception, while the term ‘ non-entity ’ signifies the negation of existence ; of these two the former is something possessed of a definite character, while the latter is totally devoid of any character ; now</p>
+<p>* This Nihilism is thus expounded in the Tdtparya:—‘‘All things— Pramana and the rest—are actually found to be cognised as ‘non-existent’ and also spoken of in negative terms; hence it follows that the names of those things are concomitant with these (the notion of non-existence and negation) ; hence Pram4na and the rest must be regarded as non-existent, as nonentities, just like the Cloth that has either not come into existence or has been destroyed. Further are these things—Pramana etc.—eternal, or evanescent ? If they are eternal, they must be non-entities, being without any capacity or power ; as we have already explained how no sequence being possible among things that are eternal, no eternal things can ever bring about a product. If, onthe other hand, the things are evanescent, then, since they would be liable to destruction, they would be non-existent at the first as at the second moment. Further, if things are existent, they should not be liable to destruction, and as such they could not be destroyed at any point of time; for the blue Colour, being brought about by its cause, can never be turned into yellow by even thousands of painters. In fact evanescent things cannot but be regarded as liable to destruction. From all this we conclude that all things are mere Void, Blank; and it is only through assumed existence that they appear as existing. The reasoning may be formulated thus :—‘‘All names of things apply to non-existent things,—because they are concomitant with notions of non-existence and negation,—like the unproduced and the destroyed Cloth.”’ how can that which is spoken of as possessed of definite character, ie, ‘all’, be a mere ‘ non-entity’, which is devoid of any character ? Certainly the ‘ non-entity ’, which is totally devoid of any character, cannot be predicated either as ‘ several’ or as ‘ without exception’ [which are the two factorsin the denotation of the term ‘all’ ].</p>
+<p>“ But it is just all this that is non-entity ; what you (Logician) call the ‘all’ is what is really only non-entity.”</p>
+<p>Even sothe ‘ contradiction’ does not cease ; for the conception of ‘several things’ and ‘ without exception’ cannot possibly arise in regard to what is mere non-entity ** and yet it is just this conception that is expressed by the term ‘all’; hence it follows that this ‘ all’ cannot be a non-entity.</p>
+<p>(B) There is contradition also between the Proposition and the Statement of the Probans ; the Proposition is in the form ‘ all things are non-entities’, and it denies the existence (of all things); and the statement of the Probans is ‘ because all things are known to be mere negations of one another ’,—which admits that there is ‘ mutual negation’ among ‘things’; and then on the basis thereof—the fact of there being mutual negation having been established,—it is asserted that * allthings are non-entities’ ;—now if ‘ all things are non-entities ’, then it is not possible for ‘ things ’ to be the ‘ negation of one another ’; and if ‘things’ are ‘ negations of one another,’ then ‘all things ’ cannot be ‘ non-entities’.</p>
+<p>The following is the answer (to Nihilism) offered by the Sitra—</p>
+<p>Sitra 38</p>
+<p>What has been alleged is not right, because things are, by virtue of their very nature, real entities.</p>
+<p>(A) All things cannot be non-entities.—Why ?— Because by virtue of their very nature things are real entities (really existing). The proposition laid down is that by their very nature</p>
+<p>* The right reading is HATA TAA (as in the Puri Ms.). Construe thus: AAaFAWMISId WAA4d AAT 7 wad EAC Be a things exist. ‘What is the nature of things?” ‘Existence ’, ‘ being an entity ’, and so forth constitute the nature or character common to Substances, Qualities and Actions ;— having action’ and so forth are the ‘ character’ peculiar to Substances ;—the qualities ending with Touch belong to Earth;—so on and so forth there are endless characters peculiar to the several things of the world ;— in Universal, in Individuality and in Inherence also we find specific characters. All this distinction among things which is recognised in actual experience, would not be possible [if all things were mere non-entities], as a non-entity is without any character ;—and yet such distinction among things does exist ;—from which it follows that all things are not mere non-entities.</p>
+<p>(B) (Another interpretation of the Sitra]—Or, the words of the Sitra may be taken to mean that—what has been asserted cannot be right ; because each thing is recognised as having a distinct individuality of its own ; that is to say, when the word ‘ Bull’ is used, what is apprehended is a particular substance qualified by (belonging to) a particular community, and not a mere non-entity. If all things were non-entities, the Bull would have been recognised as a‘ non-entity ’, and the word ‘ Bull’ would have denoted a non-entity. ‘‘ But how do you know that the word ‘ Bull ’ does not signify a non-entity ?”” * We know it from the fact that whenever the word ‘ Bull’ is used, it brings about the notion of a particular substance, and not that of a non-entity. For these reasons what has been asserted by the Opponent cannot be right.</p>
+<p>(C) Or, the words of the Sitra ‘na svabhavasiddheh etc.’ may be explained to mean as follows :—When you assert (Bhi. on Si. 37) that “the Bull is non-existent in the form of the Horse’’, why do not you say that “ the Bull is non-existent in the form of the bull”? 2+ That you do not say so indicates that in the form of the Bull the Bull is existent ; that is what is meant by the expression ‘ Svabhavasiddhi’,‘ existence in its own form’. [If you really mean that things are non-existent], why cannot you say that the</p>
+<p>* ‘The right reading is SEATH Weta AMT B=IC, as found in Puri Ms. B.</p>
+<p>t HAL TATA FTATAT=AT is the better reading, as found in Puri</p>
+<p>Cc ~~ S Ms. B. Horse is not-Horse, or that the Bull is not-Bull? Since you do not say so, it follows that in its own form, the substance exists.</p>
+<p>*As a matter of fact, whenever there is denial of non-difference—‘difference’ consisting, in this case, of the absence of conjunction and such other relations, and ‘non-difference’ consisting of identity,—even really existing things come to be spoken of as co-substrate (concomitant) with the notion of ‘non-existence’, as we find in the case of the expression ‘the jujube fruit is not in the cup’ ;{—so that in the case in question, in the expressions ‘ the Bull is non-existent in the form of the Horse’, ‘the Bull is not-Horse’, what is denied is the non-difference between the Bull and the Horse,—the meaning being that, ‘there is no identity between the Bull and the Horse’; and this identity being denied, there comes about the co-substrateness or concomitance of the notion of ‘non-existence’ with the thing, ‘Bull’; hence the expression ‘the Bull is non-existent, in the form of the Horse’ ; just as in the sentence ‘the jujube fruit is not in the cup’, the conjunction of the fruit with the cup being denied, we have the co-substrateness of the notion of ‘non-existence’ with the fruit which is a real entity. [All this shows that ‘concomitance with the notion of non-existence,’ upon which the Opponent bases his arguments, in Bhasya, on Si. 37, is not ‘incompatible with real entities.]</p>
+<p>Sitra 39</p>
+<p>[Objection|—“‘There is no such thing as the character (or individuality) of things ; as what is so regarded has only a relative existence.’’§</p>
+<p>Relative’ is that which is due to the relativity of things e.g., a thing is spoken of as ‘long’ in relation to what is ‘short’,<sup id="fnref:p460-1"><a class="footnote-ref" href="#fn:p460-1">29</a></sup><sup id="fnref:p460-2"><a class="footnote-ref" href="#fn:p460-2">30</a></sup> and ‘short’ in relation to what is ‘long’; and neither of the two has an absolute existence of its own—Why so ?—Because such is the force of relativity. Hence we conclude that there is no such thing as the character or individuality of things.’”*</p>
+<p>Sitra 40</p>
+<p>[Answer]—What is put forward cannot be right, as it involves a self-contradiction.</p>
+<p>If a thing is ‘long’ only relatively to the ‘short’, then the ‘short’ should be non-relative ; for to what would the ‘short’ be relative ? (Similarly) if a thing is ‘short’ only relatively to the ‘long’, then the ‘long’ should be non-relative ; for to what would the ‘long’ be relative? And if the two depended upon each other, then the negation of one would imply the negation of the other, so that there would be negation of both. Hence it is not right to assert that the character of the ‘short’ is to be determined only relatively to the ‘long’.t</p>
+<p>Further, if there is no such thing as the ‘character’ (or individuality) of things, [and all is merely relative], why do we not have the relative notions of ‘length’ and ‘shortness’ in regard to two equal Atoms, or to any two objects of equal size? For, taken relatively or non-relatively, the two things remain the same ; the two things taken relatively remain precisely the same two things, even when not taken relatively ; the presence or absence of relativity does not alter the things themselves [so that under the Pirvapaksa theory, there can be no reason why the notions of ‘length’ and ‘shortness’ should not arise in regard to the two Atoms]; but if the character of things were purely relative, then the presence of relativity (of one thing or the other) would surely make a difference in the nature of things. “What then is the effect of relativity on things?” What relativity does</p>
+<p>. All things are relative : the blue is blue in relation to, in comparison with, the yellow; the father is so in relation to the son, and so forth, with all things. —Tdtparya.</p>
+<p>+ The whole of this passage is read better in Puri Ms. B. ate &amp;- eamarad art CATHATHATA PATTIE . « TTAAT TEA, ' faiartiater setae wea Va HAA T ATA AT SFATTATAT AAT Wreasis SaTIAeATASATTAT is that when we perceive two things, it becomes possible for us to perceive the preponderance of one over the other ;* that is, when one sees two things and notices a preponderance in one of them, he regards it as ‘long’, and that which he finds deficient, he regards as ‘short’; this is what is done by relativity.</p>
+<p>End of Section (10)</p>
+<p>Section (11)</p>
+<p>[Sitras 41-43]</p>
+<p>Examination of certain sweeping assertions in regard to the exact number of things</p>
+<p>The following are the sweeping assertions in regard to the exact number of things:—(1) “‘ All things are one, all being equally existent”; (II) “All things are two, being divided into eternal and non-eternal’”; (III) “ All things are three, cogniser, cognition and cognised’’; (IV) “ All things are four, cogniser, means of cognition, cognised and cognition’? ; and so on there are other assertions on the same lines. It is the examination of these views that proceeds now.}</p>
+<p>* E.g. When we perceive the bamboo relatively to the sugar-cane,<sup id="fnref:p462-1"><a class="footnote-ref" href="#fn:p462-1">31</a></sup><sup id="fnref:p462-2"><a class="footnote-ref" href="#fn:p462-2">32</a></sup></p>
+<p>Sitra 41</p>
+<p>Any absolute limitation of the number (of things) cannot be established, either in the event of the means (of proving it) being available, or in that of its being not available.</p>
+<p>If the means of proving the desired conclusion is (available, and) something different from the conclusion to be proved, then no limitation of number can be proved; as the said Means will always, ex-hypothesi, be something outside that limited number (which, being included in the ‘conclusion to be proved’) could not include the means of proving (that same conclusion). If, on the other hand, there is no difference between the Means and the Conclusion to be proved by it, then also the limitation of number cannot be proved, as there is, ex-hypothesi, no real means of proving, and in the absence of such means nothing can be proved.</p>
+<p>Sitra 42</p>
+<p>[Objection]- ‘‘What has been urged is not true; as the means (of proving) is only a part (of what is to be proved)”.</p>
+<p>“It is not true that the limitation of number cannot be proved ;—why ?—because the means is a part (of what is proved by it); it is only a part of the subject-matter of the Proposition which is the Means of proving that Proposition; so that the Means need not be anything different. Similarly withthe views that there are only two things, and so forth ”’.</p>
+<p>Sitra 43</p>
+<p>[Answer]—The reason put forward is no reason at all; as (according to the Pirvapaksa) things can have no ‘parts’. Cognition. (II) ‘Eternal’ and ‘non-eternal’, being contradictory terms, must include all things ; there can be nothing that is not either ‘eternal’ ‘or ‘non-eternal’.</p>
+<p>The ‘‘other assertions”’ referred to in the Bhdsya are—(1) that of the Sdnkhya, that Soul and Primordial Matter are the only two entities; (2) that of the Bauddha, that the only entities are the five skandhas of Form, Name, Impression, Sensation and Cognition; and (3) that of the Pasupata, that the only entities are the Pasu (living beings), their bondage, the removal of this bondage, and the Lord.</p>
+<p>The reason put forward (in Si. 42) is “as the means of proving is only a part of what is to be proved ”; but this is not a valid reason ;—why ?—because the Opponent has laid down the sweeping assertion that “all things are one only”, without any exception at all; and then (in the reason put forward) he speaks of a certain thing (the Means of Proving) as being ‘one’ (part of the subject of the proposition) ; but there is nothing (apart from that ‘one’) which, in the Proposition, takes in, all things, that could be the ‘part’ and the necessary ‘means of proving’.* Similarly with the other views limiting the number of things to ‘two’ etc.</p>
+<p>If all these sweeping assertions in regard to the limitation of the number of things proceed on the basis of the denial of the indefinite number of diversities among things due to their distinctive properties, they militate against well-known facts ascertained from Perception, Inference and Verbal Cognition; and as such they have to be rejected as wrong doctrines. If, on the other hand, they proceed on the basis of the admission of the said diversities, then they renounce their absolutism ; as the inclusion of things (under any one head) is due to the presence of common properties, and the exclusion (or diversity) of things is due only to the presence of distinct properties [so that the admission of the diversity of things involves the admission of an indefinite number of diversities, and the renouncing of all limitation of the number].</p>
+<p>All the above sweeping assertions (from Su. 14 to Su. 43) have been examined with a view to get at the discernment of True Knowledge.</p>
+<p>End of Section (11)<sup id="fnref:p464-1"><a class="footnote-ref" href="#fn:p464-1">33</a></sup></p>
+<p>Section (12)</p>
+<p>[Satras 44-54]</p>
+<p>On Fruition—the Tenth object of Cognition</p>
+<p>After Rebirth, comes Fruition ; and with regard to this—</p>
+<p>Sitra 44 there arises a doubt since the fulfilment of the result (of acts) is found to appear immediately as well as after some time.</p>
+<p>When a man cooks rice or milks the cow, the results, in the shape of the Rice and the Milk respectively, appear immediately; whereas when he ploughs the field and sows the seeds, the result in the shape of the Harvest, accrues to him after some time ;— now the Agnihotra is an act, the performance whereof is laid down in the text ‘One desiring heaven should perform the A gnihotra’ ; and in regard to the fruition of this act, there arises a doubt (as:to whether or not any results follow it, and if they do, when they follow, and so forth).*</p>
+<p>Sitra 45</p>
+<p>[Siddhanta.]|—The fruition is not immediate ; because it is such as can be experienced only at a later time.t<sup id="fnref:p465-1"><a class="footnote-ref" href="#fn:p465-1">34</a></sup></p>
+<p>‘Heaven’ is the result mentioned in the scriptures ; and the attainment of Heaven accrues only to another body, which comes after the present body has been destroyed; and in the case of actions done with a view to the acquiring of landed property also, we find that the result does not appear immediately after the actions have been done.*</p>
+<p>Sitra 46</p>
+<p>[Objection.|—“ The fruition cannot appear at another time ; as the cause thereof will have ceased to exist.”’</p>
+<p>“The actual action (the sacrificial performance) having ceased to exist, the result of that action could not come about, in the absence of its cause (in the shape of the action); for, as a matter of fact, no effect is ever found to be produced out of a cause that has ceased to exist.”</p>
+<p>Sitra 47</p>
+<p>[Answer.]—Prior to the actual fulfilment of the fruition there would be something (in the shape of an inter-mediary), just as there is in the case of the fruit of trees.</p>
+<p>The man who desires fruits renders such services to the tree as pouring water at its roots, and so forth; and it is only after the actual act of watering has ceased to exist that the earth particles (under the tree’s roots) become lumped together by the particles of water, and becoming heated with the heat underground, they produce a juicy substance ; this juicy substance, as modified by the heat, comes into contact with the tree and, in a peculiarly modified form enters into it and produces the leaf etc., and the fruit ;—in this manner the action of watering is fruitful, and yet the result does not quite follow from a cause that has entirely ceased to exist. In the same manner actions produce (in the Soul) a faculty in the shape of Dharma-A dharma, Merit-Demerit ; and this faculty, after being produced, comes to be helped<sup id="fnref:p466-1"><a class="footnote-ref" href="#fn:p466-1">35</a></sup> by other causes and thus brings about the results at a later time. This is what we have already explained under Si. 3-2-60, where it has been shown that ‘the body comes into existence on account of the continuity of the results of previous deeds’.</p>
+<p>Parvapaksa</p>
+<p>Says the Opponent—</p>
+<p>Satra 48</p>
+<p>‘‘ Prior to its fulfilment, the accomplished fruition (result) cannot be either (A) non-existent, (B) or existent, (C) or existent-non-existent ; because ‘existent’ and ‘ non-existent’ are contradictory.”*</p>
+<p>(a) “A thing that is liable to be accomplished (produced) could not be non-existent, before its production; because of the restriction in regard to the material cause of things; that is, as a matter of fact, for the bringing about of a certain product (the Jar, e.g.) it is only the particular material (Clay) that is brought in; and it is not that any and every material is brought in for the making of all things; there could not be this limitation or restriction (in the form that one product is produced out of only one material substance, and not from all substances), if the product were absolutely non-existent (before its production)’ .t</p>
+<p>(b) “Nor could the thing be existent (prior to its production) ; because if the thing already exists, before it is brought about, there could not (need not) be a further ‘production’ of<sup id="fnref:p467-1"><a class="footnote-ref" href="#fn:p467-1">36</a></sup></p>
+<p>(c) ‘Nor could the thing be both existent and non-existent; because ‘ existent’ and ‘non-existent’ are contradictory: the term ‘ existent ’ affirms a thing, while the term ‘ non-existent’ denies it ; and it is this mutually contradictory character that is spoken of as ‘ dissimilarity’ (in the Sitra) ; and because of this fact their being contradictories, no co-existence of them is possible.”</p>
+<p>The truth of the matter is that prior to being produced, the thing to be produced was non-existent.—“How so ?”—</p>
+<p>Satra 49</p>
+<p>Because we perceive the production as well as destruction (of things).*</p>
+<p>It has been alleged (in the Bhasya on Si. 48) by the Parvapaksin that—‘Prior to its production, the Product is not non-existent, because of the restriction in regard to the material cause of things” ;—[the answer to that is as follows]—</p>
+<p>Satra 50</p>
+<p>That the product is non-existent is clearly proved by that very conception.</p>
+<p>The conception (of restriction in regard to the material cause, which the Opponent has cited) is in the form ‘this thing, and not all things, is capable of producing this effect’; and this conception clearly proves that prior to being produced, every effect is known as capable of being produced by a particular cause ; and that this conception is correct is shown by the fact that the production of the effect is actually in accordance with that conception ; and in fact it is only on the basis of this conception that we can explain the restriction in regard to the cause of things. If, onthe other hand, the product is already existent, prior to being produced, then there can be no such thing as its ‘ production’ [so that there could be no conception<sup id="fnref:p468-1"><a class="footnote-ref" href="#fn:p468-1">37</a></sup> at all in regard to its being produced out of only a particular material cause].*</p>
+<p>Sitra 51</p>
+<p>[Objection]|—“The receptacles being different [in the case of the fruition of acts], it is not right to argue that it is like the fruition of trees.” —</p>
+<p>“ [In the case of the fruition of trees] it is found that the services rendered, in the shape of the watering of the roots and so forth, as well as the fruition, both are in the tree itself,—both have the same tree for their receptacle ; [in the case of the fruition of actions] on the other hand, the action occurs in the present body, while the fruition appears in the next body; so that there being a difference in the receptacles, what has been urged (in Si. 47) does not prove anything at all (in regard to the sacrificial acts being the cause of fruition in the shape of Heaven, etc.)”’.</p>
+<p>Sitra 52</p>
+<p>[A nswer.|—Inasmuch as Happiness subsists in the Soul, the objection has no force at all.</p>
+<p>Happiness, being perceptible to the Soul, subsists in the Soul ; action also,—in the form known as ‘ Dharma ’, ‘Merit ’— subsists in the Soul,—as Dharma is a quality of the Soul; thus then, there is no possibility of receptacles being diff erent.t</p>
+<p>Sitra 53</p>
+<p>[Objection|—‘‘What has been just said is not true : as [the obtaining of] Son, Wife, Cattle, Clothing, Gold, Food and such things is mentioned as the fruit (of acts).”’<sup id="fnref:p469-1"><a class="footnote-ref" href="#fn:p469-1">38</a></sup></p>
+<p>*““As a matter of fact, what is mentioned as the ‘ fruit’ is the obtaining of such things as the son etc., and not ‘Happiness’ 3 we have such assertions as—‘one who desires landed property should perform this sacrifice’, ‘one who desires a son should perform that sacrifice ’, and so forth. Sothat the assertion (under Si. 52) that “Happiness is the fruit of actions’ is not true.</p>
+<p>Sitra 54</p>
+<p>[Answer.]—Inasmuch as the real fruition follows from connection with the things mentioned, it is only indirectly (figuratively) that these latter are spoken of as the ‘fruit’.</p>
+<p>AS a matter of fact the real fruition, in the shape of Harpiness, results from connection with the son, wife etc., and it is for this reason that these latter are regarded, or spoken of, only indirectly, as ‘fruit’; just as food is (indirectly) spoken of as ‘Life’, in such statements as ‘Food is life itself’.</p>
+<p>End of Section (12)</p>
+<p>SecTION (13)</p>
+<p>{Sitras 55-58]</p>
+<p>Examination of the nature of Pain</p>
+<p>After ‘Fruition’ (in Sa. 1-1-9) is mentioned ‘Pain’; and this has been defined (in Sa. I-1-21) as ‘that which is connected with annoyance is Pain’. But now the question is raised—“Does the Siddhdntin mean to totally deny such a thing as ‘ Pleasure’, which is felt by every personality ? or does he mean something else ?’*<sup id="fnref:p470-1"><a class="footnote-ref" href="#fn:p470-1">39</a></sup></p>
+<p>Our answer is that the meaning of the Siddhdntin is something different. ‘Why so?” It is not possible to totally deny Pleasure, to whose existence testimony is borne by all men. The teaching (of the Siddhanta) that Pleasure should be looked upon as ‘Pain’ is meant for the removal of all pain for the person who has become disgusted with the sufferings caused by the experiences undergone during a series of births and deaths and is anxious to get rid of all similar experiences.* “ But by what method (is this advice effective)?’’ The bodies of all living beings, all the regions where people are born, all rebirth (all conditions of life), every one of these is beset with ‘ annoyance’, being inseparable from Pain ; and it is in view of this fact that the sages have tendered the advice contained in the Sutra ‘Pain is that which is connected with annoyance ’ (Si. 1-1-21); and the meaning of this is that all the aforesaid things should be looked upon as “Pain’.t Reasons for this view are put forward in the following Sitra.</p>
+<p>Answer—Pain has been defined as that which is connected with annoyance; by ‘annoyance’ here is meant the feeling of annoyance; and this according to the Siddhanta, includes, not only Pain and its causes, but Pleasure also. If this is duly realised, then there is no room for the question put by the Parvapaksin; but he has put the question in view of the primary meaning of the term ‘annoyance’, which is restricted to Pain only. —Parisuddhi.</p>
+<p>The sense of the Piirvapaksa has been thus expounded in the Tatparya:— “We admit that Pain is that which is connected with annoyance; but that which is experienced by every personality as Pleasure, that certainly could not be regarded as Pain; as this would be contrary to experience. As regards the Body and the Sense-organs etc.—if they are to be regarded as Pain because they are the Source of Pain, they may be regarded as ‘Pleasure’ also, as being the source of Pleasure. In fact the timidity involved in the idea of regarding everything as pain is likely to strike at the root of all worldly usage. Asa matter of fact, when aman eats meat, he removes all the bones and hence does not suffer the pain that might be due to the bones; similarly a wise man will enjoy Pleasuse only, taking care to avoid all that may be likely to bring pain.’’...It is in view of all this that the Parvapaksin has put the question.<sup id="fnref:p471-1"><a class="footnote-ref" href="#fn:p471-1">40</a></sup></p>
+<p>Satra 55</p>
+<p>The Birth of the Body etc., is only Pain ; because it is beset with Annoyances.</p>
+<p>The term ‘janma’ (in the Satra) stands for that which is produced i.e., the Body, the Sense-organs and so forth; and the ‘ utpatti’ of ‘ janma’ is the coming into existence of the Body etc., in their various forms. The ‘several annoyances’ arethe least, the medium, and the greatest ; the greatest ‘annoyance’ is of those in hell ; the medium is that of the lower animals; and the least is that of human beings ; of the divine beings, as of those who have got rid of all attachment, it is still less. When a person perceives that every condition of life is beset with annoyance, he becomes confirmed in his idea that Pleasure and its causes, in the shape of the Body, the sense-organs and cognitions are all to be regarded.as ‘ Pain’ ; and when he has come to look upon all these as ‘ pain’, he loses all attachment to all things of the world ; and after he has harboured this dis-attachment, all his longings for worldly things come to an end ; and his longings having come to an end, he becomes freed from all suffering, just as when one understands that by the contact of poison, milk becomes poison, he no longer seeks to obtain milk, and not obtaining it, does not suffer the pangs of death.</p>
+<p>The teaching that all things should be looked upon as ‘ Pain’ is not meant to be a denial of Pleasure ;—Why ?</p>
+<p>Sitra 56</p>
+<p>It is not so; Because Pleasure also is accomplished during intervals.*</p>
+<p>By the teaching that all things should be looked upon as ‘ Pain’, it is not meant that there is no such thing as ‘ Pleasure’ at all;—Why? Because Pleasure also is accomplished during<sup id="fnref:p472-1"><a class="footnote-ref" href="#fn:p472-1">41</a></sup> ances’, Pleasure is actually accomplished and experienced by all living beings ; and hence it cannot be denied entirely,</p>
+<p>Further,—</p>
+<p>Sitra 57</p>
+<p>There is no denial [of Pleasure] ; because [all that is meant is that] inasmuch as the Man experiencing pleasure is oppressed with the frailty of longing, there is no cessation of annoyance for him.</p>
+<p>The * non-denial’ (in the Sitra) is meant to be that of Pleasure—by the teaching that it should be looked upon as ‘Pain’; that such is the meaning of the Satra is clear from the context. ‘Longing’ —is wish, the eager desire for acquiring a thing; and the ‘frailty of this longing’ is as follows :—when the man experiences pleasure from a certain thing, he desires that thing, —and sometimes the desire is not fulfilled, or if fulfilled, it is fulfilled only in part, or is fulfilled in such formas is beset with obstacles ;—and from this ‘frailty of longing’ there arise various kinds of mental suffering ; so that the man experiencing pleasure, being oppressed with the frailty of longing, there is no cessation of annoyance for him ;—and it is because there is no cessation of annoyance that it has been taught that Pleasure should be looked upon as ‘ Pain’. It is for this reason that Birth is ‘pain’, and not because there is no pleasure at all. This is the idea that has been expressed in the following verses :—</p>
+<p>(1) ‘ For the man who desires a desirable thing, as soon as that desire is fulfilled, another desire quickly besets him.’</p>
+<p>(2) ‘Even though a man obtains the entire sea-girt Earth, along with all cows and horses, that seeker after wealth does not become satisfied with that wealth; what pleasure, then, can there be for one who desires wealth ?’</p>
+<p>Sitra 58</p>
+<p>Also because there are several kinds of Pain which people wrongly regard as pleasure ;—</p>
+<p>‘ we have the instruction that Pleasure should be regarded as Pain’ [these words complete the sentence of the Satra].</p>
+<p>The ordinary man, addicted to pleasure, regards Pleasure as the highest end of man, and feels that there is nothing better than Pleasure ; and hence when Pleasure has been attained, he feels happy and contended, feeling that all he had to attain had been attained ; and under the influence of illusion, he becomes attached to the Pleasure, as also to the things that bring about its accomplishment ; becoming so attached, he makes an attempt to obtain the pleasure ; and while he is trying for it, there come down upon him several kinds of Pain, in the form of birth, old age, disease, death, the contact of disagreeable things, separation from agreeable things, the non-fulfilment of desires and so forth; and yet all these several kinds of Pain he regards as ‘Pleasure’. In fact Pain is a necessary factor in Pleasure; without suffering some pain no pleasure can be obtained; hence as leading to Pleasure, this Pain is regarded by the man as Pleasure; and such a man, having his mind obsessed by this notion of ‘ Pleasure ’, never escapes from metempsychosis, which consists of a running series of births and deaths. And it is as an antidote of this notion of Pleasure that we have the teaching that all this should be looked upon as ‘ Pain’</p>
+<p>Birth has been called ‘pain’, because of its being beset with * pain ’, and not because there is no such thing as Pleasure.</p>
+<p>Objection :—‘ If that is so, then why is it not said simply (in Si. 55) that ‘ Birth is Pain’ ? When this simple expression might have been used, the fact of the Sitra having used the expression ‘ Birth is only pain’ shows that the idea meant to be conveyed is that there is no pleasure at all.”</p>
+<p>Answer :—What the emphatic term ‘ eva’, ‘only’, implies is that what is laid down is conducive to the cessation ef Birth. “How [does the particle serve the purpose of indicating the cessation of Birth ]?”’ What it means is that Birth is pain, not by its own nature, but by reason of its being beset with Pain; and so with Pleasure also [which is ‘Pain’ because it is intermingled with Pain, and not because there is no such thing as Pleasure]. This is what is meant by the words of the Sitra (55),—and not that in Birth there is only Pain (and no Pleasure at all).</p>
+<p>End of Section (13)</p>
+<p>SecTION (14)</p>
+<p>[Sitras 59-68]</p>
+<p>Examination of the Nature of Final Release</p>
+<p>After ‘ Pain’, ‘Release’ [has been mentioned and defined]. This Release is thus denied (by the Opponent)—</p>
+<p>Sitra 59</p>
+<p>Pirvapaksa</p>
+<p>“Since there is concatenation (a) of Debts, (b) of Aberrations and (c) of Activity,—there can be no Release’’—</p>
+<p>(a) On account of the concatenation of debts there can be no Release. The ‘debts’ are thus described (in the S’atapatha Brahmana, 1-7-2-1)—‘When the Brahmana is born, he is born with three debts: from the debt owing to the Risis he becomes freed by leading the life of the Religious Student ; from the debt owing to Divine Beings he is freed by the performance of sacrifices ; and from the debt owing to the Fathers he is freed by begetting children ’ ;—the “concatenation of these debts consists in the connection (presence) of acts connected with the debts’; that it is necessary throughout one’s life to perform these acts (towards the clearing of the debts) is thus mentioned (in the Veda)—'The sacrifices known as the Agnihotra and the Daréapirnamasa should go on till old age or death,—it is only by either old age or death that one becomes freed from the necessity of performing the said sacrifices’—So that the concatenation of these debts persisting (till the man’s old age or death), there is no time left for the performance of acts conducive to Release; hence it follows that there can be no Release.”</p>
+<p>“ (b) On account of the concatenation of Aberrations, there can be no Release. The man dies beset with aberrations [viz., Ignorance, Egoism, Affection, Hatred and Yearning for Life], and he is born beset with aberrations; and he is never found to be absolutely free from the concatenation of these aberrations [from which it follows that he can never be free from Births and Deaths ; i.e., there can be no Release].”</p>
+<p>“(¢) On account of the concatenation of Activity, there can be no Release. From birth till death, man is never found to be absolutely free from the ‘Operating of Speech, Mind and Body’. From this it follows that the assertion made (in Si. 1-1-2) to the effect that—‘there is a cessation of each member of the following series—Pain, Birth, Activity, Defect and Wrong Notion,—the cessation of that which follows bringing the annihilation of that which precedes it, and this ultimately leads to Release’,—is not true.”’</p>
+<p>Siddhanta</p>
+<p>Our answer to the above is as follows :—(A) Our answer to the argument, that “ since there is concatenation of Debts etc., etc. ’,—is that the term ‘Debt’ (in the texts quoted) stands for what is like debt.</p>
+<p>Sitra 60</p>
+<p>Inasmuch as the word cannot be taken in its primary signification, the statement must be taken as a description by means of a word used in its secondary (figurative) signification ; specially as it is only thus that the sense of condemnation and commendation is obtained.</p>
+<p>The word ‘rnaih’, (in the passage quoted from the S’atapatha Brahmana) is not used in its primary sense of debt; the word ‘debt’ can be used in its primary sense only in a case where one gives to another something that has to be repaid and another receives such a thing ; and this condition is not present in the case spoken of in the passage quoted ; hence it follows that—inasmuach as the word ‘debts’ cannot be taken in its primary signification, the statement must be taken as a description by means of ua word used in its secondary (figurative) signification ; the sense being that what are described are ‘like debts’. Such figurative descriptions are very common ; e.g., when the ‘young student’ is described as ‘Fire’; just as the word ‘Fire’ elsewhere used in one (the primary) sense is applied to the young student in another (figurative) sense,—so in the case in question, the word ‘ debt ’, elsewhere found used in the primary sense, is used in the passage quoted in a different sense. “ But why should there be a description by means of a word in the figurative sense ?’”’ Because it is only thus that the sense of condemnation and commendation is obtained ;—the meaning of the passage being that “‘ if a person fails to perform the acts referred to, he is condemned in the same manner as the debtor, not repaying his debts ; and if he does perform the acts, he is commended in the same manner as the debtor, repaying his debts; this is what is meant by the figurative description of the acts as ‘debts’.</p>
+<p>The word ‘jayamanah’, ‘when he is born’, is also used figuratively ; as otherwise (if the word were taken in its literal sense), the man would not be entitled to the performance of the acts mentioned ; what the phrase, ‘when the Brahmana is born’ means is ‘when the Brahmana enters the state of the Householder’ ,—this is what is meant by the man ‘being born’; (that such must be the sense is clear from the fact that) it is only when the Brahmana enters the state of the Householder that he becomes entitled tothe performance of the act mentioned; on merely being born from his mother’s womb (which is the primary meaning of ‘being born’) the Brahmana is not entitled to the performance of those acts ; as a matter of fact, when the child is just born from his mother’s womb he is not in a position to perform any acts; for only such persons are entitled to the performance of an act as (a) are desirous of acquiring the results following from that act and (b) are capable of performing it. (a) That to be entitled to the performance of an act it is necessary to have the desire for results calculated to follow from that act, is shown by the fact that the injunctions of the acts always speak of the presence of such desire; e.g., in the injunction ‘ one desiring heaven should offer the Agnihotra libations’; and (5) that to be so entitled one must be capable of performing the act is shown by the fact that it is only a person who is capable of doing an act that can do it ; since it is only a capable man that can do an act it follows that it is only a capable man that is entitled to the performance of that act ; as a matter of fact, it is only the capable man, and none other, who actually undertakes the performance of an act. Ifthe word ‘ born’ were taken in its primary sense (of coming out of the mother’s womb), then both these conditions would be absent in the child just born; at the time that the child is just born out of the mother’s womb, there is not present in it either the desire for the results following frem any act, or the capability to perform it. An assertion made in the Veda in no way differs from an assertion made in common parlance,—both being the work (utterance) of intelligent persons ; and in common parlance no one, even the most foolish, would ever address, to the newborn child, such injunctions as ‘Study the Veda’, ‘Perform sacrifices’, ‘Lead the life of the Religious Student’, and so forth; how then could a wise Sage, who says only what is true and faultless, and who is prompted to teach pupils, ever address such injunctions (to the new-born child) ? No dancer ever dances before blind men ; no singer sings to deaf persons. Then again, it is only the person who comprehends what is taught that can be the recipient of the teaching; i.e., he alone who comprehends what is taught, can have the teaching addressed to him; and certainly this condition is not present in the new-born infant. Further, the Brahmana-passage itself (quoted by the Pirvapaksin) speaks of acts that clearly indicate the state of the House-holder; as a matter of fact, the action that the passage speaks of is such as requires the presence of the wife, and as such is clearly indicative of the state of the Householder. From all this it follows that, what is meant by the term ‘born’ is one who has entered the state of the Householder.</p>
+<p>Further, the assertion (in the text quoted) in regard to old age and death (being the limit of the performance of the Agnihotra etc.) can be explained on the basis of the assumption that the acts continue to be performed till the ceasing of the man’s desire. That is, till the man’s desire for the results (accruing from the act) does not cease—does not come to end—he should continue to perform the act ;—it is in this sense that the assertion in regard to ‘old age and death’ would be applicable to the man. Further, what the passage—‘by old age is the man freed etc.’—means is that ‘when the man reaches the last quarter of his life, he enters the state of the Renunciate and thus becomes freed from the obligation of performing the sacrificial act ’ ; the term ‘old age’ standing for the last quarter of man’s life, when he enters the state of the Renunciate; it is in connection with the last quarter of man’s life that Renunciation has been enjoined. Ifthe term ‘old age’ meant absolutely decrepit senility, then the assertion—' by old age is man freed etc.’, would have no sense at all ;* it could not be taken to mean that ‘when the man is disabled (by decrepitude), he becomes freed from the obligation etc. ;’ as for the man who is himself unable to perform a sacrificial act, the Veda permits external aid; e.g., (a) ‘or the pupil might offer the libations, his services having been secured by the teaching of the Veda’, (b) ‘or the milk-offerer might offer the libations, his services having been secured by presents of wealth.’ Such being the case, the passage can either be taken as ‘descriptive’ of what has been enjoined in another text, or some other meaning (that of direct injunction of the acts for the new-born infant) may be arbitrarily assigned to it. And there can be no doubt that the most reasonable course is to take it as containing a ‘description’ of what has been enjoined elsewhere,t the most natural meaning of the passage being that ‘ when the Householder undertakes the performance of the sacrificial acts, he is as much under compulsion as a debtor.’ Then again, what form the direct objective of man’s effort are the means of accomplishing the desired result, and not the result itself ; and when the said means have been duly accomplished they lead to the accomplishment of the Result ; so that what has been enjoined previously (in some other passage) is the coming into existence of the means leading to the Result ; and the same is also spoken of subsequently (in passages occurring later than the passage in question); so that it must be the person connected with the said means that is referred to by the term ‘jayamana’, ‘being born’.§<sup id="fnref:p479-1"><a class="footnote-ref" href="#fn:p479-1">42</a></sup></p>
+<p>‘* But,” says the Opponent, “ there being no direct injunction (of Renunciation)—[the passage in question cannot be regarded as referring to the state of the Renunciate].”</p>
+<p>This, however, is not right ; as there is no direct injunction of the negation of it either [so that the fact cannot be urged one way or the other].</p>
+<p>“ The Brahmana-text directly enjoins the state of the Householder ; if there were other states also [such as that of the Renunciate], the Brahmana would have directly enjoined these also; so that, inasmuch as there is no direct injunction of these other states, we conclude that there is no other state.”</p>
+<p>There is no force in this, we reply ; as of the negation of such other states also there is no direct injunction ; we find no such direct injunction of the negation of other states as— there are no other states, that of the Householder being the only one state ’; hence, inasmuch as we do not meet with any direct injunction of the negation (of the state of the Renunciate), the argument put forward can have no force at all. Then again, the direct injunction (of the state of the Householder) in the passage in question is based upon the fact that it is that particular state that forms the subject-matter of the context ; just as we find in the case of the various sciences. In the case of the sciences it is found that the fact that each science directly lays down certain things only is due to those things alone being connected with its own subject-matter,—and not to there being no other things at all; similarly the fact that the passage lays down things connected with the state of the Housefolder only is due to this state forming its subject-matter, and not to there being no other states.</p>
+<p>Then again, we find verses and prose-texts speaking of Final Release ; as a matter of fact, we find several Rk verses and Brahmana-texts speaking of Fina] Release (along with the means of attaining it, and the four states, specially that of the Renunciate, fall under these), As instances of verses, we have the following:— (a) ‘ The sages, blessed with children and desiring wealth, fell into death (and rebirth) by performing actions ; other sages, who were endowed with wisdom, transcending beyond actions, attained immortality ’ ;—(b) ‘Neither by action, nor by progeny, nor by wealth,—but by renunciation, only—did they attain immortality ; that immortality which shines beyond Heaven, hidden in the cave (beyond ordinary cognitions, which the renunciates alone enter)’ (Taittiriya Aranyaka 10-10-3) ;—(c)‘ I know that Great Person, effulgent like the Sun, lying beyond Illusion ; by knowing Him alone does man transcend death, there is no other path for going beyond’ (Vajasaneyi Samhita 31-18) ; and as prose-texts we have the following :—(a) ‘ There are three stages of Dharma— Sacrifices, Study, and Charity; the first of these constitutes Austerity ; the second as the Religious Student residing in the house of the Teacher ; and the third is the same person putting himself under severe penance while residing in the Teacher’s house ; all these lead man to pure regions: it is only one who is firm in Brahman (i.e. the Renunciate) who reaches immortality’ ( Chandogya Upanisad, 2~22-1);—(b) ‘It is with a view to attain this region that Renunciates take to renunciation ’ (Brhadaranyaka Upanisad, 4-4-22) ; (c) ‘ They say that man is made up of desires ; as he desires so does he put forth efforts, and as he puts forth efforts, so does he act; and as he acts so does he become,’—having in this way described the process of metempsychosis determined by the performance of acts, the texts go on to lay down the real teaching thus— When the man with desires becomes free from desires, he becomes without desires, beyond desires, having all his desires fulfilled, his desires centred in the Self,—then his life-breaths do not go out, they become absorbed here and now, being Brahman, he attains Brahman itself.” (Brhadaranyaka Upanisad, 4-4-5 and 6)</p>
+<p>Thus then we find that the assertion that—‘‘ Since there is concatenation of debts, there can be no Release’’—is not right. There is yet another text— The four paths leading to the Divine Beings’ (Taittiriyasamhita 5-7-23)—which speaks of the four states ; and hence also it is not right to say that there is only one State (that of the Householder) laid down in the Veda [and that the state of the Renunciate is nowhere enjoined)</p>
+<p>As a matter of fact, the passage speaking of ‘ the Agnihotre and the Dars'apiirnamasa sacrifice continuing till old age and death’ must refer to the man that desires the results (following from those acts). ‘‘Why ?”</p>
+<p>Sitra 61</p>
+<p>Inasmuch as there is transportation (of the Fires) into the Soul, the Denial (of Release) cannot be right.</p>
+<p>It is laid down in the Veda that—‘Having offered the Prajapatya sacrifice, having offered the libation of all his belongings, and having transported the Fires into his Soul, the Brahmana should go out as a Renunciate’;—-and from this we learn that the ‘transportation of the Fires’ (which means the end of the A gnihotra) is only for the man who has risen above all desires for children, wealth and fame, and when his desire for the results (of the Agnihotra) also have entirely ceased. To this same end we have the following Brahmana-passage (Brhadaranyaka 4-5) :— ‘Yajfiavalkya, when going to undertake another austerity, said to Maitreyi as follows: Oh, dear one, I] am going to wander away from this place, I shall therefore make up an understanding between you and Katyayani; you have already had your instructions, O Maitreyi ! Immortality extends only so far ;—having said this Yajfiavalkya went away as a renunciate.’</p>
+<p>Sitra 62</p>
+<p>Inasmuch as the ‘collecting of sacrificial vessels’ could not be possible in their case, the Results mentioned cannot pertain to others (than Householders).</p>
+<p>If the performance of the acts till ‘old age and death’ were taken as referring to all men (Householders as well as Renunciates), then the after-death rites ending with the “collecting of the Sacrificial vessels ’ would also have to be performed for all men; and in that case there would be no point in the describing of the ‘rising above desires’, which we meet with in such passages as the following—‘:The ancient Brahmanas, great teachers and learned, do not desire offspring, their idea being—what shall we do with offspring, we for whom the Self is the whole world ?—it is these Brahmanas that, having risen above desire for sons, desire for wealth and desire for fame, live upon alms.’ (Brhadaranyaka— Upanisad, 3-5-1). Because for one who has ‘risen above desires (including also the desire for results accruing from the Agnihotra etc.) there can be no possibility of those rites that end with the ‘collecting of sacrificial vessels’. Specially because Results do not supply sufficient motive to all men to the same extent.</p>
+<p>Further, since we find four stages of life laid down in the Itihasas, the Puranas and the Dharmashastra scriptures, it is not right to hold (as the Pirvspaksin does) that there is only one stage (that of the Householder). It will not be right to regard the said scriptures as having no authority ; for the authoritative character of these is vouched for by authoritative texts ; as a matter of fact, the authoritative character of /tihasas and Puranas is vouched for by Brahmana-texts, which are entirely authotitative ; e.g., “The Atharvangirasas declared the Itihasas and Puranas ; and these Itihasas and Puranas constitute the fifth of the Vedas.’ (Chandogya Upanisad 3-4-2). For these reasons it is not right to say that the said Itihdsas and Puranas are not authoritative. As regards the Dharmasastra scriptures, if these had no authority, there would be an end to all business among living beings, which would put the whole world into confusion. Secondly, inasmuch as the “ seers’ and ‘speakers’ are the same, there is no reason why these scriptures should not be authoritative 3;asa matter of fact, the ‘seers’ and ‘speakers’ of the Itihasas, Puranas and Dharmasastra scriptures are the same as those of the Mantra and Brahmana texts (of the Veda). Thirdly, inasmuch as there is a restriction in regard to their subject-matter (the said scriptures must be authoritative); as a matter of fact, the authority of each scripture bears upon its own special subject-matter ; and the subject-matter of the Mantra and Brahmana texts is different from that of the Itihasas, Puranas and the DharmaSastra scriptures ; e.g., ‘sacrificial performance’ forms the subject-matter of the Mantra and Brahmana texts, the “doings of men’ that of Itihdsas and Purdnas, and the ‘regulation of men’s business’ that of the DharmaSastra scriptures, So that Since no single one of these regulates all the said subjects, every one of them must be regarded as authoritative in regard to its own:special subject ; just as every one of the sense-organs is an authoritative means of the cognition of its own special object of perception,</p>
+<p>As regards the second argument propounded by the Parvapaksin (in Si. 59) viz: “‘since there is no cessation of concatenation of the aberrations (there can be no Release),’’—our answer is as follows :—</p>
+<p>Satra 63</p>
+<p>Release is possible ; inasmuch as (we find that) there are no aberrations in the case of the man in deep sleep, who dreams no dreams.</p>
+<p>As a matter of fact, we find that when a man is in deep sleep and dreams no dreams, there is an end (for the time being) of all connection with attachment, as also of all connection with pleasure and pain. Exactly in the same way there could be an end of all these at Release also. In fact people who have realised the real nature of Brahman actually describe the condition of the ‘released’ Soul as similar to that of deep sleep.*</p>
+<p>As regards the third argument—viz., “because there is concatenation of Activity,’—our answer is as follows :—</p>
+<p>Sitra 64</p>
+<p>For the man whose aberrations have been destroyed, Activity does not lead to recrudescence.<sup id="fnref:p484-1"><a class="footnote-ref" href="#fn:p484-1">43</a></sup></p>
+<p>When Love, Hatred and Ignorance (which are the aberrations) have been destroyed, Activity does‘not lead to recrudescence; —‘Recrudescence’ stands for re-birth at the end of the previous birth ; and since this rebirth is always brought about by Desire,* —when all Desire has been destroyed, there is no further birth after the previous one has come to an end; and this is what is meant by ‘non-recrudescence’ ; and this is Release.</p>
+<p>“But this would mean that actions are fruitless.”</p>
+<p>Certainly not; for our doctrine does not deny the experiencing of the fruition of one’s acts. All that we say is that the previous birth having come to an end, there is no further birth, and we do not say that there is no experiencing of the fruits of one’s acts ; this comes about in the last birth (preceding Release) [so that there is no fruition left to be experienced].</p>
+<p>Sitra 65</p>
+<p>[Objection.]—‘‘ What has been just alleged is not possible as the concatenation of aberrations is innate (in man).”’</p>
+<p>[Says the Parvapaksin]—‘Cessation of the concatenation of aberrations is not possible ;—why ?—because the concatenation of aberrations is innate in man; as a matter of fact, the concatenation of aberrations is without beginning ; and what is beginningless can never be destroyed.”</p>
+<p>Tothe above objection some people (EkadeSi—Logicians) make the following reply</p>
+<p>Satra 66</p>
+<p>(A) ‘Just as there is evanescence of the negation of things prior to their coming into existence,—so there can be evanescence of innate things also.’</p>
+<p>‘The negation or absence of things, prior to their coming into existence, has had no beginning ; and yet it is set aside by</p>
+<p>* The reading ATMSEHIA does not fit in with TATA. In the Vértika we find the expression 79 TMTHNIA ; so that we prefer to read the Bhasya also as V4 GMITFNAAY ; and to take Tat as referring to qe. the existence of the things when they are produced :—and in the same manner the concatenation of the aberrations also, though without beginning, may be liable to be set aside.’</p>
+<p>Sitra 67</p>
+<p>(B) ‘Orit may be like the evanescence of the dark colour of the Atom.’</p>
+<p>Others again offer the following answer to the objection (urged in Si. 65) :—</p>
+<p>‘The dark colour of the Atom (of Earth) is beginningless, and yet it is destroyed by contact with fire ; similarly the concatenation of aberrations [though beginningless, could be destroyed ]’.</p>
+<p>(A) Asamatter of fact, ‘ eternality’ and ‘ evanescence’ are properties of existent things; so they can be predicated directly of positive entities only ; to negative entities they can be attributed only indirectly (or figuratively). [So that it is not right to cite the case of the negation of things, as the EkadeSin has done in Sa. 65]. (B) Then, as regards the ‘dark colour of the Atom’ (cited by the second EkadeSin in Si. 66), there is nothing to prove that it is without beginning,* and hence it is not right to put that forward as an instance. Nor is there anything to prove that a thing not liable to production is evanescent.</p>
+<p>The real answer to the argument of the Pirvapaksin (put forward in Su. 65) is as follows :—</p>
+<p>Satra 68</p>
+<p>What has been alleged by the Opponent cannot be right; also because (a) desire and the rest have their source in misapprehension.<sup id="fnref:p486-1"><a class="footnote-ref" href="#fn:p486-1">44</a></sup><sup id="fnref:p486-2"><a class="footnote-ref" href="#fn:p486-2">45</a></sup></p>
+<p>The particle ‘ca’, ‘ also’, has a cumulative force, including the following two reasons also—(b) because Desire and the rest are due to action, and (c) because Desire and the rest are due to one another.</p>
+<p>(a) Asamatter of fact, Desire, Hatred and Illusion proceed from such wrong cognitions (respectively) as the actual delighters, annoyers and deluders of men. (6) Action also is what brings about the bodies of living beings, and gives rise to Desire, Hatred and Illusion, within well-defined limits; that it is so we gather from the fact that there is a limitation in regard to these; e.g. a certain animal-body is found to abound in Desire, while another abounds in Illusion. (c) Lastly, the appearance of Desire etc. is due to one another ; that is, it is the man under illusion who desires things; it is the man under illusion who is moved by hatred ; the man under the influence of desire falls into illusion ; and the man under the influence of hatred falls into illusion.</p>
+<p>All misapprehensions cease to appear as soon as True Knowledge appears ; and inasmuch as on the cessation of the cause, the effect cannot appear, there is absolute non-appearance of Desire etc. (on the disappearance of Misapprehensions, which are the source of Desite etc.).</p>
+<p>Further, the assertion that “the concatenation of aberrations is beginningless ’? has no point at all. As all things related to the Soul,—e. g., the Body, the Sense-organs etc. etc.—are such as proceed in a beginningless series, and there is not a single individual of this series that is produced without another individual having gone before it; with the sole exception of True Knowledge (which is produced once and once only for a Soul) ; but our doctrine (that Desire etc. are destroyed) does not imply the assumption that ‘things not liable to be produced are liable to destruction ’ [as the individual Desire etc. whose destruction we postulate are not without beginning; the beginninglessness of the series does not simply the beginninglessness of each individual constituting the series; e. g., one series of Bodies for each Soul is beginningless, yet each individual Body has a beginning]. As soon as misapprehensions have been dispelled by True Knowledge,‘ Action’ also, which is what brings about the Body of each living body, ceases to be a productive of Desire etc., though it continues to bring about (for some time) the experiencing of pleasure and pain.</p>
+<p>End of Section (14)</p>
+<p><em>Scan pages 429–487 of the <a href="https://archive.org/details/dli.ernet.2851">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p429-1">
+<p>‘objects of cognition’ mentioned in Si. 1-1-9; these six—Soul, Body, Sense-organs, Things perceived, Apprehension and Mind—being the causes of the remaining six—Activity, Defect, Re-birth, Fruition, Pain and Release; these are the effects of the former six. [This is what constitutes the connection between Discourses [II and 1V.] Inthe First Daily Lesson we have the examination of the six ‘objects’; and in the Second we have the Examination of the Highest Cognition, the Right Knowledge, (that leads directly to Release).—Partsuddhi.</p>
+<p>Vardhamana adds—Another connection between the end of Adhyaya [Skt.] and the ‘beginning of Adhyaya IV, consists in the fact that among the Objects mentioned in Si. 1-1-9, it is ‘Activity’ whose mention follows that of ‘Mind’; hence it is only natural that the ‘examination’ also of Activity should follow that of Mind.</p>
+<p>Vardhamana raises a further question—According to the rule laid down by the Bhdsya, the ‘examination’ of a subject mu:t be preceded by its ‘mention’ and ‘definition’; and as ‘Right Knowledge’ has nowhere been mentioned, there can be no justification for its examination in the second Daily Lesson of Adh. IV. The answer is that ‘Right-Cognition’ has been actually mentioned in Sa. 1-1-1, where it is mentioned as leading to the Highest Good of Man; and further, to justify an ‘examination’, it is not necessary to directly mention a subject; for we find the Sutras examining several subjects that are connected only remotely with the subjects mentioned. Another question that arises is—since Right Knowledge is the precursor of Release, it should have been dealt with beforehand. The answer to this is that a full account of Right Knowledge demands a previous account of the objects of that knowledge ; it is for this reason that Right Knowledge has been dealt with after all other subjects have been dealt with.</p>
+<p>408&#160;<a class="footnote-backref" href="#fnref:p429-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p430-1">
+<p>Activity has been defined under Sia. 1-1-17 as the ‘Operation of Speech, of Mind and of Body’; and this may be regarded as its ‘examination’ also.</p>
+<p>These words—‘so has it been examined’—are, according to the Bhasya, to be supplied to complete the Sitra. Vigvanatha has taken exception to this: —‘‘It is not right to supply these words to the Satra ; for if this is done then the word ‘tatha’, ‘so’, required as the necessary correlation to ‘yatha’, ‘as’, of the Siitra (1), having already been thus supplied, there would be no syntactical connection between Sitras (1) and (2). Hence the right way to construe is to take both Sutras together, the meaning being—‘just as Activity is as has been defined, so is Defect also as it has been defined’ ’’.</p>
+<p>This construction is perhaps better; but there is no point in the criticism of the Bhasya-interpretation ; for there is nothing wrong in construing the single ‘yatha’ of Sa. (1) with two ‘tathds’—one supplied by the Bhasya and the other occurring in Sa. (2).&#160;<a class="footnote-backref" href="#fnref:p430-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p430-2">
+<p>The right reading ‘pravartante’ is supplied by Puri Ms. B.</p>
+<p>[Skt.] Defects are due to the contemplation of desirable and undesirable things ; hence like Apprehension they must be qualities of the Soul; being qualities of the Soul they must proceed on lines similar to Activity, which is the product of the Soul’s quality, Effort. Hence the examination of ‘Defects’ becomes included in that of ‘Activity.’—Tatparya.&#160;<a class="footnote-backref" href="#fnref:p430-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p431-1">
+<p>WVardhamana remarks—Sitra 2 having dealt with Defects, it would appear reasonable to regard;Sitra 3 et seq as continuing the same section. So that the proper arrangement would be to put Sit. (1) alone under Section I, dealing with ‘Activity’, and Sitras 2 to 9 under Section II dealing with Defects. But to this arrangement there would be the objection that only one Sitra, the first, would form a ‘Section’ which is not right; as a ‘Section’ must consist of several Satras. Hence the best explanation is that under Section I we have the treatment of ‘Defects’ only in a general way, and that too, as a side-issue, as something connected with Activity ; while under Section II we have the detailed treatment of ‘Defects’.&#160;<a class="footnote-backref" href="#fnref:p431-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p433-1">
+<p>Because the term ‘papiyan’ is in the comparative degree, it follows that what is meant is that, as between Illusion and Desire, and Illusion and Hatred, Illusion is the ‘worser evil’.</p>
+<p>t What is spoken of ‘Sankalpa’, ‘Notions’ is the remembrance, under Tilusion, of a certain thing as bringing pleasure, and that of another thing, as bringing pain—Tatparya.,&#160;<a class="footnote-backref" href="#fnref:p433-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p434-1">
+<p>The doubt in regard to ‘Rebirth’ is as to its belonging to the Soul, or to Apprehension, or to the Body—says the Tdatparya. To this form of Doubt, the objection is raised in Vardhamana’s ‘Prakasa’ that, it having been already determined under Sa. 1-1-19 that Rebirth is of the Soul, there can be no room for such a doubt. The answer given is that from the definition provided under Si. 1-1-19, ‘Rebirth’ appears to consist in death and birth ; hence the further question naturally arises—‘How can death and birth belong to the Soul, which, being eternal, cannot die or be born ?’? And the most fitting occasion for dealing with this question is that when the ‘examination’ of ‘Rebirth’ is taken up. Vardhamana also suggests another answer as offered by ‘others’ :—The Pirvapaksin imposes upon the Naiydyika the view that ‘Rebirth’ consists of ‘destruction and production’, and then raises the doubt and the objection against the view that ‘Rebirth’ belongs to the Soul; and instead of urging the objection in this form, the Parvapaksin (in the Bhdsya) starts off with the Naiydyika view that Rebirth is something belonging to the Soul, and then goes on to say that such Rebirth is not possible ; as it is not possible for any such thing to belong to the Soul.&#160;<a class="footnote-backref" href="#fnref:p434-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p435-1">
+<p>Thus ‘Rebirth,’ is impossible under the theory of the Naiydyika; though it is quite compatible with the theory of the Bauddha, according to whom all these are evanescent, undergoing destruction every moment.&#160;<a class="footnote-backref" href="#fnref:p435-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p435-2">
+<p>The entity that does the act'is destroyed immediately afterwards; the entity that is subsequently born, at the time when the fruit of the said act appears, is a totally different being; so that while the latter is saddled&#160;<a class="footnote-backref" href="#fnref:p435-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p436-1">
+<p>According to the Naiydyika, on the other hand, the real Being, Soul, being everlasting, persists from life to life ; and its birth and death consist respectively, in its becoming connected, and disconnected, with a Body. a set of Sense-organs, Intellect and Sensation.&#160;<a class="footnote-backref" href="#fnref:p436-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p436-2">
+<p>It is not easy to perceive the connection of this question with ‘Rebirth’, the subject-matter of the Section. The ‘production’ questioned about now, is the coming into existence of material objects; and the only connection possible would be that, the Bhdsya having declared that ‘Rebirth’ does not consist of ‘destruction and production’, it becomes necessary to determine the exact nature of ‘production’, and then to show that it is not possible for the non-material substance Soul; and hence in the term&#160;<a class="footnote-backref" href="#fnref:p436-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p436-3">
+<p>pretyabhdva’, ‘Rebirth’, ‘bhdva’, ‘birth’ cannot mean ‘production’.</p>
+<p>Visvanatha takes it as introduced for the purpose of bringing forward the various theories in regard to the ‘production’ of the Body.</p>
+<p>[Skt.] The term ‘vyakta’ stands, according to the Vartika, for that which is endowed with the conditions of perceptibility, i. anything endowed with ‘such perceptible qualities as Colour and the rest. Hence the word ‘uyaktat’ ‘takes in the Atoms also, which are endowed with the qualities of Colour etc.&#160;<a class="footnote-backref" href="#fnref:p436-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p438-1">
+<p>The Parisuddhi calls Sections 4-11 ‘Aupodghatika’, ‘Introductory’, or (more correctly) ‘Supplementary’, to the Section putting forward the theory that ‘perceptible things are produced out of perceptible things’.</p>
+<p>It is interesting to note that the purely theistic doctrine of God having created the world has been put by Gautama among these ‘views’ held apparently by other people. It is in view of this that the Vdrtika has remarked that the Author of the Sitra has put forward these various views of doctrines here ;—‘some of these are set forth for being criticised, and others are put up as accepted’. The Tdtparya, the Parisuddhi and the Prakasa however do not admit this view. (See below, Note on Sec. 5.)&#160;<a class="footnote-backref" href="#fnref:p438-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p438-2">
+<p>Whenever an object is produced, its production is always preceded by the destruction of its materia] cause. Hence every object has for its cause this Destruction, and Destruction is a form of negation.</p>
+<p>N. B. 27&#160;<a class="footnote-backref" href="#fnref:p438-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p439-1">
+<p>The Vartika reads €Utaz which gives ‘better sense.&#160;<a class="footnote-backref" href="#fnref:p439-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p440-1">
+<p>If the ‘destruction of the seed’ were the cause of the birth of the sprout,—then, how is it that we find no sprout appearing when the seed is broken up into pieces by the hammer, and the disruptured component pieces do not form another composite ? And how is it that the sprout appears only when the disruption of the seed is followed by a fresh composite formed out of its disjointed component pieces ? These facts clearly show that the birth of the sprout does not arise out of the ‘destruction’ of the seed —Tatparya. "&#160;<a class="footnote-backref" href="#fnref:p440-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p441-1">
+<p>Because, says the Tdtparya, unless the seed is there, the component particles of the seed cannot be there.&#160;<a class="footnote-backref" href="#fnref:p441-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p441-2">
+<p>In regard to this Section there is a difference among Commentators. According to the Bhasya, the Vartika and Vigvanatha, it is meant to propound the Naiyayika Siddhanta that the Universe has been created by God; and in accordance with this view, Sa. 19 puts forward the final Siddhdnta. Sa. 20 puts forward an objection against the Siddhanta sand Si. 21 answers that objection from the stand-point of the Siddhdnta. It is this interpretation that we have adopted in the translation.</p>
+<p>In view, perhaps, of the fact that such an interpretation of the Section is inconsistent with the introductory assertion of the previous Bhdsya— ‘we now proceed to show up the views’ of philosophers’,—the Tdtparya, followed by the Parisuddhi and Prakasa, has taken it as representing the criticism of the Vedanta doctrine that ‘“‘God is the constituent cause of the Universe.’’ By this interpretation Si 19 represents the Vedanta view, Sa. 20 shows the untenability of that view, and Sa. 21 puts forward the final Nyaya-Siddhanta that God is the creator, the operative cause, not the constituent cause, of the Universe.</p>
+<p>There is also a wider issue involved in this Section. The Commentators are agreed that the Siddhanta view here put forward is that God is the Creator of the Universe. Now the question arises—How is it that this cardinal doctrine of the system has been inserted by Gautama as a side-issue ? He has put it forward only among ‘‘certain philosophical doctrines’’, and not as the true doctrine. Nor is it easy to reconcile the doctrine of God being the Creator with the view that there is no such thing as ‘beginning of&#160;<a class="footnote-backref" href="#fnref:p441-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p442-1">
+<p>According to the Tatparya this Sitra presents the Veddnta view that God is the constituent cause of the world ; the Parisuddhi remarks that though the Sidtra has used the general term ‘cause’, yet it is clear from the context that the constituent ‘cause’ is meant. Vardhamdna—‘From this Purvapaksa Sutra it is clear that the purpose of the Section is to refute the Vedantatheory.’ In support of this view is also the fact that the preceding section also has dealt with the question of the constituent cause of the world.</p>
+<p>. The Vedanta doctrine is thus stated by the Tatparya—‘‘The phenomenal world may not have come out of the Void; it can certainly be produced out of Brahman, which becomes modified into the several names and forms [i.e. objects and their qualities, says Vardham4na], exactly in the same manner as the clay is modified into the Jar etc.; or (according to other Vedantins) Brahman, through the limitations cast by the beginning- ‘less Nescience, appears in the form of the several phenomenal substances, just as the face appears in several forms, through the limitations of the substances in which it becomes reflected. It is this Brahman that is meant by the term ‘Ivara’, in the Satra; this term connoting the powers of re. flection and action, both of which are present in Brahman alone; and not in Negation, or in Primordial Matter, or in Atoms. Man himself does not possess these powers. But if Man were the ordainer of the World, and had the necessary properties of omniscience and omnipotence, then he could never undertake an action that would turn out to be futile, fruitless. And inasmuch as we do find the actions of Men turning out fruitless, we conclude that God,—i.e. Brahman—is the Cause of the World. Sia. (19)”&#160;<a class="footnote-backref" href="#fnref:p442-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p443-1">
+<p>According to the Bhdsya this Sitra is an objection urged by the Parvapaksin, against the Nyaya doctrine stated in Si. 19. According to the Tatparya, it is an objection urged by the Siddhantin Naiydayika, against the Vedanta doctrine stated in Sa. 19. In pursuance of this interpretation, the Tatparya introduces this Si. 20 as follows:—It puts forth arguments against the Vedanta theory of things evolving or modifying out of Brahman, and concludes with the assertion that it is not right to hold that Brahman evolves or modifies into the endless phenomenal substances, and aS such is the constituent cause of things ; though it may be that Brahman or God is the operative cause of things ;—and then it goes on to say that in connection with the view that God is the operative cause of things, it might be held that in creating the world, God is not influenced by any other force ;—and it is with a.view to guard against this view that we have Si. 20, which shows that God is influenced by the actions of men.</p>
+<p>It may be noted that the roundabout manner in which the Tatparya has got to fit in the Siitra to its own interpretation shows that it is, perhaps, not what the Sitras really mean ; that is, the Sutras have no bearing upon the Vedanta theory at all.&#160;<a class="footnote-backref" href="#fnref:p443-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p443-2">
+<p>The Tatparya, in pursuance of its own interpretation, remarks :— ‘Having rejected the two theories—(1) that the World is evolved out of Brahman, and (2) that God, independent of all other forces, is the Creator of the world,—the author of the Sidtra now puts forward his own final Siddhanta.’.</p>
+<p>According to the Bhdsya, this Sitra is only the Naiydyika’s answer to the objection urged in Sa. 20; the sense being that—‘inasmuch as Man’s efforts are influenced by God, what has been urged in Si. 20, against the view that God is the operative cause of the world, is not a valid reason.’</p>
+<p>The Nydya-Siddhanta is thus expounded by the Tatparya :—The World has the Atoms for its constituent cause ; and its operative cause is God as influenced by Men’s acts ; and these acts also have God for their operative cause ; nor is there any incongruity in this; since even though the carpenter is helped and influenced by the axe, yet the axe also is made by him. The reason put forward in Si. 20 has no force against the view that the world is the work of God as helped by Men’s acts, though it is an effective argument against the view that in creating the world, God does not require the help of anything outside Himself. . . ; 1&#160;<a class="footnote-backref" href="#fnref:p443-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p444-1">
+<p>Though God differs from other Souls in the point of His Cognition etc. being eternal, while those of others are evanescent, yet He must be classed under the same category ; since, like other Souls, He also is indicated by Buddhi etc. : . ’ Puri Ms. B. It is clear that what the Pirvapakgin denies in the present Siitra is the Nyadya-theory of God being the operative cause of the world; the Satra distinctly mentions the ‘nimitta’, and the Bhdsya makes it still clearer by&#160;<a class="footnote-backref" href="#fnref:p444-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p447-1">
+<p>The causes, out of which the things of the world are produced,—do they consist of all evanescent things ; or of all eternal things; or of some eternal and some evanescent things ? "his is what is going to be considered now. If the first two alternatives are true, then there can be no ‘Rebirth’, such as the Naiydyika postulates. Hence it becomes necessary to refute them ; and the present Section proceeds to refute the first of the three alternatives. The position controverted here is not the same as that in which all things are held to be momentary ; because the Pirvapaksin here admits some sort of continuity of existence of things and as such differs from the thorough-going Ksanabhangavadin Nihilist—Parisuddhi.</p>
+<p>V ardhamdna, in view of what he has said in connection with the preceding Section, says—‘l'hough what has been proved in the foregoing Section is that the things of the world have an operative cause, yet what the present Section, takes up is the question of eternality or evanescence of all three kinds of cause, because in a general way what has been said in proof of the Operative cause is applicable to the constituent and non-constituent causes also The precise Doubt or question to be dealt with in the present Section iswhether or not cognisability is invariably concomitant with evanescence.</p>
+<p>Visvanatha says—If all things are evanescent, the Soul also should be evanescent ; hence it becomes necessary to controvert that view.&#160;<a class="footnote-backref" href="#fnref:p447-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p448-1">
+<p>The Viz. edition reads qifaae ; the Vartika (Bib. Ind. edition) and the Tatparya read 4 aa ; we have adopted the latter, as being more in keeping with the sense of the sentence as a whole. With the former reading the sentence would mean—‘that which is liable to be destroyed is never not destroyed.’ ‘I'hough this will give some sort of sense, yet it would not be in keeping with the rest of the passage. The Tétparya construes the Bhdsya to mean—‘things are non-existent after destruction ; hence liability to production and destruction proves that things exist only for some time, that is, they are evanescent.’&#160;<a class="footnote-backref" href="#fnref:p448-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p449-1">
+<p>If all things are eternal, there can be no Re-birth, as Re-birth presupposes the destruction of the Body. Hence itis necessary to controvert this view.&#160;<a class="footnote-backref" href="#fnref:p449-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p450-1">
+<p>Things composed of elemental substances are not the same as the elemental substances themselves ; the Bull and the Jar for instance are not the same as the subtle Atoms; for if they were so, they would be as imperceptible as the Atoms are. And since we actually perceive the cause of production and destruction of such things as the Bull and the Jar, these cannot be eternal, even though the elemental substances may be so.—&#160;<a class="footnote-backref" href="#fnref:p450-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p450-2">
+<p>Elemental substances are eternal ;—the Bull and the Jar are not anything different from Elemental substances ;—hence eternality cannot be denied of the Bull and the Jar..&#160;<a class="footnote-backref" href="#fnref:p450-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p451-1">
+<p>The fact of the Bull'and the Jar having the characteristics of ‘Elemental Substances is due to their being the products of those substances, and not to their being the same as those substances. Hence the said fact: cannot prove the eternality of the Bull and the Jar,.&#160;<a class="footnote-backref" href="#fnref:p451-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p453-1">
+<p>The Tatparya calls this doctrine ‘Svdyambhuvdndmmatam’ ; does it mean the ‘Saiva’ system ? The doctrine is thus summed up in the Tatparya —‘'The modification undergone by Substances is of three kinds: (1) modification of properties, (2) modification of condition, and (3) modification of age. E.g. (1) the original subtance Gold in lump becomes modified into the ear-ring, and here we have the modification of the property (shape) of the gold ; (2) when the ear-ring is broken up and made into the bracelet, we have the modification of condition, i.e., the ear-ring has renounced its present and reverted to the past condition, and the bracelet has removed its future and reverted to the present condition ; and (3) in the beginning the bracelet is new, young, and in time it becomes old ; so that here we have the modification of age. [The original gold remains constant all the time].’’&#160;<a class="footnote-backref" href="#fnref:p453-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p460-1">
+<p>This, according to the Vartika, explains how we have the negation expressed in the statement, ‘the Bull is not-horse’.&#160;<a class="footnote-backref" href="#fnref:p460-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p460-2">
+<p>This is an obscure passage ; the obscurity being due to wrong readings. From what follows in the next sentence it is clear that the passage should read as follows—-SeFfartH Aaa -BeA Tifsarae ay [Skt.] SASS [Skt.] FAT A Aieag Hos aeurttte</p>
+<p>[Skt.] Satish Chandra Vidyadbhisana reads in this Sitra a reference to the Madhyamika-Sitra.&#160;<a class="footnote-backref" href="#fnref:p460-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p462-1">
+<p>this relativity leads us to the judgment that the former is ‘longer’ than the latter, or that the latter is ‘shorter’ than the former.&#160;<a class="footnote-backref" href="#fnref:p462-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p462-2">
+<p>‘These views are criticised, because they-limit all things within one particular number :—According to (I) there is only one thing, according to (II) there are two things, and so forth.</p>
+<p>The Parisuddhi remarks—The question arises—Why should those views be criticised which are not incompatible with the Nydya view of things being the conglomeration or composite of several component particles ? But the fact of the matter is that those theories limit things within one definite number only: e.g., ‘There are only two things’, and two only,—then, inasmuch as those two would be everlasting, there would be no explanation of the fact that they bring about their effects only occasionally ; under this theory the appearance of effects should be un. ceasing. Similarly with the other views.</p>
+<p>The Tatparya offers the following explanations of the two views men. tioned in the Bhdsya :—</p>
+<p>(1) The entire phenomenon of the world is nothing apart from the Light of Consciousness ; everything is an emanation from this Light. There is no difference among cognitions, nor between the cognised object and its cognition ; as everything is a manifestation of Consciousness, which is&#160;<a class="footnote-backref" href="#fnref:p462-2" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-1">
+<p>If there were such a thing as the part of what is to be proved, then this would mean that there is no absolute limitation of the number of things to one only. When it is stated that ‘‘all things are one’’, nothing is left out; so that there is nothing that is not included in the Proposition which could be the proof of that proposition.&#160;<a class="footnote-backref" href="#fnref:p464-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-1">
+<p>Says the Parisuddhi—lIt is not possible that there should be any such doubt regarding Fruition in general, as to whether it appears immediately after the act, or after the lapse of some time ; for so far as the acts of cooking, etc., are concerned, it is already ascertained that their fruition is immediate ; and in regard to the acts of Agnihotra, etc., also, it is already known that their fruition comes only after the lapse of some time. But what gives rise to the doubt is the very fact of the Agnihotra, etc., being actions, involving the effort of an intelligent agent ; and inasmuch as it is found that the activities of intelligent beings are of both kinds—some having their fruition immediately and others after the lapse of time, there is nothing to show for certain to which of the two classes the action of Agnihotra belongs.</p>
+<p>t This Sutra is not found in the Nydyasichinibandha ; and the Tatparya calls it ‘Bhdsya’. Visvanatha treats it as ‘Sitra’, and it is found inthe Puri ‘Sitra’ Ms. as also in Sitra Mss. C. and D.</p>
+<p>The Siddhanta embodied in the Sitra is in answer to the Piurvapaksa that it is not necessary to assume any invisible superphysical results for Agnihotra, etc., since we find them bringing about the immediate result in the shape of Fame, etc.—Visvandatha.&#160;<a class="footnote-backref" href="#fnref:p465-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p466-1">
+<p>Puri Ms. B. reads OTAT@HTATA, which would mean that—‘in the case of the actions done by men still in the meshes of ignorance’. But in view of what follows later on in the Bhasya, the reading of the Viz. text is better. that same thing.”’&#160;<a class="footnote-backref" href="#fnref:p466-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p467-1">
+<p>The question going to be discussed now is whether the Fruition or Result of Acts is something that, prior to its being brought about, was—(1) already existent, or (2) non-existent, or (3) both existent and non-existent, or (4) neither existent nor non-existent. The Pirvapaksa propounded in the Sitra is that no one of these alternatives is possible, hence there can be no such thing as the ‘fruition’ of actions.—Tatparya.</p>
+<p>The fourth of these alternatives is found in the Vartika, not in the Sutra or in the Bhdsya. In this Satra also Dr. Satish Chandra Vidyabhisana finds a reference to the Madhyamikd-S iitras.</p>
+<p>t+ The very fact that it is only out of Clay that the Jar is produced, clearly shows that the Jar already exists in the Clay. Cf. Sankhyakarika, 9— ‘Upddanagrahanat.’&#160;<a class="footnote-backref" href="#fnref:p467-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p468-1">
+<p>Ifa thing is existent, even prior to being produced, it means that it is eternal ; and if it is eternal, there can be production or destruction of it.&#160;<a class="footnote-backref" href="#fnref:p468-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p469-1">
+<p>The very conception that a thing is produced only out of a certain cause proves that before being produced that thing must be non-existent. The weaver takes up the yarns with the idea—‘the Cloth shall be produced out of this’ and not that ‘the Cloth is here already ’; for in the latter case, why should he put forth any effort to bring into existence the Cloth which already exists ?</p>
+<p>t ‘Heaven’, which is the result of sacrificial acts, is only a form of Happiness ; and Happiness subsists in the Soul, not in the Body; and Soul remains the same through the several lives.&#160;<a class="footnote-backref" href="#fnref:p469-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p470-1">
+<p>Question—‘‘What is it that has to be examined in the present section ? No one denies that there is such a thing as Pain; nor is there any doubt as to its being a thing to be got rid of ; it might be useful to examine whether it is eternal or not; but it has already been established, in course of our refutation of the doctrine that all things are eternal; what causes pain is also well known to be such things as the serpent, the thorn and so forth; Activity has been fully examined, as also its Effects, in the form of Birth etc. ; and how the cessation of the cause leads to the cessation of its effects has been shown under Si. 1-1-2. What then has remained uninvestigated, for the sake of which the present section has been taken up ?’’</p>
+<p>N. B. 29&#160;<a class="footnote-backref" href="#fnref:p470-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p471-1">
+<p>The Tatparya explains the expression ‘utpattisthandni’ as the regions for the acquiring of things which bring pleasure and pain.</p>
+<p>+t If it were possible to obtain pleasure unmixed with pain, no intelligent person would ever seek to get rid of it: as a matter of fact, however, no such unalloyed pleasure is ever met with; hence what the Siddhdanta means ‘is not the total denial of all Pleasure, but that all Pleasure should be looked upon as Pain.’—Tatparya. intervals ; that is, as a matter of fact, in the intervals of ‘annoy-&#160;<a class="footnote-backref" href="#fnref:p471-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p472-1">
+<p>QGAUTIrAUS is the reading of the Nydyasicinibandha, of the Sitra-Mss. C. and D. as also in Visvanatha’s Vrtti.&#160;<a class="footnote-backref" href="#fnref:p472-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p479-1">
+<p>Because when the man has reached the state of senility, or has died, he actually becomes freed from all obligations.</p>
+<p>t The passage itself does not contain a single injunctive word. Even so there might have been some justification for regarding it as an injunction if we had found no other Vedic text containing the necessary injunction of the Agnihotra etc. Asa matter of fact, however, there are hundreds of such texts. There can, therefore, be no justification for assuming the passage in question to be injunctive.—Tatparya.</p>
+<p>[Skt.] This anticipates the following argument of the Opponent—‘‘The new-born infant may not have the capacity of discerning the result, and of knowing and attempting to obtain, the means leading to that result. But it certainly has the capacity of bringing upon itself the results of acts: if the child does an act, however unconsciously of its being the means of a particular result, the merit or demerit accruing from that act will certainly accrue to the soul of the infant. So that there can be nothing incongruous in the acts being enjoined for the new-born child.’’ The sense of the reply is thus explained in the Tdtparya:—The direct objective of man’s effort cannot be the Result ; what the man tries to obtain, in the first instance, is the means that leads to that Result; and certainly the new-born child can have no idea of what is the means leading toa Result. Hence no injunction could have any effect upon it. For this reason the only right course is to take the word ‘born’ in the figurative sense, as explained above.&#160;<a class="footnote-backref" href="#fnref:p479-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p484-1">
+<p>The only difference being that while during deep sleep, the tendency of aberrations is present—[by virtue of which the man becomes beset with them on waking].—at Release there is no such tendency left; [so that there is no chance of the Released man being re-beset with aberrations.]—T@tparya.&#160;<a class="footnote-backref" href="#fnref:p484-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p486-1">
+<p>On the other hand, we have the following argument to prove that the dark colour of the Atom is not without beginning :—‘The dark colour of the Atom is a product, because it is a Colour of the Earth, just like its red colour.’—Tdtparya.&#160;<a class="footnote-backref" href="#fnref:p486-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p486-2">
+<p>On the exact meaning of the term ‘sankalpa’ in the present context, the Tatparya says :—Though it is the wish for a cognised thing that is generally called ‘sankalpa’, yet here we have to take it as referring to the cognition that is the precursor of the wish ; hence it should be taken here as standing for wrong cognition, misapprehension.</p>
+<p>N. B. 30&#160;<a class="footnote-backref" href="#fnref:p486-2" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="discourse-iii-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. DISCOURSE III (2)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. DISCOURSE III (2)
+</div>
+</div>
+</a>
+<a href="discourse-iv-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. DISCOURSE IV (2)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. DISCOURSE IV (2)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
