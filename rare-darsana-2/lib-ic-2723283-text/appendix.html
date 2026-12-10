@@ -1,0 +1,834 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-2723283-text/appendix.html">
+<link rel="prev" href="concluding-considerations.html">
+<link rel="next" href="index-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=32fef3d917"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>APPENDIX - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendix_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Suttee: a Historical and Philosophical Enquiry into the Hindu Rite of Widow-Burring (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="three-eastern-plays.html" class="md-nav__link">
+<span class="md-ellipsis">
+Three Eastern Plays
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="suttee.html" class="md-nav__link">
+<span class="md-ellipsis">
+SUTTEE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+ILLUSTRATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="origin-of-suttee.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ORIGIN OF SUTTEE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-iiiiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTERS III–IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-vivii.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTERS VI–VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="concluding-considerations.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CONCLUDING CONSIDERATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="appendix.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="appendix">APPENDIX<a class="headerlink" href="#appendix" title="Permanent link">&para;</a></h1>
+<h2 id="appendix_1">APPENDIX<a class="headerlink" href="#appendix_1" title="Permanent link">&para;</a></h2>
+<p>predicted that his dissolution was near at hand. The tick man was then immersed up to the middle in the river, and there kept for some tim e;</p>
+<p>but death not being so near as was predicted, he was again placed on the beach, extended at full length, and exposed to a hot sun, where he continued the whole of the day, excepting at those intervals when it was supposed he was dying, when he was again immersed in the sacred stream.</p>
+<p>I visited him in the evening; he was sensible, but had not the power of utterance. however, was able to make signs with his hand that he did not wish to drink the river water, which they kept almost continually pouring into his mouth b y means of a small shell.</p>
+<p>He remained in this situation during the night. the morning the immersions commenced, and were continued at intervals till about five in the evening, when he expired, or was literally murdered.</p>
+<p>His wife, a young woman about sixteen years of age, hearing of his death, came to the desperate resolution of being buried alive with the corpse. She was accompanied b y hex- friends down to the beach where the body lay, where a small branch of the mango tree was presented to her, which (as I understood) was a setting a seal to her determination, from which, after having accepted the branch, she could not retreat.</p>
+<p>I went to her, and questioned her with respect to the horrid act she was about to perform, whether it was voluntary or from per­ suasion.</p>
+<p>Nothing of the latter appeared;</p>
+<p>it was entirely her own desire. . ..</p>
+<p>The mother declared that it was her daughter’s choice, who added that she was determined to " go the road her husband had gone.”</p>
+<p>There was not the least appearance of regret observable in the mother’s countenance or conduct. . . . A t 8 p.m. the corpse, accom­ panied b y this self-devoted victim, was conveyed to a place a little below our grounds, where I repaired, to behold the perpetration of a crime which I could scarcely believe possible to be committed by any human being.</p>
+<p>The corpse was laid on the earth b y the river till a circular grave of about fifteen feet in circumference and five or six feet deep was prepared, and was then (after some formulas had been read) placed at the bottom of the grave in a sitting posture, with the face to the north, the nearest relation applying a lighted wisp of straw to the top of the head.</p>
+<p>The young ^-&lt;5 _'^Saow now came forward, and having circumambulated the grave seven times, calling out " Huree B u i! Huree B u i ! ” in which she was joined by the surrounding crowd, descended into it.</p>
+<p>I then approached within a foot of the grave, to observe if any reluctance appeared in her countenance or sorrow in that of her relations.</p>
+<p>In hers no alteration was perceptible;</p>
+<p>in theirs was the appearance of exultation. She placed herself in a sitting posture, with her face to the back of her husband, embracing the corpse with her left arm and reclining her head on his shoulders;</p>
+<p>the other hand she placed over her own head, with her forefinger erect, which she moved in a circular direction.</p>
+<p>The earth was then deliberately put round them, two men being in the grave for the purpose of stamping it round the living and the dead, which they did as a gardener does around a plant newly transplanted, till the earth rose to a level with the surface, or two or three feet above the heads of the entombed.</p>
+<p>As her head was covered some time before the finger of the right hand, I had an opportunity of observing whether any regret was manifested; but the finger moved round in the same manner as at first, till the earth closed the scene.</p>
+<p>N ot a parting tear was observed to be shed by any of her relations till the crowd began to disperse, when the usual lamentations and howling commenced, without sorrow.’ ” « Ju n e g, 1826.<sup id="fnref:p150-1"><a class="footnote-ref" href="#fn:p150-1">1</a></sup></p>
+<p>dry small faggots, which the officiating B r a h m i^ ^ X ^ to throw upon it till they rose two feet above the framework.</p>
+<p>On the right sat the poor deluded widow, who was to be the victim of this heart-rending display of Hindoo purity and gentleness.</p>
+<p>She w'as attended b y a dozen or more Brahrauns;</p>
+<p>her mother, sister, and son, an interesting b o y about three years of age, and other relatives were also with her.</p>
+<p>Her own infant, not twelve months old, was craftily kept from her b y the Brahmuns.</p>
+<p>She had already performed a number of preparatory ceremonies, one of which was washing herself in a s trong decoction of saffron, which is supposed to have a purifying efiect.</p>
+<p>One effect it certainly produced : it imparted to her a horrid ghastliness; her eyes indicated a degree of melancholy wildness ; a forced and unnatural smile now and then played on her countenance; and, indeed, everything about her person and her conduct indicated th at narcotics had been administered in no small quantities.</p>
+<p>She was clad in her best apparel, which had been tinted b y the same decoction with which her bodyalas !</p>
+<p>so soon to be fuel for the flames— had been washed. Her jewels for the last time were employed to ornament her person;</p>
+<p>in her fine long black hair at the back of her head, as in a bag of network, were enclosed so large a quantity of small white odoriferous flowers as almost to prevent her head from being turn ed;</p>
+<p>and about two yards from where the unfortunate woman sat, im mediately in her view, was the corpse of her husband, tied b y a cord to a kind of hurdle made of bamboos.</p>
+<p>Her attention, however, so far as I could observe, was never, even for a moment, directed towards it.</p>
+<p>T o divert her thoughts from dwelling on the scene around her, and in which she was shortly to become so conspicuous an object, and doubtless to prevent her resolution from failing her at the approaching crisis, the Brahmuns continued plying her with betel-leaf, plantains, cocoa-nuts, etc., etc., to distribute among her friends as presents;</p>
+<p>and the maimer in which these presents were received sufficiently evinced the almost divine regard with which the giver was contemplated.</p>
+<p>Besides these different kinds of fruits, several small brass pans filled with parched rice, sandal-wood powder, etc,, were before her.</p>
+<p>From these she occasionally distributed to the Brahmuns or distinguished by pinches of their contents;</p>
+<p>and the receives ^ '^ W T h ese presents appeared to consider them as peculiarly precious.</p>
+<p>When, however, an interval, though but momen­ tary, occurred amidst these employments, her countenance assumed an expression that indicated indescribable appre­ hension and horror. “ Close b y me stood the Fouzdar, a native officer, who, besides regulating the police, is the chief military officer at the station.</p>
+<p>Under his authority and personal super­ intendence this inhuman business was carrying heartily did he engage in the murderous work that he gave the poor widow tw enty pagodas— between six and seven pounds sterling— to confirm her resolution to be burned ! “ A ll m y hopes of prevailing on the widow to retract her rash vow and openly to declare her determination not to burn were precluded, as she was a Gentoo woman, of whose language I had no knowledge.</p>
+<p>Happily, however, Mr. Camp­ bell, of the London Missionary Society, was present, and with the hope that she would understand him he advanced to address her in the Carnatica language.</p>
+<p>His attem pt in this respect was successful, for, notwithstanding the prohibition of the Fouzdar, he succeeded in getting near enough to her for her to hear his address; and from the attention she paid to w hat he said and the fact of her answering it was evident that she understood him.</p>
+<p>The effect of Mr. Cam pbell’s solemn and feeling address W'as counteracted b y the influence and exhortations of the Brahmuns, who surrounded their victim like so many beasts of prey, fearful of its escaping their g rasp;</p>
+<p>and he was obliged to retire, without having effected anything more than to exhibit the striking contrast which exists between the spirit of the Gospel of Our Blessed Lord and that of what has often been termed ' mill I and amicable ’ Hindooism.</p>
+<p>“ B y tills time the pile was completed, and a quantity of straw was now spread on the top of the bed of cow-dung cakes.</p>
+<p>An increase of activity was soon visible among the men whose ‘ feet are so swift to shed blood.’</p>
+<p>Muntrams (prayers or incantations) having been repeated over the pile and the woman, and everything being in readiness, the hurdle to which the corpse of the husband had been fastened was now raised b y six of the officiating Brahm uns;</p>
+<p>the end ^^^dNCcord about two yards long, attached at the other end to the head of the bier, was taken by the widow, and the whole moved slowly towards the pile.</p>
+<p>The corpse was then laid on the right side upon the straw, with which it was covered, and four men furnished with sharp swords, one stationed at each corner, now drew them from their scab ­ bards.</p>
+<p>The trembling, ghastly offering to the Moloch of Hindooism then began her seven circuits round the fatal pile, and finally halted opposite to her hu.sband’s corpse, at the left side of it, where she was evidently greatly agitated. Here five or six Brahmuns began to talk to her with much vehemence, till, in a paroxysm of desperation, assisted by the Brahmuns, the hopeless widow ascended the bed of destruction.</p>
+<p>Her mother and her sister, unable any longer to sustain the extremity of their anguish, went up to the side of the pile and entreated that the horrid purpose might be abandoned; but the woman, fearing the encounter and the strength of her resolution, without uttering a word or even casting a parting glance at her supplicating parent and sister, threw herself down on the pile and clasped the half-putrid corpse in her arms.</p>
+<p>Straw in abundance was then heaped on the dead and the living;</p>
+<p>gums, resins and other inflammable materials were thrown upon the straw which covered the bodies b y one party of the Brahmuns, while muntrams were repeated at their heads by the other. Six or eight pieces of kindled cow-dung cakes were introduced among the straw at different parts of the pile, ghee and inflammable materials were applied, and the whole blazed in as m any places.</p>
+<p>The men with swords at each corner then hacked the cords which supported the flat canopy of faggots— ^it fell and coered the lifeless corpse and the living woman ! !! " The flames now began to ascend, and comparative silence was restored.</p>
+<p>The active agents in this w'ork of destruction were fearlessly and explicitly charged wdth murder and warned of the future awful account which they would have to render.</p>
+<p>The Fouzdar, in a haughty, irritated tone of voice, inquired, ' To whom shall I have to give an account ? ' He was informed, ‘ To Jehovah, the true and living God.’ To the charge of murdering the widow and hurrying her soul to perdition, the chief Brahmun, in a frenzy of enthutriumph, exclaimed, accompanying what he said with ^The most extravagant gesticulations : ‘ She is now in heaven — she is already in glo ry! ’</p>
+<p>A t this moment a piercing sound caught my ea r;</p>
+<p>I listened a few seconds, and, not­ withstanding the noise of the multitude, heard the shrieks of misery which issued from the burning pile ! !</p>
+<p>In an agony of feeling we directed the attention of the Brahmuns to this, and while doing so, again, still louder and more piercing than before, the burning woman rent the air with her shrieks ! !</p>
+<p>Several of the Brahmuns called out to the half-consumed, still conscious and imploring widow to comfort her.</p>
+<p>'Vi^hat the real effect on the mind of this wretched victim to Hindoo infatuation would be is easily conceived.- They then sang in chorus a Sanscrita hymn declaring that her soul would be wafted to heaven on the zephyrs of their holy praise.</p>
+<p>The pile was now enveloped in flames, and so intense was the heat that, as b y one consent, the Brahmuns and the spectaiors retreated several paces;</p>
+<p>and the hymn ended, but not the shrieks and groans of the agonized suflerer they still pierced our ears and almost rent our hearts !</p>
+<p>Effectually to overpower them, the Brahmuns in a body began calling aloud, ‘ Rayana ! &lt; Rayana ! Rayana ! ’ (one of the thousand names of Vishnu).</p>
+<p>Scarcely conscious of what I did, in the midst of these vain repetitions I left this see,ae of fiendish barbarity.” ’</p>
+<p>(At Bangalore, Mysore.) *' On Tuesday, November 24, 1829, I had an application from the heads of the most respectable and most extensive fam ily of Brahmans in this district to suffer this old woman to burn herself with the remains of her husband, Ummed Singh Upadhya, who had that morning died upon the banks of the Nerbudda.</p>
+<p>I threatened to enforce my order and punish severely any man who assisted, and placed a police guard for the purpose of seeing that nb one did so.</p>
+<p>She remained sitting by the edge of the water without eating or drinking.</p>
+<p>The next day the body of her husband was burned to ashes in a small pit of about eight feet square I Nardyana.<sup id="fnref:p154-1"><a class="footnote-ref" href="#fn:p154-1">2</a></sup> ^^^5 -'Sadt!nree or four feet deep, before several thousand spectators who had assembled to see the suttee.</p>
+<p>All strangers dispersed before evening, as there seemed to be no prospect of my yielding to the urgent solicitations of her family. . ..</p>
+<p>She remained sitting on a bare rock in the bed of the Nerbudda, refusing every kind of sustenance and exposed to the intense heat of the sun by day and the severe cold of the night, with only a thin sheet thrown over her shoulders. Thursday, to cut off all hope of her being moved from her purpose, she put on the dhaja, or coarse red turban, and broke her bracelets in pieces, by which she became dead in law and for ever excluded from caste.</p>
+<p>Should she choose to live after this, she could never return to her family. . .. became satisfied that she would starve herself to death if not allowed to burn, b y which the family would be disgraced, her miseries prolonged, and I myself rendered liable to be charged with a wanton abuse of authority, for no prohibition of the kind I had is.sued has as yet received the formal sanction of the Government. i<sup id="fnref:p155-1"><a class="footnote-ref" href="#fn:p155-1">3</a></sup><sup id="fnref:p155-2"><a class="footnote-ref" href="#fn:p155-2">4</a></sup></p>
+<p>it is not.</p>
+<p>M y object and duty is to save and preserve them;</p>
+<p>and I am come to dissuade you from this idle purpose, to urge you to live, and to keep your family from the disgrace of being thought your murderers.' “ ' I am not afraid of their ever being so thou ght;</p>
+<p>they have all, like good children, done everything in their power to induce me to live among them, and, if I had done so, I know they would have loved and honoured me.</p>
+<p>B ut my duties to them have now ended.</p>
+<p>I commit them all to your care, and I go to attend my husband, Ummed Singh Upadhya, with whose ashes on the funeral pile mine have been already three times mixed.’ »<sup id="fnref:p156-1"><a class="footnote-ref" href="#fn:p156-1">5</a></sup><sup id="fnref:p156-2"><a class="footnote-ref" href="#fn:p156-2">6</a></sup><sup id="fnref:p156-3"><a class="footnote-ref" href="#fn:p156-3">7</a></sup><sup id="fnref:p156-4"><a class="footnote-ref" href="#fn:p156-4">8</a></sup><sup id="fnref:p156-5"><a class="footnote-ref" href="#fn:p156-5">9</a></sup><sup id="fnref:p156-6"><a class="footnote-ref" href="#fn:p156-6">10</a></sup><sup id="fnref:p156-7"><a class="footnote-ref" href="#fn:p156-7">11</a></sup> with the ground, in order to prevent their operating to induce others to make similar sacrifices;</p>
+<p>and lastly, that not one single brick or stone should ever mark the place where she died if she persisted in her resolution.</p>
+<p>But, if she consented to live, a splendid habitation should be built for her among these temples, a handsome provision assigned for her support out of these rent-free lands, her children should come daily to visit her, and I should frequently do the same.</p>
+<p>She smiled, but held out her arm and said : ‘ My pulse has long ceased to beat, my spirit has departed, and I have nothing left but a little earth that I wish to mix with the ashes of my husband.</p>
+<p>I shall suffer nothing in burning, and, if you wish proof, order some fire, and you shall see this arm consumed without giving me any pain.’<sup id="fnref:p157-1"><a class="footnote-ref" href="#fn:p157-1">12</a></sup><sup id="fnref:p157-2"><a class="footnote-ref" href="#fn:p157-2">13</a></sup> xJj^.wgfijSporters stopped; she walked once round the pit, paused a moment, and, while muttering a prayer, threw some flowers into the fire.</p>
+<p>She then walked up deliberately and steadily to the brink, stepped into the centre of the flame, sat down, and, leaning back in the midst as if reposing upon<sup id="fnref:p158-1"><a class="footnote-ref" href="#fn:p158-1">14</a></sup><sup id="fnref:p158-2"><a class="footnote-ref" href="#fn:p158-2">15</a></sup><sup id="fnref:p158-3"><a class="footnote-ref" href="#fn:p158-3">16</a></sup><sup id="fnref:p158-4"><a class="footnote-ref" href="#fn:p158-4">17</a></sup></p>
+<p>misery of her situation.</p>
+<p>She was not, however, so insensible to what was passing as to be inattentive to two persons in particular amongst several others who were stooping before her and were evidently imploring her blessing. . ..<sup id="fnref:p159-1"><a class="footnote-ref" href="#fn:p159-1">18</a></sup><sup id="fnref:p159-2"><a class="footnote-ref" href="#fn:p159-2">19</a></sup><sup id="fnref:p159-3"><a class="footnote-ref" href="#fn:p159-3">20</a></sup><sup id="fnref:p159-4"><a class="footnote-ref" href="#fn:p159-4">21</a></sup> N^f^^T^^^thers begged for alms and her ornaments.</p>
+<p>Tw o or three tomtoms were all the time being beat.</p>
+<p>After finishing the circuits, she dismounted, stooped, and washed her hands in the river, and then uncovered her husband’s feet, placed her head to them, and kissed them.</p>
+<p>She then ascended the pile, made more distributions of rice, etc., and some pice, and commenced disrobing herself, taking off her tiara and upper coloured silks, and gave them to persons around. She then sat down and took off her armlets and bracelets and gave them.</p>
+<p>A ll this took at least a quarter of an hour, during which time she was as composed as at a festival. She then lay down close behind the corpse, her head close to her husband's.</p>
+<p>The platform was so narrow th at she had to be squeezed between the corpse and the stakes on her side.</p>
+<p>Her hair throughout was loose, hanging over her shoulder.</p>
+<p>She was a Goorkha, about thirty-five or forty years old.</p>
+<p>When laid down, the coloured sheet over her husband was drawn so as to cover her too, and then three strong bamboos were placed across the pair, and each held at either end b y a man so as to prevent her rising.</p>
+<p>They did not press on her, but would have effectually kept her down had she struggled.</p>
+<p>Over these bamboos some loose faggots were thrown, and then two lighted lamp-wicks were placed on the head of the corpse ; and a minute after a torch was applied under the platform close to the heads, when a strong flame broke out.</p>
+<p>The crowd shouted and the tom­ toms beat more loudly so as to have drowned any cry that may have been uttered b y the victim;</p>
+<p>but whatever were her pains, they could not have lasted a minute.</p>
+<p>T he fire was fed with ghee and sulphur, and a strong flame kept up so as in five minutes to have quite consumed all the head of the platform.</p>
+<p>I have seen the sad spectacle, and shall not willingly witness another.</p>
+<p>The old hags around me grinned w ith delight;</p>
+<p>ours were the only sad countenances. I saw tw o or three women near the victim who were prob­ ably relations, but such could not be known from their actions all was utter unconcern.”</p>
+<p>(In Nepal.</p>
+<p>Sir Henry Lawrence’s D iary.) *<sup id="fnref:p160-1"><a class="footnote-ref" href="#fn:p160-1">22</a></sup></p>
+<p>INDEX Abolition of Suttoe,</p>
+<p>See</p>
+<p>Balder, 24 Bentinck, Lord William</p>
+<p>Balfour.</p>
+<p>See</p>
+<p>Cvdopadia Abul Fazl, 8</p>
+<p>India A cts, Reference to Book of, 80</p>
+<p>Bali, 41, 127 Admetus, 7 ff.</p>
+<p>Bandelkhand, 62<sup id="fnref:p161-1"><a class="footnote-ref" href="#fn:p161-1">23</a></sup><sup id="fnref:p161-2"><a class="footnote-ref" href="#fn:p161-2">24</a></sup><sup id="fnref:p161-3"><a class="footnote-ref" href="#fn:p161-3">25</a></sup><sup id="fnref:p161-4"><a class="footnote-ref" href="#fn:p161-4">26</a></sup> Brflnhild, 24</p>
+<p>Dance 0/ Stca, TAe, 7, 28, 78 Budh Singh, 67</p>
+<p>Danish Administration at Ser- Bundi (Boondi), 67, 112 ampur, 59 Burdwan, 121</p>
+<p>Datia, n 8 Burial Alive, 39, 66, 146 fi.</p>
+<p>Death of CEnona, The, 25 Burma, War with, 135</p>
+<p>Deb, Raja Radhakanta, 23 Bumeil,</p>
+<p>See</p>
+<p>Hobson-</p>
+<p>Delhi, 57 fi., 67, 104 Jobson</p>
+<p>Deogarh Barria, 88 Bushby, 105, 107</p>
+<p>Devi Kund, in</p>
+<p>Dhyan Singh, 93 ft. Calcutta, 60, 71 fi., 122, 131.</p>
+<p>Dinanath Singh, 98 146 g.</p>
+<p>Diodorus Siculus, 44, 145 Calcutta Review, 48, 60 fi., 65 fi..</p>
+<p>Dip Kunwar, in , 138. i 44 69, 72, 131 fi.</p>
+<p>Dodraj, 123 fi. Campbell (missionary), 150 fi.</p>
+<p>Drew, Frederic, 966. Carey. William. 60 fi., 78</p>
+<p>Drowning. Suttee by, 39 Cawnpore, 122</p>
+<p>Drugs, Use of, in Suttee, 50, 62, Central India, 24, 26, 30, 67,</p>
+<p>113, 156 yj ff.</p>
+<p>Dubois, Abb6, 21, 46, 68 Chadar Dalna, 94</p>
+<p>Dungarpur, n o Chamba, 103</p>
+<p>Dutch Administration a t Chin- Chandranagar, 59 c -.m- 7 rr ' j Chmuirilid, 80, 119</p>
+<p>Duties of a</p>
+<p>Faithful</p>
+<p>Hindu Chhatna, 31</p>
+<p>Widow, The, 49 if. ChhattHs, 32. 34</p>
+<p>Dutt, Romeshchandra. 140 Chibotu. 120 Chilianwala, Battle of, 47, 9°</p>
+<p>Earl Amherst, 38 China, Suttee in, 25</p>
+<p>Eden, The Hon. Emily, 93 fi. Chinsura, 59</p>
+<p>Eden, W. F., 113 Chitor, 10, 33 fi., 37, 53, 74</p>
+<p>Edwardes. Sir Herbert, 158 Chota Udaipur, 88</p>
+<p>Egypt, Suttee in Ancient, 23 Christie,-Dr., 157</p>
+<p>Eliot.</p>
+<p>Sir</p>
+<p>Charles, Clerk (British Representative at</p>
+<p>128 Ranjit Singh’s Court), 94</p>
+<p>Elphinstone, J. R., 6 i Clouded Mirror, The (play), 73</p>
+<p>Elphinstone, Mountstuart, Colebrooke, H. J., 49 fi- Coomaraswamy, Ananda, 7, 28,</p>
+<p>Encyclopeedia Britannica, 78, n g Court and</p>
+<p>Camp of Runjeet</p>
+<p>England (missionary), 152 Singh, 93</p>
+<p>Erskine (British official), 85 ff. Court of Directors of East India</p>
+<p>Euripides the Rationalist, 8 Company, 70</p>
+<p>Evadne, 25 Crooke, W., 35, 39, 127</p>
+<p>Evans, Richardson, 38 Cunningham, J. D„ 105</p>
+<p>Ewer (police officer), 47, 54 Curse, A Sail's, 49, 98, I n . 124 Cyclopcsdia o f India, 19, 39- 53</p>
+<p>Farakhabad, 122</p>
+<p>Faridkot, 103 Dacca, 71</p>
+<p>Feroaeshah, Battle of, 47 Dalhousie, Earl of, 83, 109 ff.,</p>
+<p>Fijians, Suttee among, 25 144</p>
+<p>Forbes, A. K., 31 fi., 40</p>
+<p>INDEX i6i O X j Forgotten Empire, A , 40 ff.. .(3,</p>
+<p>India!s</p>
+<p>Cries</p>
+<p>British 145 ff.</p>
+<p>Humanity, 44, 54 ff., 63 ff. .Fraser. Sir Andrew, 122</p>
+<p>India Gazette, 80</p>
+<p>India Under Victoria, i n Gaekwar.</p>
+<p>See Baroda</p>
+<p>Indian A ntiquary, 31 Gandhi. M. -&lt;.,139, 141</p>
+<p>Institutes of Akbar, 8<sup id="fnref:p163-1"><a class="footnote-ref" href="#fn:p163-1">27</a></sup><sup id="fnref:p163-2"><a class="footnote-ref" href="#fn:p163-2">28</a></sup></p>
+<p>I, 93 S., 96 ff.</p>
+<p>Metcalfe, Lord, 58, 78 Last Suttee, The, 112</p>
+<p>Mewar.</p>
+<p>See Udaipur</p>
+<p>Syad Muhammad, 95</p>
+<p>Midnapur, 74 Lawrence, Lord, 99</p>
+<p>Minute on Suttee, Lord Ben- Lawrence, Sir Henry, 99. lo'.!, tinck’s, 77 134. 157 ff,</p>
+<p>Mira Bai, Rani, 74</p>
+<p><em>Scan pages 149–164 of the <a href="https://www.indianculture.gov.in/rare-books/title=Suttee:_a_Historical_and_Philosophical_Enquiry_.../nid=2723283">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p150-1">
+<p>About five o’clock in the evening of the gth instant I received a note from a gentleman that a suttee was about to take place near his house.</p>
+<p>On hastening to the spot. I found the preparations considerably advanced, and a large concourse of spectators assembled, and continu­ ally increasing, till they amounted to six or eight thousand. On my left stood a horrid pile.</p>
+<p>It was an oblong bed of dry cow-dung cakes about ten feet long and seven wide and three high.</p>
+<p>A t each end of it a rough stake about eight feet in length was driven into the ground, and at about a foot from the top of these supporters was fastened, by cords, a frame of the same dimensions as the bed below, and forming a flat canopy to the couch of death.</p>
+<p>This frame must have been of considerable weight, as it was covered</p>
+<p>&gt; Ward, iiii 324-26.&#160;<a class="footnote-backref" href="#fnref:p150-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-1">
+<p>Missionary Notices, No. xxviii, June 1827.</p>
+<p>The letter is prefaced. "Mr. England dates his letter June 12, 1826.”&#160;<a class="footnote-backref" href="#fnref:p154-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-1">
+<p>On Saturday, the 28th, in the morning, I rode out ten miles to the spot, and found the poor old widow sitting with the dhaja round her head, a brass plate before her with undressed rice and flowers, and a cocoa-nut in each hand. She talked very collectedly, telling me that ‘ she had deter­ mined to mix her ashes with those of her departed husband, and should patiently wait my permission to do so, assured that God would enable her to sustain life till that was given, though she dared not eat or drink.’</p>
+<p>Looking at the sun, then rising before her over a long and beautiful reach of the Nerbudda river, she said calmly : ‘ M y soul has been for five days with my husband’s near that sun ; nothing but my earthly frame is le ft;</p>
+<p>and this I know you will in time suffer to be mixed with the ashes of his in yonder pit, because it is not in your nature - or usage wantonly to prolong the miseries of a poor old woman.’ •&#160;<a class="footnote-backref" href="#fnref:p155-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-2">
+<p>Sleeman, on taking civil charge of the Jabalpur district, in March 1828, issued a proclamation forbidding anyone from aiding or assisting in suttee, saying that if a woman burned with her husband anyone who provided wood for his pyie would be liable to punishment.&#160;<a class="footnote-backref" href="#fnref:p155-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-1">
+<p>This was the first time in her long life that she had ever pronounced the name of her husband, for in India no woman,</p>
+<p>high or low, ever pronounces the name of her husband— she would consider it disrespectful towards him to do so. . . . When the old lady named her husband, as she did with strong emphasis and in a very deliberate manner, everyone present w'as satisfied that she had resolved to die.&#160;<a class="footnote-backref" href="#fnref:p156-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-2">
+<p>I have,’ she continued, ‘ tasted largely of the bounty of Government, having been maintained by it w'ith all my large fam ily in ease and comfort upon our rent-free lands, and I feel assured that my children will not be suffered to w an t; but with them I have nothing more to do, our inter­ course and communion here end.</p>
+<p>M y soul (prdn) is with Ummed</p>
+<p>Singh</p>
+<p>U padhya,</p>
+<p>and</p>
+<p>my ashes must here</p>
+<p>mix with liis.’&#160;<a class="footnote-backref" href="#fnref:p156-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-3">
+<p>Again looking to the sun&#160;<a class="footnote-backref" href="#fnref:p156-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-4">
+<p>I see them together,’ said she, with a tone and countenance that affected me a good deal,&#160;<a class="footnote-backref" href="#fnref:p156-4" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-5">
+<p>under the bridal canopy I ’— alluding to the cere­ monies of marriage;</p>
+<p>and I am satisfied that she at that moment really believed that she saw- her own spirit and that of her husband under the bridal canopy in paradise.&#160;<a class="footnote-backref" href="#fnref:p156-5" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-6">
+<p>I tried to work upon her pride and her fears.</p>
+<p>I told her that it was probable that the rent-free lands b y which her fam ily had been so long supported might be resumed by the Government, as a mark of its displeasure against the children for not dissuading her from the sacrifice;</p>
+<p>that the temples over her ancestors upon the bank might be levelled&#160;<a class="footnote-backref" href="#fnref:p156-6" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-7">
+<p>It was a common belief of a widow that she had died a.‘.i a sail previously with her husband.&#160;<a class="footnote-backref" href="#fnref:p156-7" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p157-1">
+<p>did not attempt to feel her puLse, but some of my people did, and declared that it had ceased to be perceptible. this time every native present believed that she was incapable of suffering pain, and her</p>
+<p>end confirmed them in their opinion.&#160;<a class="footnote-backref" href="#fnref:p157-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p157-2">
+<p>Satisfied myself that it would be unavailing to attempt to save her life, T sent for all the principal members of the family, and consented that she should be suffered to burn herself if they would enter into engagements that no other member of their family should ever do the same.</p>
+<p>This they all agreed to, and the papers having been drawn out in due form about midday, I sent down notice to the old lady, who seemed extremely pleased and thankful.</p>
+<p>'The cere­ monies of bathing were gone through before three, while the wood and other combustible materials for a strong fire were collected and put into the pit.</p>
+<p>After bathing, she called for a pan (betel leaf) and ate i t ; then rose up and, with one arm on the shoulder of her eldest son and the other on that of her nephew, approached the fire.</p>
+<p>I had sentries placed all round, and no other person was allowed to approach within five paces.</p>
+<p>As she rose up fire was set to the pile, and it was instantly in a blaze.</p>
+<p>The distance was about one hundred and fifty yards.</p>
+<p>She came on with a calm and cheerful countenance, stopped once, and, casting her eyes upward, said; ' W by have they kept me five days from thee, my husband ? '</p>
+<p>On coming to the sentries her a couch, was consumed without uttering a shriek or betraying one sign of agony.&#160;<a class="footnote-backref" href="#fnref:p157-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-1">
+<p>A few instruments of music had been provided, and they played as usual as she approached the fire, not, as is commonly supposed, in order to drown screams, but to prevent the last words of the victim from being heard, as these are supposed to be prophetic and might become sources of pain or strife to the Jiving.</p>
+<p>I t was not expected that I should yield, and bu t few people had assembled to witness the sacrifice, so that there was little or nothing in the circumstances immediately around to stimulate her to any extraordinary exertions;</p>
+<p>and I am persuaded that it wa.s the desire of again being united to her husband in the next world and the entire confidence that she would be so if she now burned herself that alone sustained her.</p>
+<p>From the morning he died (Tuesday) till Wednesday evening she ate pSns, or betel leaves, but nothing else ; and from Wednesday evening she ceased eating them.</p>
+<p>She drank no water from Tuesday.</p>
+<p>She went into the fire w ith the same cloth about her that she had worn in the bed of the river;</p>
+<p>bu t it was made wet from a per.suasion that even the shadow of any impure tiling falling upon her from going to the pile con­ taminates</p>
+<p>the woman</p>
+<p>unless counteracted b y the sheet moistened in the holy stream.&#160;<a class="footnote-backref" href="#fnref:p158-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-2">
+<p>1 must do the fam ily the justice to say that they all exerted themselves to dissuade the widow from her pur­ pose. .. 1839-&#160;<a class="footnote-backref" href="#fnref:p158-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-3">
+<p>Her countenance had</p>
+<p>assumed</p>
+<p>sickly</p>
+<p>and ghastly appearance,</p>
+<p>which was partly owing to internal agitation and partly, so 1 was informed, to the effects of opium and bhang and other narcotics, with which she had been previously drugged in order to render her less awake&#160;<a class="footnote-backref" href="#fnref:p158-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-4">
+<p>Major-General Sir W . H. Sleeman, Rambles and Recollections of an Indian Official (1893 edition. Constable), i. 23-28.&#160;<a class="footnote-backref" href="#fnref:p158-4" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-1">
+<p>In about half an hour the preparations were completed. She was regularly thatched in upon the top of the pile, whilst her husband’s body yet lay outside.</p>
+<p>It was finally lifted up to her ; the head as usual, and which is the most interesting part of the ceremony, was received upon her&#160;<a class="footnote-backref" href="#fnref:p159-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-2">
+<p>The woman became a sa il when she crossed the threshold of her door, and would most probably (so I was told) have been put to death by her relations had she afterwards retreated.</p>
+<p>So long as she remained in the house she had the power of refusal.” ‘</p>
+<p>(In Mandi.)</p>
+<p>November 5, 1845.&#160;<a class="footnote-backref" href="#fnref:p159-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-3">
+<p>I have just returned from a suttee; after twenty years’ residence in India this is the first I have seen.</p>
+<p>A terrible sight, but less so than I expected.</p>
+<p>The woman was cool and collected, and evidently under no sort of coercion.</p>
+<p>The corpse was that of a Goorkha commandant: it was laid on a small platform, raised on six or eight stakes driven into an island, eight or nine feet square, in the bed of the Bagm utty.</p>
+<p>The platform had a double bottom; between the tw o was laid wood, resin, and g h ee; the corner stakes met above, forming a rude canopy.</p>
+<p>About a hundred spectators, chiefly beggars and old women, were collected to view the spectacle.</p>
+<p>Ten or twelve Sepoys and as many Brahmins were assisting around the pile.</p>
+<p>When Dr. Christie and I arrived the woman was inside a small (open) rattee close to the river, apparently dressing;</p>
+<p>we could just see her tinsel head-dress.</p>
+<p>In about five minutes she came out mounted on the back of a man.</p>
+<p>A t the edge of the rattee her carrier stopped, and she, dipping her finger in a platter, took red dye stuff and made teekas on the foreheads of some of the assistants.</p>
+<p>He then carried her to the pile, and round it four or five times, during which time she took rice and spices from a platter and threw it to the people around, who held out their hands, and many their sheets, to catch&#160;<a class="footnote-backref" href="#fnref:p159-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-4">
+<p>G. T. Vigne, Travels in Kashmir, Ladak, Ishardo, 82-3.&#160;<a class="footnote-backref" href="#fnref:p159-4" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-1">
+<p>Sir Herbert Benjamin Edwardes and Herman Merivale. Life of Sir Henry Lawrence (1872), ii. 36-7. Afghanistae, War with, 135 ff. Bangalore, 152 Agunkhahl (name for Sati), 74 Bankura, 31 Ahalya Bai, 59 Bareilly, 71 Ahmadnagar, 85 ff., 109 Baroda, 82, 88 ff., 118 A in-i-Akbari, 8 Bathie, Francis, 79 ff. Aitcbison, C. U., 83, 86 ff., 103 Begun, 117 .(^jit Singh, Maharaja of Jodhpur, Benares, 43, 71 Bengal and Bengalis, 29, 31, 36, Ajmer, III 5off., 54,&#160;<a class="footnote-backref" href="#fnref:p160-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-1">
+<p>ff.. Akbar, 8, 46ff„ 50, 57&#160;<a class="footnote-backref" href="#fnref:p161-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-2">
+<p>ff., 107, n 8 ff., 131 ff, Albuquerque, 57</p>
+<p>Bentinck, Lord William Caven- Alcestis, 7 ff.</p>
+<p>dish-, 58, 75 ff., 82.109, 120 ff., Alexander the</p>
+<p>Great, 19, 28,</p>
+<p>134</p>
+<p>Bhadurwah, 88 Allahabad, 39, ii8 ff.</p>
+<p>Bharatpur (Bhurtpur), 62, iis Allah-ud-din, 34</p>
+<p>Bhils, 85 Aluwa, 118</p>
+<p>Bhim Singh, 104 Alwar, iioff.</p>
+<p>Bhinai Raja, i i i Amar Das, 57</p>
+<p>Bhopal, 115 Amen-Hotep II, 25</p>
+<p>Bhuj, 55 American Indians, 23</p>
+<p>Bihar,</p>
+<p>120.</p>
+<p>See</p>
+<p>Gaya, Amherst, Lord, 70, 73, 77</p>
+<p>Patna Am ong Indian Rajahs and Ryots,</p>
+<p>Bikanir, 30, 43, 47, n o , 138, 144 122</p>
+<p>Bilaspur, 103 Anglia’s Kolaba, 87 ff., 121</p>
+<p>Bombay Courier, 85 ff. A nnals and Antiquities of Rajas-</p>
+<p>Bombay Gazette, 121 than,</p>
+<p>Bombay, Governor of, 59, 63 106</p>
+<p>Boinl&gt;ay</p>
+<p>Presidency, Anugamana.</p>
+<p>See</p>
+<p>Antm arana,&#160;<a class="footnote-backref" href="#fnref:p161-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-3">
+<p>ff., 87 ff.&#160;<a class="footnote-backref" href="#fnref:p161-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-4">
+<p>ff., 66, 71</p>
+<p>Boulger, D. C., 60 Army, Suttee in Indian, 77</p>
+<p>Brahman Influence, 17 ff., 29, Aryans, 16 ff., 24</p>
+<p>37.34,139 A siatic Journal, 41, 103</p>
+<p>Brahman Women Forbidden to Assam, 83</p>
+<p>Burn, i6, 21 ff., 66 Astrakhan, 38</p>
+<p>Brahmos and Brahmo Samaj, Atharua-Veda, 18</p>
+<p>130, 143 Attari, 100</p>
+<p>Brhaddevata, 21 Auckland, Lord, 105</p>
+<p>Brooks, M. H., 60 Aztecs, 133</p>
+<p>Bruce, P. H., 3,8&#160;<a class="footnote-backref" href="#fnref:p161-4" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-1">
+<p>Garrett, H. L. O., 105 Garuda (domi-god), 33</p>
+<p>Jabalpur, 135, 153 Gaya, 43, 61, 120, 122</p>
+<p>Jafirabad, Sidi of, 88 (ihazipur, 66</p>
+<p>Jaliangir, 57 Globe, 125</p>
+<p>Jaipur, 38, 67, 108, 117 Glossary of the Tribes and Castes</p>
+<p>Jaisalmer, 37 of the Punjab and North-West</p>
+<p>Jaimiui, 96 ff. Frontier Province, A , 38</p>
+<p>Jauhar, 34, 37, 138 Goa, Prohibition of Suttee at, 57</p>
+<p>Java, 62, 127 Gondulpara, 146</p>
+<p>Jawahir Singh, 91, 971*., 105 Granth (sacred book of Sikhs),</p>
+<p>Jawan Singh, 104</p>
+<p>Jerome, St., 28 Griffin, Sir Lepel, 53, 94, 96 ff.</p>
+<p>Jhind, 100, 103 Grimm, 24</p>
+<p>Jindan, Rani, 98 Gujarat, 31 ff., 38 ff., 53.</p>
+<p>See</p>
+<p>Jodhpur, 35, 57, 67, 106, 108 Baroda, Kathiawar,</p>
+<p>Jones, Sir William, 15 Guna, 118</p>
+<p>Judicial Pedantry. 65 Gwalior, 118, 135</p>
+<p>Jumtnoo and Kashmir</p>
+<p>Terri­</p>
+<p>tories, The, 97 Haldighat, Battle of, 90</p>
+<p>Junagarh, Nawab of, 87 Hampi Ruins, 33, 33, 146</p>
+<p>Jung Bahadur, Sir, 127 Hanuman (demi-god), 33</p>
+<p>Jungle Mahals, 74 Hardinge, Lord, lo i, 108 Hastings, Lord, 77</p>
+<p>(poet), 140 Hazara, 136</p>
+<p>(goddess), ig, 24, 74 Helen, 34</p>
+<p>Kaltaki, 122 Herodotus, 20 ff.</p>
+<p>Kanara, 69 Horvey, General Charles, 30,</p>
+<p>32, Kashmir, 115, 136.</p>
+<p>See Jammu</p>
+<p>Kathaioi, The, 20 Hinduism and Buddhism,</p>
+<p>Kathiawar, 82, 87 ff.&#160;<a class="footnote-backref" href="#fnref:p163-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-2">
+<p>128</p>
+<p>Kaumudl, 8o, 120 Hindu Pantheon, 68 Hira Singh, 95, 97</p>
+<p>Khaisa (Sikh Army), 92, 97 ff., History of the Panjab, g i History of the Sikhs (by J. D.</p>
+<p>Kharak Smgh, 91 ff., 94 ff. Cunningham), 105</p>
+<p>Kipling, Rudyard, 58. 76, 112 History of the Sikhs (b)' W. L. M'Gregor), 96</p>
+<p>Krishna god), 18 Hobsoti-Jobson, 15, 36, m s</p>
+<p>Krishna (nver), 68 HonigbCTger, J. M„ gi</p>
+<p>.(Malay dagger), 41. 127 Hooghly, 63</p>
+<p>Kuhmsra, 37</p>
+<p>Kulu, 31 Idar, 84 ff., 109</p>
+<p>Kundan. Rani. 92 Imperial Gazetteer of India, iSiS.,</p>
+<p>Kuri, 118 III</p>
+<p>Kurukshetra, Battle</p>
+<p>of. 18 Lee-Warner, Sir W., loi Missionaries. 14.1 Letters of Marque, 58 Missionary Notices, 152 Life of Sir Henry Latvrencc, 99, Mitra, Rajendralat, 140 157 ff. Moguls, 46, 57, 91, 132 Lombok, 127 Moor, Edw.urd, 68 Longhurst, A. H., 33, 35, 146 Mother, Suttee of, 37 Lord Hardinge, 97, loi Moti Singh, i n Lotus, The (slave-girl burnt Mujilpuri, 146 with Ranjit Singh), 93 Mtlller, Max, 16 ff. Lovett, Sir Vemey, 129 Munro, Sir Thomas, 137 Luard, Colonel C. E„ 10, IJ7 S. Murshidabad, 71 Ludlow, Major, 108 Mutilation, 83, 103 I,unav.'ara, 88 Mutiny, Indian, 68, 106, Ii3ff., Lushington, C. M,, 53 136 fi- Luxor, 25 Muttra (Mathura), 120 Lyall, Sir Alfred, 42 Nabha, 100, 103 Macaulay, Lord, 129 Nadiya, 74 M’Gregor, V. L., 96 Nanna, 24 Madiiurikand, 120 Nao Nihal Singh, 91 ff., 95 Madras, 75 Narbada (river), 82, 152 ff. Madura, 29, 36, 125 Nationalism and Suttee, 140 Mahabhdrata, 18 ff. Native States of Indifi, The, loi Mahdsatl, 34, 113 Nepal, 83, loo, in , 127, 157 ff. Mahommadans, 28, 36, 48, 57 ff., New Zealand; Suttee in, 25 71, 77, 13} Nicholson, John, 136 Malabar, 29, 69 Nih,al Singh, g6 M.alcolra, Sir John, 67, 137 Nimbapuratn,^35 Malet, Sir C,, 15 Nuniz, Ferfiao, 40 ff., 143 ff. Ma-Satl, 37 Mandi, 31, lo i ff.. 136 ff. Oakley, H., 63 Maning, F. E., 25 Ocean of Story, The, 24, 126, 128 Man Singh. 106 (Enone, 25 Manu, 19 Old New Zealand, 25 Man-worship in Hinduism, 45 ff.. Old Testament, 45 143 Orissa, 26, 40, 89 ff. Maoris, Suttee among, 25 Osborne, The Hon. W., 93 Marathas, 29 ff., 58, 68 ff. Oudh, 136 Marco Polo, 28 Oxford History of India, 20 ff., Marwar. See Jodhpur 24, 28, 35, 52, 59, 91, 96, 99, Men-slaves. Suttee of, 20, 24, 38, 102, 134 ff. Meriah Sacrifices, 89, 135 Padmani, 34 Merivale, Herman, 158 Padukd, 30, 104 ff.&#160;<a class="footnote-backref" href="#fnref:p163-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="concluding-considerations.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. CONCLUDING CONSIDERATIONS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. CONCLUDING CONSIDERATIONS
+</div>
+</div>
+</a>
+<a href="index-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: INDEX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INDEX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

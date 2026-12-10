@@ -1,0 +1,1507 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-in-ernet-dli-2015-195912-text/the-vedanta.html">
+<link rel="prev" href="the-nyaya.html">
+<link rel="next" href="chapter-iv.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=32fef3d917"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. THE VEDANTA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71-the-vedanta" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. THE VEDANTA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Religious Aspects Of Hindu Philosophy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-religious-aspects-of-hindu-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE RELIGIOUS ASPECTS OF HINDU PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-philosophy-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+HINDU PHILOSOPHY. INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedic-age.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE VEDIC AGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-orthodox-systems.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE ORTHODOX SYSTEMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-iiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTERS I–III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sankhya.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE SANKHYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE NYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. THE VEDANTA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-vedanta.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. THE VEDANTA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-the-vedanta" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 THE VEDANTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="comparison-of-the-systems.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. COMPARISON OF THE SYSTEMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. PART II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="minor-errors.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. MINOR ERRORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chief-religious-errors.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHIEF RELIGIOUS ERRORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discussion-of-chief-errors.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. DISCUSSION OF CHIEF ERRORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="principles-of-inquiry.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. PRINCIPLES OF INQUIRY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-there-a-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. IS THERE A GOD?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pantheism.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. PANTHEISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-eternity-of-matter.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE ETERNITY OF MATTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-eternity-of-souls.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE ETERNITY OF SOULS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transmigration-of-souls.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. TRANSMIGRATION OF SOULS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="innate-dispositions.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. INNATE DISPOSITIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-outline-of-truth.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. AN OUTLINE OF TRUTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="authorities.html" class="md-nav__link">
+<span class="md-ellipsis">
+AUTHORITIES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-the-vedanta" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 THE VEDANTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7-the-vedanta">Chapter 7: THE VEDANTA<a class="headerlink" href="#chapter-7-the-vedanta" title="Permanent link">&para;</a></h1>
+<h2 id="71-the-vedanta">7.1 THE VEDANTA<a class="headerlink" href="#71-the-vedanta" title="Permanent link">&para;</a></h2>
+<p>earlier two only in showing a more deduction the consequences complete to which</p>
+<p>Just as the schoolmen of the middle its principles lead. ages cared not to discuss the truth or falsehood of the</p>
+<p>Aristotelian philosophy, but principles taking those principles for granted, sought only to exhibit them in a clearer light, and to develope them to their utmost so the commentators on the Veddnta, adopting extent; without question the original truths presented for their acceptance endeavour earliest authority, it more clearly, explain describe it, paraphrase it, find it, and draw out the ultimate conclusions, reasons for which that truth essentially involves.</p>
+<p>Varieties in the interpretation of the original works, led to varieties of opinion on some points, and to the founding of different philosophers who adopted schools them. main, however, the grand doctrines have been taught from the same through a long great authority, succession of ages down to the present day. The unanimous voice of Hindu antiquity ascribes to the great sage Badar&amp;yan, otherwise called VedA-VyAsa,</p>
+<p>Little is known conthe origin of the Vedantic system. cerning his personal history, and that little is of a very doubtful and legendary character.</p>
+<p>The manner of his birth is thus described in one of the works attributed to the MahdbhdraL him,</p>
+<p>His father, ParAsara Muni, struck with the beauty of a fisherman’s daughter on the banks of the Yamuna, conveyed her to an island in the nver which he produced for her residence; and there a 104</p>
+<p>[part L son was born to them. From liis birth-place and his dark complexion, he was called Krishna-Dwaip&amp;yana, “the</p>
+<p>From the time of his birth he became, dark islander.” like Y&amp;jnawalkya and other great scholars, an ascetic in</p>
+<p>All his time was spent in the practice of re-the woods. ligious austerities, and in meditation on religious subjects. With the affairs of common life ho busied himself but at some little: only occasionally appearing celebrated sacrifice ; or visiting his relations to advise them in their</p>
+<p>He quitted his retirement, however, on one quarrels. occasion for a special object,which illustrates the difference between ancient and modem Hindu society.</p>
+<p>Through</p>
+<p>Par&amp;sara, mother,</p>
+<p>Satyabati, had blessing become the wife of Sdntanu, the king of Hastindpur, and had borne him two sons.</p>
+<p>Both died without children ; the younger leaving two widows, who were sisters.</p>
+<p>Anxious race of Kurd from save royal extinction, to recall Yyasa from mother resolved his meditations;</p>
+<p>raise up issue from and besought him his brother’s lie complied with her request: from Ambd widows,</p>
+<p>From was born Dhritarashtra ; from Ambalika, Pdndu. the former sprang a hundred sons</p>
+<p>\: from the latter came Yudhislithir, Bhim, and Arjun.</p>
+<p>Thus the three great heroes of the Mahabhdrat were Yydsa’s own grandsons.</p>
+<p>Yydsa meditations, force attained astounding wisdom, and prepared his mind an within immense array of Hindu learning.</p>
+<p>As lie was reflecting aid him it down, on the proper person in writing Brahmd appeared and advised Ganesa to be sent for. The god of wisdom, therefore, became secretary;</p>
+<p>105 CHAP. III.] and amongst the works which he dictated, forth came the Mahabhdrat</p>
+<p>Such is the legend which the poem</p>
+<p>Scholars doubt whether the Mah&amp;bitself contains. hdrat be the work of Vydsa ; and the mention of Ganesa in this very passage itself suggestive of the gravest</p>
+<p>The greatest work doubts on the point.</p>
+<p>ascribed him, and ascribed to him universally, is the compilation and arrangement of the Vedas</p>
+<p>\: from whence he derives his celebrated name of VedA VtAsa, "arranger of the</p>
+<p>These various works, Vedas.”</p>
+<p>collection Vedic hymns, the Vedanta formation of system, and the composition of the Mah&amp;bhdrat, are separated from each other by hundreds of years.</p>
+<p>They cannot all claim him author; and is exceedingly doubtful if he ever lived at all. The hook of Sutras, he to have compiled, is said reckoned the most direct and important authority on the Vedanta system.</p>
+<p>It is called by the various names of Brahma and</p>
+<p>Uttara</p>
+<p>Sutras,</p>
+<p>Sarfrik</p>
+<p>Sutras, mansd.</p>
+<p>It is complete in itself, delivers the system in clear, compact form, and, like</p>
+<p>Sutras of other systems, is divided into sections, which may be readily committed to memory.</p>
+<p>Like them, also, it requires the elucidation of a commentary.</p>
+<p>excellent compendium, the Veaddition this danta has an advantage over the other systems in being able appeal another for authority class works, more</p>
+<p>Sutras, and forming ancient than portion of the Vedas.</p>
+<p>It was mentioned in the sketch presented of the Vedic age, that as the philosophic spirit</p>
+<p>[pm i 106 grew among the brahmins, various treatises were comlearned among them, embodying posed the meaning of only ancient speculations, not Vedic rites, but respecting the constitution of their own</p>
+<p>These treanature and of the universe around them.</p>
+<p>; they expressed tises had relation to all kinds of subjects</p>
+<p>; they were guesses the notions of their authors freely well-weighed truth rather than results they spread over a long period; and when, thought; at length, such as survived were gathered as works of of the Vedas, it was only authority into the Brahmanas to be expected that they would contain a strange medley of opinions, would express different views upon same and not unfrequently contradict each subject,</p>
+<p>So various are their opinions that all orthodox other.</p>
+<p>to them in confirmation systems are able to appeal their views, and are glad to do so because of the weight</p>
+<p>The attached to the Vedas of which they form a part. philosophical chapters and tracts are called Upanishads, and, though parts of the Brahbelonging different to occupy a manas, have been selected from them, so as</p>
+<p>More than a hundred independent kind position. of them are known, and the greater part are numbered</p>
+<p>The among</p>
+<p>Atharbba</p>
+<p>Veda.</p>
+<p>treatises authors of the most ancient and authoritative are not and known;</p>
+<p>are are</p>
+<p>Sruti, inspired, believed to be communications from the great Brahma</p>
+<p>One special set of the Brahmanas are termed himself. Aranyakas, because they were to be read in the forests devotees who quietly withdrew by those ascetics and CHAP. Uh]</p>
+<p>10T from household life to meditate in retirement upon the</p>
+<p>These works were composed later than the Supreme.</p>
+<p>\: they contain a great number of Brailmanas in general after days, were declared by their Upanishads, and, in commentators brahmin essence Veda.”</p>
+<p>of these Upanishads are considered by Eleven world expound</p>
+<p>Vedantic and brahmin doctrines, authority is appealed as of the highest kind. Wo may well doubt whether their original authors, who</p>
+<p>Vedantic system was before formed, lived really intended them to bear simply and solely the Vedantic is now put upon them; but they inteq&gt;retation which have undergone the same all the early Aryan fate and being thoroughly legends literature, brahthey may</p>
+<p>English minized.</p>
+<p>scholar in two garded one hand, ho cannot lights. fail to regard these treatises with great interest, as the forms philosophic investigation produced earliest among a great people thinking for themselves</p>
+<p>; and he readily make allowances "ill for their various imper-</p>
+<p>When, however, he comes fections.</p>
+<p>into controversy with brahmin because priests, assert that these tracts contain the of Brahmd, he veritable utterances may justly use every contradiction, absurdity, and folly the books contain, to prove their human origin. The eleven Upanishads of the Vedantic school are the following:</p>
+<p>the Aitareya, Brihad Aranyaka, and Vdjasaneyi: the Taittiriya, the Chhandogya, and Talavakar: the Mundaka,</p>
+<p>Mdndukya;</p>
+<p>and and</p>
+<p>Katlia,</p>
+<p>Prasna, 108</p>
+<p>[PART I.</p>
+<p>The AitareyA</p>
+<p>Swetaswatara.</p>
+<p>Upanishad lastly, the Brahmanas of the Rig Veda, and taken from in Book forms four chapters of the</p>
+<p>Aitareyd Aratranslated by Colebrooke nyaka.</p>
+<p>has been Essay on the Vedas, and contains a curious description</p>
+<p>The Brihad Aranyaka of the process of creation.</p>
+<p>book a very voluminous</p>
+<p>Upanishad, last Satapatha Brdhmana; the Brahmana of the V&amp;jasaneyi which under teaching</p>
+<p>Yajnawalkya, school, formed the White Yajur Veda.</p>
+<p>The Upanishad conamount immense interesting matter, tains cluding several dialogues between Yajnawalkya and his</p>
+<p>The Chhandogya rivals and is a very scholars.</p>
+<p>of the Sdma Veda, portant and extensive Upanishad disquisitions and dialogues. full of theological</p>
+<p>Several of the others named are exceedingly</p>
+<p>They are brief.</p>
+<p>however, valuable will not be that inappropriate to describe the character and contents of two or three of the most popular. The Taittiriyd Upanishad is found among the Brahmanas of</p>
+<p>Yajur. Veda, and stands high the Black the estimation of Vedantic scholars.</p>
+<p>clear in doctrine, but shows the system in quite an early stage.</p>
+<p>divided chapters of which into three first must preparation student undergo, describes before the system is communicated to him the second</p>
+<p>\: and the third shows conveys the doctrines themselves how the knowledge sought to be acquired by is only degrees, by those who patiently study all its parts, as was by Bhrigu, the son of Varuna.</p>
+<p>109 CHAP. HI.] The Mundaka Upanishad professes to be a discourse, delivered by Angiras containing a series of instructions</p>
+<p>“Tell me, oh in answer inquiry: to Sounaka sage, what is that science, by the knowledge illustrious</p>
+<p>The of which this universe is understood.”</p>
+<p>treatise is of which has two each three chapters, into divided didactic, and describes with entirely sections.</p>
+<p>and the nature attributes illustrations varied between the universe and connection supreme;</p>
+<p>; the way by which men may acquire a knowledge him the fruits of that knowledge, and so on. of him; The</p>
+<p>Katha Upanishad divided into six sections between Yama and dialogue describes ( valli ).</p>
+<p>Nachiketd had</p>
+<p>Vdjasravasa.</p>
+<p>son Nachiketd, been devoted by his father to Yama, and arrived at the</p>
+<p>On his return, house of that deity diming his absence.</p>
+<p>him a brahmin had been informed that the servants waiting for him for three days, and begged him speedily attentions in order to prevent harm. to offer the usual Ho hastened so, and promised Nachiketd three to do</p>
+<p>Nachiketd asked tranquillity favours.</p>
+<p>for first, father’s mind secondly, an account of the sacred fire by which men ascend</p>
+<p>\: and heaven thirdly, a full explanation of nature and attributes of the abso-</p>
+<p>Yama consents to grant all lute and supreme Brahm. the requests</p>
+<p>\: though the last is given with great reluc-</p>
+<p>The in the description of the is contained tance.</p>
+<p>fire the supreme occupies other section:</p>
+<p>that first</p>
+<p>From its language, the five.</p>
+<p>the frequent ellipses Upanishad is rather difficult to understand. 110</p>
+<p>[pa*T L The Swetdsxoatara Upanishad consists of a number of oracular sayings concerning the Supreme, the Universe, and Brahm, delivered by Swetaswatara to his disciples. They are divided six sections, but are strung togeinto ther without any logical order, the same topic occurring</p>
+<p>This Upanishad again and again at different intervals.</p>
+<p>it was prepared long after the rise is of very late date of the great systems ; and is interesting as exhibiting an early attempt to fuse the Sankhya and Vcd&amp;nta into one</p>
+<p>; and show that all system their apparent contradictions may be explained away. A similar attempt, perhaps of the same age, is found and honoured poem, celebrated highly Bhagavat Gita.</p>
+<p>This beautiful production is treated authorities, and as one of their</p>
+<p>Vedantists</p>
+<p>But it is by explained in accordance with their views. no means an exclusively Vedantist work.</p>
+<p>It is divided into three principal sections, each containing six lectures. The first of these dwells on the ascetic practices of the Yoga;</p>
+<p>describes them and but also points their fruits;</p>
+<p>that every one who out faithfully fulfils the duties his own caste in his own sphere will receive the highest</p>
+<p>To enforce this brahminieal doctrine was one reward. of the great aims which the poem</p>
+<p>The in view.</p>
+<p>hail second section goes over the principles of the Vedanta, plainest way; and teaching pantheism last and general of # the accepts scientific doctrines</p>
+<p>A single system is woven out of the doc- S&amp;nkhya.</p>
+<p>While intended teach theological trines system, the poem form, and so into a dramatic cast</p>
+<p>Ill CHAP. IIL] for may be compared with the Book of Job.</p>
+<p>It prowhich conversation took describe place fesses between Krishna and Arjuna immediately before the</p>
+<p>Arjuna was in the deepest grief battle of Kurukhetra.</p>
+<p>which had already taken place, and slaughter at the to be renewed, inasmuch was about great sides, and numbers warriors on both their dependents, were against each other.</p>
+<p>relations fighting order to remove his grief and nerve his arm for battle, with him, from Krishna argues that nature to mourn it was that ho useless things rejoice: was bound as a Kshatriya to of his duties fulfil and position, without regard consequences:</p>
+<p>enters into a theological discussion in order to defend so strong</p>
+<p>Krishna declares himself the author of a conclusion. the doctrines, and in proof of his authority exhibits him-</p>
+<p>The self to Arjuna his divine form.</p>
+<p>estimation in which amongst not dialogue held only this native scholars, but people generally, the highest</p>
+<p>The beauty of its language</p>
+<p>; the regularity of kind.</p>
+<p>its noble descriptions of the Supreme; and the structure; clearness of its explanations give literary excellence &lt;&gt;f a high a work merit hear order.</p>
+<p>; much more exposition learn the original San&gt;krit tongue. The works of authority which follow next in order, and phich exhibit the system in its latest stages, are the various</p>
+<p>Commentaries which have been written upon tko inspired works, and compendiums of the doctrine compiled by celebrated</p>
+<p>These commentaries scholars. 112</p>
+<p>[PABT as the Vedant has been a favourite are very numerous,</p>
+<p>The for many greatest of all system centuries.</p>
+<p>Sankab</p>
+<p>AchArya.</p>
+<p>This commentators learned Hindu among countrymen a philosophical bears name and scarcely reputation for scholarship inferior to that of Veda Vy&amp;sa himself.</p>
+<p>is perhaps the most disciple the Vedantic system ever produced. illustrious age when philosophies were popular, other so hard, and obtained fought travelled -so extensively, so many discussions, and lectures, victories the Vedanta ever secure after the writings, for of Hindu schools philosophy. foremost place lived between 650 and 740 Various data show that he life was protracted a.d., and to a great age.</p>
+<p>that all over India, and among3t other places, lie travelled visited Cashmere during the reign of Lalitadya, where he joined in a learned discussion, and obtained the vicbetter known in Southern India than tor}’.</p>
+<p>There appeared northern provinces.</p>
+<p>To the impulse great restorer of the Siva-ite worship. given to that worship by his advocacy and example are attributed the building of the great temples at Madura, Chillumhrum, and Tanjore, with their mighty goprams;</p>
+<p>which destroyed and</p>
+<p>]&gt;orsecution also bitter them tortures, which subjecting cruel Jains, in pictures down to the Madura temple has preserved</p>
+<p>The great works of Sankar Acharjy^ are present day.</p>
+<p>Upanishads, on his Commentaries</p>
+<p>Sarlrik Sutras, and on the Bhagavat Gita.</p>
+<p>One of the latest, most popular, and most important</p>
+<p>113 CHAP. HI.]</p>
+<p>is the Vedanta SAr. authorities of the system</p>
+<p>This which expounds the views work, later little a most compact and systematic out- Vedantists, gives of the Vedant with line of the chief doctrines argu-</p>
+<p>It contains comparatively few ments their favour. of the more descriptive science which portions of the will be found in other authorities, and dwells chiefly on those points which describe the method of learning its formation, and the difficulties which the reasons for its disbiples meet. The Veddnta Sdr starts with a brief statement that study of the four things are considered student, authority, system:</p>
+<p>object,</p>
+<p>To the student means by which the end attained.</p>
+<p>process of learning we and shall refer again.</p>
+<p>here merely theory will be necessary consider the given by this little work, of the Vcdantic system.</p>
+<p>in the universe but one of appearances there spite being who existence existence, real</p>
+<p>The various knowledge, and joy, the Supreme Brahm. objects of the especially the individual universe, finite</p>
+<p>The unreal has been based souls, arc unreal (avastu ). upon the real by an improper process of “ imputation is sometimes imputed to a rope the unreal just .os there is caused by ignorance</p>
+<p>This notion that is a snake.</p>
+<p>The definition given of this ignorance brings {ayyatm). out £</p>
+<p>Vedant.</p>
+<p>most interesting feature later u Ignorance from a kind thing both different existence and non-existence, in the shape of an entity, consisting of the three ‘qualities,’ the opponent of know-,</p>
+<p>[PAM L it is understood to mean</p>
+<p>In modem language ledge.”</p>
+<p>from substance distinguished the phenomenal all “nature”</p>
+<p>as we have seen which underlies the three the aggregate of</p>
+<p>“qualities,” recognized it cognizable by sense.</p>
+<p>that renders which include universe been produced.</p>
+<p>has ignorance this Portions of the supreme soul have been individualized souls (jprdgya) in which has arisen there are separate</p>
+<p>« There is no distincthe notion of self and the like. tion between the supreme ruler and the individual is none between the sky there telligences and the sky forest and trees, which covers is reflected by the ocean and by many waters." which souls has two powers, a separate ignorance This</p>
+<p>By obstructcovering power and a producing power. ing the mind of the observer (as a small cloud obscures the sun), the covering power hides the infinite soul and</p>
+<p>The producing power gives it appear limited. makes and possession, misery, notions of happiness, rise unreal snake from educes an and dominion:</p>
+<p>it produces the expanses of soul rope, real projects them as phantasms before the universe, and</p>
+<p>Nevertheless the soul which is covered the mind’s eye.</p>
+<p>is by abstraction (apabdd) that is OKE</p>
+<p>SOUL.</p>
+<p>to be discerned as the only reality. the supreme will be in the universe all the great objects its means</p>
+<p>The him.</p>
+<p>student, themselves into resolve seen purified by religious ceremonies, detaching his thoughts from outward objects, and giving intensest attention to meditates on senthe great instruction, teacher’s</p>
+<p>115 chap, in.] tence “ That art thou,” “ thou art the one sole being.” He gets to perceive that all duality is illusion, that the varied objects in the universe are all Brahma;</p>
+<p>that</p>
+<p>“I am he.”</p>
+<p>is himself Brahma.</p>
+<p>Passing beyond this judgment, which shadows duality, he forth still ceases to assert even that as a separate thought.</p>
+<p>Sub-relation between them disappear object, and ject, his “ wisdom ”</p>
+<p>; nothing left but the one, is perfect who is existence, knowledge, bliss. It should be added that the explanation adopted by the later Vedant appears in the mythology of the Hindus</p>
+<p>The ignorance which “ proin a very debased form.</p>
+<p>“ egg of Brahmd ” duces ”</p>
+<p>termed pra-kriti. As production result of energy, this pra-kriti must be the energy (saJcti) of the Supreme.</p>
+<p>Popularized for the vulgar, this sakti becomes a goddess, Mdyd, the wife of Brahmd, the Creator in the Hindu triad.</p>
+<p>THE VEDANTA SYSTEM.</p>
+<p>this brief sketch to give more than It is impossible in a meagre outline of the general Vedant doctrine.</p>
+<p>The held by different schools, and the varieties of opinion maintained various differences truths</p>
+<p>The student stages of its progress, must all be omitted. who must would understand thoroughly, whole, and examine them apply to the original authorities himself analyzing them, soon carefully will teaches and not another detect the truth which one the same lanand note the shades of meaning which guage seems to bear in different works. He will observe 116 how the tone of the Gita differs greatly from that of the</p>
+<p>\: how the Upanishads seem to contain the system Sutras distributed among them: how, one Upanishad, for is much more pure stance, the Katha, doctrine or how another, than others:</p>
+<p>like</p>
+<p>Swet&amp;swatara, endeavours to effect a compromise between the Sankhya and Vedant, and on eclectic principles, suggest a sysshall embrace concurring tem which elements of</p>
+<p>Vedantic</p>
+<p>All such refinements inquiry we both.</p>
+<p>The general principles of the sysmust here pass by. tem are few and they necessarily involve simple; minor details by which they are accompanied: are stated in the earliest authorities, and described in terms not a whit clearer in the very last.</p>
+<p>is these general principles which we shall endeavour to lay before the reader.</p>
+<p>Definition of VedAntism:</p>
+<p>scope of the system;</p>
+<p>its ultimate basis</p>
+<p>\: conditions and mode of studying “The name</p>
+<p>Vedanta;’</p>
+<p>Vedanta says</p>
+<p>Sar, applies to the arguments of the Upanishads, also to the</p>
+<p>Sutras, and Sarfrik other shastres auxiliary thereto.”</p>
+<p>defined the system by which may be obalso</p>
+<p>- knowledge the knowledge of Brahma. tained</p>
+<p>That of man chief end the knowledge by which will be delivered from all evils, especially the great evil</p>
+<p>“ They who, by of repeated birth.</p>
+<p>their nature and firm faith teacher, attain the knowledge Brahma, are by that knowledge removed from a multitude of evils;</p>
+<p>being begotten, born, growing old, chip, in.] affected with diseases, and the it brings them like to the supreme Brahma, or removes and destroys die ignorance which is the cause of worldliness in them:</p>
+<p>The is called Upanishad.” on this account the science to show the unity between the aim of the system sentient souls of individual men and Brahma, the great</p>
+<p>Every treatise therefore its pure endeastate. soul in yours to describe truly the nature, existence, attributes and works of the Supremo that men, by a order proper study of these important subjects, may comprehend the identity which exists between themselves and and may thereby superior happiness him attain that which springs from such knowledge alone. The sources of such knowledge are distinctly defined.</p>
+<p>of Hindu philosophy generally recognize The schools three ways of obtaining knowledge the perceptions of the senses; the deductions of reason; and tradition or revelation. By the Vedantic authorities six methods are enumerated; and the logical system adopted is that of</p>
+<p>The principal authority however is the autho- Javmini. rity of the Veda; of truth derived originally from the Deity himself and handed down from one generation of it is named pramdn, dtjoma,</p>
+<p>Hence teachers to another.</p>
+<p>then, who would or sruti.</p>
+<p>acquire the science, must apply to the</p>
+<p>; and lest he authoritative shastres their meaning, he must should err to know in seeking masters and teachers, who have study under the great it, and who have received that trathemselves attained ditional explanation which has been handed down from</p>
+<p>In the Upanishads we have many earliest time. 118</p>
+<p>[pabti. examples of such teachers communicating divine knowledge to their numerous students.</p>
+<p>In the Chhandogya Gautam teaches Satyakdma, and he teaches UpakdsdL Ydjnawalkya taught the White Yajur and its two Upathe Mundaka</p>
+<p>Angiras taught to the son of nishads.</p>
+<p>is acknowledged Sunaka.</p>
+<p>Still the series of teachers the names or celebrated to be human, however great the erudition of those whom</p>
+<p>But the docincludes.</p>
+<p>as superhuman, and to be regarded to be trine claims from Brahma</p>
+<p>The several ways derived himself.</p>
+<p>declares “ Brahmd, Mundaka Upanishad the Lord</p>
+<p>Universe, came existence before all the gods.</p>
+<p>into He revealed the doctrine of Brahma, the most excellent of all knowledge, to his eldest son Atharbba.</p>
+<p>Atharbba communicated it to Angird</p>
+<p>\: he revealed it to Satyabaha, it known to Anhe made of the race of Bharadwaj</p>
+<p>He taught it in the Mupdaka to Saunaka. girds.”</p>
+<p>Brahma</p>
+<p>“This</p>
+<p>Chhandogya doctrine said: spake to Prajdpati: Prajapati to Menu: Menu to created</p>
+<p>In the Katha&gt; Yama himself instructs Nachiketd. men.” The Sun instructs Ydjnyavvalkya: “the Sun is Brahma:</p>
+<p>“ He, the all-resplendent, who this is a certain truth.” formerly created Brahmd and placed the Yedas in him, is the displayer of divine knowledge.”</p>
+<p>(Strct.) The classes to whom the knowledge of Brahm is to be</p>
+<p>The dry and communicated are also pointed out.</p>
+<p>of the study prevents its application to struse character men of various ranks in society</p>
+<p>\: and a lower branch of only ritual ceremonies, worship the system, containing unintelligent and those -and is open prayers, for CHAP, m.]</p>
+<p>ordinary</p>
+<p>Beyond the pursuits engaged life. this, even in the early days of the Upanishads, learning for the “ twice born,” was reserved especially for the brahmins, whose authority in Bh&amp;rat, though not complete, was very extensive.</p>
+<p>In the Sutras</p>
+<p>(i. 3. 34-38) it is plainly declared, that “ the purification of the f/painvestiture sacred thread) nayana (the none but brahmins, Kshatryas ground of instruction and Vaisyas have authority to study the Vedas.”</p>
+<p>Even amongst the privileged will not classes, attain deficiency of natural ability, or a blinded mind, like that of Virochan, king of the Asurs, may entirely prevent its attainment. The manner in which the study is to be prosecuted, and the ceremonial preparation that should precede its</p>
+<p>The commencement, occupy considerable attention. study being of the highest kind, can only be undertaken in the most serious way.</p>
+<p>Sankar</p>
+<p>Acharjya has fully described the adhikdri, the person “ qualified ” to under-</p>
+<p>The Ved&amp;nta take</p>
+<p>Sar same.</p>
+<p>describes must out the sense of the Vedas, as books of first find language, by the study, according to rule, of the VedAn-</p>
+<p>He must gas.</p>
+<p>either present or a pre-birth vious one, renounce all the objects of desire, such sacrifices which heaven, and works which are obtain</p>
+<p>Bytho as brahmin murder and forbidden, like. performance of the Sandhyd bandhana and other appointed ceremonies;</p>
+<p>; and expiations offering gaging acts of internal worship, he must purify his mind from errors and fix</p>
+<p>He has then it upon Brahm. 120</p>
+<p>[pawl</p>
+<p>“ the four means ”</p>
+<p>perform</p>
+<p>(sddhan chatushtay). (1.) He must distinguish between the real and unreal he must regard everything unreal except thing:</p>
+<p>(2.) He must Brahm.</p>
+<p>free himself from desire of enjoying the fruits of merit, whether this life or a</p>
+<p>(3.) He must exclude from his mind and future one. from sense everything which does not refer to Brahma. He must endure cold and heat, pleasure and pain, without difference between them.</p>
+<p>(4.) He recognizing must have an intense desire liberation from after self, and absorption into Brahm.</p>
+<p>These exercises duly completed, he will be qualified to learn more.</p>
+<p>With earnestlet him now hasten ness soul, a teacher, with offerings hand, and becoming disciple, beg him to impart that knowledge which is the highest that</p>
+<p>Of a complete victory over the ordican bo attained. nary love of wealth,</p>
+<p>Nachikcta, mentioned in</p>
+<p>" 0 Ynma, Katha, furnishes example.</p>
+<p>illustrious said he, the age of this universe is short:</p>
+<p>wherefore let these equipages remain thine ; be thine the dance and</p>
+<p>. Confer the song.</p>
+<p>then, favour'</p>
+<p>of a solution of my doubts respecting the nature of God.” Ndrad again shows how the most extensive knowledge of the letter of tire shastres, without a perception of their hidden spiritual meaning, does not convey possessor the knowledge of the Supreme.</p>
+<p>“ I have learned, he says, the liik, the Yajur and Sama Veda, the Atharba,</p>
+<p>Itihasa and Purans: grammar and tire yet like:</p>
+<p>I only know text, and have no knowledge of the SOUL (Chhand).”</p>
+<p>Frequent meditation, abstraction</p>
+<p>121 of the thoughts from all external objects continued for a long time, must be employed during the whole process instruction and completion, after order secure a complete conviction of the great truth which</p>
+<p>Amongst other things, a long and the science teaches. most devout contemplation of the sacred syllable Om, letters and their meaning;</p>
+<p>its three each of as well as combined meaning of the whole, occupies proit is only men who minent place in these pursuits and are prepared to undergo these tedious and both toils, that can hope reward painful, attain the great</p>
+<p>“ Curbing the which they infallibly lead.</p>
+<p>senses and appetites, and breathing gently through the nostrils, while meditating, the scholar should concentrate his thoughts. On a clean, smooth spot, free from pebbles, from gravel or from scorching sand</p>
+<p>\: where the mind is tranquillized running water and pleasant sounds, grateful with nought him shade, to offend apply eye, let himself to his task.”</p>
+<p>( Sioet.) With a process, how such it bo wondered can all, few ever attain the knowledge offered that, after and even they who do attain it, have been destined</p>
+<p>“ He who their reward by the</p>
+<p>Supreme.</p>
+<p>regulates</p>
+<p>“ lie both knowledge and ignorance is God.”</p>
+<p>(Sioet.) makes him to do good deeds, whom he wishes to bring out of this world</p>
+<p>\: and him he makes to do evil deeds, whom he wishes bring into the world again,</p>
+<p>Thus aided by divine future birth.”</p>
+<p>(Kaushitaki Up.) choice thus prepared ritual services, self-subjugation, and by the desire of obtaining the know- 122 ledge of the Supreme</p>
+<p>\: and thus provided with a comstudent must place himself at petent teacher, receive with undoubting faith whatmaster’s feet, ever that master may choose to teach</p>
+<p>\: ready, if need be, like Indra (Chhand, to wait patiently a hundred vii.), years before that wisdom be imparted, but determined to get it in the end.</p>
+<p>§ 2.—Of the Supreme Brahma. The Upanishads being treatises which have for their end the teaching of the knowledge of Brahm, are course crowded with passages descriptive of exis-</p>
+<p>Some of them and tence, attributes deeds.</p>
+<p>contain sublime conceptions, expressed in the highest forms of poetical language, and illustrated by striking metaphors.</p>
+<p>and Other constant parts are puerile;</p>
+<p>repetition of the same to a narrow range confined descriptions, of topics, wearies the reader without instructing him. All the authorities dwell profusely on the same subject, the same manner.</p>
+<p>The Bhagavat and</p>
+<p>Gita , in contains some noble tenth and eleventh lectures, passages on the majesty and splendour of the Supreme. The existence of Brahma is a point which the Vedanto prove: tic authorities take not the slightest trouble even although the Sdnkhya had already made its heretical assertion that no evidence can be offered of such</p>
+<p>All are employed rather in enumerating his existence.</p>
+<p>which are numerous, and described both attributes</p>
+<p>“ Brahma negative and terms.</p>
+<p>eternal, positive pervader things, ever omniscient, satisfied</p>
+<p>123 chap, in.]</p>
+<p>intelligent and wisdom and pure, ever free; nature,</p>
+<p>“ That being is the true, unchanging, eternal delight.”</p>
+<p>Like ether he penetrates things:</p>
+<p>free one. from all change, ever satisfied, without limbs, in nature</p>
+<p>He, in whom right and wrong, with their light itself. effects, and the three times, have no place, he is with-</p>
+<p>“ That</p>
+<p>Supreme and freedom body, itself.” out all things, and is independent and one Lord pervades like him, no one superior to him is no one there whole world obeys his is the internal spirit will.</p>
+<p>he, by means of an impure deluof everything that is:</p>
+<p>in names and forms, makes himself, the one God, sion</p>
+<p>" He is without hearing, touch, form, taste, multiform.”</p>
+<p>is without beginning or end, mighty and or smell.</p>
+<p>This Om is Brahma.”</p>
+<p>is Om. supreme.” is Supreme among</p>
+<p>God:</p>
+<p>the Gods:</p>
+<p>Great</p>
+<p>Lord Supreme debta dcbtas lords,</p>
+<p>" Brahma is supremo supremo supreme over and the body and pervading each, excellent:</p>
+<p>lie alone encompasses dwells deep existences.</p>
+<p>“ To him there is none and regulates' the universe.” high nor nor great nor small.”</p>
+<p>low,</p>
+<p>Without mighty Lord, perfect, the inciter to all good.</p>
+<p>without eyes he hands or feet he runs and handles</p>
+<p>He knows all, but they sees: without cars he hears. know him not uniwithout decay, ancient, is without birth, eterversal spirit, all-pervading.</p>
+<p>without eyes or</p>
+<p>“lie is without tribe or race: nal.”</p>
+<p>without hands or feet ....</p>
+<p>the producer ears; of everytiling that is.” 124</p>
+<p>[part t With nature, Brahma respect essential</p>
+<p>“ On account of declared to be Supreme</p>
+<p>Intelligence.</p>
+<p>in Brahma (as light the eternal essence of intellect the essence of the sun), no regard can be allowed to other supports of intelligence.”</p>
+<p>Again, this intelligence not only compared in the passage just light,</p>
+<p>“ Though Brahm quoted, but said be light in his very nature intellect, yet the word light describes him, does cause illumination of the</p>
+<p>“ As a mass of salt whole world.”</p>
+<p>(Sankara.)</p>
+<p>is, not internally, not externally, but entirely, a mass of savour, so that spirit is, not internally, not externally, but entirely,</p>
+<p>\: “ He is a mass of intelligence.”</p>
+<p>His size is thus described less than the least atom</p>
+<p>\: he is greater than the greatest” According to some views of the Hindu mythology, Brahma is not always invested with these attributes.</p>
+<p>intervals between the Great Ages, or Kalpas, he In the is said to be altogether nirguna , “ without qualities,” and to recline upon the leaves of the banyan-tree in a state</p>
+<p>The Sutras declare of profound repose (batpatrasagi).</p>
+<p>is the true description of him that the not the latter nor the two former, together.</p>
+<p>is only relation to the creation that these “qualities” of various kinds</p>
+<p>Really, “ he to him.</p>
+<p>unaffected by are attributed world:</p>
+<p>modifications as the clear crystal, seemingly coloured by the red blossom of the hibiscus,<sup id="fnref:p143-1"><a class="footnote-ref" href="#fn:p143-1">1</a></sup></p>
+<p>125 CHAP* in.] presently see, is not a is only an apreal universe,</p>
+<p>Yet the relation of Brahma to that unreal parent one.</p>
+<p>fully and frequently mentioned world, declared authorities.</p>
+<p>creator. dantic night, He “When there was day nor neither was, is without darkness and is pure goodness who alone.”</p>
+<p>“ One God But when the time arrived he made and</p>
+<p>“lie heavens produced earth.” almighty creator of the world and the all-wise author</p>
+<p>“ His will alone is a sufficient cause of the Shastres.”</p>
+<p>\: and he has made</p>
+<p>The of the universe for sport.” Sutras say, that he first conceived the desire to create,</p>
+<p>“From special words and employed process. Vedic words, the universe beginning with the gods, has</p>
+<p>“Uttering the word bhur created sprung.”</p>
+<p>The</p>
+<p>Aitareyd Upanishad enters hilly earth.” into the subject of the creation, and describes the formaof the universe with minute tion of the great objects</p>
+<p>The passage is especially the structure of man. detail</p>
+<p>Tin</p>
+<p>Briliad Aranyaka also too long to quote here.* describes the formation of the animated creation, and the mode in which the male and female of each kind were produced. Brahma is the sustainer also of the creation which he</p>
+<p>The Upanishads* give numerous has produced.</p>
+<p>illus-</p>
+<p>“ All things in the world proceeded from the trations. Supreme, and in him they move.</p>
+<p>Through fear of him fire flames : through fear of him the sun shines ; through fear of him Indra, V&amp;yu and Death keep in motion.”<sup id="fnref:p144-1"><a class="footnote-ref" href="#fn:p144-1">2</a></sup> 126</p>
+<p>[pabtl “ If God leave the system of man which he pervades, then what of</p>
+<p>Not through it can remain vital</p>
+<p>\: they live through him, powers do mortals remain alive by whom those powers are themselves sustained.”</p>
+<p>In a</p>
+<p>Yajnyawalkya and dialogue between wife</p>
+<p>Gargl, the former declares that the ether, on which the heavens is woven and sewn upon the and earth rest, supreme</p>
+<p>Brahma is also the destroyer of Brahm.</p>
+<p>this creation. " The destroyer, the being without a second, who one dwells in every one and who regulates these worlds by his regulating power, after creating all worlds and sustaining them, destroys them in the end.”</p>
+<p>So say other</p>
+<p>The time of destruction is defined as arising passages.</p>
+<p>the end</p>
+<p>Kalpas which periodically the various mark out the progress of time</p>
+<p>\: when Brahma, according to the necessity of his nature, absorbs all his works into himself, to produce them again when another appointed</p>
+<p>This is a matter rather discussed in period shall arrive. the Purdns than in the Vedant, except in general terms. The connection between the Supreme and his created works is declared by all the authorities to be even more been now than which intimate that has descril&gt;ed. Hitherto we have seen him as the efficient and ultimate cause of the universe</p>
+<p>; and of the myriads of objects</p>
+<p>But which greater number contains.</p>
+<p>passages which speak subject show relation between him and them to bo more direct and simple, declaring him to be their internal ruler, their substantial, or as we usually express it, their material cause that is, in other words, the very substance of which they are</p>
+<p>127 CHAP, in.]</p>
+<p>This is the prime doctrine of the Vedant composed.</p>
+<p>\: whose influence has moulded all the other porsystem tions of the science, and has produced all the difficulty students and scholars have found which in explaining both its dogmas and the necessity which produced them. It is also the prime error of the system, immensely important in itself, and also producing other errors which naturally cluster round it as its legitimate companions. We shall therefore defer a more particular statement of the doctrine, of the arguments by which is defended, illustrations by which and elucidated, to a future chapter, and merely state briefly for the present the evidence of its existence in the system. There arc three classes of passages contained in the various Vedantic authorities, which teach perfect identity between Brahma and the universe that is, the</p>
+<p>\: numerous doctrine of Pantheism expressions and passages most strongly imply it it is openly and forcibly and numerous distinct terms; asserted illustrations are employed to explain</p>
+<p>(!.) The Upanishads, the Sutras and</p>
+<p>Gita, frequently speak of Brahma as periling apply to him numerous and the universe, epi-</p>
+<p>And in order to put the expressive of that idea. thets a clearer light, the assertion is made, not only fact concerning the universe in general, but also its indivi-</p>
+<p>The duated term sarvabhutantardbnd, parts. internal tilings,” frequently occurs the spirit Mundaka and Katha Upanishads. (2.) The doctrine is directly taught in passages like</p>
+<p>“ Brahma the following is the substance of the uni-</p>
+<p>[PASU 128 so the propositions (in the Vedas) and verse for</p>
+<p>“ Nothing</p>
+<p>(Sutras require” illustrations</p>
+<p>“I am the sacrifice: lam exists but he”</p>
+<p>(iii. 2. 29).</p>
+<p>I am</p>
+<p>I am the drug;</p>
+<p>incantation: the worship:</p>
+<p>“ Fire</p>
+<p>I am the incense ” (Gita, ix.). I am the fire the sun is that;</p>
+<p>so is air that original cause so is the that pure Brahma: and those waters; moon:</p>
+<p>such is he who in the womb and Prajapati</p>
+<p>\: and he who will be produced. he who is born illustrations employed (3.) The teach</p>
+<p>The also to sparks proceeding from is compared him, universe spider’s web, which same fire: animal substance with the creature which spins</p>
+<p>\: and</p>
+<p>Many of these figures are drawn out at great the like. length, and are beautifully expressed.</p>
+<p>of this dogma far the most copious details are earliest authorities, the Upanishads</p>
+<p>\: and taught in from thence they have been reproduced in the Sutras,</p>
+<p>Nothing</p>
+<p>Gita and their commentaries.</p>
+<p>then it was cotemporaneous with pears more clear than that sprang up among philosophy which earliest and was a proper Hindus, considered furnish it had planation of the essence of their religion so far as its great age and immense been then developed.</p>
+<p>be more time, no proof can present influence</p>
+<p>Hindu knows every every that than that plain makes and Hindu appeals occasionally fate which submission to the ground stolid from the cradle seems rule existence funeral pyre.</p>
+<p>129 CHAP, ni.]</p>
+<p>§ 3.—The Universe and its Elements.</p>
+<p>In the preceding section, it has been shown that the uni verse has for its substance and material the Supreme it was created from Brahma himself:</p>
+<p>that desire, section may and called forth by special words.</p>
+<p>In this be noticed the divisions into which is separated and the various classes of beings by primary elements it is occupied. which According to many authorities, the universe is divided</p>
+<p>(Tri-lokci)—viz.</p>
+<p>tlu*ee worlds heaven, earth, and into</p>
+<p>By others two division only hades.</p>
+<p>into sanctioned, of which one includes the earth.</p>
+<p>In this division as the upper and the worlds are classified lower.</p>
+<p>upper worlds are included,</p>
+<p>Bhurriok, first, then, Bhuvar-lok, the residence of the Munis, earth the region between the earth and sun</p>
+<p>Swar-lok heaven of Indra:</p>
+<p>next comes Malia-lok, the abode of Bhrigu and other saints</p>
+<p>Jana-lok , the residence of the</p>
+<p>Tapa-lok, the residence of the “ Vaisons of Brahmd and lastly, Satya-lok or Brahma-loky the dwellragis ing-place of Brahma</p>
+<p>The himself.</p>
+<p>lower worlds are beneath the earth they arc also seven in number, are placed one beneath the other, and constitute resi-</p>
+<p>Their names are A tab / dence of various evil beings. 1 itala, Sutabif Rasdtala,</p>
+<p>Taldtal, Mahdtul, and Pdtdl, these reappear in Puranic</p>
+<p>In various also theology. texts, other regions are spoken of which must be considered subdivisions of those now enumerated.</p>
+<p>Thus in ascending to the heaven of Indra, of the soul devout worshipper the realm passes of fire:</p>
+<p>first</p>
+<p>HINDO PHILOSOPHY? 130</p>
+<p>[PAHli thence to the regents of the day thence to the abode of thence, through gods;</p>
+<p>region air,</p>
+<p>Above this is moon thence to the realm of lightning. the realm of Varund: and finally, follows the region of</p>
+<p>In the Upanishads but few references are made Indra.</p>
+<p>the same yet to this subject;</p>
+<p>classification seems</p>
+<p>Allusions are made to the have prevailed in their day. “ seven retributive worlds of happiness and Brahma Loka is several times named as also Pitri Ldka. The original elements of the universe are always set down Hindu philosophy as jive:</p>
+<p>Upanishads having doctrine, and chemist among started</p>
+<p>“ From him them attempting to set it aside as untrue. have sprung ether, light (or fire), water, and the air,</p>
+<p>The order in which they were all-containing earth.”</p>
+<p>same not passages created which enumerate them</p>
+<p>; sometimes one element precedes and sometimes another:</p>
+<p>the confusion passed onwards into and commentaries, and</p>
+<p>Sutras though deavour settle the fact, they agree in arguing that order was the Vedas, considered immaterial. These five elements have been compounded one with another, various proportions, arbitrarily fixed and from philosophers;</p>
+<p>combinations have these sprung myriads which varieties actual world</p>
+<p>The exhibit</p>
+<p>Swetdswatam objects<sup id="fnref:p149-1"><a class="footnote-ref" href="#fn:p149-1">3</a></sup></p>
+<p>iai CHAP. HI-] and earth proceed mediately from him</p>
+<p>; but that they are evolved successively from one another fire is from</p>
+<p>They are evolved in this way, is from ether. air, air by his will, not from any chemical properties of their</p>
+<p>At the destruction of all things they merge into own. one another in the reverse order, and are all reabsorbed</p>
+<p>The Veddnta Sdr gives a later view into his essence.</p>
+<p>still farther and on a diffe-</p>
+<p>; developed of the question</p>
+<p>“ The gross elements are composed of rent principle.</p>
+<p>according the combination die subtle ones five</p>
+<p>This combination of five is—to divide (panchikritam).</p>
+<p>into two parts each of the five elements then equally to divide each of the five former of the ten parts into to separate these four of the one half from four parts their own parts, and to join them with the parts of the</p>
+<p>From the so comother elements, &amp;c.”</p>
+<p>five elements pounded were produced all the great Lokas or worlds. The various classes into which organized bodies are distributed are not spoken of frequently.</p>
+<p>In the Aitareyd they enumerated under four heads:</p>
+<p>are the womb; oviparous;</p>
+<p>born those those springing spontaneously from hot moisture (the minute</p>
+<p>The and springing from plants. insects);</p>
+<p>(4) those same classification is made in the authority, latest physical science having made little pro- Veddnta Sdr;</p>
+<p>They gress since days</p>
+<p>Upanishads.</p>
+<p>arc enumerated among the contained in the other objects universe, which the illusive power has ignorance produced from the Brahmdndo—“ the egg of Brahma.’’ It is important to notice among other objects of crea-</p>
+<p>[pabtl 132 tion, the creation and existence of various Deities. the Vedas and Upanishads Indra, Vayu, Agni, Varund, and Mitra appear in the most conspicuous places.</p>
+<p>The</p>
+<p>(the passage has no Vedic however autho- Nirukta, are only three namely, that the deities rity), declares of whom collectively Prajd-</p>
+<p>Indra; Agni, V&amp;yu, and only deity, fact, however, there is Lord pati</p>
+<p>In other passages, however, inferior the great soul.”</p>
+<p>are mentioned, the Vasus, Rudras, and Adityas, deities</p>
+<p>These gods are not purely the gods of the Vedic age. imaginary beings. They are “ produced;</p>
+<p>boast; they “worship;” they “doubt” about religious quessacrifices and offer-</p>
+<p>They were worshipped with tions.</p>
+<p>that such worship the Upanishads teach ings; and the Chhandogya</p>
+<p>Upadevotee. beneficial</p>
+<p>(eh. v.) a number of sages go to Aswapati nishad them</p>
+<p>Brahma.</p>
+<p>asks individually about inquire whom they</p>
+<p>One</p>
+<p>Indra;</p>
+<p>worships another, worship.</p>
+<p>another, Heaven, the soul;”</p>
+<p>another, the Sun;</p>
+<p>The ether, and kingly sage Vayu;</p>
+<p>another, worship;</p>
+<p>each benefits acknowledges points them higher the end he though</p>
+<p>Not of Brahma only contemplation. worship it, but m the Gita, where numerous passages speak of the Vajsaneyi Upanishad, the benefits of this lower kind</p>
+<p>In the of religion arc distinctly asserted true. danta Sdr, the worship of the usual deities, included other ceremonies of the brahmins, is noted as a part the preparation essential to the man who would become</p>
+<p>The Gita speaks most the system.</p>
+<p>to study qualified</p>
+<p>133 chap, in*]</p>
+<p>the existence of the and of the fully both of deities, fruits of their worship</p>
+<p>\: and that worship is frequently</p>
+<p>“ Remember the gods to be beneficial. declared</p>
+<p>“ Those will grant you the enjoyment of your wishes.” who worship the gods, go unto them.”</p>
+<p>§ 4.—Of Man.</p>
+<p>one among Man numerous but classes but from the importance of his position, created things in fact, as well of that which he occupies in the Vedantic system, a separata section of this chapter must bo devoted to an examination of his origin.</p>
+<p>is regarded lie by the Ved&amp;nt as made up of two elements, the individual soul, and the vehicle constructed for its use. will consider the latter first The vehicle or abode of the individual soul is said to consist of two bodies, one more refined, the other more</p>
+<p>The former, called the sukhgross its constitution. ma earira , or subtle body, is the internal vehicle.</p>
+<p>The latter, called the sthul sarira, tr gross body, is made up</p>
+<p>The body of the limbs and organs visible general</p>
+<p>Upanishads,</p>
+<p>“city styled Brahma,” and is frequently said to have nine gates, allusion to the various openings into its interior.</p>
+<p>I5ut its structure is very little described those treatises. The five vital airs, and the five organs senses, the five of action had their day:</p>
+<p>all been recognized even hut for the particular details of the body’s structure we must to the Vedanta turn the Sutras, and</p>
+<p>Stir, in which they</p>
+<p>The are fully described.</p>
+<p>inner, or subtle 134</p>
+<p>[PAWL body, said by the latter authority, to contain seventeen organs:</p>
+<p>five organs intelligence, five vital airs, the five organs of action, understanding, and</p>
+<p>The reason.</p>
+<p>organs of intelligence are the five five the eye, the ear, the tongue, touch, and smell. senses They are derived from parts of the first quality Satwa guna) of the five original elements respectively. The understanding and the reason are both enumerated</p>
+<p>“ organs ” of the among vehicle, and soul’s of meaning exact shade conceive difficult to our constitution which they are intended respect</p>
+<p>The former is said to be that action of the mind bear. which asserts the latter, that action by which it weighs</p>
+<p>Thinking and consciousness arc two actions arguments. included them.</p>
+<p>Understanding and reason both spring from the united first qualities of the ether and</p>
+<p>The subtle body again is made up of other elements. three cases , included one within the other, and made up</p>
+<p>The “ understandof the seventeen organs mentioned.</p>
+<p>joined with organs ing,”</p>
+<p>five intelligence, case ” called of the soul (vigydumaya</p>
+<p>“intelligent</p>
+<p>It possesses the consciousness of power, kosh).</p>
+<p>enjoyment, pleasure and pain, and constitutes sentient</p>
+<p>The “ reason ” joined soul.</p>
+<p>with organs five case (manamaya mental</p>
+<p>These action kosh). organs of action arc, the hand, the foot, speech, evacua-</p>
+<p>They spring from tion, and generation.</p>
+<p>parts of the five elements, second quality (the Raja guna ). The five vital airs joined with the organs of action form with them</p>
+<p>(pranmay of the vital case soul kosh).</p>
+<p>135 CHAP. HI.] They include the vital functions of respiration, inspire air, and the “equalizing tion, circulation, the guttural</p>
+<p>Of these cases, the intelligent case, air” of digestion.</p>
+<p>of knowledge, faculty originator: having case, having faculty of desire, the mental</p>
+<p>\: and the vital case, having the faculty of action, causal is the performer of works.</p>
+<p>to determine exact application of difficult each portion of this singular theory of our constitution. Though descriptive properly of the body, it contains much that is purely mental.</p>
+<p>to account for</p>
+<p>Professing really includes a great deal our physical structure,</p>
+<p>The description of the three cases is immaterial. that of the soul, and functions, seems their separate of human phenomena certain refer facta</p>
+<p>We resolve mentally actions of this kind.</p>
+<p>lift the hand; an act of volition follows, which influences the nervous system, particularly the nerves of motion muscular action of lifting the hand concludes the series. It would appear that phenomena of the first kind are attributed to the intelligent case of the soul:</p>
+<p>those of second, mental and muscular case scarcely to be wondered actions to the vital case.</p>
+<p>that while the connection between the soul and the body is so intimate and so close, philosophers of an age early thoroughly should discriminate fail purely mental from physical elements emthe purely</p>
+<p>The Sutras ployed in the proceedings of human life. differ somewhat from the Veddnta Sdr in their account. They enumerate only eleven organs in the body: 136</p>
+<p>[PSBTL five organs of sense or intelligence;</p>
+<p>the five organs of action; and the “ inner sense.” The mode in which the body is sustained is curiously</p>
+<p>The Supreme Ruler, as constistated in the</p>
+<p>Sutras.</p>
+<p>has material of the universe, transformed tuting is composed ; he himself into all the objects of which it has transformed himself into various combinations and shapes, deemed terrene, aqueous or igneous, according is by him or other element predominates: as one therefore, in the form of these edible substances, that the</p>
+<p>The process of digesbody is nourished and matured.</p>
+<p>When nourishtion and assimilation is thus described. ment enters the body it undergoes a threefold distribu-</p>
+<p>Corn and tion according its fineness or coarseness. other terrene food become but the coarser porflesh: tions are rejected</p>
+<p>; the finer nourish the mental organ. Water is converted into blood the coarser particles are urine finer support</p>
+<p>Oil rejected breath.</p>
+<p>substSPlces become marrow and other combustible coarser parts enter bone;</p>
+<p>supply into finer faculty of speech. When the body is dmolved at death, a process takes the reverse of the development which has been place, now described.</p>
+<p>The speech of a dying man, followen by the ten exterior faculties, is absorbed into the mind. The mind</p>
+<p>(or consciousness)</p>
+<p>into breath, retires</p>
+<p>The breath, attended with all the other vital functions.</p>
+<p>withdrawn them, as the into living soul, round him when king assemble attendants</p>
+<p>The doparta on a journey.</p>
+<p>living soul, attended with *CHAP. nL]</p>
+<p>137 retires within a rudimental body comits faculties,</p>
+<p>This rudimental frame remains in posed of light. its transmigrations, and during all its period of separate things, when dissolution existence, till again we seem into* the Supreme.</p>
+<p>Here merges merely description of the ordinary course have</p>
+<p>\: in which first a patient becomes speechless</p>
+<p>; then death his limbs begin to grow cold, and his sensations dull.</p>
+<p>The He then becomes unconscious but still breathes.</p>
+<p>ceases, and then is important breath departs.</p>
+<p>life to notice that “these acts do not take effect of vital and themselves are directed influenced divinity who* presides over them living spirit however, only conscious of the enjoyment, and not of the presiding power.”</p>
+<p>the body to occupy During considered ever life, those of waking, dreaming, one or other of three states</p>
+<p>That of coma or fainting has been and profound sleep.</p>
+<p>; and the state of death added as reckoned as a fourth</p>
+<p>\:—“ When</p>
+<p>Sankar Acharya thus describes them fifth. awake a living man, owing illusions of nahjd, perceives an inherent distinction between the objects of in dreams the mind itself, and from sense:</p>
+<p>retires into its own creates new worlds profound imaginings the mind sleep both wanting, and these are illusions<sup id="fnref:p156-1"><a class="footnote-ref" href="#fn:p156-1">4</a></sup> 138</p>
+<p>[part I.</p>
+<p>the way of the bosom of the Supreme by pericardial arteries, and obtains its own form ”—(Sutr.</p>
+<p>iii. 2, 1-10.) Similar views of sleep and dreams are propounded the Upanishads.</p>
+<p>nature of the human Soul form The origin and in the Veddnt, and few things can be prominent topic more clear than the view which authorities take of it was shown that all matter subject. only Bhahma, and that he is the substance and material</p>
+<p>We shall naturally of which the universe is composed.</p>
+<p>therefore, when we inquire into the nature of expect, the individual souls of men, that we shall referred</p>
+<p>And thus we find</p>
+<p>While the also to the Supreme. Nydyd and</p>
+<p>Sdnkhya find an original matter for original “ souls ” for its human physical universe, and minds, the Veddnt at once to the ascribes their origin Supreme, and declares them to consist of individuated</p>
+<p>The soul portions of his essential substance.</p>
+<p>is said be a spark of the Supreme shining by its own soul, light</p>
+<p>It resides in a cavern of the heart as a diminutive " ether ”</p>
+<p>in the centre of a small water-lily.</p>
+<p>Its size is said to bo that of a thumb, a mere expression, wc presume, to denote its smallness.</p>
+<p>Eternal in its nature, it never grows old</p>
+<p>; and whatever be history, is reabsorbed into the divine essence from which last was originally withdrawn.</p>
+<p>This doctrine, as containing fundamental and most one of the pernicious errors of the Veddnt system, will be stated separately in a future chapter. Wo must not omit spite of notice, that chap, m.]</p>
+<p>139 community of origin thus attributed to all human souls, and of their perfect consubstantiality with the Supreme, the Vediint from its earliest stages recognizes amongst</p>
+<p>The Mdnava them the important division of Castes. Shaslre, a work of authority on science, contains its numerous fullest statement details:</p>
+<p>of the origin and uses of the division the classes into which men are distributed</p>
+<p>; and the peculiar duties incumbent</p>
+<p>The Gita , though it says comparatively on each caste. little, attributes clearly the origin of the system to the</p>
+<p>“ The institution of the four castes Supreme himself. was created by me, according to the distribution of the actions ”—(ch.</p>
+<p>The qualities and natural partiin Lcct xviii., and duties of each are cular specified is declared that the natural duty of a sudra is servi-</p>
+<p>The Upanishads speak of it but little; and seem tude.</p>
+<p>in the development of the to point to different stages but the allusions are unmistakcablo, and caste system theory is maintained hour.</p>
+<p>present hymn of the Yajur Veda, of very early date, occurs</p>
+<p>\: “ Into how many following passage portions did they divide this person whom they immolated?</p>
+<p>mouth his arm was made His became priest;</p>
+<p>his thigh was transformed into a husbandman soldier from feet sprang the servile man.”</p>
+<p>According the Brihad Aranyaka the process was a gradual one. “ The brahmins alone existed in the beginning.”</p>
+<p>But, “ all being one, he did not enjoy it</p>
+<p>; he therefore largely</p>
+<p>Next he created the Kshetriyas of excellent nature.” created the Vaisyas: but as there was a want of slaves, 140</p>
+<p>[pabii. w he therefore made the order of Sudras.”</p>
+<p>Of these four races, thus distinct from their very formation, the conditions are very different first three are widely</p>
+<p>“ Those who do well in separated from the last.</p>
+<p>this world hereafter, according to excellent races attain their works, whether it be the race of brahmins, Kshetri-</p>
+<p>The mixed or Vaisyas”</p>
+<p>( Chhand. v. 6). yas, castes, so, numerous in the present age, and some of them honourable, are seldom referred to in the Upanishads. The Chanddla and Paulkasa are mentioned of which the former is one of the lowest castes in modern times. These extracts show few that division into four to owe is reckoned a divine and castes institution, origin to the very circumstances of the creation itself.</p>
+<p>5.—Tiie State of Man. However noble the origin of man, however intimate between him and the connection the Supreme, he acknowledged on all hands to bo ignorant of his true</p>
+<p>Ho knows character.</p>
+<p>nothing of real nature, of the reason of his existence, and of his future destiny. He therefore yields himself to the dictates of passion;</p>
+<p>his enjoyment finds in the fleeting pleasures of sense and too happy sufferings which inquire into the will be the result of his worldliness.</p>
+<p>1. The first thing, then, that is taught concerning the condition of man is, that he is in a state of the greatest this ignorance, however, he ignorance.</p>
+<p>not</p>
+<p>When Brahma evolved from himself original cause. the various objects of which the universe is apparently CHAP. IH.]</p>
+<p>placed them all under the influence of composed, lie an illusion (m&amp;ya) which prevented their knowing what</p>
+<p>The character.</p>
+<p>illusion was real specially developed in man, who looks on himself as quite dis-</p>
+<p>The the Supreme.</p>
+<p>Upanishads upon tinct from this</p>
+<p>“ Living in the midst subject are decided and clear. of ignorance, and believing themselves to be wise, fools led astray through crooked paths, frequently are like a blind man led by a blind man.”</p>
+<p>They are also very decided in ascribing the origin of this ignorance (as the redanta theory to the Supreme consistently requires)</p>
+<p>“ Knowledge and ignorance are both hidden Creator. him who lie who</p>
+<p>Brahm.</p>
+<p>imperishable governs both ignorance and knowledge is God ” ( Swet). “ He makes him to do good deeds, whom he wishes to</p>
+<p>; and him ho makes bring out of this world to do evil deeds, whom he wishes again into the to bring world.”</p>
+<p>is the cause both of our bondage (Kaushituki).</p>
+<p>liberation from and of our</p>
+<p>This world, ad men ignorance which possess of alleged fact, their true relation to the Supreme, is the first necessary tenet of the Vedant conclusion from the fundamental system:</p>
+<p>between universe and identity therefore dwelt upon strongly by maker. later authorities, who felt that, if this ignorance of man at once be cannot be established, that first tenet will to human overthrown by an consciousness, appeal human reason, and sense right especially and wrong.</p>
+<p>it as such, the notion of this</p>
+<p>Recognizing illusion (or mayn) from the ignorance, produced by an 142</p>
+<p>[PAML Supreme, is strongly defended by those authorities, and illustrated more largely than any other topic of their</p>
+<p>Mr. Colebrooke considers that the doctrine philosophy. of mayd is an excrescence of the system, added on in</p>
+<p>But it seems only a fair deduction from later times.</p>
+<p>If man be the principles of an earlier age.</p>
+<p>identical</p>
+<p>Brahm, ignorant with certainly fact Indeed his own consciousness of independence, his moral auctions, sense responsibility, duality nature taught by every thought and every act of life,</p>
+<p>The only mode deny the fact and prove the contrary.</p>
+<p>is—to deny getting rid of this great difficulty consciousness, by an assertion validity of an appeal that its view of things is distorted and false that under the influence of illusion, gives false evidence concerning the nature and existence of things around leads men and thoroughly therefore</p>
+<p>This astray.</p>
+<p>Without it, the original pantheistic dogma may m&amp;yd. soon be overturned:</p>
+<p>the court of appeal aid, has character destroyed, and pronounced worthy of</p>
+<p>Either pantheism confidence.</p>
+<p>false,</p>
+<p>The Ved&amp;nt accepts man’s consciousness is a delusion. the latter alternative. The explanation illusion, as drawn out in the of this Vedanta Sdr and the Bhagavat Gita is very subtle is made upon and turn one the most mystic dogmas of ancient Hindu philosophy (xiv. 92 ).</p>
+<p>Every portion of the universe has been invested by the Supreme with one more three ghnas qualities. These so enter into their very essence and constitution</p>
+<p>143 chip, hi.]</p>
+<p>necessitate from them certain conclusions which as to</p>
+<p>The infallibly be developed.</p>
+<p>first of these qualimust ties is goodness</p>
+<p>(aatwa ).</p>
+<p>It is alleviating, enlightening, to happiness virtue predominates in leading</p>
+<p>It is prevalent in fire, whence the flame ascends, and sparks</p>
+<p>When present in man, as fly upward.</p>
+<p>it is in those of</p>
+<p>The second a superior order, it is the cause of virtue. and middle quality is foulness, passion, or activity (raja active, urgent, variable, attended teja fjuna).</p>
+<p>evil and</p>
+<p>Present misery.</p>
+<p>causes with air, wind to move along the ground.</p>
+<p>living beings it is the cause of vice. The third quality is darkness (tamah). It is heavy and obstructive;</p>
+<p>attended with sorrow, dulness, and</p>
+<p>Because it predominates in earth illusion.</p>
+<p>they have a tendency and water, living fall.</p>
+<p>The Gita it causes ignorance, sloth, and gloom. beings influence and natural enlarges on the results of these qualities, and shows different forms in which they in human conduct and the states of appear, especially human happiness or misery.</p>
+<p>Following the Sdnkhya philosophy, the Gfta declares that these qualities belong of nature, and employs the very the very cssenco same term, Prakriti, the root-matter of the universe, to they come from which denote substance forth.</p>
+<p>affect men These in everything according qualities</p>
+<p>\: and according as they possess their natural tendencies the higher or the lower, will they contrive to rise or to virtue and an approach to improve to the fall, to wander farther and great object of their birth; farther from Brahm at each successive stage of their 144</p>
+<p>[PAMt to be absorbed once more into bis existence, essence, only when the mighty universe returns to him at the</p>
+<p>Thus final destruction of all things.</p>
+<p>is that in their propensities, temper, mode of worship, objects desires, of worship, actions, aims, and enjoyments, men are and can be only what the quality they have been endowed with permits them to be.</p>
+<p>consequence of the great prevalence of the Raja and Tama Gunas that men in such intense lie</p>
+<p>Though Brahma is everyignorance of what they are.</p>
+<p>is Brahma, men draw thing, and everything</p>
+<p>“distinctions” between themselves and him, and between him and the universe</p>
+<p>This which general.</p>
+<p>ignorance, leads them opinions, continually into vitiates of “ improper</p>
+<p>(adhydrdpa), the error attribution ”</p>
+<p>that to things and persons of falsely ascribing qualities</p>
+<p>“ Just as a man may, from which they do not possess. gloom or distance, to a piece of rope the quaattribute lity of being a snake, so has the individual soul, under of the glooms of ignorance, created influence for</p>
+<p>From this cause it has itself an outward world.</p>
+<p>errogross body neously considered that in which organs—the place which with various resides, supports that body, the ether and other worlds—in fact,</p>
+<p>* egg the whole of Brahma,’</p>
+<p>are real things</p>
+<p>(vastu), unreal</p>
+<p>(avastu ), and have instead origin</p>
+<p>From the same cause gross elements.</p>
+<p>it believes that these elements, with their three qualities, are separate existences, instead being with identical * fourth Brahma/</p>
+<p>Soul, who uninherent</p>
+<p>145 CHAP. HI.]</p>
+<p>The Supreme, in all these errors, support”</p>
+<p>still .con-</p>
+<p>“ Blind in the darkness of ignotrols and governs it is guided actions and rance, the soul fruition, its attainment of knowledge and consequent liberabliss, by the Supreme Ruler of the Universe, tion and it to act conformably with its previous re-who causes now, according to former purposes;</p>
+<p>then, solves;</p>
+<p>its yet predispositions, accruing earlier consonantly to from preceding forms with no retrospective limit, for</p>
+<p>The</p>
+<p>Supreme world had beginning.</p>
+<p>Ruler their virtuous makes individuals act relatively the same propensities.</p>
+<p>fertilizing rainor vicious various, seeds sprout multifariously, cloud causes producing diversity of plants according to their kinds.” (Sutras.) The most important and practical result of this state is, that until the soul gets free from its delusions, it is to undergo a series of transmigrations , ever compelled acts, either in punishment or reaping the rewards of its to another body and then returning in pleasure;</p>
+<p>the same time undergo round.</p>
+<p>pollutions its “ qualities ” be may be purified, if the tendency of it may be reunited once more upward ; and its oriessence, and absorbed the glorious fulness of ginal the Creator of</p>
+<p>This doctrine of transmigration taught not by the Ved&amp;nt only, but by all the schools of Hindu root of all at the philosophy lies speculations, is the basis of all their purposes and aims it deserves therefore special attention, and will be discussed in a future chapter.</p>
+<p>[past I. § 6.—Human Deutebance and its Final Rewabds.</p>
+<p>one body into another, during Transmigration from represented as a great misforsuccession of ages,</p>
+<p>The Vcdant therefore lays before tune.</p>
+<p>followers the system revealed by the Vedas, according to which, the misfortune may be obviated, the series of changes in number, and reduced individuality of the soul destroyed by its absoqHion the Supreme.</p>
+<p>into</p>
+<p>This system contains a course of instruction that shall enlighten the mind and purify it from all errors and illusions by which</p>
+<p>The misfortunes are caused.</p>
+<p>js, that he may be dewill be shown what student lie that he is somelivered from the erroneous conviction</p>
+<p>All persons however, thing entirely different even among favoured brahmins, not will able same</p>
+<p>The undergo arduous course study. science, therefore, has been divided into two branches. 1. The inferior doctrine is no other than that of the Purbba MiuuhmU liberation may ultimately that viz., be attained by religious merit; by the fruit of sacrifices, the Hindu and other ceremonies of</p>
+<p>All ritual.</p>
+<p>to them and acknowledge them as a authorities refer distinct though preparatory part of the Vedanta system. “ All and knowledge of which we have this effort spoken, rightly observed, aid the man who desires libefree from worldly longings, in purifying ration and the works enjoined in the Vedas his nature and other efficacious only in the acquireshastres, are ment of salvation by the southern road.”</p>
+<p>In the Katka CHAP. nL]</p>
+<p>147 Upanishad, Yama describes the mode of worship by the</p>
+<p>In the Mundaka, ritual ceremonies are Nachiketic fire.</p>
+<p>soul, and pre-in some texts praised as elevating the it for enjoyment the next world</p>
+<p>\: though in paring worthless and are declared deceptive others higher mode of securing the same compared with the</p>
+<p>The Gita is most profuse in its praise of this lower end.</p>
+<p>bliss, and mode of obtaining celestial benefits idol worship are affirmed strongest terms. point of fact, however, the performance of such ceremonies and the effort to secure high rewards in the next the Yedant external as a system.</p>
+<p>All world, are rigid Hindus in their daily worship are engaged in per-</p>
+<p>The forming them, whether</p>
+<p>Vedantists not.</p>
+<p>texts serve to show that while the system as such points out efficacious mode of securing libethe shortest and most ration, it allows that all those inferior ceremonies tend to increase and promote a religious spirit, and therefore to lead a man towards the high end which all religious worship is calculated to secure. Another mode of deliverance, of the same inferior exclusively by kind, taught almost</p>
+<p>Jihagavat</p>
+<p>It is the mode of faith which is again and again Gita,</p>
+<p>“ He who perto be supremely declared efficacious. forms for me, intent on me, devoted to me, actions free from interest and from enmity towards any being, come9 to me.” (ch. xi.) 2. The superior mode of obtaining liberation from the ignorance in which men have been bom is that which the Vedanta system is specially intended to teach. 148</p>
+<p>[pabti.</p>
+<p>9 of Brahma is the that as ignorance have already seen</p>
+<p>‘ wisdom* to Brahma relation</p>
+<p>(Brahdisease, cure which may be magydn)</p>
+<p>constitutes cure, a</p>
+<p>By this</p>
+<p>‘ wisdom ’ is meant made perfect and eternal. the true and complete understanding of what Brahma</p>
+<p>The soul has been is, and of man’s to him.</p>
+<p>relation accustomed to consider independent, itself separate living in a body prepared fo* being, a voluntary agent; its own use from material substances; and residing upon a world in the midst of a universe, external itself from</p>
+<p>These and formed matter.</p>
+<p>views also have from sprung habit of improperly attributing objects qualities which they do not possess. these varied The Veddnt assumes as task the removal of its special this ignorance by a faithful exhibition of the real chathe universe and racter elements.</p>
+<p>teaches that all is Brahma;</p>
+<p>that the scholar is himself Brahma;</p>
+<p>body of Brahma;</p>
+<p>but form that that is Brahma, and does not universe exist apart from Brahma passions, pleasures, and pains are all that unreal relations life unreal</p>
+<p>; and universe—“the that there but one real thing immortal, fearless Brahma.”</p>
+<p>All this doctrine is communicated to the scholar by his learned teacher ; but a process required, which the student must most steadily pursue, before he can receive it thoroughly and make it his own. is not the mere communication of the doctrine, general assent to it, which makes a man a real Vedantist, but the weaving of into his very nature, so that he it in his inmost soul embraces</p>
+<p>149 CHAP, in.} be adopted, The in order process secure great a result, a so opposed result to the usual convictions of his daily life, is that of deep and continuous</p>
+<p>“ Medimeditation on the character of the Supreme.</p>
+<p>of the knowledge root</p>
+<p>SPIRIT.’ tation</p>
+<p>“ They who know the Veddnt and observe its ( Swet.) meaning well, who exercise devout contemplation, and who are pure, at last in Brahma-loka are altogether liberated and</p>
+<p>This meditation or mental cease die.” contemplation is called by different names, and is carried</p>
+<p>The on under various circumstances.</p>
+<p>of the position devotee, the place of his retirement, and other exterior out, that he conditions of the student, are all pointed may be aided his thoughts, and in every step to direct the Upanishads, secure the desired end.</p>
+<p>little</p>
+<p>\: though one passage already quoted from said of them</p>
+<p>The different the Swet, shows the process systematized. modes and degrees meditation arc religious also</p>
+<p>The general named and application of distinguished. the mind to all the details and degree., of contemplation;</p>
+<p>bodily subjuretirement, mortifications, gation of the passions, the direction of the mind to any</p>
+<p>In the Bhagavat Gita, individual truth, are all noticed. numerous descriptions of the “ wise man” (gydni) 9 wh</p>
+<p>\: and applies himself to this devotion, occur the superiority of his worship and study to those of the sacrificer and seeker of merit are frequently dwelt upon. “ The sacrifice of spiritual knowledge is better than a</p>
+<p>“ The Yogi places his couch firmly material sacrifice.” on a spot that is undefiled.</p>
+<p>Then seated on his couch. 150</p>
+<p>[PABTL fixing his heart on the one object: restraining his thoughts, senses, and actions, he should practise devotion for the purification of his soul. Holding his body, head, and neck all even and immoveable, and firmly seated, his eyes fixed 'upon the tip of his nose, not looking in different directions, let him meditate intent on me.” (vi. p. 45.)</p>
+<p>The Vedanta Sdr contains the most complete and systematized view of all the processes attendant.on the Vedanta</p>
+<p>They arc especially “the four called means,” fitudy. and both what to the study, when include is needful attending on the teacher, and what efficient for mind, when absorption into privately meditating</p>
+<p>They arc as follow: upon his precepts.</p>
+<p>(1.) Hearing the mind the that is, fixing opinion of the Vedant concerning Brahma; by regarding the commencement and end of the passages which speak of him</p>
+<p>; by constant practice and</p>
+<p>; by excluding other argurepetition ments than those advanced; by regarding the fruit of knowledge; by praising the subject explained; and by</p>
+<p>(2,) Attention to Brahma by the demonstration of demonstrations concerning him.</p>
+<p>Contemoffered plation of him in the way taught.</p>
+<p>(4.) Meditation , especially meditation which regards no difference between him who knows knowledge, and object knowledge</p>
+<p>This process includes refraining itself. from injury, from lying, from stealing, and from disin a obedience teacher includes also sitting the form lotus, and siqy particular posture, as in of a pression of the breath.</p>
+<p>It excludes listlessness, absence</p>
+<p>When of mind, passion and propensity pleasure. CHAP, m.]</p>
+<p>151 these are really attended to, the student becomes im-</p>
+<p>“ like a lamp in mind, moveable protected from</p>
+<p>The effect of such processes on his mental conwind” stitution must be practically to in an extreme pervert degree the natural judgment, instead of developing and widening powers range view.</p>
+<p>can scarcely wonder then that the sense of duality, which is one of the prominent fundamental frets of the mind, should be so blunted, and the whole mind so distorted, as to permit a student to adopt the that he conviction and all things are Bralun. It must that amongst the not forgotten distinct special and careful meditation, sacred objects syllable Om occupies a distinguished place.</p>
+<p>The student must devoutly repeat it again and again, and fix his mind in the intensest degree upon its several mean-</p>
+<p>The Mandukya Upanishad declares these to be ings.</p>
+<p>The A included four in number.</p>
+<p>it denotes Brahma, the human form of Vaishwanar, soul waking</p>
+<p>The u to him as Taijasa, refers in the state.</p>
+<p>the M of dreaming represents him</p>
+<p>Prdjna state the combined syllable Om, the state of deep sleep ie. Aum, denotes him at once as the Supreme, invisible,</p>
+<p>The Sutras attribute to the blissful, -without a second. syllable three elements of meaning, and declare the efficacy of its repetition to depend upon the sense in which</p>
+<p>He who meditates on is viewed by the devotee. three, like a serpent which casts its skin, ascends at once u After sharpening thy arrow by devotion, to Brahma.</p>
+<p>in the Upait to that great weapon, bo-vv found fix 152 fpABT L nishad, and after drawing it and carefully aiming at thy mark, pierce him, oh beloved, who is the imperishable. It is said that Om is the how, the soul is the arrow, and</p>
+<p>As an arrow pene- Brahma is the mark,</p>
+<p>(Mund.</p>
+<p>its mark, so do thou penetrate him.” trates 2,3,4)</p>
+<p>to describe the various effects only remains these processes, and our outline of the system will be</p>
+<p>The fourth hook of the Sutras complete.</p>
+<p>is specially occupied with this topic, and clearly defines the separate degrees of reward which</p>
+<p>The devotees obtain.</p>
+<p>will</p>
+<p>We find that all who Upanishads also describe them.</p>
+<p>their mind to the study of the Vedant, with the give fruit of absorption, enjoy reward: desire to obtain nor are those precluded who have adopted only the inferior path of ceremonies and works</p>
+<p>Three of merit. degrees of this reward are specified</p>
+<p>\: bestowed accordthe amount of merit or knowledge acquired by ing the worshipper. (a.) The degree that assigned lowest fol-</p>
+<p>They go after death to lowers of the inferior method. the heaven of Indra, where they remain till their merit is expended, when they are born into the world again. (Gita, is. p. 65.) (6.) The second degree is obtained by those who have sacrifice, and worship, served Brahma meditation, attained perfect wisdom or greatly, but have not</p>
+<p>Their souls are conveyed highest rank in excellence. at death across the regions of the universe to the heaven of Prajdpati. They are endowed with very great power,</p>
+<p>THE V^Di-NTA. CHAP, ni.]</p>
+<p>153 a power analogous to that of Brahmd, but which serves for enjoyment only and not for action.</p>
+<p>They can sumat pleasure, and exercise mon the pitris other super-viii. 2.) Whatever they wish human faculties. (CKhantL for, whatever they desire, they at once</p>
+<p>They obtain. are independent and can assume many bodies or one, “as a lamp can nourish more than one wick.”</p>
+<p>classes have Both these to pass through life again though the number of migrations differs with the degree</p>
+<p>The lowest will bo of knowledge and merit obtained. bom highest may again speedily not leave of Brahmd</p>
+<p>The another Kalpa heaven returns.</p>
+<p>till course of their journey;</p>
+<p>the steps by which they rise regions they cross;</p>
+<p>place they reside the mode return, and in which course of their human birth is again accomplished, are clearly yet concisely stated in a valuable passage in that section of the Chhand. Upanishad, which is called Panchdgnibidyd. One is reserved for them all, whatspecial consolation is that though they may enjoy ever be their grade. and expend the fruits of their merits, the good influence of those merits will still remain, and thus from birth to birth they will rise higher in the scale of holiness, until</p>
+<p>“ As the arrow which is they attain the final reward. launched its course; and stops not until it finishes the potter’s wheel stays not till the speed imparted to it has passed away,” so the good works which have begun to take</p>
+<p>The son succeeds to effect are not annulled. the good works of his their good father, and fruit is continued until absorption is secured. 154</p>
+<p>Oabtl (c.) The highest degree of reward is secured by those who obtain by their meditations a perfect knowledge of the goal of “ wisdom ” and</p>
+<p>They reach the Supreme.</p>
+<p>the summum honum all human they enjoy effort Three things have to be noticed concerning the Brahma -</p>
+<p>He becomes gydni</p>
+<p>(1.) His during condition life. entitled to absorption the moment he obtains “ wisdom,” but he may still remain in the body for several years he is called during that time “jivanamukta,” “ freed</p>
+<p>His condition while be continues on earth is fully life.” described in the last passage of the Veddnta S&amp;r and though he asserted that appears, like ordinary man, to exercise his senses, to suffer hunger, thirst, and to be a subject of grief and of error; pain;</p>
+<p>to perform deeds which result from his former desires and to enjoy not fruits;</p>
+<p>really so affected.</p>
+<p>still lie like one who seeing does not and hearing, see does</p>
+<p>(2.) A second thing to be noticed not hear.</p>
+<p>reference to him, to good and</p>
+<p>Parrelation evil. taking of the nature and worthy to be reabsorbed into the essence of Brahma, follows that good naturally and evil are to him only what they are to the Supreme,</p>
+<p>He can sin no more the penalty of viz., nonentities.</p>
+<p>is blotted out : and even the merit the greatest crimes</p>
+<p>“The of good works is despised and valueless.</p>
+<p>knot is divided:</p>
+<p>all doubts are dissolved;</p>
+<p>and of the heart liia works both good and evil vanish, when that Supreme one is seen.”</p>
+<p>“lie can do neither good nor evil.” does not become greater bv good less by deeds;</p>
+<p>nor</p>
+<p>Two celebrated passages evil ones.”</p>
+<p>(Kaushit.)</p>
+<p>state</p>
+<p>155 CHAP, in.] this dogma in the strongest terms;</p>
+<p>and one of them employs expressions and puts it in a light which, except on Vedantic principles, must be regarded with horror. « As water wets not the leaves of the water-lily, so sin touches not him who knows this as the combings of a comb, when cast into the fire, are consumed, so are sins</p>
+<p>“ He who steals gold; who</p>
+<p>(CM. iv. consumed.”</p>
+<p>spirits; who ascends bed; and who guru’s drinks slays a brahman;</p>
+<p>all four fall into hell: and the fifth is</p>
+<p>But he who knows lie who has communion with them.</p>
+<p>have communion this doctrine, though with them&gt; not contaminated by sin, is holy, is pure, and is Jit for the</p>
+<p>(3.) His pure worlds.”</p>
+<p>after death.</p>
+<p>state immethe body, the Brahinagytini proceeds leaving diately to a reunion with the Supreme, in whom he</p>
+<p>The independent existence which entirely absorbed.</p>
+<p>under influence of mdya, he had is dereceived, he has recognized his true nature, and relation stroyed to Brahma the mayd is dissipated, and he returns</p>
+<p>The passages and texts his original essence once more. in which consummation is promised to the true this</p>
+<p>Some of them and successful devotee are endless.</p>
+<p>more more and arc complete, decided others are few have become from general.</p>
+<p>celebrated clear and undeniable manner in which the doctrine is</p>
+<p>No more transmigration laid down.</p>
+<p>remains such. “The man who knows him obtains liberation (moksha)</p>
+<p>“ He who knows the Supreme and dies no more.” free from miseries, and is free from all bonds, from birth and</p>
+<p>Their souls are absorbed death.”</p>
+<p>into 156</p>
+<p>[PAWL</p>
+<p>“ They who know him as essence of 'Brahma.</p>
+<p>present things, and are acquainted with science of Brahma</p>
+<p>(Brakmabidyd), absorbed</p>
+<p>(Una)</p>
+<p>are into Brahma, and from transmigration.” (Swet are freed</p>
+<p>“ The soul having retired to its proper place, th4 heart, the summit of that organ sparkles and illuminates</p>
+<p>(the Susamna ndri) by which the passage it will pass away,” to the crown of the head, and the suture (vidriti)</p>
+<p>Here the plates of the solar rays meet skull.</p>
+<p>By these rays it, night or day, summer or winter.</p>
+<p>Being entirely in a rudimental form, reaches the sun. and destitute of faculties and organs, it like a blind man</p>
+<p>; and is conducted across the different regions of the universe by their presiding divinities, to the highest</p>
+<p>“ The heaven, the residence of the Supreme Brahma. soul of him who liberation, goes to the Supreme gets and him;</p>
+<p>identical with as pure water, light, sorbed a limpid lake, exactly in everything con-</p>
+<p>The identity becomes formed complete and u That soul, having arrived at the Supreme light, final.</p>
+<p>" As rivers flowing possesses his form.” ( Chh. viii. 12. )</p>
+<p>lose their name and form, so the go into the and sea, wise, freed from name and form, gain him who is Su-</p>
+<p>He who and knows preme, perfect splendid.</p>
+<p>that Supremo Brahma, becomes even Brahma.” (Mund.</p>
+<p>iii.</p>
+<p>egress from the body or migration who knows Brahma can him, and becomes fall</p>
+<p>Such Brahma.”</p>
+<p>final reward of is the all the austerities and contemplations of the Ved&amp;nta—annihilation of identity with Brahm. self: chap, ni.]</p>
+<p>ancient and Such is a brief outline of the still ceived Vedantic system, according its well-known</p>
+<p>Upanishads, and</p>
+<p>Sdririk</p>
+<p>Sutras, authorities,</p>
+<p>Utterly wrong as are its fundamental Bhagavat Gita. assertions and the doctrinal system based upon them, no one will deny to it the merit of consistency, or that the final conclusions follow by fair logical sequence from the point whence the is made.</p>
+<p>It holds that there start but one Being in the universe, the Supreme Creator that all forms and products of matter are but emanathat man tions from him, are but forms of him also in body and soul a product or form of the both sole whatever implies or seems entity;</p>
+<p>that therefore prove him independent being offspring and ignorance;</p>
+<p>that every object in the uniillusion is endowed with ignorance, and with verse that</p>
+<p>&lt;f quali- “qualities” in which is exhibited that these ties ” were placed there by Brahma when he evolved the that on man, the universe from himself;</p>
+<p>effect of the him lead him with doubt, into illusion fill “ error</p>
+<p>; ” that by peculiar processes, divinely revealed, these doubts and errors may be removed that he will then recognize his true nature and origin ; and that as a individuality which seems result, will lose his being; and return by absorption prime element in into the essence and being of the Creator whence he</p>
+<p>The chief of these dogmas sprang.</p>
+<p>will be specially examined hereafter.</p>
+<p>158</p>
+<p>[part l</p>
+<p><em>Scan pages 122–176 of the <a href="https://archive.org/details/in.ernet.dli.2015.195912">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p143-1">
+<p>He changes not is not the less really pellucid.”</p>
+<p>all</p>
+<p>denied him change</p>
+<p>expressly</p>
+<p>the</p>
+<p>the</p>
+<p>texts Vedas.” The</p>
+<p>as we</p>
+<p>the Vedant</p>
+<p>Universe, on</p>
+<p>theory,</p>
+<p>shall&#160;<a class="footnote-backref" href="#fnref:p143-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p144-1">
+<p>Colebrooke’* Euay on the Vedas give# it in full.&#160;<a class="footnote-backref" href="#fnref:p144-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-1">
+<p>He, by Upanishad says</p>
+<p>his power,</p>
+<p>at the time of creation, combined element with element, in the proper-</p>
+<p>The Sutras say that tion of one, two, four, and eight”</p>
+<p>air are from Brahma : and that ether and</p>
+<p>fire, water,&#160;<a class="footnote-backref" href="#fnref:p149-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-1">
+<p>When reverts to its true union with the Supreme.” a man</p>
+<p>into the mind sleeps, speech goes</p>
+<p>the eye into the mind</p>
+<p>the intellect into the mind</p>
+<p>the ear into the mind; when</p>
+<p>he wakes, from the mind they again turn.”</p>
+<p>profound</p>
+<p>the</p>
+<p>sleep</p>
+<p>the</p>
+<p>soul</p>
+<p>retires&#160;<a class="footnote-backref" href="#fnref:p156-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-nyaya.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. THE NYAYA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. THE NYAYA
+</div>
+</div>
+</a>
+<a href="chapter-iv.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. CHAPTER IV">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. CHAPTER IV
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

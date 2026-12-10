@@ -1,0 +1,781 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-in-ernet-dli-2015-195912-text/principles-of-inquiry.html">
+<link rel="prev" href="discussion-of-chief-errors.html">
+<link rel="next" href="is-there-a-god.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=32fef3d917"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>14. PRINCIPLES OF INQUIRY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#141-principles-of-inquiry" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+14. PRINCIPLES OF INQUIRY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Religious Aspects Of Hindu Philosophy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-religious-aspects-of-hindu-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE RELIGIOUS ASPECTS OF HINDU PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-philosophy-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+HINDU PHILOSOPHY. INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedic-age.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE VEDIC AGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-orthodox-systems.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE ORTHODOX SYSTEMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-iiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTERS I–III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sankhya.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE SANKHYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE NYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="comparison-of-the-systems.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. COMPARISON OF THE SYSTEMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. PART II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="minor-errors.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. MINOR ERRORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chief-religious-errors.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHIEF RELIGIOUS ERRORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discussion-of-chief-errors.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. DISCUSSION OF CHIEF ERRORS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+14. PRINCIPLES OF INQUIRY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="principles-of-inquiry.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+14. PRINCIPLES OF INQUIRY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#141-principles-of-inquiry" class="md-nav__link">
+<span class="md-ellipsis">
+14.1 PRINCIPLES OF INQUIRY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="is-there-a-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. IS THERE A GOD?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pantheism.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. PANTHEISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-eternity-of-matter.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE ETERNITY OF MATTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-eternity-of-souls.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE ETERNITY OF SOULS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transmigration-of-souls.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. TRANSMIGRATION OF SOULS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="innate-dispositions.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. INNATE DISPOSITIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-outline-of-truth.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. AN OUTLINE OF TRUTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="authorities.html" class="md-nav__link">
+<span class="md-ellipsis">
+AUTHORITIES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#141-principles-of-inquiry" class="md-nav__link">
+<span class="md-ellipsis">
+14.1 PRINCIPLES OF INQUIRY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-14-principles-of-inquiry">Chapter 14: PRINCIPLES OF INQUIRY<a class="headerlink" href="#chapter-14-principles-of-inquiry" title="Permanent link">&para;</a></h1>
+<h2 id="141-principles-of-inquiry">14.1 PRINCIPLES OF INQUIRY<a class="headerlink" href="#141-principles-of-inquiry" title="Permanent link">&para;</a></h2>
+<p>the world, able and willing to do</p>
+<p>However, as the is now rising high and the air becomes warm, let sun us adjourn to a more convenient spot, and, if you please, continue our discussion. Gurudds invited his friend to his house which stood</p>
+<p>It was the immediate neighbourhood.</p>
+<p>pleasantly situated on the bank river, and of the enjoyed both a large prospect and the cool breeze blowing from the</p>
+<p>They accordingly left the ghaut, and proceeded water.</p>
+<p>Having ascended to the third story, they thither.</p>
+<p>sat down in the verandah winch overlooked the broad river. Several pundits gathered around them, and the Judge having courteously saluted them, prepared listen to the discussion which was at once renewed.</p>
+<p>dialogue dfirsrt.</p>
+<p>PRINCIPLES OF INQUIRY-CAUSATION.</p>
+<p>PRELIMINARY NOTE. In commencing an inquiry into Hindu</p>
+<p>Philosophy, it is essentially necessary that both parties should start from common ground.</p>
+<p>Happily such ground can be easily discovered, in those simple principles of common-sense inquiry which God has planted in every intellect These principles are not numerous, and at the same time they are so simple, that the most untutored mind will at once</p>
+<p>The Baconian method of inacknowledge, their truth. 248</p>
+<p>[PAST m. quiry, which exhibits them in full force, was not a new</p>
+<p>The principles themselves thing in the world.</p>
+<p>are as old as mankind</p>
+<p>\: Bacon and others taught the necessity of applying them more rigidly, more justly and on a wider scale than philosophers had been accustomed</p>
+<p>Even right principles applied in a contracted sphere may appear to lead to results which contradict almost a wide universal only experience.</p>
+<p>analysis and generalization which will attain universal truth.</p>
+<p>The object of this Dialogue is merely to show, that in sound inquiry, regard must be had both to the spirit and</p>
+<p>Men must possess faculties method of inquiry.</p>
+<p>for quiry</p>
+<p>; must conduct the inquiry honestly, intelligently,</p>
+<p>\: and a proper method must be adopted us well searchingly as a right intention.</p>
+<p>Three rules arc provided lor phia, Every fact must be an ultimate losophy simple b, The whole facts of a case must be taken c, No one:</p>
+<p>facts must be interpolated.</p>
+<p>It was by making foreign only partial examination and by introducing extraneous elements that almost all ancient philosophy went astray. If these rules are completely observed, sound science MUST come out of the inquiry if they are not observed, such</p>
+<p>The views of the science impossible.</p>
+<p>native systems respecting causation give us great help in carrying through this method.</p>
+<p>They allow three rules which answer in some respects to the three just stated. 1. Every effect must have some cause.</p>
+<p>2. That cause must be adequate.</p>
+<p>3. No cause must be sought untheir own rules are suitable effect rigidly applied, with other principles which they well underpfeurciPLES of inquiry.</p>
+<p>249 stand, the disciples of these systems can be led on to see that many parts of their system are indefensible. will be found however extremely difficult to wean them from making those erroneous applications of the rules to which they have been accustomed. Englishman. We were just speaking of some of the mutual contradictions in most important matters, of the</p>
+<p>These systems were Hindu systems philosophy. taught by great men and learned men yet they advocate dogmas which are entirely opposed to each other. I am aware that you have devised schemes for reconciling them;</p>
+<p>some differences do great exist, still your own controversies respecting them show.</p>
+<p>Are wo then to believe that it is impossible to discover truth are to doubt about everything;</p>
+<p>there certainty in nothing ? Gurudas. Not so.</p>
+<p>that sound knowallow ledge can be attained by men, and hence prepare courses</p>
+<p>Man of study by which it may be attained.</p>
+<p>is able get knowledge by his various senses, his eyes, his cars and by</p>
+<p>By these lie can exercise of his reason. examine all the knowledge presented for his acceptance, and having tested the evidence for and against it, can decide on what is and what is not. Eng. There are indeed means and instruments given t° man for this very purpose, and there arc principles of constitution by which inquiry contained within</p>
+<p>But before wo look researches ought to be regulated. at these, let us consider the circumstances winch often 250 hinder their proper application. A traveller going from Kdsi to Brindavan has a straight road before him.</p>
+<p>But if fogs and deep darkness, or false guides meet him, he will lose the road, although he may be in perfect health, possess a willing mind and be able to walk many miles</p>
+<p>So the fogs of prejudice, of ignorance, of pasa day.</p>
+<p>Some men sion, of self-interest cloud the mind.</p>
+<p>find the results of inquiry opposed to their dearest interests, to the notions which they have indulged for years, and therefore will not accept them.</p>
+<p>Others are led astray by false teachers, who are themselves deceived.</p>
+<p>Others again are indolent, and will not take the labour required for the discovery of truth others again are limited capacity, and cannot comprehend what is taught.</p>
+<p>The Sdnkhya allows this, and reckons three classes of schoof whom only lars, the dull, the mediocre and the best attain completely the knowledge to which the best applied.</p>
+<p>Many Gurudds.</p>
+<p>causes which are hinder will</p>
+<p>Of these the Nydya has spoken much. sound inquiry. It shows that the spirit in which is conducted must be</p>
+<p>Thus the Nyaya Sutras honest as well wise.</p>
+<p>sav</p>
+<p>“ Those who are desirous to know the truth are the persons who are competent for discussion.” Eng. Quite</p>
+<p>Let us take as an true.</p>
+<p>illustration process adopted in a court of justice.</p>
+<p>examining into a case of murder, there are required honest witnesses, competent to give evidence of what they have</p>
+<p>; and an honest seen ; complete evidence of all the facts judge, to weigh them all.</p>
+<p>Ignorance in the witnesses, or</p>
+<p>PRINCIPLES OF INQUIRY.</p>
+<p>251 plBT m.] falsehood ; and partiality in the judge will lead only to false conclusions, as the courts of different countries often</p>
+<p>So in examining philosophy, we must examine show.</p>
+<p>the sources of knowledge honestly and completely open to us, and then will our conclusions be sound.</p>
+<p>any, either through carelessness or unwillwe reject must conclusions erroneous.</p>
+<p>those ingness, let me ask you, O punmembering this important fact, dit, what are the sources of knowledge commonly allowed in the Hindu systems ? Gurudds. Our</p>
+<p>0. friend, on authorities, point this but may be considered substantially somewhat differ;</p>
+<p>Thus the S&amp;nkhya enumerates three: Percepalike.</p>
+<p>The Ny&amp;yn adds tion, Inference, and Testimony. these Comparison</p>
+<p>\: and the Mimdnsa, Conjecture : but it is generally considered that the first three include the the authority of Revelation being embraced by others</p>
+<p>The Veddnta allows six sources of know- Testimony. ledge, which are also reducible to the three first named.</p>
+<p>to me, O pundit, Eng.</p>
+<p>It seems this arrangethat if we add ment is clear and correct;</p>
+<p>to it the intuitions intellect of man begins with which the its work.</p>
+<p>All the philosophers of Europe agree with those of the East in looking to these as the ordinary sources of the knowledge wo</p>
+<p>And indeed not acquire.</p>
+<p>difficult</p>
+<p>Beyond his own intuitions man assent to their opinion.</p>
+<p>able of himself to either learns knowledge which he</p>
+<p>If he or which by himself he could not obtain. attain;</p>
+<p>all, the information must be conattains the latter at ned fellow men to him in common matters by his 252</p>
+<p>[pAttria, and in extraordinary cases by some higher authority, as to whom it is God,</p>
+<p>In ordinary matters this familiar.</p>
+<p>All knowledge coming from called Testimony. supernatural origin, and relating to super-human matters, men call Revelation.</p>
+<p>When a man turns to things within the range of his own powers, he obwhich lie serves them by means senses, and of his pronounces</p>
+<p>How wonderfully, decisions upon them by his Reason. O pundit, has man been endowed with instruments of</p>
+<p>Reason is the master, and the five knowledge.</p>
+<p>senses, with the manas, like together convey five slaves, him information about the world without or the mind within, which the master analyzes and weighs and compares, and which often he combines into new and beautiful</p>
+<p>The eye tells him of the thousand objects forms of truth. it sees: the ear relates all that it hears; and the touch tells him how things are shaped and feel.</p>
+<p>All these items of knowledge analyzes, and putting them reason gether in new combinations infers great conclusions and wonderful principles, unknown to all except the intelli-</p>
+<p>Thus it is we see clearly gent beings in the three worlds. how the perception of his senses, the inferences of reason, the testimony of his fellows, and the supernatural revelations of God, furnish him with the materials of which his knowledge is composed.</p>
+<p>facts, 0 pundit, show also the sphere But the same</p>
+<p>The senses to which his attention should be confined. of men can examine the earth in which they dwell and</p>
+<p>; but how can they penethe heavens which are visible into the upper lower worlds, which trate are</p>
+<p>PRINCIPLES OF INQUIRY. PAir in.]</p>
+<p>253</p>
+<p>Even if we infer their existence, how can we visible ?</p>
+<p>If God should condescend learn* their condition? inform us of them, then we can learn so much as he</p>
+<p>We can find out noto reveal, and no more. pleases foolish, 0 friend, thing by ourselves.</p>
+<p>it not then bhiits and prets (goblins), and pre-to speculate about describe tend habitations of superior beings, which no mortal eye</p>
+<p>Ought we has seen?</p>
+<p>not our researches confine sphere which our</p>
+<p>Therein we have the wonderful senses are confined? earth, and it contains: and long, long that will be before we exhaust the facts which it reveals concerning its constitution and structure its physical history the great into which is mapped divisions out;</p>
+<p>and vegetable, mineral, animal products:</p>
+<p>and above all, the history and constitution of men;</p>
+<p>the history of their societies and the laws which govern them together with the study of the right means by which nations may live in peace and unity, helping each other, and doing all they can secure each other’s endless happiness.</p>
+<p>These are objects of inquiry open to every right-hearted philosopher ; and are worthy of the powers with which the great Creator has endowed him. There is another great object of philosophical purra, t, 0 pundit, that which closely connected with have described.</p>
+<p>Men not only ask continually, What bw happened; but also, Why happened:</p>
+<p>and has spend a large amount both of time and effort in seeking for the reasons know.</p>
+<p>things which they do not This naturally leads us to consider the laws of causa-</p>
+<p>[PABTin, 254 tion, because they are the rules by which such exami-</p>
+<p>May</p>
+<p>I ask you kindly to gay nations are conducted. what are the opinions of Hindu philosophers generally upon the subject ?</p>
+<p>are not philosophers our entirely Gwrudds.</p>
+<p>All</p>
+<p>The honoured Vi-</p>
+<p>(act of causation. agreed as to the chespati * enumerates four kinds of opinions: (l)some is, may proceed from that which say that that which</p>
+<p>(2) Others say that that which now is, is only is not.</p>
+<p>(3) Others again the revolution of an existing thing.</p>
+<p>is not may he produced from that say that that which assert that that which</p>
+<p>(4) The ancients which</p>
+<p>The</p>
+<p>Hindu majority that which comes from</p>
+<p>The Yedantists last principle. philosophers accept the</p>
+<p>; owing to their do not regard the subject as important Pantheistic theory, which declares the existence of only</p>
+<p>The Nyaya and Sdnworlds. one Being in the three khya, however, classify the different kinds of causes, and announce the rules on which they act.</p>
+<p>singular that any men, like some Baud-</p>
+<p>Eng. dhas, can even seem to deny the existence of causation;</p>
+<p>lay down as a principle that or, what is the same, can a thing which now is can have come from that which in operation around them</p>
+<p>All men causes see notf people, who every day: even common ignorant, are that movethat some produce others;</p>
+<p>things confess to changes of place ; and that actions proments lead<sup id="fnref:p273-1"><a class="footnote-ref" href="#fn:p273-1">1</a></sup> PAW m]</p>
+<p>PRINCIPLES OF INQUIRY.</p>
+<p>265</p>
+<p>All men know that to get milk, one must duce results.</p>
+<p>that to make cloth we must weave yarn milk the cow; and that to make pots we must employ a wheel and</p>
+<p>All languages are filled with terms expressive of mud. causality; with such terms as cause, effect, produce, production, do, generate, and create.</p>
+<p>To speak, to write, to all denote run, to strike, cut, actions performed by an agent with the express purpose of producing certain results, which experience shows follow from such</p>
+<p>Thus the common words of every-day actions.</p>
+<p>life show that we live under the complete control of this</p>
+<p>You said just now that the Nydya and Sdnprinciple. kliya classify different kinds of causes:</p>
+<p>will you kindly state them ? Gumdds. The Nydya teaches that there are both special and general causes</p>
+<p>.* meaning by general causes the active agents by whom effects are occasioned.</p>
+<p>The special causes include the instrumental (as the weaver’s loom), the intimate cause (the threads of a cloth), and the non-intimate, the conjunction of the intimate causes. The latter notion the Nydya, and arises peculiar from doctrine of intimate relations.</p>
+<p>The Sankhya again refers especially three causes:</p>
+<p>the active or efficient cause;</p>
+<p>instrumental;</p>
+<p>and material cause:</p>
+<p>as the potter, the wheel, and the mud are three</p>
+<p>If we take away causes a jar.</p>
+<p>non- intimate cause of the Nydya, the three latter causes are identical ^ith the former, and differ only in name.</p>
+<p>effects have immediately these three causes.</p>
+<p>Thus is prooil duced by the beam and mortar, and the bullock, 258*</p>
+<p>[pabthl sesamum seeds.</p>
+<p>statue requires sculptor, iron chisels and hammer, and the solid stone.</p>
+<p>Milk is pressed from the cow’s udder, by the hand of the gwdla. Cloth is woven, by the weaver, working loom, with numerous threads. Eng. This description is clear, and the opinions of the two great schools are the same as those of philosophers</p>
+<p>Other classes of causes, especially of a more in Europe. remote kind, might be mentioned, but these are you now kindly mention the</p>
+<p>Will principles chief. upon which causes are sought for, and applied ? Gurudas. The first great principle is, that every effect</p>
+<p>This has been in two or must have some cause.</p>
+<p>stated</p>
+<p>Thus Kandda plainly says three different forms. there is no cause, there is no effect ; if there is no effect,</p>
+<p>The great Kopila states (Sutra 79)* there is no cause.”</p>
+<p>“ The product of “ a thing is not made from nothing.” something is something, and of nothing, nothing.” (81.) Again he declares, “a nonentity cannot be developed into an entity ;” as a man’s horn is an impossibility. “ There must be a material from which the new product out the reason comes.”</p>
+<p>also points this.</p>
+<p>produced from entities could prononentities, there would be no ducts without materials, certainty here<sup id="fnref:p275-1"><a class="footnote-ref" href="#fn:p275-1">2</a></sup></p>
+<p>PRINCIPLES OP INQUIRY. PAJRT in.]</p>
+<p>257 anything might occur anywhere in anything;</p>
+<p>at any time. Eng.</p>
+<p>This certainly an admirable principle and</p>
+<p>Among the wis^ Greeks whom</p>
+<p>I menclearly stated.</p>
+<p>to you, the same doctrine was taught in almost tioned the same words, and their principle has been universally</p>
+<p>Men know of no existence being recognized as true. produced, nor even of change produced, even</p>
+<p>If we want somecommonest things, without a cause. thing, we must get it from something and out of a nonentity, nothing can be produced.</p>
+<p>In all your systems, however, an erroneous application has been made of this principle, which will be discussed hereafter. Gurudds. Another great rule of causality is thus expressed by Kopila: “A thing is made from possible</p>
+<p>And that which is competent to produce</p>
+<p>(118.)</p>
+<p>is expressed and this rule also illustrated in different</p>
+<p>“ Fit materials must be selected.”</p>
+<p>A man who ways. wishes for curds, takes milk, not water, for the purpose. “ Everything not from everything possible else.” Gold is not produced from silver, nor from the fruits of the mud of</p>
+<p>Cloth produced from trees.</p>
+<p>not</p>
+<p>“ What which potter.</p>
+<p>capable, does that</p>
+<p>The potter, the wheel, the mud and water competent.” are capable of producing a jar from the jar is these</p>
+<p>The potter cannot make bracelets, or cloth, produced.</p>
+<p>Milk or brass vessels ; and no one goes to him for them.</p>
+<p>rice grow on does not come from stone, nor does again, “Like produces stalks of sugar-cane.</p>
+<p>Hence</p>
+<p>Rice comes from rice, barley from barley, milk like.” 258</p>
+<p>[PARTm. from cows, jars from clay, and cloth from threads.</p>
+<p>This is the rule. Eng. This law is also of the highest importance, and ought to be observed .in all our examinations of world and what it contains.</p>
+<p>Effects must be attributed</p>
+<p>Causes set in motion must produce to adequate causes.</p>
+<p>The two must corresponding suit each effects.</p>
+<p>other. The causes of effects must be adequate in time, and fired now, adequate in power.</p>
+<p>cannon-ball to the effort of a little boy who flight not attribute to throw</p>
+<p>I must yesterday. tried find powerful cause which produced that rapid motion now, and drove</p>
+<p>The melting of the immense it that immense distance. snows of the great Himalaya, can produce nothing less the mighty Ganges the month of than flows Sravan stream.</p>
+<p>great city like full this built by none less than intellect, and wealth, and is, in my opinion,* hands of man: and so that production of the universe we can attribute to no cause less than that of the omnipotent and eternal God.</p>
+<p>There are other causation Grurudds.</p>
+<p>principles laid down both by the Sankhya and Vaiseshika.</p>
+<p>The S&amp;nkhya it down, that a product instance, lays for nothing else than the cause in another form that proonly manifestation, and duction therefore that only the resolution of a product struction into<sup id="fnref:p277-1"><a class="footnote-ref" href="#fn:p277-1">3</a></sup></p>
+<p>PRINCIPLES OP INQUIRY. PART HI.]</p>
+<p>259</p>
+<p>The Nydya again describes a number of super-causes. fluous causes, and warns the student against recognizing them. Eng. In tracing back effects, to causes, it is not easy to say exactly what those causes were, owing to the of a correct knowledge want of the secret nature of things. We therefore meet with difficulties.</p>
+<p>However, the general laws of causation are quite clear, and there can be no mistake, either about the laws themselves, or effect must have a plain that every use.</p>
+<p>that out of nothing, nothing can cause;</p>
+<p>spring; and effects can be produced only by adequate that causes, even supposing those causes actually unknown.</p>
+<p>too many causes ought not to be need only add, that sought for an effect, nor causes too great for its production. We require to know the true cause, the whole cause, and nothing beyond cause of the product examined. Gurudds. The principle just named was laid down</p>
+<p>; when sufficient proofs for a thing are found, “ no of old addition to them</p>
+<p>; because of the cumis to be sought brousness” of such a proceeding. (S&amp;nk. Sutras, p. 96, b.) Eng. These then are the few, but important principles upon which all our inquiries into philosophy are to</p>
+<p>By the aid of our perceptions, guided and be based. examined by Reason, we can study the facts of all this to understand us, and endeavour universe laid before its many</p>
+<p>If we look its constitution and history. changes, we have two great laws of causality to guide us, and so long as we keep within them, we cannot go 260</p>
+<p>If too the Omnipotent God reveals to us any wrong.</p>
+<p>concerning the worlds supernatural intelligence invisible, or the ages yet future, or his designs unknown, we are able also to receive it, and can make that know-</p>
+<p>I shall be very happy now by the aid ledge our own.</p>
+<p>to accompany you of these into a principles careful of Hmdu examination of the great systems learning. I have looked over authorities, studied the doctrines they teach, and weighed the arguments by which</p>
+<p>I find many good things there they defend them. very principles of inquiry we are speaking of are correctly stated, and if the great teachers, the founders and scholars, of these systems had never broken through their own rules, they would have arrived at a greater number of correct than they have conclusions found. I think that while they teach some correct things, they also advocate some things which are most erroneous:</p>
+<p>\: and if you are willerrors indeed of great magnitude ing, I shall be most happy to discuss these doctrines with</p>
+<p>; and having done state what I think you to be the chief outlines of the truth which men can learn from the sources of information opened for our use.</p>
+<p>this proposal Gurudds and the assembled pundits readily agreed, expressing the hope that much pleasure might be derived from such a discussion.</p>
+<p>They wished to hear what fault their English friend could find with</p>
+<p>\: but felt little curiosity as to the their various shastres it might have upon themselves.</p>
+<p>Their ultimate effect English friend accordingly having fixed to meet them another day, then left them and returned to his own home. PART in.]</p>
+<p>261</p>
+<p>Second Btalofiue</p>
+<p><em>Scan pages 266–279 of the <a href="https://archive.org/details/in.ernet.dli.2015.195912">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p273-1">
+<p>Sdnkhya Kdrikd, p. 30. f The statement may denote a thing can come from something homogeneous.&#160;<a class="footnote-backref" href="#fnref:p273-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-1">
+<p>Sutra</p>
+<p>79, taken</p>
+<p>literally, expresses</p>
+<p>the law of causation advocated, and such a meaning may fairly be drawn from the terms</p>
+<p>the Hindu and</p>
+<p>fact, however, which</p>
+<p>it employs.</p>
+<p>that</p>
+<p>all</p>
+<p>have made a</p>
+<p>application of the Greek</p>
+<p>rule,</p>
+<p>philosophers</p>
+<p>special</p>
+<p>that “a material thing</p>
+<p>not which</p>
+<p>is not necessarily true;</p>
+<p>viz.,</p>
+<p>Here we may allow the former made from a non-material thing.”</p>
+<p>the latter will be specially disallowed in a application of the words: fixture dialogue.&#160;<a class="footnote-backref" href="#fnref:p275-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p277-1">
+<p>Of course, Kopila does not make this application of the law, or</p>
+<p>is a</p>
+<p>One of the object* allow it: but</p>
+<p>perfectly just</p>
+<p>application. here kept in view is to show Hindus how much truth</p>
+<p>is involved in their own principles of philosophy, which they themselves have not deduced.&#160;<a class="footnote-backref" href="#fnref:p277-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="discussion-of-chief-errors.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 13. DISCUSSION OF CHIEF ERRORS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+13. DISCUSSION OF CHIEF ERRORS
+</div>
+</div>
+</a>
+<a href="is-there-a-god.html" class="md-footer__link md-footer__link--next" aria-label="Next: 15. IS THERE A GOD?">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+15. IS THERE A GOD?
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
