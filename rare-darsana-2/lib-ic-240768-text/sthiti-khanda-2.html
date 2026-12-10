@@ -1,0 +1,592 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-240768-text/sthiti-khanda-2.html">
+<link rel="prev" href="stirti-khanda.html">
+<link rel="next" href="yoga-vasishtha.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=32fef3d917"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. STHITI KHANDA (2) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-sthiti-khanda-2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. STHITI KHANDA (2)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Yoga-Vasistha-Maharamayana (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sthiti-khanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. STHITI KHANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="stirti-khanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. STIRTI KHANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. STHITI KHANDA (2)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="sthiti-khanda-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. STHITI KHANDA (2)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-sthiti-khanda-2" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 STHITI KHANDA (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="yoga-vasishtha.html" class="md-nav__link">
+<span class="md-ellipsis">
+YOGA VASISHTHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yoga-vasishtha-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+YOGA VASISHTHA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sthiti-khanda-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. STHITI KHANDA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER XXXV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-xxxvixxxvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTERS XXXVI–XXXVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sthiti-khanda-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. STHITI KHANDA (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sthiti-khanda-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. STHITI KHANDA (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sthiti-khanda-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. STHITI KHANDA (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER XXXVIII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-sthiti-khanda-2" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 STHITI KHANDA (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-sthiti-khanda-2">Chapter 3: STHITI KHANDA (2)<a class="headerlink" href="#chapter-3-sthiti-khanda-2" title="Permanent link">&para;</a></h1>
+<h2 id="31-sthiti-khanda-2">3.1 STHITI KHANDA (2)<a class="headerlink" href="#31-sthiti-khanda-2" title="Permanent link">&para;</a></h2>
+<p>We- have" also sprung from that Will Divine as Dama and others-; hence there .is neither any reality or unreality in. any of us, except at the time (when we exist or cease to do so),</p>
+<p>This infinite and formless void of the Intellect, is ubiquitous and all. pervading; and in whatever form this intellect manifests itself in. any place, it appears there just in the same figure and manner. 39. As the divine consciousness expanded itself with the images* of Ddma and others, it immediately assumed those shapes by its notions of the same,</p>
+<p>(But here it was the consci­ ousness of Sam vara or Satan, which manifested itself in those, shapes, and implies every thing to be but a manifestation of our notion of it).</p>
+<p>So it is with everyone of us, that all things are produced to our view, according’ to their notions which are presented to our consciousness. (This is the tenet of conceptualism or idea­ lism, which bears resemblance to the doctrine of Realism.</p>
+<p>See Cousin’s treaties “Do Intel Jectibus”).</p>
+<p>What we call the world, is the representation of things to us as in our dream j it is a hollow body as a bubble rising in the empty ocean of the Intellect, and appearing as the water in the mirage.</p>
+<p>The waking state of the vacuous intellect, is styled the phenomenal world, and its state of sleep and rest, is what wo call liberation, emancipation or salvation from pain {dtganUka dukkha nivritti 'tfroknha).</p>
+<p>But the Intellect which never sleeps, nor has to be awakened at any time (but is ever wakeful), is the vacuity of the Divine Mind, in which the world is ever present in its visible form, (and to which nothing is invisible).</p>
+<p>There the work of creation is united with the rest of mrvdm, and the cessation from the act of creation. is joined with uninterrupted quiescence; and no difference of alternate work and rest whatever subsists in God any time.</p>
+<p>(There is no such thing as “ God rested from his works’),</p>
+<p>Vot. II. 538</p>
+<p>YOGA VA'SISHTHA. ;')l9g| Ate G</p>
+<p>The Divine Intellect views . its own form in the world, and the world in itself in its true sense ; as the blinded eye sees the internal light in its orbit. (?)</p>
+<p>The Divine Intellect like the blinded eye, sees nothing from without, but views every form, within itself; because there is no visible nor phenomenal world,, beside what is situated, within the vacuous sphere of the intellect,</p>
+<p>There are all these things every where, as we have ideas of them in our minds; hut there is never any thing any where, of which we have no previous idea in the mind.</p>
+<p>It is the one quiet spirit of God, which lies extended in all these forms coming to our knowledge.</p>
+<p>Therefore knowing him as all in ail, give up all your fears and sorrows and duality, rest in peace in his unity.</p>
+<p>The great intellect of God, is as solid and clear as a block of crystal which is both dense and transparent in the in­ side.</p>
+<p>They appear to be ail hollow within, but replete with the images of all things from without.</p>
+<p>5 f l liih d id jlt is dih'A/ A-"</p>
+<p>CHAPTER XXXII,</p>
+<p>On G ood</p>
+<p>C onduct. Argument.</p>
+<p>Passing, from the meaner to higher births, is the way to the attainment of Liberation, and supreme felicity.</p>
+<p>AMA said:-Tell me sir, how Dima, Bayk and Kata ob­ tained their liberation at last like all other virtuous souls, and got released from the. torments of hell, like children getting rid of the fear' of Yakshas and Pis&amp;chas.</p>
+<p>Vasishtha replied :—H-3ar, O thou support of Ragans race ! what Yama said in respect; of D6ma, By61a and their com­ panions, when they besought for their liberation through his attendants in bell.</p>
+<p>That Dima and others would obtain their liberation, upon their release from their demoniac bodies by death ; and upon hearing the account of their lives and actions.</p>
+<p>R6ma said:—Tell me sir, how, when and from what source, IMma and others, came to learn the accounts of their lives, and in what manner they obtained their release from hell,</p>
+<p>Vasishtha replied :—These demons being transformed to fishes in a pool, by the bank of the great lotus lake in K. ash mere-, underwent many miserable births,, in their finny forms in. the same hog.</p>
+<p>Being then crushed to death in that marshy ground under the feet of buffaloes, they were transformed afterwards to the shapes of cranes, frequenting that lake o£ lotuses. 7. There, they fed upon the moss and mushrooms and tender petals of lotuses, and had to live upon the leaves of aquatic plants and creepers, that floated on the surface of the waves.</p>
+<p>They swung in cradles of flowers, and rested on beds of blue lotuses; and dived in vortices of the waters, or flew under the cooling showers of rainy clouds.</p>
+<p>These charming cranes and herons, were at last becleansed 540</p>
+<p>YOGA VA^ISHTHA. of their brutish foulness, by their vegetable food of sweet fruits and flowers, and by their pur*, beverage of the crystal lake, the food of holy saints.</p>
+<p>Having1 by these means obtained a clear understanding, they were prepared for their release from the brutish state, ass mesi when enabled to distinguish and get hold of the qualities of. £&gt;atya and raja? {i. e, of goodness and virtue), from that of jamas or wrong and evil, are entitled to their liberation,</p>
+<p>Now there is a city by name of Adhisth&amp;ia, in the happy valley of Kashmere, which is beset by mountains and trees on all sides, and very romantic in its appearance.</p>
+<p>There is a hill in the midst of that city known as Pra« dyumna Bokhara, which bears resemblance to a pistil, rising fronj the pericarp within the cell of a lotus-flower.</p>
+<p>On the top of that hill, there is an edifice towering above all other buildings ; and piercing the sky with its high turrets, which appears like pinnacles above its summit.</p>
+<p>On the north-east corner of that edifice, there is a hollow at the top of its towering head; which is overgrown with moss, and is continually resounding to the blowing winds, 16. There the demon Bydla built his nest in the form of a sparrow, and chirped his meaningless notes, as one repeats the Vedic hymns without knowing their meanings.</p>
+<p>(This? chant­ ing is elsewhere compared with the croasking of frogs). 16 There was at that time a prince in the same city, by name of Yamskara or the renowned, who reigned there like Indra over the gods in heaven, 17. Then the demon Ddma became a gnat and dwelt: in that dwelling, and continued to buzz his low tune in the crevice of a lofty column of that building.</p>
+<p>It then came to pass, that the citizens of Adbishthdna, prepared a play ground by name of Ratndvati-vehara in that city, 19. There the minister of the king known as Narasinha by name, took his residence.</p>
+<p>He understood the fates of human</p>
+<p>STHITI KEAN DA-.</p>
+<p>841 kind, as the astronomer knows the stars of heaven on ft small celestial globe, which ho holds in his hand.</p>
+<p>It. happened at that time, that the deceitful demon Kata, is as reborn, as a parrot, and became the favourite of the minister, by being kept in a silver cage in his house.</p>
+<p>It then turned out that the minister rented this poetical narrative of the Titan war to the inmates of the house.</p>
+<p>And the parrot Kata, - happening to hear it, remembered his past life, whereby he was absolved of his sins, and attained his final liberation,</p>
+<p>The sparrow-dwelling on the top of the Pradyumna bill, also chanced to hear the - narration of his life in that place, and obtained his emancipation thereby.</p>
+<p>Damn who in the form of a gnat, resided in the palace, happened also to hear the minister’s recital of his tale, and obtained thereby his peace and release.</p>
+<p>In this manner, O llam a! the sparrow on the Prady­ umna mount, the gnat, in the palace, and the parrot on the play ground, had all their liberation,</p>
+<p>Thus I have related to you the whole of the story of the demon Ddma and others, which will fully convince you of the vanity of the world.</p>
+<p>It is the ignorant only that are tempted to vanity by their error, as they are led to the delusion of water in a mirage j and so the great also are liable like these demons, to fall low from their high stations by their error,</p>
+<p>Think of one of these, that; reduced the high M era and Mandara m ountains with a nod of his eyebrows, was constrained to remain as a contemptible gnat in the chink of a pillar in the palace.</p>
+<p>(So the huge Satan entered the body of the small and hateful serpent, and the gigantic devils in the hateful bodies of. the herd of swine).</p>
+<p>Look at another who threatened to destroy the sun and moon with a slap, living at last as a poor sparrow in a hole of the peak of the Pradyurnna mountain. 542</p>
+<p>YOGA VaI iSIITHA.</p>
+<p>Look at the third who balanced the mount Mem like a flower bouquet in his band, lying imprisoned as a parrot in the cage at the house of Nrieingha.</p>
+<p>When the sphere of the pure Intellect, is tinged with the hue of egotism, it is debased to another form without changing its nature (by another birth).</p>
+<p>It is because of the wrong desire of a man that he takes the untruth tor truth, as if by the excessive thirst of a person, that he mistakes the mirage for water, and thereby loses both bis way and his life.</p>
+<p>Those men only can ford across the ocean of the world, who by the natural bent of their good understanding, are inclined ■to the'study of the Sdstras, and look forward to their liberat ion, by rejecting whatever is vicious and untrue.</p>
+<p>Those who are prone to false reasoning and heresy,'by-rejecting the revelations, are subject to various changes and miseries, and fall like the running water into the pit, by loss of their best interests in life.</p>
+<p>But those who walk by the dictates of conscience, and follow the path pointed by the A'gama (Veda); are saved from destruction, and attain their best state (of perfection and bliss).</p>
+<p>O highrainded lldtna! he whose mind always longs after having this thing and that, loses the best gain of his manliness (parama purush&amp;rtha) by his avarice, and leaves not even ashes or traces behind,</p>
+<p>The high-minded man regards the world as a straw, and shuns all its concerns as a snake casts off its slough.</p>
+<p>He whose mind is illumined by the wondrous light of truth, is always taken under the protection of the gods, as the mundane egg is protected by Brahm£ : (or rather under the wings of Brahm&amp;’s swan,hatching over its egg),</p>
+<p>Nobody should walk in paths which are long and wea­ risome, crooked and winding, and encompassed by dangers and</p>
+<p>STHITI KHANDA. difficulties ; because Rahu - the ascending1 node, lost its life by its eonr- iiinear course, to drink the nectarine beams of the moon.</p>
+<p>He who abides, by 'the dictates of the true sdstras, and associates with the best of men, arc never subject to the darkness ■ ' of error, ■"di dee-ri</p>
+<p>Those who are renowned, for their virtues, have the power to bring their destiny under their command,, convert all their evils to good, and render their prosperity perpetual</p>
+<p>Those who are unsatisfied with their qualifications (but wish to qualify themselves.the more), and those who thirst after knowledge and are seekers of truth, are truly called as human beings, all others are but brutes.</p>
+<p>Those, the lakes of whose hearts are brightened by the moonbeams of fame, [i. e. whose heart are desirous of fame); have the form of Hari seated in their hearts, as in the sea of: ' milk.</p>
+<p>The reacted desire of enjoying what has been enjoyed, and of seeing what has often been seen, is not the way to getrid of the world j but is the cause of repeated birth, for the same enjoyments.</p>
+<p>Continue to abide by the established rule of conduct, act according to the SAstras and good usages, and break off the bonds of worldly enjoyments, which are all but vanities.</p>
+<p>Let the world resound with the renown, of your virtues reaching to the skies; because thy renown will immortalize thy name, and not the enjoyments thou hast enjoyed.</p>
+<p>Those whose good deeds shine as moonbeams, ami are sung by the maidens of heaven, are said to. be truly living, while all others unknown to fame are really dead,</p>
+<p>They that aspire to their utmost perfection by their un­ failing exertions, and act according to the precepts of the SAstras, are surely sucessful in their attempt.</p>
+<p>Abiding patiently by the SAstra, without hastening For success; and perfecting one's self by long practice, produce the ripe fruits of coiiSumJhation. 54-i</p>
+<p>YOGA VASISHTIIA.</p>
+<p>Now Kama, renounce all your gflarrow anti fear, your an­ xieties, pride and hastiness ; conduct yourself by the ordinances of law and. s&amp;stras, and immortalize your name,</p>
+<p>Take care, that your tensuous soul do not perish as a prey in the snare of your sensual appities, nor as a blind old man by falling in the hidden pits of this w orld,</p>
+<p>Do not allow yourself henceforward to be degraded. below the vulgar j but consider well the sdstras as the best weapons, for defeating the dangers and difficulties of the world.</p>
+<p>Why do you endanger your life in the mpddy pit of this world, like an elephant falling in a pitfall under the keen arrows of the enemy ?</p>
+<p>Avoid only to taste of its enjoyments, and you are free from all danger.</p>
+<p>Of what avail is wealth without knowledge; therefore devote yourself to learning, and consider well your riches to be but trash and bubbles.</p>
+<p>55. The knowledge of heretical Sastras; has made beasts of men, by making them only miserable and unhappy by their unprofitable arguments.</p>
+<p>56. Now wake and shake oft the dullness of your long, deep and death like sleep, like the torpor of the old tortoise lying in the bog,</p>
+<p>Rise and accept an antidote to ward off your old age and death; and it is knowledge of this prescription, that all wealth and property are for our evils, and all pleasures and enjoyments, tend only to sicken and enervate our frames.</p>
+<p>Know your dfficulty to be your prosperity, and your dis­ respect to be your great gain.</p>
+<p>Conduct yourself according to the purport of the sAstras, as they are supported by good usage.</p>
+<p>Acts done according to the s&amp;stras and good usage also, are productive of the best- fruits of immortality.</p>
+<p>He who acts well according to good usage, and considers everything by good reasons, and is indifferent to the pains and pleasures of the world; such a one flourishes like an arbor-in the spring, with the fruits and flowers of long life and fame, virtues and good qualities and prosperity.</p>
+<p>CHAPTER XXXIII.</p>
+<p>ConsiwsuA.TIOX' op E goism:.</p>
+<p>Argument. Of good attempts, good company and good studies ; also of liberation by Renunciation of Eigoism and World y Bondage.</p>
+<p>AStSHTIIA Continued</p>
+<p>Seeing' the complete success of every undertaking, depending on your own exertion at all. ■times and places, you should never be slack, in your energy at all.</p>
+<p>See how Hand! gratified the wishes ot: all his friends and relations by his own exertion's, and how he became victorious over death itself by his adoration of Mak&amp;deva by the side of a lake,</p>
+<p>See also, how the IMnavas too got the better of the gods, who were fraught with every perfection, by their greater wealth and prowess, as the elephants destroy a lake of lotuses.</p>
+<p>See, how Marufti the King of'demons, created another world like that of BrahraA, by means of his sacrifice through the great sage Samvarta (the law giver).</p>
+<p>See, how V’iswdmitra (the military chief) obtained the dig­ nity of Brahmanhood by his great energy and continued exer­ tions.</p>
+<p>He obtained by his austerities what is impossible to he gained by another,</p>
+<p>See, how the poor and unfortunate Upamanyu, obtained his nectarious food of the cake and curdled milk, by his worship of Siva, from the milky ocean in days of yore.</p>
+<p>See how the god Vishnu devoured (destroyed), like a wild lire the demons of the triple world, likening' the tender filaments of lotuses; and how the sage Sweta became victorious over death by means of his firm faith in Siva (as it is described in the Linga Pur ana).</p>
+<p>Remember, how the chaste Sdvitn, brought back her spouse Satyavana from the realm of death, by her prevailing on stem Yama with the suavity of her discourse,</p>
+<p>V of, II,</p>
+<p>SSI</p>
+<p>YOGA YASlSHTHA.</p>
+<p>There is no great exertion of any kind that goes unrewurd-* ed in this world ; all impossibility is thought possible by ardent pursuit after it, (or to the ardent pursuer, as it is said; Fortune is found by the swiftest pursuer),</p>
+<p>So men having fall knowledge of the spirit, and ex­ erting their utmost devotion, are enabled to root out their destiny 1 of transmigration, which isfraught with so much pain and pleasure, (both of which are equally hurtful to the soul).</p>
+<p>11, All visible things are full of danger to the sight of the intelligent. There is no pleasure to be had from anything*, without .its- coneommit iant pain, (either preceding or following it).</p>
+<p>Though it is difficult to know the Supreme Brahma, and facile to attain supreme felicity; yet should Brahma besought at first, as the giver of all felicity. (Seek happiness through its giver—-the Great God).</p>
+<p>Forsake your pride, and rely on your unalterable peace of mind ; consider well your worthiness in your understanding, mid stick to your attendance on the wise and good.</p>
+<p>There is no other way for your salvation in this ocean of the world, save by your attendance on the wise.</p>
+<p>AH your pil­ grimage, austerity and learning of the SAstras, are of no avail to your liberation.</p>
+<p>lie is called the wise, whose greediness, anger and erro­ neous conceptions, are on their wane day by day; and who walks in the path of rectitude, as it is inculcated in the Sastra.</p>
+<p>The society of spiritual guides,, serves to dispel the visi« l&gt;les from the sight of the devout, as the invisibles are hidden from sight, (i. c. as they are not in being), 17. In the absence of all other objects, there remains the Su­ preme Spirit alone in view, and the human soul haring nothing else to rest upon, rests at last in the Supreme Soul only,</p>
+<p>The visibles did not exist before, nor are they produced from naught they are not in existence though seen in ou:r pre sence, nor are they to exist in future. The supreme alone exist for ever without change or decay.</p>
+<p>ST r i m HAXTU.</p>
+<p>547 19„ I have already sj|pwn you by various instances the false­ hood of the visibles (In the book of Genesis)j I will now show you the falsity of existence, as it is known, to the learned.</p>
+<p>Now that our passive consciousness of the three worlds, being the sober truth 'with the wise, there can bo no room for the unrealities of matter and ift&amp;yd-illusion, to enter into our belief.</p>
+<p>(We know nothing of the external world, except our inward consciousness of it.</p>
+<p>.Berkeley).</p>
+<p>Whatever wonders are displayed by the active intellect to the inactive soul, the same is thought to be the world.</p>
+<p>(There is no outward world,.beside the working of the intellect).</p>
+<p>The notion of the sphere of the world, is derived from the rays of the central intellect, stretching to the circumference of the understanding, and there being no difference between the radiating point and the radiated circle, acknowledge the iden­ tity of the radiator, the radii and the perephery. (*. &lt;s: Of the intellect, its intelligence and the world). 23. The twinklings of the intellectual eye in its acts of open­ ing and shutting, cause the notions-of the appearance arid dis­ appearance of the world in continued succession..</p>
+<p>One unacquainted with the true sense of Ego, is blind amidst the luminous sphere of the intellect, but he who knows its true meaning*, finds himself amidst the sphere of spiritual light, (or rather loses himself in the divine light).</p>
+<p>He that understands the Divine Ego, does no more re­ tain the notion of Ids own egoism 5 bub mixes with the Supreme soul, as a drop of water is lost in the waters of the ocean,</p>
+<p>In reality there exists no I or thou nor the visible world nor anything else ; but all these blend-upon right reasoning in the One Ego, which remains and subsists after all other existen­ ces.</p>
+<p>Even clear understandings are sometimes clouded by false apparitions, as those of ogres &c; when there are no such things, just as children are seized with false fear of goblins.</p>
+<p>As long as the moonlight of the intellect, is obscured 548</p>
+<p>YOGA VA'SISHTHA. by the darkness of egoism, so long the lotus lake of spirituality/ will not come to its bloom.</p>
+<p>The feeling* of egoism being wiped off from the mind,- the sense of self and selfish passions, will vanish of themselves from the heart; and there will be an utter end of the fears of death and hell, as also of the desires of heaven and liberation.</p>
+<p>So long as the egoistic feelings float; about, like clouds over the sphere of the mind, there will be no end of desires, grow­ ing in the heart like weeds in the plains.</p>
+<p>As long as the cloud of egotism continue to overcast the mind and obscure its intelligence, the humidity of dullness will fill its sphere, and prevent; the light of intellect to pierce through it.</p>
+<p>Egoistic pride is unmannerly in men, and is taken in the light of vanity, it is the cause of sorrow and not delight; and is as bug-bears to boys,</p>
+<p>The vain assumption of egoism., is productive of a great ’ many errors, it leads to the ambition of gaining an infinity of •worlds, as it was in the cases of the foolish demons.</p>
+<p>The conceit that I am such and such (a great man), is an error than which there is none other, nor is ever likely to be a greater error to lead us to u tter darkness.</p>
+<p>Whatever joy or grief betides us at any time in this changeful world, is all the effect of the rotatory wheels of egoism, turning up and down at every moment.</p>
+<p>He who weeds and roots out the germs of egoism from his heart, he verily prevents the arbor of his worldliness (Sans- &amp;m Vriksha), from jutting Out in a hundred branches. 37. Egoism is the sprout of the trees of our lives, in their interminable revolutions through the world; and meity or the sense, that “this is mine ” is the cause that makes them expand in a thousand branches, ft am one, hut claim many things as mine),</p>
+<p>Swift as the flight of birds, do our desires and desirable objects disappear from us; and upon mature consideration, they</p>
+<p>STHITI KHANDA</p>
+<p>549 prove to be but bubbles, bursting on the evanescent waves of our lives, 39. It is for want of the knowledge of the one Ego, that we think ourselves as I, thou, this or the other j and it is by shut­ ting out our view of the only soul, that we see the incessant re­ volutions of this world and that. 40. .As long as the darkness of egoism reigns over the wil­ derness of human life, so long doth the goblin of selfishness infest it with its wanton revelry. 4L The vile man that, is seized by the avaricious demon of selfishness, is at an utter loss of any moral precept ; and any mdntra of his religion to satisfy his wants. 42. llama said-T ell me, O venerable Br&amp;hman, bow we may be enabled to suppress our egoism or selfishness, for evading the dangers and difficulties in our course through the world. 43n Vasishtlia replied ;—It is by seeking to settle mind in the resplendent soul, as it shines in the transparent mirror of the intellect, that it; is possible for any body to suppress the cons­ ciousness, of his self or personal existence.</p>
+<p>{♦. e, By losing one’s self in the self-existence of the Supreme Soul).</p>
+<p>A. closer investigation into human life, proves it to be a maze full with the false shows of magic.</p>
+<p>It is not worth, loving or hating, nor capable of causing our egoism Or pride.</p>
+<p>He whose soul is free from egoism, and devoid of the impression of the phenomenal; whose course of life runs m an even tenor, is the man who can have no sense of egoism in him. (Whose life doth in. one even tenor run, and end its days as it has begun. Pope.) 40. He who knowing his internal self to be beyond the external world, and neither desires nor dislikes anything m it, but preserves the serenity of his temper at all times, is not susceptible of egoism.</p>
+<p>Whoso thinks himself ' to be the inward noumena, and distinct from the outward phenomena, and keeps the calm equa­ nimity of his mind, is not ruffled by the feeling of; his egoism. 550</p>
+<p>YOGA VASlSimiA. MCfM9i6^«MB|W3pIA !”" A- ■ !■ ■ v^)' .1 i 4)8. Bdma said :—Tell me, sir, what is the form of. egoism, ' and whether it consists in the body or mind or of both of these, and whether it is got rid of with the riddance of the body.</p>
+<p>Vasishtha replied :—There are three sorts of egoism, Edina! in this triple world, two of which are of superior nature.! but the third is of a, vile kind and is to be abandoned by all.</p>
+<p>The first is the supreme and undivided Ego, which is diff­ used throughout, the world; it is the Supreme soul (Parana.itma), beside which there is nothing in nature, 51. The feeling of this kind of egoism, leads to the liberation of men, as in the state of the living-liberated ; but the know­ ledge of the ego, as distinct and apart from all, and thought to be as minute as the hundredth part of a hair, is the next form of self-consciousness, which is good also,</p>
+<p>This second form of egoism, leads also to the liberation of human souls, even in the present state of their existence, known as the state of living-liberation-■ (divan—Mufeta). 53. The other kind of egoism, which is composed of the knowledge of the body, with all its members as parts of the Ego, is the last and worst kind of it, which takes the body for the soul or self.</p>
+<p>This third, and last kind, forms the popular belief of man* kind, who take their bodies as parte of themselves; it is the basest form of egoism, and must be forsaken in the same manner, as we shun our inveterate enemies.</p>
+<p>The man that is debased by this kind of egoism, can never come to his right sense; but becomes subject to all the evils of life, under the thrall of the powerful enemy.</p>
+<p>Possest with this wrong notion of himself, every man is incessantly troubled in his mind by various desires, which ex­ pose him to all the evils of life.</p>
+<p>By means of the better egoisms, men transform themselves to gods j but the common form of. it, debases a man to the state of a beast and its attendant evils. 58, That I am not the body, is the certainty arrived at by</p>
+<p>STIIITI KU AND A.</p>
+<p>-r&lt;81 {tie great and. good, who believing themselves to be of the first two kinds, arc superior to the vulgar,</p>
+<p>Belief: in the first two kinds, raises men above.the com­ mon level; but that in the lower kind, brings every misery on mankind,</p>
+<p>60. It was owing to their baser egoism, that the demons Ddnia,, Vyila and others, were reduced to that deplorable state, as it is related in their tale.</p>
+<p>—fUmaeaid :—Tell me, sir, the state of that man, who by discarding the third or popular kind of egoism from his mind, attains the well being of bis soul in both the present and future worlds.</p>
+<p>62. Yasishtha replied :—Having east off this .noxious egoism, (which is to be got rid of by every body), a man rests in the Su­ preme Spirit in the same manner, as the believers in the two other sorts of it.</p>
+<p>(«'• e. Of the Supreme and superior sorts of spiritual egoisms, consisting in the belief of diets self, as the im­ personal or personal soul—the undivided or individual spirit).</p>
+<p>The two former views of egoism, place the egotist in the all pervasive or all exclusive spirit; (in the .Ego of the . Divine Unity).</p>
+<p>But all these egoisms which are in reality but differ­ ent forms of dualism, being lost in the unity, all conciousbfss of distinct personality, is absorbed in the Supreme monoity.</p>
+<p>The good understanding should always strive to its ut­ most, to get rid of its common and gross egotism, inorder to feel in itself the ineffable felicity of the unity.</p>
+<p>Renunciation of the unholy belief of one’s self person­ ality in his material body, is the greatest good that one can at­ tain to for his highest state of felicity patama pndaw.</p>
+<p>The man that forsakes the feeling o£ his egoism (or per­ sonality) from his mind, is not debased nor goes to perdition by either his indifference to or management of worldly affairs {i. e. The doing, of. refraining from bodily or worldly actions, is equally indifferent to the philosophic mind).</p>
+<p><em>Scan pages 28–42 of the <a href="https://www.indianculture.gov.in/rare-books/title=Yoga-Vasistha-Maharamayana_of_Valmiki/nid=240768">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="stirti-khanda.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. STIRTI KHANDA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. STIRTI KHANDA
+</div>
+</div>
+</a>
+<a href="yoga-vasishtha.html" class="md-footer__link md-footer__link--next" aria-label="Next: YOGA VASISHTHA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+YOGA VASISHTHA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

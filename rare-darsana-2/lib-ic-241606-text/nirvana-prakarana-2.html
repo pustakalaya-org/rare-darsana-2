@@ -1,0 +1,805 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-241606-text/nirvana-prakarana-2.html">
+<link rel="prev" href="nirvana-prakarana.html">
+<link rel="next" href="chapters-xxxxii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=32fef3d917"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. NIRVANA-PRAKARANA (2) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-nirvana-prakarana-2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. NIRVANA-PRAKARANA (2)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Yoga-Vasishtha-Maharamayana of Valmiki (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yoga-vasishtha-maharamayana.html" class="md-nav__link">
+<span class="md-ellipsis">
+YOGA-VASISHTHA-MAHARAMAYANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yoga-vasishtha-uttaradha-or-the-latter-half-or-supplement.html" class="md-nav__link">
+<span class="md-ellipsis">
+YOGA VASISHTHA. UTTARADHA OR THE LATTER HALF OR SUPPLEMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="niryana-prakarana.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. NIRYANA-PRAKARANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nirvana-pr-akarana.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. NIRVANA PR AKARANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nirvana-prakarana.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. NIRVANA-PRAKARANA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. NIRVANA-PRAKARANA (2)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="nirvana-prakarana-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. NIRVANA-PRAKARANA (2)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-nirvana-prakarana-2" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 NIRVANA-PRAKARANA (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapters-xxxxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTERS XX–XXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxiii-story-of-a-pious-brahmana-and-his-nirvana.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER XXIII. Story of a Pious Brahmana and his Nirvana Extinction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Chapter XXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Chapter XXV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nib-vaxa-phak-a-ran-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. NIB VAXA- PHAK A RAN A
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Chapter XXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Chapter XXVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Chapter XXVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Chapter XXIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxx.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Chapter XXX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-xxxixxxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Chapters XXXI–XXXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Chapter XXXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Chapter XXXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Chapter XXXV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER XXXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxvii-chapter-xxxyii.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Chapter XXXVII. CHAPTER XXXYII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxviii-nirvana-prakarana.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Chapter XXXVIII. NIRVANA-PRAKARANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Chapter XXXIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-xlxlii.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Chapters XL–XLII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xl1i.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. CHAPTER XL1I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xliii.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. CHAPTER XLIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nirvana-prakarana-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. NIRVANA-PRAKARANA (3)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-nirvana-prakarana-2" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 NIRVANA-PRAKARANA (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-nirvana-prakarana-2">Chapter 4: NIRVANA-PRAKARANA (2)<a class="headerlink" href="#chapter-4-nirvana-prakarana-2" title="Permanent link">&para;</a></h1>
+<h2 id="41-nirvana-prakarana-2">4.1 NIRVANA-PRAKARANA (2)<a class="headerlink" href="#41-nirvana-prakarana-2" title="Permanent link">&para;</a></h2>
+<p>carefully suppressed in one’s self by his own endeavour: it is called his self-exertion, which destroys one fourth of spiritual ignorance.</p>
+<p>So it is the society of the holy, the study of Sdstras and one’s own exertion, which tend to take away one’s sins, and it is done by each of these singly or all of these conjointly, either by degrees or at once and at same time.</p>
+<p>Whatever there remains either as something or nothing at all, upon the total extinction of ignorance, the same is said to be the transcendant and nameless or unspeakable something or nothing (owing to its being beyond all conception).</p>
+<p>This is verily the real Brahma, the undestroyed, infinite and eternal one ; and which being but a manifestation of the unsubstantial will, is understood as an inexistant blank likewise. By knowing the measureless, immeasurable and unerring being, do you rely inyour own nihility of nirvana, and be free from all fear and sorrow.</p>
+<p>(He who thinks himself as nothing, has no care or fear for anything).</p>
+<p>CHAPTER XIII.</p>
+<p>A n e c d o t e o f I n d r a , a n d a n a c c o u n t o f t h e</p>
+<p>A to m ic W o r l d. Argument:—The acts of Delusion, and Deception of senses, and Indra’s Vision of the World in an Atom.</p>
+<p>HUSUNDA Said:— The universe which contains the tota­ lity of existence, and appears as a wide extended sphere; is not in need of any pre-existent place or time as recipients of its substance just as the etherial light (of the twilight), re­ quires no prop or pillar in the heavens for its support.</p>
+<p>(The simultaniety of the seeming containers— time and space, and their apparent contents— the wide world and the broad light, disproves the priority of the receptacles with regard to their occupants, as it is commonly understood to be.</p>
+<p>So the verse—• Here there is no container or contained, nothing first or last; But all is one that fills and contains this all.</p>
+<p>Gloss).</p>
+<p>The fabrication of this triple world, (containing the celestial, terrestial and infernal regions), is the mere thought or working of the mind ; and all this is more quiet and calm, more minute and light, and much more translucent than the odor residing in the air.</p>
+<p>The world is a wondrous phenomenon of the intellect, which though it is as minute as a particle of fragrance borne by the wind; appears yet as big as a mountain to the sensation of the outward organs of sense.</p>
+<p>(This is the effect of the decep­ tion of the senses).</p>
+<p>Every one (animal being) views and thinks the world, in the same form and light as it presents unto him ; just as the operations of the mind and visions in a dream, appear as they occur to their recipients and to no other besides.</p>
+<p>(The decep­ five senses and dreams, depict objects in different aspects to different persons).</p>
+<p>Here I will instance an old legend, of what happened to Indra-the lord of Gods, when he was confined in a minute parti­ cles in times of yore.</p>
+<p>It came to pass once upon a time, that this world grew up as a small fig fruit on a branch of the Yugatree, in the great arbour of a kalpa age.</p>
+<p>(The periods of a Yuga and kalpa are represented as a tree and forest by metaphor).</p>
+<p>The mundane fruit was composed of the three compart­ ments of the earth, sky and infernal regions, containing the gods and demigods of heaven, the hills and living creatures on earth, the marshy lands below, with troops of gnats and flies (fluttering about the fig tree of the world, and representing the diseases and dangers that hover over it).</p>
+<p>It is a wondrous production of the intellect (which is its architect); and is as high as handsome full-blown buds with the juice of desire (i. e. it is full of all delights, that the heart can desire).</p>
+<p>It is odorous with all kinds of flavourous frangrances, that we can feel and tempting to the mind by the variety of its savours that are sweet to taste.</p>
+<p>(Does it allude to "the forbidden fruit which was enticing to sight and sweet to taste, and meant the world itself that was to be avoided) ?</p>
+<p>I his tree grew upon the Brahma tree (otherwise called the udumvara or fig tree), which was over hung by millions of creepers and orchids; egoism is the stalk of the fruit, which appeared beautiful to sight.</p>
+<p>It is encompassed around with ocoons, seas and artor ies, and whose face-light is the principal door.</p>
+<p>It is salvating the starry heaven above and the moistearth below.</p>
+<p>It is ripened at the end of the Kalpa age, when it becomes the food of black crows and cuckoos (messengers of darksome death) ; or if it falls below there is an end of it, by its absorption in the indifferent Brahma.</p>
+<p>There lived at one time the lord of Gods-the great Indra in that fruit, just as a big mosquito resides in an empty pot in company with the small gnats as their great leader.</p>
+<p>But this great lord was weakened in his strength and valour by his study of and the lectures of his precetor on spiri-</p>
+<p>VOL. IV. tualisra ; which made him a spiritualist, and seer in all. past and future matters.</p>
+<p>It happened once on a time, when the valiant god Narayana and his heavenly host, had been reposing in their rest; and their leader Indra was so debilated in his arms; that the demigods rose in open rebellion against God.</p>
+<p>Then Indra rose with his flashing arms and fire, and faught with the fighting Asuras for a long tim e; but being at last defeated by the superior strength, he fled away in haste from the field,</p>
+<p>He ran in all the ten directions, and was pursued by the enemy wherever he fled ; he could get no place of rest, as a sinner has no resting place in the next world ; (but continues to rove about in never ending transmigrations of his soul).</p>
+<p>Then as the enemy lost sight of him for a moment, he availed to himself of that opportunity; he compressed the thought of his big body in his mind, and became of a minute form on the out-side of himself.</p>
+<p>(It is the inner thought that moulds the outer body, according to the inner type).</p>
+<p>He then entered into the womb of an atom, which was glittering amidst the expanse of solor rays ; as a bee enters into the cup or seed vessel of a lotus bud, by means of the conscious­ ness of his personal minuteness.</p>
+<p>He had his instant rest in that state, and then his hope of final bliss in the next; by utter forgetfulness of the warfare, and attainment of the ultimate beatitude of the nirvdna turpitude in the end.</p>
+<p>(All action is warfare, and cessation from it gives peace and rest).</p>
+<p>He instantly conceived in his imagination, his royal palace in that lotus, and he sat upon his lotiform seat (padmiisana) within it, as if he was resting on his own bed.</p>
+<p>Then Indra otherwise called Hari, being seated in that mansion, saw an imaginary city in it, containing a grand edifice in the midst; with its walls studed with gems, pearls and corals,</p>
+<p>Hari (the Indra) beheld from within the city, a large country extending about it, and containing many hills and x^? ■ ■gpxX villages, pasture grounds for kine, forests and human habita­ tions.</p>
+<p>Indra then felt the desire of enjoying that country, with all the lands and hills, the seas to their utmost boundaries, as he had formed in his imagination.</p>
+<p>Shakra (Indra) afterwards conceived the desire, of possessing the three worlds to himself, together with all the earth and ocean, sky and the infernal regions, the heavens, planatary spheres above and the ranges of mountains below.</p>
+<p>Thus did Indra remain there as the lord of gods, and in possession of all abundance for his enjoy ments; and their was born to him afterwards, a son named Kunda of great strength and valour.</p>
+<p>Then at the end of his life time, this Indra of unble­ mished reputation, forsook his mortal frame, and became extinct in his nirvdna dissolution, as when a lamp is extinguished for want of oil,</p>
+<p>Kunda reigned over the three worlds (of and like his father), and then having given birth to a boy he departed to his ultimate state of bliss, after expiration of the term of his life.</p>
+<p>That son also reigned in his time (like the sire), and then departed at the end of his life time, to the holy state of supreme felicity, by leaving a son after him.</p>
+<p>In this manner a thousand generations of the grand­ sons of the first Indra, have reigned and passed away in their time; and there is still a prince by name of Ansaka, reigning over the state of the lord of gods.</p>
+<p>Thus the generations of the lord of immortals, still hold their sovereigty over the imaginary world of Indra; in that sacred particle of sunbeam in empty air, although that atomic practicle is continually going to decay and waste in this long course of tim e: (yet the imagination of its existence has laid a firm hold on the mind3 of their posterity for ever),</p>
+<p>CHAPTER XIV. S t o r y o f I n d r a n i; a n d E s t a b l is h m e n t o f t h e I d e n t it y o f t h e A cts o f C r e a t io n a n d I m a g in a t io n. Argum ent:—Origin o f Sakra race and o f the World like the fibres o f Lotus-stalks and its spiritual sense.</p>
+<p>HUSUNDA C on tin u edT h ere was one princebom of the race of that Indra; who had also become the lord of gods; He was endowed with prosperity and all good qualities, and devoted to divine knowledge.</p>
+<p>This prince of Indra’s race, received his divine knowledge from the oral instruction of Vrihaspati (the preceptor o( the gods).</p>
+<p>He knowing the knowable— one, persisted in the course of knowledge as he was taught and being the sovereign lord of gods, he reigned over all the three worlds.</p>
+<p>He faught against the demigods, and conquered all his foes ; he made a hundred sacrifices, and got over the darknesss of ignorance by his enlightened mind.</p>
+<p>He remained long in meditation, having his mind fixed in his cerebral artery, resembling the thread of a tubular stalk of the lotus, and continued to reflect on hundreds of many others matters, (i. e. On the imaginary world add its kingdom and conquests together with many other things).</p>
+<p>He had once the desire of knowing by the power of his understanding, how he could see the essence of Brahma in his meditation, (or how he could have a sight of the nature of god, manifest before him.</p>
+<p>Gloss).</p>
+<p>He sat in his solitary retirement, and saw in this silent meditation of his tranquil mind, the disappearance of the concatenation of causes all about and inside himself.</p>
+<p>He beheld the omnipotent Brahma, as extended in and about all things; and presenting all times and places and exis­ ting as all in all, and pervading all things in all places.</p>
+<p>His hands stretch to all sides, and his feet reach to the ends of the worlds ; his face and eyes are on all sides, and his head pierces the spheres; his ears are set in all places, and he endures by encompassing all things every where.</p>
+<p>He is devoid of all the organs of sense, and yet possest of the powers of all senses in himself; he is the support of all, and being destitute of qualities, is the source and receptacle of all quality.</p>
+<p>(The qualities of finite bodies are of a finite nature, but the infinite are infinite, eternal and immutable).</p>
+<p>Unmoved and unmoving by himself, he is moving in and out of all things, as well as moveth them all both internally and externally (that is to say, He is the moving force of dull matter).</p>
+<p>He is unknowable owing to his minuteness, and appears to be at a distance, though he is so near us.</p>
+<p>He is as the one sun and moon in the whole universe, and the same land in all the earth; He is the one universal ocean on the globe, and one Meru Mountain (of the sun's path) all about.</p>
+<p>He is the pith and gravity of all objects, and he is the one vacuum every where; he is the wide world and the great cosmos, that is common to all.</p>
+<p>He is the liberated soul of all, and the primary intellect in every place ; he is every object everywhere, and beside all things in all places.</p>
+<p>He is in all pots and huts, in all trees and their coatings; he moves the carts and carriages, and enlivens alike all men and other animals likewise.</p>
+<p>He is in all the various customs and manners of men. and in all the many modes of their thinking; he reside equally in the parts of an atom, as also in the stupendous frame of the triple world.</p>
+<p>He resides as pungency in the heart of pepper, as vacuity in the sky; and in his intellectual soul the three worlds, whether they are real entities or mere unrealities.</p>
+<p>Indra beheld the lord in this manner, and then being liberated from his animal state by the help of his pure unders- .-as^y tanding;' he remainad all along in the same state of his meditation as before.</p>
+<p>The magnanimous god sees in his revery, all things united in his meditative mind ; and beheld this creation in the same light as it appears to us (as a real entity).</p>
+<p>He then wandered in his mind all over this creation, and believing himself as the lord of all he saw in it, became the very god Indra; and reigned over the three worlds and their magnifold pageantries.</p>
+<p>Know, 0 chief of the race of vidyadharas, that the same Indra who was descended of the fanily of Indras, has been still holding his reign as the lord of gods to this day.</p>
+<p>He then perceived in his mind, by virtue of his former habit of thinking, the seed of his remembrance sprouting forth with the lotus stalk, wherein he thought to have lain before.</p>
+<p>As I have related to you of the reign of the former Indra, in the bosom of an atom in the sunbeam ; and of the residence of his last generation-the latter Indra, in the hollow fibre of the lotus stalk.</p>
+<p>So have thousands of other Indras gone by, and are going on still in their fancied realm in the empty sky, in the same manner and mode as observed by their predecessors.</p>
+<p>So runs the course of nature in ceaseless succession, likethe current of a river running onward to the sea ; and so do men whether acquainted or not with the divine knowledge, flow on as streams to the abyss of eternity: (which is tatpada or-- state of the Deity).</p>
+<p>Such is lengthening delusion of the world appearing as true; but vanishing to nothing at the appearance of the light of truth (which is the sight of god in everything).</p>
+<p>From whatever cause, and in whatever place or time, and in whatever manner this delusion is seen to have sprung, it is made to disappear by knowledge of the same.</p>
+<p>It is egoism alone, which produces the wonderful appear­ ance of delusion; as the cloud in the sky causes the rain; it spreads itself as a mist, but disappears immediately at the sight of light,</p>
+<p>He who has got rid of his belief of the looking and sight of the world, (i. e. Of both the subjective and objective, as well as of his action and passion); and has attained the knowledge of self-reflecting soul; and who has placed his belief in one vacuous form of empty air; which is devoid of all proper­ ties and beyond all categories, is freed from all option and settled in the only One.</p>
+<p>CHAPTER XV.</p>
+<p>T he F in a l E x t in c t io n of t h e V id y a d h a r a. Argument.— Description o f Egoism as the productive seed o f the world, and its extinction as the cause o f emancipation from it.</p>
+<p>HUSUNDA resumed and said:— Wherever there is the thought of egoism of any one, the idea of the will he found to be inherent in it; as it appeared to Indra within the bosom of the atomic particle.</p>
+<p>The error of the world (the false conception of its reality), which covers the mind, as the green verdure of grass over­ spreads the face of the ground ; has for its origin the idea of one’s egoism, which takes its root in the human soul.</p>
+<p>This minute seed of egoism, being moistened with the water of desire, produces the arbor of the three worlds, on the height of Brahma in the great forest of vacuum.</p>
+<p>The stars are the flowers of this tree, hang on high on the branches of the mountain craigs; the rivers resemble its veins and fibres, flowing with the juicy pith of their waters, and the objects of desire are the fruits of this tree.</p>
+<p>(The objects of desire are the enjoyments and fruition of life).</p>
+<p>The revolving worlds, are the fluctuating waves of the water of egoism ; and the profluent current of desire, continual­ ly supplies with varieties of exquisite symposiums, sweet to the</p>
+<p>(i. e. The pleasures of desire are sweet taste of the intellect, to the mind, and afford intellectual delight).</p>
+<p>The sky is the boundless ocean full of etherial waters, and teeming with showering drops of star light in i t ; plenty and poverty are the two whirlpools in the ocean of the earth, and all our woes are the mountainous waves on its surface. (i. e. The heaven and earth are the two oceans above and below; the one shining with starry light, and the other gliding with waves of woe.</p>
+<p>So says the Bible:— And God made the</p>
+<p>NIRVAXA-PRAKARANA.</p>
+<p>G5C firmament, to divide the waters above from the waters below, genesis I).</p>
+<p>The three worlds are presented as a picture of the ocean; With the upper lights as its froths and foams swimming upon it; the spheres are floating as bubbles upon it, and their belts are as the thick valves of their doors.</p>
+<p>The surface of the earth is as a hard and solid rock, and the intellect moves as a black crow upon i t ; and the hurry’ and bustle of its people, are conformable with the incessant rota­ tion of the globe.</p>
+<p>The infermities and errors, old age and death, are as billows gliding on the surface of the sea; and the rising and falling of bodies in it, are as the swelling and dissolving of bubbles in water. • 10._ Know the world to be a gust of the breath of yore egoism, and know it also as a sweet scent proceeding from the lotus like flower of egoism.</p>
+<p>Know the knowledge of your egoism and that of the objective world, are not two different things ; but they are the one and same thing; as the wind and its breath, the water and its fluidity, and the fire and its heat.</p>
+<p>The world is included under the sense of ego, and the ego is contained in the heart of the world ; and these being productive of one another, are reciprocally the container and contained of each other.</p>
+<p>He who effaces the seed of his egoism from his under­ standing, by means of his ignoring it altogether; has verily washed of the picture of the world from his mind, by the water of ignorance of it.</p>
+<p>Know V idyadhara, there is no such thing as is implied by ego ; it is a causeless nothing as the horn of a hare.</p>
+<p>There is no egoism in the all pervading and infinite Brahma, who is devoid of all desire ; and therefore there being no cause nor ground of it, it is never anything in reality.</p>
+<p>Whatever is nothing in rea;itv, e . i:dnot possible any cause in the beginning of creation; therefore eg. a „ a is a nihility, as the son of a barren woman is a nullity in nature.</p>
+<p>Vol. IV.</p>
+<p>The want of egoism on the one hand, proves the priva­ tion of the world also on the other; thus there remains the Intellect or the one mind alone, in which everything is extinct.</p>
+<p>From the proof of the absence of ego and the world, the operations of the mind and the sight of visibles, all come to an end, and there remains nothing for thee to care for or fear.</p>
+<p>Whatever is not is a naught altogether, and the rest are as calm and quiet as nil in existence ; knowing this as certain be enlightened, and fall no more to the false error which has no root in nature.</p>
+<p>Being purged from the stain of fancy, you become as purified and sactified as the holy lord Siva for ever, and then the sky will seem to thee as a huge mountain, and the vast world will dwindle to an atom.</p>
+<p>(This is done by two powers of .adhydropa and vyapadesa or expansion or contraction in yoga).</p>
+<p>CHAPTER XVI.</p>
+<p>Extinction of V idyadhara (Continued). Argument :—Entrancement of the Vidyddhara at the end o f the Dincourse in favour of Non-egoism. TTJHUSUNDA Continued:—As I was lecturing in this manner, the chief of the vidayadharas became dull in the consciousness (i. e. unconscious of himself), and fell into the trance of sdmadhi—anaesthesia).</p>
+<p>And1 notwithstanding my repeated attempts, to awaken him from that state (of insensibility); he did not open his eyes to the sight lying before him, but was wholly absorbed in his nirv&amp;na-extinction.</p>
+<p>He attained the supreme and ultimate state, and became enlightened in his soul (by what I had instructed him ); and made no other further attempt to know what he sought,</p>
+<p>(The attempts to know God, besides sravana or attending to the lectures of the guru, are reflection, meditation ect).</p>
+<p>(Here vasishtha said to Rdma).</p>
+<p>It is therefore, R;lma, that I related this narrative to exemplify the effect of instruc­ tion in pure hearts, where it floats like a drop of oil on the sur­ face of water: (i. e. where it does not sink down nor is losts).</p>
+<p>This instruction consists in forgetting the existence of the ego in the Supreme spirit, this is the best advice and there is no other like this; and this is calculated to give peace and comfort to your soul.</p>
+<p>But when this advice falls in,the soil of evil minds, it is choked up and lost in the end; as the purest pearl falls from the surface of a smooth mirror (or piece of glass).</p>
+<p>But good advice sticks fast in the calm minds of the virtuous, and it enters into their reasoning souls; as the sunlight enters and shines in the sunstone.</p>
+<p>8. Egoism is verily the seed of all worldly misery, as the y o g a y a s i s h t h a. seed of the thorny simul tree grows only prickles off earth ; so is mcity or the thought that this is mine, the out stretching branch of this tree.</p>
+<p>First the seed ego, and then its branch of meity or minet'oss, produce the endless leaves of our desires ; and their sense of selfishness, is proctive of the burthensome fruits of our woe and misery.</p>
+<p>Then the vidyadhara said; I understand, O chief of sages', that it is in this manner, that dull people also become long living in this world ; and it is this true knowledge, which is the°cause of the great longivity of yours and other sages.</p>
+<p>Those who are pure in their hearts and minds, soon attain to their highest state of fearlessness, after they are once admonised in with the knowledge of truth.</p>
+<p>Vasishtha said</p>
+<p>The chief of the birds of air, spoke to me in this manner on the summit of the Sumeru Mountain; and then held his silence like the mute clouds on the top of Risbyasringa chain. (It is said that the clouds never roar when they rove over this hill).</p>
+<p>Having taken leave of the sagely bird, I repaired &lt; o the abode of the Vidyddhara, (in order to learn the truth of the story); and then returned to my place, which was graced by the assemblage of sages.</p>
+<p>I have thus related to you, O Rama, the narration ot the veteran bird, and the sedateness which was attained by the Vidyadhara with little pain and knowledge.</p>
+<p>It is now the lapse of the long period of eleven great Yugas, since my said interview with Bhusunda-the vetern chief of the feathred tribe.</p>
+<p>CHAPTER XVII.</p>
+<p>L e ctu re on th e A n n ih il a t io n of E go ism. Argument:—The Yoga or mode of consuming egoism by the fire of • Non-egoism.</p>
+<p>ASISHTHA said:—It is by means of the knowledge of one’s want of egoism, that the arbor of his desire, which is productive of the fruit of worldliness, and which is fraught with the taste of all kinds of sweet and bitterness; may be checked in its growth.</p>
+<p>It is by ones habit of thinking his unegoism, that he comes to view both gold and stone, as well as all sorts of rubbish in the same light; and by being calm and quiet at all events, has never any cause of sorrow at any thing whatsoever.</p>
+<p>When the cannon-ball of goism, is let to fly out from the gun of the mind by force of divine knowledge ; we are at a loss to know, where the stone of egoism takes its flight.</p>
+<p>The stone of egoism being flung from the balustrade ot the body, by the gigantic force of spiritual knowledge; we know not where this pondrous egoism is driven and lost.</p>
+<p>After the stone of egoism is flung away, by the great force of the knowledge of Brahma only ; we cannot say where this engine of the body (with its boast of egoism in it), is lost for­</p>
+<p>(Here are three comparisons of egoism, viz; 1 of a gun­ ever. shot ; 2 of a balustrade stone ; 3 of a pebble in a fling).</p>
+<p>The meaning of ego is frost in the heart of man, and melts away under the sunshine of unegoism ; it then flies off in vapour, and then disappears into nothing we know not where.</p>
+<p>The ego is the juice of the inner part of the body, and the unego is the solar heat without; the former is sucked up by the latter, and forsakes the dried body like a withered leaf and then flies off where we know not.</p>
+<p>The moisture of egoism, being sucked up from the leafy</p>
+<p>YOGA Va SISHTHA. body of the living, flies by the process of its suction by the solar heat, to the unknown region of endless vaOUum.</p>
+<p>Whether a man sleeps in his bed or sits on the ground, whether he remains at home or roves on rocks, whether he wanders over the land or water, wherever he sits or sleeps or is awake or not:—</p>
+<p>This formless egoism abides in it, either as gross matter or the subtile spirit, or in some state or other ; which though it is afar from it, seems to be united with it. (The true ego of the far distant Divine spirit, seems to be incorporated with the material body).</p>
+<p>Egoism is seated as the minute seed, in the heart of the fig tree of the body; where it sprouts forth and Stretches its</p>
+<p>(z. e. the branches, composing the different parts of the world, seed of egoism develops itself in the form of the creation, which is a creature of its own).</p>
+<p>Again the big tree of the body, is contained within the rmaute seed of egoism : which bursts out in the branches form­ ing the several pai’ts of the universe.</p>
+<p>As the small seed is seen by every one, to contain within it a large tree, which develops itself into a hundred branches, bearing all their leaves, flowers and abundance of fruits; so doth the big body reside with the atomic seed of egoism, with all its endless parts of corporeal organs and mental faculties, which are discernible to the sight of the intelligent.</p>
+<p>Egoism is not to be had in the body by reasoning, which points out the mind of everybody, to seek it in the sphere of the vacuous Intellect; the seed of egoism does not spring from the bosom of unreality, and the blunder of the reality of the world, is destroyed by the fire proceeding from the spiritual of the wise.</p>
+<p>CHAPTER XVIII.</p>
+<p>D escriptio n of t h e U n iv e r s a l S p h e r e; Argument:—How material world is framed by intellect, its formation and destruction, one by reminiscence and the other by forgetfulness.</p>
+<p>ASISHTHA Related:—There is never and nowhere an absolute death or total dissolution of the body to­ gether with the mind, soul and egoism; but it is the cessation of the inward imagery of the mind, that is called its quietus.</p>
+<p>Look at these sights of the Meru and Mandara Moun­ tains, which are born before thy presence ; they art; not carried to and fro to every body, but are reflected in the minds of all like the flying clouds of autumn in the water of a river.</p>
+<p>These creations are placed over and above and below and under one another, like the coatings of a plantain tree ; and they are either in contact with or detached from one another like clouds in the sky.</p>
+<p>R&amp;ma said :—Sir, I do not fully comprehend the sound sense, of what you say by the words ‘ Look at these flying sights ” and therefore I beg to you to explain this clearly unto me.</p>
+<p>Vasishtha replied</p>
+<p>Know Rama, that the life contains the mind, and the mind is the container of the worlds within it ; as there are various kinds of trees and their several parts, contained in the bosom of a small berry. (And this is meant by one thing being contained within another).</p>
+<p>After a man is dead, his vital airs fly to and unite with the etherial air; as the liquid water of streams flows to and mixes with the main ocean.</p>
+<p>(This is by attraction of things of the same kind).</p>
+<p>The winds of heaven then disperse on all sides, his vital airs together with the imaginary worlds of his life time, which subsisted in the particles of his vital breath.</p>
+<p>I see the winds of heaven, bearing away the vital airs, together with their contents of the imaginary worlds; and tilling the whole space of air with vital breath on all sides.</p>
+<p>I see the Meru' and Mandara Mountains, wafted with the imaginary worlds before me ; and you also will observe the same, before the sight of your understanding. (The whole vacuum teeming with life).</p>
+<p>The etherial airs are full with the vital airs of the dead, which contain the minute particles of mind in them ; and these minds again contain the types of the worlds in them, just as the sesame seeds contain the oil in them.</p>
+<p>As the etherial airs bear the victal airs, which are of, the same kind with them, (both being airy substances) ; so are the vital breaths accompanied with practicles of the mind, (which is equally an airy substance also), these again bear the. pictures of the worlds in them, as if they are ingrafted upon them.</p>
+<p>The same vacuum contains the whole creation and the. three worlds with the earth and ocean, all which are borne in it, as the different odors are borne by the winds.</p>
+<p>All these are seen in the sight of the understanding, and not by the vision of the visual organs; they are the portrai­ ture of our imagination, like the fairy lands we see in our dreams before us.</p>
+<p>There are many other things, more subtile than'the visible atmosphere, and which owing to their existence in our desire or fancy only, are not borne upon the wings of the winds as the former onces</p>
+<p>(Though it is said in ordinary speech, that our desires and fancies are borne by our internal humour of vdya or wind).</p>
+<p>But there are some certain truths, which are derived iiom the intellect, and are called intellectual principles, which have the power to cause our pleasure and pain, and lead us to heaven or hell: (Such as virtue and vice).</p>
+<p>(These are the immutable principles of right and wrong, abiding in and proceeding from the intellect).</p>
+<p>Again our desires are as the shadows of tities, floating</p>
+<p>NIRVANA-PRAEARANA. on the stream of life ; and though the current of life is contin­ ually gliding away, yet the shadowy desires whether successful or not, ever remain the same.</p>
+<p>(L it; are never carried away by the current).</p>
+<p>The vital breath carries its burden of the world, along with its course to the stillness of endless vacuity ; as the breezes bear away the fragrance of flowers, to the dreary desert where they are lost for ever.</p>
+<p>Though the mind is ever fickle, changeable and forgetful in its nature; yet it never loses the false idea of the world which is inherent in it, as a pot removed to any place and placed in any state, never gets rid of its inner vacuity. (The idea of the world is carried by reminiscence, in every state and stage of the changeful mind).</p>
+<p>So when the fallacy of the false world has taken posses­ sion of the deluded mind, it is alike impossible either to realize or set it at naught, like the form of the formless Brahma.</p>
+<p>Or if this world is a revolving body, carried about by the force of the winds ; yet we have no knowledge of its motion, as when sitting quiet in a boat, though carried afar to the distance of miles by the tide and winds.</p>
+<p>As men sitting in a boat, have no knowledge, of the force which carries the boat forward ; so we earthly beings have no idea of the power, that is attched to it in its rotatory motion.</p>
+<p>As a wide extending city, is represented in miniature in a painting at the foot of a column ; so is this world contained in the bosom of the minute atom of the mind.</p>
+<p>A thing however little or insignificant, is taken to be too much and of great importance, by the low and mean; as a handful of paddy is pf great value to the little mouse than gems, and a particle of mud to the contemptible frog, than the peai Is under the water.</p>
+<p>(So aparticle of the mind Ls enough for the whole world).</p>
+<p>Again a trifle is taken as too much, by those who are ignorant of its insignificance; as the learned in the error of their judgement, mistake this visionary world as preparatory</p>
+<p>Vol. IV. to their future happiness or misery.</p>
+<p>(The world being nothing in reality, cannot lead to anything to real good or evil).</p>
+<p>The inward belief of something as real good, and of another as positive evil, is a mistake common to the majority of mankind, and to which the learned also are liable, in their conduct in this world.</p>
+<p>(The wise man is indifferent to every thing, and neither likes nor takes the one, nor hates or rejects the other).</p>
+<p>As the intelligent and embodied soul, is conscious of every part of the body in which it is confined ; so the enligh­ tened living soul-jiva, beholds all the three worlds desplayed within itself (as in the God Viraj).</p>
+<p>The unborn and ever lasting God, who is of the form of conscious soul, extending over the infinity of space, has all these worlds, as parts of his all pervading vacuous body.</p>
+<p>The intelligent and ever living soul (of God) sees the uncreated worlds deeply impressed in itself; as a rod of iron (were it endowed with intelligence), would see the future knives and needles in itself.</p>
+<p>As a clod of eaith, whether endowed with intelligence or not knows the seed which is hidden in it, and which it grows to vegetation afterwards ; so doth the ever living soul know the world which are contained in it.</p>
+<p>As the sensitive or insensitive seed, knows the germ, plant and tree, which it contains within its bosom : so doth the spirit of God, perceive the great arbor of the world conceived in its profoundest womb.</p>
+<p>As the man having his sight, sees the image of some­ thing reflected in a mirror, which the blind man does not; so the wise man sees the world in Brahma, which the ignorant do not perceive (but think the world as distinct from him).</p>
+<p>The world is nothing except the union of the four catigones of time, space, action and substance ; and egoism being no " ‘h’ distinct from the predicates of the world, subsists in God W ' oontains the whole in Himself. (God is not predicable by n ' paiticular predicate; but is the congeries of all the predi­ cates taken collectively in his nature).</p>
+<p>Whatever lesson is inculcated to any body by means of a parable, i. e. whatever thing is signified to some one by a comparison, know that the simili relates to some particular property of the compared object and not in all respects. the similitude of iron rod given to god in the sruti and this book, regards only its material causality, and not its insensibility with the sensible spirit of God).</p>
+<p>Whatever is seen to be moving or unmoving here in this world ; is the vivarta or expanded body of the living soul, without any alteration in its atomic minuteness. (Nature is the body, and God the soul.</p>
+<p>Pope).</p>
+<p>Leaving the intelligence aside (vdiich is wanting in created objects); and taking the force only, (which actuates all nature); we find no difference of this physical force from the giver of the force.</p>
+<p>Again whatever alteration, is produced in the motion or option of anything or person, at any time or place or in any manner ; is all the act of that Divine Intellect.</p>
+<p>It is the intellect which infuses in the mind the power of its option, volition, imagination and the like ; because none of these can spring as a sprout in the mind, which is without intelligence and without an intelligent cause of it.</p>
+<p>Whatever desires and fancies, rise in the minds of the unenlightened; are not of the nature of the positive will or decree of the Divine Mind, owing to the endless variety and mutuality of human wishes.</p>
+<p>The desires rising in the minds of the enlightened, are ns they were no desires and never had their rise ; because.—</p>
+<p>All thoughts and desires being groundless, they are as false as the idle wishes of boys ; for who has ever obtained the objects of his dream ? (or that he has beheld in his dream) ?</p>
+<p>Sankalpa with its triple sense of thought,'desire and imagination, is impressed by the intellect on the living soul (which is the image of God) from its past reminiscence ; and though we have a notion of this ideal soul, yet it is as untrue and unsubstantial as a shadow ; but not so the original Intellect, which both real and substantial,</p>
+<p>He who is freed from the error of taking the unreal world for real, becomes as free as the god siva himself; and having got rid of the corporeal body, becomes manifest in his spiritual form.</p>
+<p>The imagination of the ignorant, whirls about the worlds, as the wind hurts the flying cotton in the air ; but they appear to be as unmoved as stones to the wise, who are not led away by their imagination.</p>
+<p>So there are multitudes of worlds, amidst many other things in the vast womb of vacuum which nobody can count; some of which are united with one another in groups, and others that have no connection with another.</p>
+<p>The supreme intellect being all in all, manifests itself in endless forms and actions, filling the vast space of infinity, some of which are as transcient as rain drops or bubbles in air and water, which quickly burst out and disappear; and others appearing as the great cities (of gods &amp;c), situated in the heart of the Infinite one.</p>
+<p>Some of these are as durable as rocks, and others are continually breaking and wearing out; some appearing as bright as with their open eyes, and others as dark as with their closed eyelids; some of these are luminous to sight and others obscured under impenetrable darkness ; thus the bosom of the intellect resembling the vast expanse of the ocean, is rolling on with the waves of creation to all eternity.</p>
+<p>Some though set apart are continually tending towards another; as the waters of distant rivers are running to mix with those of seas and ocean ; and as the luminous bodies of heaven, appearing together to brighten its sphere.</p>
+<p>CHAPTER XIX.</p>
+<p>D e sc r ip t io n of t h e F orm of V ir a j o r th e a l l</p>
+<p>C o m p r e h e n d in g D e it y. Argument:—The Essence of the Living soul, and of the undivided and Individual bodies; and Distinction of things with regard to their distinct natures and actions.</p>
+<p>\:ClIA said:—Tell me sir, regarding the nature of the living soul, and the manner of its assuming its different forms ; and tell me also its original form, and those which it takes at different times and places.</p>
+<p>Vasishtha replied:— The infinite intelligence of God, tvhich fills all space and vacuum; takes of its own will a subtile and minute form, which is intelligible under the name of Intellect; and it is this which is expressed by the term living soul-^'mz or zoa.</p>
+<p>Its original form is niether that of a minute atom, nor a bulky mass; not an empty vacuity, nor .anything having its solidity.</p>
+<p>It is the pure intellect with consciousness of itself, it is omnipresent and is called the living soul.</p>
+<p>(It is neither the empty space, nor anything contained therein).</p>
+<p>It is the minutest of the minute, and the hugest of the huge ; it is nothing at all, and yet the all, w hich the learned designate as the living soul.</p>
+<p>(The preceding one is a negative proposition, and this an affirmative one).</p>
+<p>Know it as identic with the nature, property and quality, of any object whatever that exists any where ; It is the light and soul of all existence, and selfsame with all, by its engrossing the knowledge of everything in itself.</p>
+<p>(Because nothing is existent in reality but in its idea, and the soul having all ideas in itself, is identic with all of them).</p>
+<p>Whatever this soul thinks in any manner, of anything at any place or time, it immediately becomes the same by its notion thereof; (i-e. Being full with the idea of a thing, it is said to be identified with the same).</p>
+<p>The collective soul becomes all whatever it thinks or wills, as the soul of God ; but the individual soul thinks as it becomes at any place or time-as the soul of man or any particular being.</p>
+<p>Gloss).</p>
+<p>The soul possesses the power of thinking, as the air has its force in the winds; but its thoughts are directed by the knowledge of things, (that it derives by means of the senses); and not by the guidance of anyone, as the appearance of ghosts to hoys.</p>
+<p>As the existent air appears to be inexistent, without the motion of the wind; so the living soul desisting from its function of thinking, is said to be extinct in the Supreme Deity.</p>
+<p>The living soul is misled to think of its individuality as the ego, by the density or dullness of its intellect; and supposes itself to be confined within a limited space of place and time, and with limited powers of action and understanding.</p>
+<p>(Thus the infinite soul mistakes itself for a finite being, by the dulness of its understanding).</p>
+<p>Being thus circumscribed by time and space, and endowed with substance and properties of action &amp;c, it assumes to itself an uni cal form or body, with the belief of its being or sober reality.</p>
+<p>(Thus the incorporeal soul, is incorporated in a corporeal frame).</p>
+<p>It then thinks itself to be enclosed in an ideal atom; as one sees himself in his dream to be involved in his unreal t death.</p>
+<p>And as one finds in its mind his features and the members of his body, to another form in his dream ; so the soul forgets her intellectual entity in her state of ignorance, and becomes of the same nature and form, as she constantly thinks upon.</p>
+<p>(It forgets its pure spiritual form, and becomes a dull material body of some kind),</p>
+<p>Thinking itself to be thus transformed to a gross and material form, as that of viraj the macrocosm, (who combines the whole material universe in himself); it views itself as bright aod spotted, as the disk of the moon with the black spot upon it.</p>
+<p>It then finds in its person resembling the lunar disk, the sudden union of the five senses of perception, appearing in him of themselves.</p>
+<p>These five senses are then found to have the five organs of sensation for their inlets, by which the soul perceives the sensation of their respective objects.</p>
+<p>Then the Pwrusha or first male power known as viraj, manifests, himself m five other forms said to be the members of his person ; and these are the sun, the sides, water, air, and the land, which are the objects of five senses said before.</p>
+<p>He then becomes of endless forms according to the infinity ot objects of his knowledge : (i. c. the thoughts in this mind).</p>
+<p>He is thus manifested in his objective forms, but is quite unknown to us in his subjective or causal form, which is unchangeable and undecaying.</p>
+<p>He sprang up at first from the supreme being, as its mental energy or the mind ; and was manifest in the form of the calm and clear firmament, with the splendour of eternal delight.</p>
+<p>He was not of the five elemental form, but was the soul of the five element, he is called the 1 iruj Purushct-the macrocosm of the world, and the supreme lord ot all.</p>
+<p>(He was the collective body of all individual ones).</p>
+<p>He rises spontaneously of himself, and then subsides in himself; he expands his own essence all over the universe, and at last contracts the whole in himself.</p>
+<p>He rose in a moment with his power of volition, and with all his desires in himself; he rises of his own will at first, and after lasting long iu himself, dissolves again in himself,</p>
+<p>He is the selfsame one with the mind of God, and he is the great body of the material world ; and his body is called the puryashataka or container of the eight elementary principles, as also the ativdhika or of the spiritual-form.</p>
+<p>He is as the subtile and gross air, manifest as the sky, but invisible .as the subtile ether'; he is both within and as well as without everything, and is yet nothing in himself.</p>
+<p>His body consists of eight members, viz-the five senses, the mind, the living principle and egoism, together with the different states of their being and not being, i. e, of their visible and invisible form : (such as outward and inward organs of perception &amp;c).</p>
+<p>He (in the from of Brahma), sang at first the four vedas with his four mouths : he determined the significations of words, and it was he who established the rules of conduct, which are in vogue to this time.</p>
+<p>The high and boundless heaven, is the crown of his head, and the lower earth is the footstool of his feet; the un­ bounded sky is his capacious belly, and the whole universe is the temple over his body.</p>
+<p>The multitudes of worlds all about, are the members of his body on all sides; the waters of seas are the blood of the scars upon his body ; the mountains are his muscles, and the rivers and streams are the veins and arteries of his body.</p>
+<p>The seas are his blood vessels, and the islands are the ligatures round his persons ; his arms are the sides of the sky, and the stars are the hairs on his body.</p>
+<p>The forty-nine winds are its vital airs, the orb of the sun is its eye-ball, while its heat is the fiery bile inside its belly.</p>
+<p>The lunar orb is the sheath of his life, and its cooling beams are the humid humours of his body; his mind is the receptacle of his desires, and the pith of his soul is the ambrosia of his immortality.</p>
+<p>He is the root of the tree of the body, and the seed of the forest of actions; he is the source of all existence, and he is as the cooling moonlight diffusing delight to all beings by the heating beams of that balmy planet oakadhisa.</p>
+<p>The orb of the moon, is said in the sruti as the lord of life', the cause of the body and thoughts and actions of all living beings; (by growing the vegetable food for their subsist­ ence and sustenance of their lives).</p>
+<p>L. is from this moon like viraj, that contains all vita­ lity in himself, that all other living beings in the universe take</p>
+<p>NIBVANA-PRAKARANA. their rise ; hence the moon is the container of life, mind, action and the sweet ambrosia of all living beings.</p>
+<p>It is the will or desire of viraj, that produced the gods Brahma, Vishnu and Siva from himself; and all the celestial deities and demons, are the miraculous creation of his mind.</p>
+<p>It is the wonderful nature of the intelligent Intellect, that whatever it thinks upon in its form of an infinitessinial atom, the same appears immediately before it in its gigantic form and size.</p>
+<p>Know Rama, the whole universe to bo seat of the soul of virdj ; (i. e. the whole universe to be teeming with life), and the five elements to compose the five component parts of his body.</p>
+<p>(Whose body is all nature and whose soul is God).</p>
+<p>Vir.ij that shines as the collective or universal soul of the world, in the bright orb of the moon, diffuses light and life to all individuals by spreading the moonbeams which produces the vegetable food for the supportance and sustenance of living beings.</p>
+<p>The vegetable substances, which supply the animal bodies with their sustenance; and thereby produce the life of living beings ; produce also the mind which becomes the cause of the actions and future births of persons by its efforts towards the same.</p>
+<p>In this manner a thousand vir&amp;ts and hundreds of Mahakalpa periods have passed away; and there many such still existing and yet to appear, with varieties of customs and manners of peoples in different ages and climes.</p>
+<p>The first and best and supremely blest virat-the male Deity, resides in this manner of our conception of him, and indistinct in his essence from the state of transcendent divinity; with his huge body extending beyond the limits of space and time.</p>
+<p>(This virfij or Brahma is the Demiurgus of platonic philosophy).</p>
+<p>Vol. IV.</p>
+<p><em>Scan pages 70–96 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Yoga-Vasishtha-Maharamayana_of_Valmiki:_Con.../nid=241606">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="nirvana-prakarana.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. NIRVANA-PRAKARANA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. NIRVANA-PRAKARANA
+</div>
+</div>
+</a>
+<a href="chapters-xxxxii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. CHAPTERS XX–XXII">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. CHAPTERS XX–XXII
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

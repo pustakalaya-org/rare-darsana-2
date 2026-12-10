@@ -1,0 +1,504 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-240768-text/stirti-khanda.html">
+<link rel="prev" href="sthiti-khanda.html">
+<link rel="next" href="sthiti-khanda-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=32fef3d917"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. STIRTI KHANDA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-stirti-khanda" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. STIRTI KHANDA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Yoga-Vasistha-Maharamayana (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sthiti-khanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. STHITI KHANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. STIRTI KHANDA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="stirti-khanda.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. STIRTI KHANDA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-stirti-khanda" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 STIRTI KHANDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="sthiti-khanda-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. STHITI KHANDA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yoga-vasishtha.html" class="md-nav__link">
+<span class="md-ellipsis">
+YOGA VASISHTHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yoga-vasishtha-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+YOGA VASISHTHA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sthiti-khanda-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. STHITI KHANDA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER XXXV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-xxxvixxxvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTERS XXXVI–XXXVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sthiti-khanda-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. STHITI KHANDA (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sthiti-khanda-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. STHITI KHANDA (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sthiti-khanda-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. STHITI KHANDA (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER XXXVIII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-stirti-khanda" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 STIRTI KHANDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-stirti-khanda">Chapter 2: STIRTI KHANDA<a class="headerlink" href="#chapter-2-stirti-khanda" title="Permanent link">&para;</a></h1>
+<h2 id="21-stirti-khanda">2.1 STIRTI KHANDA<a class="headerlink" href="#21-stirti-khanda" title="Permanent link">&para;</a></h2>
+<p>fell at IheTeefc of their foes to spare- their lives; (a* they say; that cowards die many tunes before their death).</p>
+<p>Thus these enervated demons,, were as dibbled to kiH the enemy standing before them , as the fire is unable to consume the sacred. ghe6 offering, when ‘t is not kindled by Its fuel.</p>
+<p>They became as gnats before the; aggressive gods, and stood with their tmmed bodies like beaten soldier.. 2 f What needs saying- more, than that the demons being overpowered by the gods, fled away from, the field of battle for fear of their lives.</p>
+<p>When the demons Ddrna, Bydla, Kata and others, who were renounced before the gods in their prowess, fled cowardly in different ways:—</p>
+<p>The force of the Daityas, fell before the deities, and fled from the air on all sides, like the failing stars of heaven, at the end of a kalpa age'or last day (of judgment).</p>
+<p>They fell upon the summits of mountains, and in the arbours of the Srimeru range; some were enwrapt in the folds of the clouds above, and others fell on the banks of distant seas below.</p>
+<p>Many fell in the cavities of the eddies of seas, and in the abyss of the ocean, and in the -running streams : some fell into far distant forests, and other dropped down amidst the bur­ ning woods of wild fire.</p>
+<p>Borne being pierced by the arrows of the celestials, fell in distant countries, villages and cities on earth; and others were hurled in thick jungles of wild beasts, and in sandy deserts and ia wild conflagrations. («. &lt;*. The demons were hurled down by the gods from high heaven to the earth below).</p>
+<p>Many fell in the polar regions, some alighting on the mountain tops, and others sinking in the lakes below ; while several of them wore tossed over the countries of Andhra, Drdvida, Kashmir and Persia.</p>
+<p>Some sank in billowy seas and in the watery max? of</p>
+<p>V of. II, yy-yy h-Wy-d; ;/W.;yk Ak-y.y ' V: "</p>
+<p>yy k y :"Vk k y v .--kkk k-V^kk ;k#&gt;l. Ganges, and others fell on distant islands, in different ports of the Jambudwipa, and in the nets of fisher-men.</p>
+<p>Thus the enemies of the gods, lay everywhere with their mountainous bodies, all fall of scars from head to foot ; and maimed in their hands and arms.</p>
+<p>Some were hanging* on the branches of trees, by their outstretched entrails, gushing oiit with blood; others with their cropt off crowns and heads, were lying on the ground with open and fiery eves.</p>
+<p>Many were lying with their broken armours and weap-* ons, slashed by the superior power of the adversary! and with their robes and attires all dismantled and torn by their fall,.</p>
+<p>Their helmets which were terrific by their blaze, were hanging down their necks'; and the braids of their hairs woven with stones,.hung loosely about their bodies,</p>
+<p>Their heads which were covered with hard brazen and pointed coronets, were broken by slabs of stone, which were pelted upon them from the hands of the gods.</p>
+<p>*n '^3 manner the demons were destroyed on all sides, together with all weapons at the end of the battle; which devo­ ured them, as the sea water dissol ves the dust*</p>
+<p>CH'flPTEli XXX,</p>
+<p>ACCOUNT Off TEE SUBSEQUENT LlVES OF THE DEMONS. Argument. Account of the torments of the Demons in the regions of Pluto, and their succeeding births, TTASIS HTHA continued:—Upon destruction of the demons, the gods were exceedingly joyous j hut Dama and the other leaders of the Daityas, became imraerged in sorrow and grief.</p>
+<p>Upon this Satnbara was fall of wrath, and his anger was kindled like the all destroying fire against his generals, whom he call tid .aloud by their names and said, where are they ?</p>
+<p>But they fled, from their abodes for fear of his ire, and hid themselves in the seventh sphere of the infernal regions,</p>
+<p>There dwelt the horrid myrmidons of death, formidable as their lord Pluto (Yama) himself; and who were glad with their charge of guarding the abyss of hell.</p>
+<p>Dauntless warders of the hell-gate received them into their favour, and having given them shelter in. the hell-pit, gave them their three maiden daughters in marriage.</p>
+<p>They there passed in thei r company, a period of ten thou­ sand years, and gave a free vent to their evil desires up to the end of their lues.</p>
+<p>(The evil thoughts being the progeny of hell).</p>
+<p>Their time passed away in such thoughts as these, that, “ this is my consort and this my daughter, and I am their lord ;’J and, they were bound together in the tics of mutual affections as strong as the chain, of death.</p>
+<p>I t happened on one occasion that Yama--the god of retri­ butive justice, gave his call to that spot, in order to survey the state of affairs in the doleful pits of hell.</p>
+<p>The three Asuras, being unware of his rank and dignity, (by seeing him unattended with his ensigns), failed to make their 532</p>
+<p>YOGA YA'kfSHTHA. obaisance to the lord of hell, by taking him to their peril as one of his servant®.</p>
+<p>Then a nod of lira eyebrow's, assigned to them a place in the burning furnace of hell j where they were immediately cast by the stern porters of hell gate.</p>
+<p>There they lay burning with their wives and children, until they were consumed to death, like a straw-hut and withered trees.</p>
+<p>The evil desires and wicked propensities, which they contracted in the company of the hellish, train, caused their transmigration to the forms of KirAtas, for carrying on their slau­ ghters and atrocities like the myrmidons of Yama.</p>
+<p>Getting rid of that birth, they were next born as ravena, and then as vultures and falcons of mountain caves, (preying on the harmless birds below).</p>
+<p>They were then transformed to the forms of hogs in the land of Trigarta, and then as mountain rams in Magadba, and afterwards of heinous reptiles in caves and holes.</p>
+<p>Thus after passing successively into a variety of other forms, they are now lying as fishes in the wood-land lakes of Cashmir.</p>
+<p>Being burnt in hell fire at first, they have now their respite in the watery lake, and drink its filthy water, whereby they neither die nor live to their hearts content.,</p>
+<p>Having thus passed over and over into various births, and being transformed again and again to be reborn on earth, they are rolling like waves of the sea to all eternity.</p>
+<p>Thus like their endless desires, they have been eter­ nally rolling like weeds in the ocean of the earth; and there is no end of their pains until the end of their disires.</p>
+<p>CHAPTER XXXI.</p>
+<p>I nvestigation of R eality and U nreality Argument. Egoism the cause of Poverty and Calamity, illustrated m the instance of B&amp;ma and others.</p>
+<p>ASISHTHA CONTINUED :~-B was for your enlighten­ ment, O high minded BAma that t have related to you ' the instance of Dama and Bydla, that you may derive instruction thereby, and not let it go for nothing as a mere idle story.</p>
+<p>Hollowing after untruth by slighting the truth, is at­ tended with the danger of incurring endless miseries, which the careless pursuer after it, is little aware of.</p>
+<p>Mind ! bow great was the leadership of Sambaras army, (once held by Dama and bis colleagues), and whereby they de­ feated the hosts of the immortal deities, and reflect on the change of their state to contemptible fishes in a dry and dirty quagmire,</p>
+<p>Mind their former fortitude, which put to flight the legions of the immortals ; and think on their base servility as hunters, under the chief of KirAtas afterwards.</p>
+<p>See their unselfishness of mind and great patience at first, and then see their vain desires and assumption of the vanity of egotism at last.</p>
+<p>Selfish egotism is the root of the wide extended branches of misery in the forest of the world, which produces and bears the poisonous blossoms of desire.</p>
+<p>Therefore, O Rama 1 be deligent to wipe off from thy heart the sense of thy egoism, and try to be happy by thinking always of the nullity of thyself.</p>
+<p>The error of egoism like a dark cloud, hidst the bright disk of the moon of truth under its gloom, and causes its cool­ ing beams to disappear from sight. 534</p>
+<p>YOGA VA'SISHTHA.</p>
+<p>The three Daityas B£md, By&amp;la and Kata, being1 under the demoniac influence of Egoism, believed their nonentity m positive entity by the excess of their illusion, 10. They are now living as fishes in the .muddy pool of a lake, among the forest lands of Kashmira, where they are con­ tent at present with feeding with zest upon the moss and weeds growing- in it.</p>
+<p>(The watery land of Kashmir is well-known to abound in fishes feeding on. aquatic herbs and moss). •11. R&amp;raa said:—Tell me sir, how they came to existence when they were nonexistent before j for neither can a ml be an em} nor an entity become a nonentity at any time.</p>
+<p>Vasishtha replied</p>
+<p>So it is, O strong armed. JMmaf that nothing can ever bo something, or anything can ever he nothing.</p>
+<p>But it is possible for a little thing to be great, as for a great one to be reduced to minuteness. (As it is the ease in the evolution and involutions of beings).</p>
+<p>Bay what nonentity has come to being, or what entity has been lasting for ever. All these I will explain to you by their best proofs and examples, it dm a answered</p>
+<p>Why sir, all that is existent is ever present before us as our own bodies, and all things beside our­ selves ; but you are speaking of llama and the demons, asmere nullities and yet to be in existence.</p>
+<p>Yes Rama, it was in the same way, that the non-existent and unreal Ddma and others seemed to be in existence by mere illusion, as the mirage appears to us to be full of water by our optical delusion (or deception of vision).</p>
+<p>It is in like manner that ourselves, these gods and demigods, and all things besides, are unrealities in fact, and yet we seem to turn about and speak, and act as real persons, 17. My existence is as unreal as thine, and yet it appears as real as we dream our death in sleep.</p>
+<p>(So we dream of our existence while we are awake). 18. As the sight of a dead friend in a dream is not a reality, so the notion of the reality of the world, ceases upon the con-</p>
+<p>STHITI KIlANPA.</p>
+<p>635 Victioh of its tonretility, as that of the demise of the person, seen m a dream.</p>
+<p>But such assertions of our nihility are not acceptable to them, who are deluded to the belief of the reality of sensible Objects.</p>
+<p>I t is the habit of thinking its reality, that will not listen to its cont radic tion *</p>
+<p>This mistaken impression of the reality of the world, is never to be effaced without the knowledge of its unreality, derived from the 8 Astras, and the assuetude of; thinking it so,</p>
+<p>He who preaches the unreality of the world and the reality of Brahma, is derided by the ignorant as a mad man / (for his negation of the seeming reality, and assertion of the unseen God). %%„ The learned and the ignorant cannot agree on this sub­ ject, as the drunken and sobermen -can not meet together. is one who has the distinct knowledge of light and darkness, that knows the difference between the shade and sunlight* S3. It is as impossible to turn the ignorant to truth, from their belief in the reality of unrealities, as to make a dead body to stand on it legs by any effort.</p>
+<p>It is in vain to preach the doctrine of. (tto p m ” that “ Brahma is all ” to the vulgar, who for want of their knowledge of abstract meditation, are devoted to their sensible notions,. 25. There prohibition is a admonition, giving to the ig­ norant, (who are incapable of persuations); as for the learned who know themselves to be Brahma, it is useless to lecture them On this subject (which they are already acquainted with). 26. The intelligent man, who belives that the supremely quiescent spiri t of Brahma, pervades the whole universe, is not to be led away by any from his firm belief.</p>
+<p>So nothing can shake the faith of that man, who knows himself as no other, beside the Supreme Being who is all in all j and thinks himself to be dependant on the substantiality of God, as the formal ring depends on its substance of gold. 28. The ignorant have no notion of the spirit, beside that</p>
+<p>VOGA TaSisUTIU. •of: matter, which they Believe as the cause and effect (Kdtya If Arana) of its own production.-; but the learned -roan sees the substantive spirit, in all forms of creation, as he views the substance of gold in all the ornaments made of that metal, S9i The ignorant mail is composed of his egoism only, and the sage is fraught with his spirituality alone; and neither of them is never thwarted from, his own-belief,</p>
+<p>What Is one’s nature or habit (of thinking), -can hardly be altered at any time; for it. would be foolish in one, who ha* been habituated to think himself as.a man, to take himself for a, pot or otherwise,</p>
+<p>Hence though ourselves and others, and that TMrna and the demons are nothing in reality ; yet who can believe that wo or these or those and not what ourselves to be.</p>
+<p>There is but One Being that 0 really existent, who is truth and consciousness himself, and of the nature of the vacuum and. pure understanding.</p>
+<p>He is immaculate, all pervading, quiescent and without his rise or fall.</p>
+<p>Being perfect quietude and void, he seems as nothing existent j and, all these creations subsist :in that vacuity as particles of its own splendour,</p>
+<p>As the stars are seen to shine resplendant in the darkness of nifbt, and the worms and waves are seer:, to float on the surface of the waters, so do all these phenomena appear to occur in his reality.</p>
+<p>Whatever that being purposes himself to be, be conceives himself to be immediately the same: it is that vacuous Intellect only which is the true reality, and all others are also real, as viewed in it and rising and setting in it out of its own will (volition or bidding).</p>
+<p>Therefore there is nothing real or unreal in the three worlds, but all of or the same form as it is viewed by the In™ elleet, and rising before it of its own spontaniety.</p>
+<p>(The three worlds are composed of this earth and the worlds above and beneath it; called as ewarga-martya and pate hi).</p>
+<p><em>Scan pages 20–27 of the <a href="https://www.indianculture.gov.in/rare-books/title=Yoga-Vasistha-Maharamayana_of_Valmiki/nid=240768">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="sthiti-khanda.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. STHITI KHANDA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. STHITI KHANDA
+</div>
+</div>
+</a>
+<a href="sthiti-khanda-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. STHITI KHANDA (2)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. STHITI KHANDA (2)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
