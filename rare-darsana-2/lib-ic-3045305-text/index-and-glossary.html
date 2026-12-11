@@ -1,0 +1,762 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-3045305-text/index-and-glossary.html">
+<link rel="prev" href="appendix.html">
+<link rel="next" href="errata.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a672fd51ab"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INDEX AND GLOSSARY. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#index-and-glossary_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INDEX AND GLOSSARY.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A Manual of Buddhism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-tt-yas-ey-os-os-es-a-ots-os-es-fe-os-yl.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Tt yas Ey, OS OS ES a OTs Os es Fe Os Yl
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-the-system-of-the-universe.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. I. THE SYSTEM OF THE UNIVERSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-the-various-orders-of-sentient-existence.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. II THE VARIOUS ORDERS OF SENTIENT EXISTENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-the-primitive-inhabitants-of-the-earth-their-fall-from.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. III, THE PRIMITIVE INHABITANTS OF THE EARTH; THEIR FALL FROM PURITY; AND THEIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv-the-budhas-who-preceded-gotama-qotama-bodhisat-resolves.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. IV THE BUDHAS WHO PRECEDED GOTAMA QOTAMA BODHISAT RESOLVES UPON BECOMING A BUDKA RELEIVES VARIOUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v-gotama-bodhisat-his-virtues-and-states-of-being.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. v GOTAMA BODHISAT HIS VIRTUES AND STATES OF BEING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi-the-ancestors-of-gotama-budha-the-first-monarch-maha.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VI. THE ANCESTORS OF GOTAMA BUDHA THE FIRST MONARCH, MAHA SAMMATA HI8 SUCCESSORS —THE TRFASURES OF THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vii-the-legendary-life-of-gotama-budha-1-the-conception.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. VII. THE LEGENDARY LIFE OF GOTAMA BUDHA. / 1 THE CONCEPTION, BIRTH, AND INPANCY OF GOTAMA.—1J. THE MARRIAGE OF G6
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="viii-the-dignity-virtues-and-powers-of-budha.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. VIII THE DIGNITY, VIRTUES, AND POWERS OF BUDHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ix-the-ontology-of-budhism-1-he-flfments-of-xistencf-it-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. IX THE ONTOLOGY OF BUDHISM / 1 HE FLFMENTS OF [XISTENCF —IT THE ORGANIZLD BODY —1IL SENSATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="x-the-ethics-of-budhism-i-the-taring-of-life-ii-thept-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. X THE ETHICS OF BUDHISM. / I THE TARING OF LIFE —II THEPT —III ADULTERY —IV LYING,—V SLANDER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INDEX AND GLOSSARY.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="index-and-glossary.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INDEX AND GLOSSARY.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index-and-glossary_1" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX AND GLOSSARY.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index-and-glossary_1" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX AND GLOSSARY.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="index-and-glossary">INDEX AND GLOSSARY.<a class="headerlink" href="#index-and-glossary" title="Permanent link">&para;</a></h1>
+<h2 id="index-and-glossary_1">INDEX AND GLOSSARY.<a class="headerlink" href="#index-and-glossary_1" title="Permanent link">&para;</a></h2>
+<p>524</p>
+<p>Govarley, the Rev. D J., 15, 26, 26, 46 ty, oi, 181, 285, 388, 391, 424, 429, Dwipa, a continent, 4</p>
+<p>431 Earth, 2ta revolutions, 5,</p>
+<p>Gold, of India, 19. Ecbatana, 12</p>
+<p>Gétama Bédhisat, when the merchant Echpses, 5, 23, 47</p>
+<p>Suppiraha, 13, a yaké, 45, 95, the nisht Kasyapa, 60, a merchant, 90, the Eden, rivers of, 16. 72, long Sestrathpa, 90, the brahman Egypt, tians, 8, 17, 34, 62, 69, 70, Oe 126. 145, 149, 241, 242, 284, 269,</p>
+<p>Brahma, 91; a prince, 92; 8 chakrawart, 92, his births durimg the ex- 304, istonce of the Budhas who immediately Elements of existence, 399 preceded him, 94, refuses the rahatsnp Elements, the four, 400 and mrwana, 98, 103, 105, ius various births as related in the J&amp;takas, 99, Ins Epiurus, 35, 436 virtues and pitvilcges, 101, cxcrcises Ennnyes, 398, the 80 piamitis, 102, a squirrel, 106, Fnror, modes of, 10, 473 the son of Suyats, 107, &amp; merchant, Ethies, of Budhiem, 460</p>
+<p>108, a tradesman, 113, 2 lon, 118, a monkey, 118, the asectic Kapila, 132, Evil principle, how first generated, 64.</p>
+<p>the dewa Santumta, 140 Existence, 435, 440</p>
+<p>Gétama Budha, the sakwala im which he Existence, the circle of successive, 391, appeared, 4, delivers the Aruna-watr 432,</p>
+<p>Sutra, 9, protects the moon when at- Expression, the era of, 93 tacked by Réhu, 22, his cosmical doctrines, 85, delivers the Maha Sumava discourse, 40, visited by the king of Faber's Pagan Idolatis, 16, 34, the vakas, 45, repeats a stanza to the ¥a Than, 86, 138, 144, 162, 169, 212, 216, asur Rihu, 47, deserbes the sufferings 236, 246, 301, 343, 408 in the narakas, 44, visits Sunaparanta,</p>
+<p>57, relates the history of Widhara, 73; Fichte, Johan G 398 the qualities he required im a wife, 78, Fire, destrnetion of worlds by, 5, 29 on caste, 80, the revaver of a more an- Fire-worshippers, 188 acent system, 86, why called Sidhartta, @ishes, mmensely largo, 13</p>
+<p>92, the cause of the respect he receives,</p>
+<p>98, given an account of his previous Fot Koué Ki, 357.</p>
+<p>births, 99, his ancestors, 125, has con- Forbes, Colonel, 87, 211 ception, 141, thirty-two great wonders Forest, the great, 15 '</p>
+<p>appear, 143, his birth, 145, receives Fosbroke’s Monachiem, 19 the homage of the d(was and brahmas,</p>
+<p>146, 18 worshipped by Kala-déwala, Fnendship, 469, 482</p>
+<p>147, receives his name, 148, his preatness foretold by brahmans, 149, lus Galen, 24, nurses, 160, remains seated in the ar at a ploughing-festival, 150, the four Cul-palowa, a stratum of earth, 3 sights foretold that would cause him to Gambling, 460, 475 become an ascetic, 161, lis marrage Gandhérwa, an order of beings, 24, 37, 48 with Yasodhara-dew:, 152, exhibits lis Ganges, 16, 158, 283, 450, 486 piowess and leaiming before hus relatives, 153, sees the four signs, an old Garunda, an order of beings, 11, 24, 37, man, &amp; leper, a dead body, and a recluse, 44, 105, 147, 168, 337</p>
+<p>154, 165, his gon Rihula born, 156, 18 Goms, the three great, 362 praised by the princess Kisig6toma, 156, Gesenius, 258 resolves to abandon the world, 157, leaves the palace, 168 ; cuts off his hair, Guesler, 34</p>
+<p>161, visits Rajagaha, 162, exercises Girmnékhala, an elephant, 172, 176, 178 asceticism, 164, sees five dreams, 166, Gosties, 34 receives an offering of food from Suyath, Gédavery, a river, 58, 334</p>
+<p>168, sits under the bé-tr&amp;, 170, hu</p>
+<p>625 contest with Wasawartti-Méra, 171, dreams of the king of Koaol, 304; resists the wiles of the daughters of causes 5600 princes to become pnesta, Mara, 179, receives the supreme Bud-</p>
+<p>308, admits Prajipan and 600 pnnhaship, 179; utters the anékayin stanzas, cesses to profi » 314, attemy 180, remaims under the bé-tree, 181, made to take his lite by Déwadatta, by Tecerves an offering from two merchants, means of an archer, a stone, and an ele- 182, delivers lis first discourse, 186 ,, phant, 319, hus doctrines embraced by eighty-six princes become his disciples,</p>
+<p>Ajasat, 825, refuses the requests of 188, @ thousand fire-worshippers em-</p>
+<p>Déwadatta, who comes to destruction, brace the priesthood, 189, Bimsara be-</p>
+<p>328, 385, overcomes Korakhatt: and comes his disciple, 191, takes possesother turttakas, 330, his doctrines emsion of the Wéluwana monastery, 194, braced by Bawin, 333, visita the My and Senryut become his prinbrahma-loka and converts the brahma upal disciples, 195, holds a convoca-</p>
+<p>Baka, 336 , his disciple Mugalan attams thon, 198, visits Kapilawastu, 198, carturwina, 338, hus father-in-law, Supranes the alms-bow) through the city, budha, comes to destruction, 340, his 202, visita Yasodharfi-déwi, 204, wife, Yasédharé-déwi, attams mrwina, ‘Nanda, Ins brother, and Rihula, Ins</p>
+<p>342, partakes of an offering of pork, son, become priests, 206, visits Ceylon,</p>
+<p>343, 1 taken ill, 243, gives a last 207, 366, fotctells the prosperity of a charge to the priests, 346; Ins death,</p>
+<p>347, the bumung of his body, 248, the labourer’s wife, 2183 , attends a ploughing festival, 215, recerves the Jétawana preservation and distribution of lus monastery from Anépidu, 216, receives itches, 349, the age m which he hved, an offering from Wistkha, 226, receives</p>
+<p>353, his various names, 864; the places Auurudha, and other princes, as priests, in which he readed, 346 , his character, 231, appoints Ananda to be his per-</p>
+<p>358, his supremacy, 360 , his manhood, sonal attendant, 234, yisits the uty of</p>
+<p>363, lus stature, 364, 18 visited by Wisalfi, 235, receives medicine from</p>
+<p>Réhu, 364, the brahman Atula at- Jiwaka, 246, makes a lew relative to tempts to measure ns height, 866; his the priestly robe, 249, overcomes the manner of walking, 366, hus cmploymurderer Anguhmila, 249, answers ment during the three watches, 370, the tarttuka Sabhiya, 254, gives advice jus deportment, 371, observances when to Sacha, 255, converses with the merapproaching him, 274, 37£, his gentlechant Punna, 269, delivers a discourse ness, 374, manner in which he sad to the mendicant Sachabadida, 260 , overbana, 377, his supernatural endowcomes the demon Alawaka, 261, his ments, 380, objections to his wisdofa contests with Upfli and other tirttakus, brought by Malinda, 384, proofs of us 26), teaches Rétadanta what 1s the wisdom, 257, 386, his wisdom undemost proper alms-offering, 272, parrived, 389, convinces the tirttaka Satakes of tood at the house of Kém, 278, chaka, 426, allustrates the effects of induces Seta to embrace the priesthuod, karma, 416, received his own greatness 274, gives advice to a priest, 280, difrom lus previous karma, 448, recerves reets the wito of Bandhula to return to on offering from Ambap&amp;h, 457, gives Ins house, 281, the king of Kosol an admonition relative to the taking of wishes to become his relative, 283, lite, 464, foretclls that a flower-m] will become</p>
+<p>Gow, the fourth part of a yojana, 11, 13, a queen, 285, directs Utphalagandha to say bana, 286, gives adviec to the king of Kosol, 287, .ecerves various offerings,</p>
+<p>Graha, the planets, 24 288, 18 visited by Sckra, 288, declares</p>
+<p>Grahana, an echpse, 6, 28, that he has had no teacher, 294, causes</p>
+<p>Grahapat, a houscholder, a laic, 127, 266, Oo mango-tree to appear, 296, the tirttakas are put to shame, 296, Sckra prepares for him a magnifiecnt pavilion,</p>
+<p>Greeks, 8, 10, 20, 27, 34, 42, 44, 47, 48, 69, 297, says bana im the déwa-l6éka Tawu-</p>
+<p>72, 75, 115, 144, 154, 169, 288, 394, 398. tisa, 298, 866, descends to the earth by</p>
+<p>Grote’s History of Grecce, 8, 70, 241, 353 a ladder, 301, proclaims the wisdom of Sonyut, 302, gives advice to the niga</p>
+<p>Guardian déwas, the four, 24, 46, 51, 126, Nandufiananda, 303, explans the</p>
+<p>128, 142, 144, 146, 188, 189 526</p>
+<p>GLOSSARY</p>
+<p>Isubu, 140 cubits, 11, 18 , Guna Jhtaka, 113, Gypmes, 74</p>
+<p>Jackal, cunning of a, 472.</p>
+<p>Janas, 22, 142, 162, 518. Hansa, the king of birds, 17, 161</p>
+<p>Jala-polowa, the world of water, 3, 32, 33, Hare, in the moon, 422.<sup id="fnref:p541-1"><a class="footnote-ref" href="#fn:p541-1">1</a></sup></p>
+<p>527</p>
+<p>Taons, four kinds off 18,. Kasyapa, the Budha who preceded Gotema 87, 97, 195, 268, 262, 264, 862, 456,</p>
+<p>Léka, a world, 5.</p>
+<p>Lokantarike, a hell so called, 2, 27, 47, 58, Kaya, the body, 266, 440 Kéni, an escetie, 278</p>
+<p>Lé6kéttara, entire freedom from all sensu- Kepler, 398.</p>
+<p>ousness, 445</p>
+<p>Lomasa Kisyapa, legend of, 50 Kétu, an asur, 5, 22, 23, 46</p>
+<p>Lumbim, the garden in which Gétama Khandas, the elements of existence, 388, was born, 144. 390, 399, 424, 425, 426, 433, 446 Khbéma, a priestess, 197</p>
+<p>Lying, 128, 460, 468 Khumbanda, an order of beings, 11, 24,</p>
+<p>Maevicar, Rev Dr., 20, 37, 46, 264, Kambulwot, the same as Kapuilawaatu,</p>
+<p>Magadha, a province of India, 48, 126,</p>
+<p>140, 162, 163, 187, 220, 365, 358, 610</p>
+<p>Mahe Brahma, 30, 41, 48, 100, 106,146, Kindness, of Gétama, 258, 324, 374</p>
+<p>146, 147, 168, 178, 188, 184, 187, 204, King, the first, 66.</p>
+<p>367, 379, 383, Kisigétam, a princess, 156</p>
+<p>Mahe prehme, ® supersor celestial world, Kasawacha, legend of, 53 Elaproth, 307, 348, 857, 433</p>
+<p>Muha-kalpa, a cycle, 1, 2, 6, 7, 26, Keh, a aaty, 134, 136, 144, 162, 307.</p>
+<p>Mahe Kosol, a king, 315, 333, 426, Konagamana, the second Budha, previous</p>
+<p>Mahamiya-déwi, the mother of Gétama, to Gétama, 87, 06, 195</p>
+<p>124, 184, 1387, 141, 148, 204, 298, 300, Kandanyo, apnest, 149, 165, 184, 187, 313,</p>
+<p>306</p>
+<p>Maha Méru, a mountain 1m the centre of Kérakhatts, a tirttaka, 330.</p>
+<p>the earth, 2, 3, 4, 5, 10, 11, 12, 13,14,</p>
+<p>21, 22, 25, 31, 38, 44, 46, 56, 58, 564, Koros: Csoma 7, 16, 97, 132, 142, 148, 160,</p>
+<p>297, 302, 450, 163, 171, 106, 197, 198, 226, 236, 343, 356, 438, 616, 547</p>
+<p>Maha Nama, a prince, 227, 283, 454, 488 Késala, Kosol, a country, 133, 188, 216,</p>
+<p>Maha Polowa, the earth, 3</p>
+<p>Mahe Prajipat, aunt and foster-mothe? 220, 249, 277, 280, 281, 283, 285, 286, 287, 303, 315, 333, 452, 490, of Gétama, 137, 161, 204, 306, 341, 942, Kosambw, a city, 245, 316, 334, 356, 500</p>
+<p>Maha Sammata, the first king, 66, 126, Kumbhanda, an order of beings, 24</p>
+<p>126, 129, 203 Kusala, merit, 409, 445, 461</p>
+<p>Mahawanso, 519, Kusuma-pura, 615</p>
+<p>Mahawel:, a nver in Ceylon, 207. Kusmara, the place at which Gétama died,</p>
+<p>Mahomet, Mahomedamsm, 12, 41, 142, 183, 280, 385, 343, 363</p>
+<p>146, 146, 162, 169, 212, 358 Katadanta, a brahman, 271</p>
+<p>Mautri, the Budha who will succeed Go6tama, 18, 26, 95, 211, 373 Ladder from heaven to earth, 301,</p>
+<p>Mokasa Jataka, 113 Laha, a tablet, 260</p>
+<p>Makhah-gésala, a sceptic, 291, Lakes, the seven great, 17,</p>
+<p>Mahco, 460, Lekehana, characteristic beauties, or 81</p>
+<p>Malhka, a flower-girl, 285, 288, 304, 148, 336, 367, ™</p>
+<p>Malwa, a race of princes, 280, 345, 347, Landresse, 857</p>
+<p>361, 343. Lanki, Ceylon, 59, 212, 367</p>
+<p>Man, difficulty of recerving birth as, 442, Lewes’ Ihstory of Philosophy, 34</p>
+<p>Manoctho, 8 Lichawi, a race of princes, 235, 265, 281, 315, 829, 363, 426, 466.</p>
+<p>Manhood of Budha, 283. Tafe, the tating of, 327, 460, 461</p>
+<p>Manjusaka, a fabulous tree, 16, 49 528</p>
+<p>Negaséna, the poett whose ‘convereatio is Mano, the mental powers, 266, 420.</p>
+<p>é ns Manépranidhéna, the era of resolution,</p>
+<p>Prama, 12, 37, 60, 364, 370, 876, 878, 88, 91, 92, 101.</p>
+<p>381, 383, 406, 420, 424, 514. Mantra, a spell, 73, 490,</p>
+<p>Naiades, 44, Manu, 34, 76, 79, 148, 292, 361</p>
+<p>Nalanda, a city, 266, 269<sup id="fnref:p543-1"><a class="footnote-ref" href="#fn:p543-1">2</a></sup></p>
+<p>529</p>
+<p>Péya, the day on whichthe moon changes, Pansiya-panas-jhtaka-pote, quoted, 99.</p>
+<p>held sacred by the Budhists, 22, 49, 61, Pansukglakanga, an ordinance of the</p>
+<p>116, 488, priesthood, (E M 118), 827</p>
+<p>Pragnyéwa, wisdom, 384, 413, 438, 498 P&amp;rfy:ka, exclusion from the presthood</p>
+<p>Prakrama Béhu, monarch of Ceylon, 19, (E. M. 9), 484 469. 530 “nayagaha, a city, 46, 420, 133, 140, 162,</p>
+<p>Sala-polowa, a stratum of the earth, 3. 168, 191, 195, 213, 216, 220, 237, 254,</p>
+<p>Sileyya-sdtre-senné, quoted, 339, 465, » 285, 288, 290, 315, 321, 323, 384, 385,</p>
+<p>471 342, 360, 368, 356, 864, 477, 486, 501</p>
+<p>Samidha, the power of restraimt, perfect Raya Tarangin, 15 tranquillity, 414, 498, 502,</p>
+<p>531 Sewet, a city, 46, 107, 183, 188, 216, 221,</p>
+<p>Suns, appearance gi seven, 30, 363, 251, 255, 259, 276, 282, 284, 286, 287,</p>
+<p>Supra-Budha, father-in-law of Gétama, 294, 304, 807, 316, 334, 342, 356, 467</p>
+<p>61, 184, 152, 439, 447 Siam, Siamese, 133, 140, 214, 355, 370</p>
+<p>Supremacy of Budha, 360 Sibylle, 265</p>
+<p>Suny Gdgamana-sGtra-sanné, quoted, 14, Siddhantas, 22<sup id="fnref:p546-1"><a class="footnote-ref" href="#fn:p546-1">3</a></sup><sup id="fnref:p546-2"><a class="footnote-ref" href="#fn:p546-2">4</a></sup><sup id="fnref:p546-3"><a class="footnote-ref" href="#fn:p546-3">5</a></sup></p>
+<p>GLOSSARY</p>
+<p>Uphsaka, a lay devotee, 183, 276, 287, 301, © Prov xxu 2 Big</p>
+<p>920, 326, 349, 378, 479. Ezek. xhv. 2, 142, mpadé, ordination (E.M 44), 52, lv. 5 242,</p>
+<p>82, 284, 261, 301, 312, 341, 508, 519,</p>
+<p>Luken, 1 126,</p>
+<p>Upfsikawa, a female lay devotee, 226, 278,</p>
+<p>Eph vi. 9 86<sup id="fnref:p547-1"><a class="footnote-ref" href="#fn:p547-1">6</a></sup></p>
+<p>GLOSSARY 588 ‘Widyadhara, an order of sages, 87</p>
+<p>Wiwéka, solitary Meditation, 312 Wife, duties of the, 460, 489.</p>
+<p>Woman, 39, 64, 104, 106, 192, 221, 999”</p>
+<p>287, 310, 361, 450° 480" 2, 221, 222, ‘Wihfra, the remdence of a recluse or</p>
+<p>Wonders, thirty-two great, 143, 180 pricat, 63, ‘Wilkinson’s Ancient Egyptians, 69, 369</p>
+<p>World, origmn of the, 398 ‘Wilson's Sansent Dictionary, 11, 32, 243,</p>
+<p>Xenophanes, 20. 368, 406. ‘Wilson’s Vishnu Purina, 7, 8, 11, 12, 16,</p>
+<p>Yadésanne, merit obtained when at the 26, 33, 57, 63, 64, 126, 128, 188, 192, point of death, 489. 236, 354, 359, 393</p>
+<p>Yaga, a sacrifice, 74, 272, ‘Winaya Pitaka, the third section of the</p>
+<p>Yak4, a demon, 11, 24, 37, 44, 56, 109, 207, sacred books (E, M 167), 378</p>
+<p>218, 261, 853, 489, 502, ‘Wand, destruction of worlds by, 5</p>
+<p>Yama, a celestial world, 25 ‘Winyana, consciousness, 399, 416, 418,</p>
+<p>Yama, the regent of death, 264, 481, 410, 424, 426, 429, 500</p>
+<p>Yamuna, the Jumna, 600 Wirya, courage, resolution, 102, 381, 409, 498</p>
+<p>Yasodhara-déwi, the wafe of Gotama, 124, Wisikha, a nobleman, 40, 52, 276, 281 ae 152, 153, 166, 161, 202, 206, 340,</p>
+<p>480, ‘Wisékha, o merchant's daughter, 220, 281,</p>
+<p>Yavan, 516 287, 356, 364</p>
+<p>Year, length of the, 23 ‘Wisil, a city, 188, 285, 251, 254, 282, 310, 831, 335, 341, 351, 356, 456, 463</p>
+<p>Yojang, its extent, 11 ‘Wisayak-sétra, a class of sakwalas, 2</p>
+<p>Yon, a country, 210, 613, Wisdom, of Gétama, 381.</p>
+<p>Yuga, a cycle, 7, 8, 127 ‘Wisudhi-margga-sanné, quoted, 363, 378,</p>
+<p>Yugandhara, a circle of rocks round Méru, 381, 399, 440, 473, 487, 488, 494, 609</p>
+<p>4, 11, 12, 16, 20, 23, 24, 367, 513, Wiswakarmma, the wonder-worker of Sckra, 119, 181, 155, 268</p>
+<p>Zendavesta, 71 Waswasa, faith, sincerity, 283,</p>
+<p>Zeno, 35 Witarka, attention, 406, 122, 495,</p>
+<p>Zodiac, signs of the, 28, 368 Wives, seven kinds of, 342, 489,</p>
+<p>Zoroaster, 12, 14, 71, 354</p>
+<p>MEADEN, PRINTER, GOUGH SQUARE, FLFET STREET, LONDON</p>
+<p><em>Scan pages 539–548 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_Manual_of_Buddhism:_In_its_Modern_Development/nid=3045305">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p541-1">
+<p>362 Heavens, 2, 5, 24,</p>
+<p>Jambudwipa, the continent south of Méru, Hebrews, 14, 15, 41, 59, 72, 76, 129, 145,</p>
+<p>4, 18, 17, 19, 21, 28, 126, 140, 141, 169, 347, 348,</p>
+<p>283, 288, 426, 449 Heeren, 74.</p>
+<p>Jammak-sétra, a class of worlds, 2. Halls, 2, 5, 26</p>
+<p>Tatoka, a birth, 78, 79, 99, 129, 130, 192, Heraclitus, 34, 35</p>
+<p>204, 206, 297, 308, 309, 398, Hermes, 34, 146</p>
+<p>Jerusalem, 159, 169, 353, Herodotus, 12, 14, 70, 72, 76, 154, 169, 241,</p>
+<p>Jéthwana, a monastery near Sewet, 107, 284</p>
+<p>194, 208, 219, 220, 250, 255, 250, 262,</p>
+<p>266, 276, 200, 328, 356, 446, 485. Hemod, 11, 398, Himila, Himalaya, 4, 16, 17, 19, 30, 33, 47,</p>
+<p>diwaka, a physician and priest, 238, 320, 48, 49, 65, 141, 262, 308, 441, 453</p>
+<p>822 Hindus, 12, 24, 41, 58, 68, 70, 77, 100, 126,</p>
+<p>Jones, Sur William, 24, 169, 212, 394,</p>
+<p>Journal of the Bengal Asiatic Society, 22,</p>
+<p>BO, 106, 123, 126, 133, 286, 843, 357, 516, Hitépadésa, 100,</p>
+<p>518 hun Thsang, 169, 212, 236, 246, 343</p>
+<p>Juggernaut, 349 Tlodgson’s Mllustrations, 88, 156, 196, 357, 443,</p>
+<p>Kanlésa, 16, 268 Homer, 13, 27, 347, 848</p>
+<p>Kakusanda, the third Budha previous to Horses, wonderful, 127, 159, 244.</p>
+<p>Gé6tama, 87, 96, 195 Hough's Christianity m India, 84</p>
+<p>Kakudasatya, a sceptic, 291 Houscholder, duties of the, 460, 479</p>
+<p>Kaladéwala, an ascotu, 147 Humboldt’s Kosmos, 27, 29.</p>
+<p>Kalaranamatthoka, a tirttaka, &#36;31 Hguns, 616,</p>
+<p>Kéahdasa, a king, 130. Husband, duttes of the, 460, 480,</p>
+<p>Kalinga, a country, 54, 65, 116 Husbendman, labours of the, 228,</p>
+<p>Kalpa, a cycle, I, 6, 7, 8 Hyperboreans, 14,</p>
+<p>Kaluda, a noble, 146, 199</p>
+<p>Kalyéna, 2 town and mver, 208, 210 Identity, 397, 424</p>
+<p>Kfmiwachara, a class of worlds, 3, 29, Idlencss, 460, 475,</p>
+<p>258, 445, India, 14, 15, 18, 19, 22, 42, 70, 76</p>
+<p>Kantaka, the horse upon which Gétama Tndividughty, 424</p>
+<p>fled from the palace, 146, 158, 161 Indra, 26,</p>
+<p>Kapila, an ascetic, 182 Indraya, a moral power, 432, 439</p>
+<p>Kapuawastu, the burth-place of Gétama, dndus, 15,</p>
+<p>40, 78, 132, 183, 184, 141, 144, 147, 152,</p>
+<p>165, 199, 307, 335, 340, 341, 358, 356 Inhabitants, primitive, of the earth, 64 Intoxication, 460, 478</p>
+<p>Karma, moral action, the supreme power,</p>
+<p>83, 36, 39, 44, 61, 64, 186, 253, 266, 339, Intuitave perception, 294, 389, 416, 499</p>
+<p>364, 381, 392, 304, 401, 429, 431, 424, Irdhi, a miraculous power, 9, 38,126, 188,</p>
+<p>438, 440, 441, 445, 455, 500 197, 198, 205, 269, 809, 315, 321, 448, 465, 498, 500,</p>
+<p>Kasia, on ascetic nte (E.M 252), 10, 31,</p>
+<p>200, 297, 314, 418, 468. Irdhi-pida, the modes by which the power of wrdhi 18 obtained, 498.</p>
+<p>Kasyapa, a priest, 218, 848, 465,677&#160;<a class="footnote-backref" href="#fnref:p541-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p543-1">
+<p>Masson, 516,</p>
+<p>Nahkeéra, legend of, 55, Maater, duties of the, 460, 482</p>
+<p>Nims, the mental powers, 420, 481, 482, Masuran, a golden coin, 119, 218. Medical science, 238</p>
+<p>Nanda, half-brother of Gétama, 204, 307, Megasthenes, 5165.</p>
+<p>312, 342, 376, 380, 468 Melampus, 358</p>
+<p>Naraka, a place of suffering, 6, 26, 37, 45, Memory, 406</p>
+<p>Nay, a species of snake, 44, 189, 194, Merchants, 13, 52, 67, 69, 74, 90, 108, 216,</p>
+<p>316, 337, 375, 220, 259 Merit, the power of, 168, 192, 214, 217,</p>
+<p>Nekata, a mansion of the moon, 21, 23, 24, 220, 224, 227, 239, 246, 247, 250, 260,</p>
+<p>738, 146, 228, 249, 449 262, 280, 282, 285, 286, 302, 448, 460</p>
+<p>Nepaul, 82, 88, 138, 156, 307, 343, 857, Meteorology in Ceylon, 20</p>
+<p>Nidhanas, the four great, 146, Mexicans, 34, 69. Malinds king of Sagal, 12, 60, 427, 465,</p>
+<p>Niebuhr, 69, 76, 189, 140, 152</p>
+<p>Niganthanitha, a tarttaka, 226, 266, 292 Milinda Prasna, quoted, 512, 22, 60, 87,</p>
+<p>Nigrédha, an ascetic and rahat, 39 152, 216, 320, 347, 364, 374, 877, 386</p>
+<p>Nigrédha, a garden, 200, 204, 356 396, 399, 461, 515</p>
+<p>Nhranjara, ariver, 168 Mill’s British India, 69</p>
+<p>Nirwina, the cessation, of existence, (E Milton, 27</p>
+<p>M. 280), 26, 36, 87, 30, 45, 49, 53, 80, 89, Miminné, 182</p>
+<p>104, 146, 263, 313, 338, 342, 343, 365, Mines of treasure, four great, 146, 206</p>
+<p>449, 400, 615 Mhyulu, a erty, 129, 192</p>
+<p>Noah, 30, 62, 68, 71, 146 Moha, ignorance, 432, 495,</p>
+<p>Nommation, the cra of, 94, Mozrae, 898</p>
+<p>Oceana, the great, 3, 12, Months, names of the, 23</p>
+<p>Olympus, 10. Moon, 4, 20, 21, 22, 47, 65, 422</p>
+<p>Ontology of Budhism, 473 Moon-beam, 20</p>
+<p>Ordination, (E. M, 44), 232, 261 Moral responsibility, 396, 438</p>
+<p>Organized. body, 388 Moses, 146, 169,</p>
+<p>Orpheus, 12 Moshem, 66 Muchalinda, a ndga, 182</p>
+<p>Pachits, a class of priestly musdomeanours, Mugalan, one of the two prmespal dis-</p>
+<p>(E. M. 9), 470 ciples of Gétama, 15, 181, 197, 203, 234, 246, 292, 297, 298, 300, 302, 303,</p>
+<p>[Skt.] five supernatural endow- 313, 916, 317, 328, 337, 942, 376, 378,</p>
+<p>ments, 170. 388, 465, 477, 494, 602</p>
+<p>Panchaskhanda, the five elements of ex- Muller’s Donans, 14, 69.</p>
+<p>istence, 257, 258, 388, 399 Munika Jataka, 112</p>
+<p>Pancha-sil, the first five obligations of the Murder, 128, 250, 337, 456</p>
+<p>dasn-ril, 30, 488, 489</p>
+<p>Panchindra, five moral powers, 498, Naga, a snake-god, 11, 24, 37, 44, 147, 163,</p>
+<p>Pansal, the residence of a hermit or priest,</p>
+<p>119, 488, “*, 169, 172, 182, 208, 232, 236, 302 512, 518, Paramaths, the virtues essential to a Bé- Pranaghata, the taking of Infe, 461 dhusat, 49, 98, 101, 120, 158, 172, 302, 320, 356, 361, 366, 416 Pratasambhid&amp;, modes of dlummation, 38, Parent, duties of the, 460, 478. 499, Préta, a sprite, 37 47, 68, 105, 194, 449, Panbrinka, a class of religionists, 195, 450, 468, 502 197, 198, 254 Pride, five kinds of, 454 Panttasubha, a superior celestial world, 26, 31, 82, 33. Priest, duties and observances of the, 140, Parrots, 229, 249, 261, 278, 324, 327, 375, 460, 463, 480, 493, a faithful priest, 52, an un- [Skt.] an inferior Budha, 16, 37, 49, fortunate, 53, ten obligations binding 244, 247, 248, 302, 325, 329, 351, 366, upon the, 488, 416 Pritrya, joy, 410, 498, Pasé-nad:, a king, 220, 285, 303, 333 Préhita, a chief counsellor, prrme minster, P&amp;taliputra, Palibothra, 616 Pathka, 2 tirttaka, 331 Prometheus, 43 Paths, the four, to nurwana, (E M 280), Protection, formulary of (E. M 23), 183, 37, 179, 365. 209, 344 Paticha-samuppida, the circle of successive existence, 179, 391, 432, 434 Ptolemy, 22, 188, 209 Paws, a city, 271, 343, 348, 351, Pudgala, the man, a sentient being, 424 Penance, mode of, 165 Payiwaliya, quoted, 519, 15, 107, 137, 141, 162, 183, 235, 363, 367, 370, 374, Pereeption, 388, 399, 404, 422 462, 468, 465, 467, 468, 471, 474, 475, Perceptions, the five great, 140 488 Penpatetics, 34 Punna, a merchant and rahat, 57, 209, Penphlegethon, 27 259 Persia, Persians, 69, 71, 76, 126, 151, 284 Puranas, 10, 22, 23, 24, 41, 126, 185, 178, Pestle, eastern, 154 245 Phassa, contact, touch, 404, 432 Purdna-kisyapa, a sceptic, 254, 290, 296, 324 Pindapitikanga, an ordimance of the priesthood (E M 97), 327 Parwarima, a monastery, 227, 233 Pirikaras, the requisites of the priesthood Parwawidésa, the continent east of Méru, (E M 64), 63, 188 4, 127, 449 Pint, priestly exorciem (E M 240), 3, 46, Pythagoras, 34. 237, 265, 278 Pitaka, a division of the sacred word (E Raga, sensuous passion, 495 M 166), 41, 46, 99, 181, 477, 510, 514, Rahat, one who 1s entirely free from all evil desire (E M 290), 38, 57 ,89, 148, Piyumatura Budha, 467 188, 199, 232, 250, 279, 809, 327, 329, Plancts, the nine, 24, 65 448, 469, 489, 490, 613 Plato, 27, 141 R&amp;hu, an asur, 5, 21, 22, 28, 46, 58, 162, Pliny, 347, J64 Ploughing festival, 150, 214 Réhula, son of Gétama, 124, 166, 161, Plutarch, 34 206, 314, 342 Raksha, on order of beings, 37, 47, 57 S4manéra, a novice, 8 candidate for the priesthood (E M., 18), 282, 261, 488, 613 Rama, king of Benores, 134 Rasi, the signs of the vodiac, 23 Sampat: Meha Brahma, 43, 66, 377 Regalia, 131 Somyak-pradhina, four great duties, 497 Rehes, 208, 321, 349, 362 Sandracottus, 515 Remusat, 357 Sangala, 515 Reproduction, 441 Sangermano’s Burmese Empire, 10, 18 Resolution, cra of, 89 Sanskfra-lika, the material world, 3 Retribution, 424, 429, 438 Sangsira, rf 439 Ve CX Revolutions, mundane, 6 Sanjayabellant,, a sceptic, 292 Riches, 484 Sankhiro, discrimination, 399, 404, 424, Rishi, an ancient sage of mighty power, 2, 9, 10, 16, 87, 42, 50, 68,107, 147, 269, Sanné, a translation, a paraphrase, 520 293, 315, 362, 363 Sannyé, perception, 399, 404, 405, 416 Rock, etreles of, round Méiu, 3, (2 418, 422, 424, 426 Réhans, a priest, 514 Sarana, help, assistance (E M 23), 350 Réhini, a river, 138, 307 Sardhawa, punty, 410, 411, 455, 498 Romanum, 40, 126, 142 Romans, 8, 10, 40, 42, 76, 126, 140, 152, Satcha-kinya, a charm (E.M 273), 192 Sat-charita, six states of mind, 495 Ripa, body, 26, 43, 861, 309, 424, 126, 429, Sappatthans, four subjects of thought, 431, 432, 440, 499 Rupa-brahma-lokas, the sixteen, 25 Satwa-léka, the would of sentient being, 3 Rapawachara, a class of worlds, 4 Saxons, 70 Seandinavia, 14 Sabhiya, a tirttaka, 254 Scepticism, 267, 460, 471 Sacha, a tirttaka, 255, 425 Scholar, duties of the, 460, 478, Sadharmmilankiré, quoted, 619, 366, Sects, sixty-two ancient, 10, 388 367, 374 Sckra, ruler of Tawutied, 3, 11, 26, 28, 31, sadharmmaratnakaré, quoted, 619, 10, 40, 41, 45, 46, 50, 61, 100, 107, 118, [Skt.] 53, 97, 107, 213, 214, 277, 280, 306, 340, 124, 146, 151, 155, 161, 103, 182, 198, 3655, 363, 367, 879, 380, 461, 462, 466, 239, 257, 268, 264, 277, 288, 294, 298, 467, 469, 474 835, 346, 343, 356, 378, 492 Shgal, ataty, 263, 384, 513 Sdla, a Drahiman, 274, 375 Sakaspura, a city, 300 Scla-sitra-sanné, quoted, 275 Sakétu, a city, 221, 239, 334, 356 Self, non-cxustence of a, 388, 39], 426, ‘Sakradighm, the second of the four paths 434 leading to nurwina, 89 Sensation, 388, 399, 403, 404, 422 Sakwale, a system of worlds, 2, 8, 9, 12, Sense, organs of, 401, 419 472, Sakwala-gala, a wall of rock, 2, 12,13, 21, Serryut, one ot the two principal disciples 33, 172. of Budha, 124, 181, 197, 201, 203, 205, Stiya, Sikyas, 193, 136, 141, 152, 228, 206, 234, 255, 299, 300, 302, 313, 317, 280, 807, 389, 361, 353, 366, 376, 383, 321, 328, 339, 342, 376, 378, 383, 502 Sftawva, a city, 183, 335 Sidha, an order of ancient sages, 87 Sttra Pitaka, the second division of the sacred books (E M 167), 619 Sidhfrtta, the name of Gétama previous Swastika, a mystical figure, 367 to his reception of the Budhaslup, 92, 149, 152-179, 355, 370 Sykes, Colonel, 300, 353 Signa, characteristic, 163, 166, 274, 301 Sila, precepts, 173, 461, 488 Taksalé, a collegiate city, 238, 249 Singalowéda-sdtra-sanné, quoted, Talmud, 13, 101 474, 475, 476, 478, 479, 480, 482, 484 Tartars, 615 Siva, 473 Tathgata, an epithet of Gdtama, 47, 89, Slander, 460, 471 196, 268, 260, 345, 346, 361, 375, 517 Slaves, duties of the, 482 Tawutisé, the déwa-léka over which Sekra presides, 3, 11, 25, 40, 46, 52, 161, Smurf, the conscience, 412, 498&#160;<a class="footnote-backref" href="#fnref:p543-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-1">
+<p>298, 306, B11, 378, 614 Smith, Bishop, 184, 344</p>
+<p>Taylor’s Occlins Lucanus, 34 Smuth’s Religion of Ancient Britain, 70</p>
+<p>Teacher, duties of the, 460, 478 Solomon, 153</p>
+<p>Tijo-sangwartta, the destruction of the Sona, a noble, 216</p>
+<p>world by fire, 32, Soul, docs nét exist, 388, 390, 395, 424</p>
+<p>Telesdhntanga, a class of ascetic observ- Sowdn, the first of the fom paths leading</p>
+<p>anecs [Skt.] M 9), 252 to mrwina [Skt.] M 280), 89, 197, 238,</p>
+<p>_ Terms, various, explained, 461, 494, 249, 262, 265, 270, 290, 306, 318, 319,&#160;<a class="footnote-backref" href="#fnref:p546-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-2">
+<p>Texts illustrated — 321, 326, 335</p>
+<p>Gen w 2 Space, 8. Speech, crumes of, 266 Sramana, an ascetic, a priest (E,M 10), 196, 215, 269 Sraiwaka, a hearcr, a priest (E M 10), 197, 302, 312, 409 Sn-pida, an umpicesson of Gotama's foot, (EM 297), 210, 212, 247</p>
+<p>Exod xxx 13 Stars, 4&#160;<a class="footnote-backref" href="#fnref:p546-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-3">
+<p>Sam xvv 1 Stature, of Budha, 364</p>
+<p>xxx 15 Stenzlcr, 130</p>
+<p>25am. vu 18 Stores, 34</p>
+<p>xx 23 Strabo, 238</p>
+<p>lKingsiv 2 72 Sudhédana, the father of Gétama, 124,</p>
+<p>Mm 3 153 125, 134, 137, 141, 162, 164, 198, 200,</p>
+<p>2Kingsv 6, 244 207, 227, 309, 340, 342</p>
+<p>1Chron avin 17 72 Sujith, a nobleman’s daughter, 166, 224,</p>
+<p>2Chron xvi Li 347 348, 846 Sujata Jataka, 107</p>
+<p>sui 19 347 Sun, 2, 4, 20, 47, 64</p>
+<p>Evrat 2 126 Sun, race of the, 134</p>
+<p>ui 2) 12 Sunakhita, a Lichaw: prince, 329</p>
+<p>Tob vxxu 18 256 Sunaparantg, a country, 259</p>
+<p>xaxn 19 85 349, 364, 410, 451, 508, Col m,25 85 Upéksha, equanmuty, 498, 505. 1Pct mw, 20, 30 Upulwan, Utpalawarnna, a priestess, 61,&#160;<a class="footnote-backref" href="#fnref:p546-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p547-1">
+<p>Pet. nu. 5, 30</p>
+<p>124, 197, 342, 467 Thales, 12</p>
+<p>Uruwela, a forest, 164, 188, 208 Theft, 66, 460, 465.</p>
+<p>Utphalagandha, a priest, 286 Thucydides, 70</p>
+<p>Uturukuru, the contanent north of Méru, Thapa, an erection over a relic, t5</p>
+<p>4, by 15, 190, 248, 253, 208, 300, 449, Th’ dpa-wansi, quoted 619, 353 Tibet, 16, 82, 96, 133, 142, 163, 225, 236,</p>
+<p>Vedas, 23, 68, 91, 123, 148, 255, 274, 275, 354, 356, 367, 516,</p>
+<p>335, 871, 514 Tilakuna, the three migns, 349, 495</p>
+<p>Vishnu, 41, 64, 106, 126, 168, 473. Tinduka Jttaka, 113</p>
+<p>Vitahty, 402, [Skt.] Tirttakas, a religous sect, 61, 225, 254, 266, 266, 269, 275, 287, 293, 322, 324,</p>
+<p>Waggumnuda, a miver, 469. &#36;30, 331, 338, 363, 409, 425, 426</p>
+<p>Wikpronidhana, the cra of expression, Tonsure (E M 109), 161, 202, 204, 232, Transmigration, 77, 390, 395, 397</p>
+<p>Wi-polowa, the world of wind, 3, 362. Trees, not sentient, 444</p>
+<p>‘Ward’s Hindoos, 58, 266, 486, 612 Tnikita-parwata, three peaks upon which</p>
+<p>‘Wasawartti-Mara, ruler ofthe sixth déwa- Méru rests, 11, 44</p>
+<p>loka, 151, 167, 169, 171, 264, 336, 356, Tnsnawa, the cleaving to sensuous ob-</p>
+<p>365, 382 yeots, 432, 495,</p>
+<p>‘Wass, a religious ordinance (E. M 232), Tnwidhadwira, three metaphoneal, doors,</p>
+<p>277, 298, 469, 494</p>
+<p>Water, not sentient, 444, destruction of Tnwidhagm, the threefold metaphorical</p>
+<p>worlds by, 6, 32 fire, 496</p>
+<p>‘Wéyo-sangwartta, the destruction of the Tnwidhasampatti, the threefold advan-</p>
+<p>world by wind, 33 tage, 494</p>
+<p>Weapons, formidable, 264, Truths, the four great, 205, 349</p>
+<p>Wédagu, the mtcrnal hymg pmnapiec, Tun-bhaw a, the three states of existence,</p>
+<p>436</p>
+<p>Wédan6, sensation, 399, 403, 404, 418, 422, Tun-léka, the three worlds, 496.</p>
+<p>424, 426, 432 Turnouws Mahawanso, 15, 25, 32, 49, 126,</p>
+<p>Wéhappala, a superior celestial world, 26, 603, 512 Tusita, the fourth of the celestial regions,</p>
+<p>‘Wéluwana, a monastery near Rayagaha, 26, 40, 332, 467, 490</p>
+<p>194, 198, 285, 264, 290, 356</p>
+<p>Werkshamthkanga, a priestly ordinance, Udém, a country, 248, 441</p>
+<p>(BE. M 134), 827 Universe, its odical destruction and</p>
+<p>Wésamuna, king of the demons, 45, 61, renovation,</p>
+<p>261, 264 Uptdina, the cleaving to existence, 394,</p>
+<p>‘Wessantara-Jataka, 116, 124, 134, 140,</p>
+<p>176, 201, 341. Upéhi, a barber who became a priest, 281</p>
+<p>Wichara, investigation, 406, 422 Upaéh, a householder, 267</p>
+<p>‘Widarsana, perfect discernment, 232, 499,&#160;<a class="footnote-backref" href="#fnref:p547-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="appendix.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: APPENDIX">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+APPENDIX
+</div>
+</div>
+</a>
+<a href="errata.html" class="md-footer__link md-footer__link--next" aria-label="Next: ERRATA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+ERRATA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
