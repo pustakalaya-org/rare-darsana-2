@@ -1,0 +1,547 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-2672171-text/plato.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="symposium-or-the-drinking-party.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a672fd51ab"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. PLATO - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#contents" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. PLATO
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Five Dialogues (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="five-dialogues.html" class="md-nav__link">
+<span class="md-ellipsis">
+FIVE DIALOGUES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. PLATO
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="plato.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. PLATO
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#contents" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-plato" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 PLATO
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="symposium-or-the-drinking-party.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SYMPOSIUM, OR THE DRINKING PARTY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-meno.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE MENO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="phado.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. PHADO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="phaedrus.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. PHAEDRUS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#contents" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-plato" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 PLATO
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-plato">Chapter 1: PLATO<a class="headerlink" href="#chapter-1-plato" title="Permanent link">&para;</a></h1>
+<h2 id="contents">CONTENTS<a class="headerlink" href="#contents" title="Permanent link">&para;</a></h2>
+<p>Translated by PERCY BysSHE SHELLEY (1f40) Symposium, OR THE DRINKING PaRTY.
+Translated by MICHAEL JOYCE (1935) THe MENo . 3 : is - °
+Translated by FLOvER SYDENHAM (17 73)
+133 PHz&amp;pDo. ‘ ¢ z 2 °
+Translated by Henny Cary (/898)
+215 PHzprus . a : ..
+Translated by J. WaiceT (/8Y8 )
+<em>Scan pages 21–21 of the <a href="https://www.indianculture.gov.in/rare-books/title=Five_Dialogues/nid=2672171">original scan</a>.</em></p>
+<h2 id="11-plato">1.1 PLATO<a class="headerlink" href="#11-plato" title="Permanent link">&para;</a></h2>
+<p>Socrates and Ion Socrates. Hatt to thee, O Ion! from whence returnest St. thou amongst us now?—from thine own native I. Ephesus ? p- Ion. No, Socrates; I come from Epidaurus and the 530 feasts in honour of Aésculapius. Socrates. Had the Epidaurians instituted a contest of rhapsody in honour of the God? Ion. And not in rhapsodies alone; there were contests in every species of music. Socrates. And in which did you contend? And what was the success of your efforts? Ion. I bore away the first prize at the games, 16) Socrates. Socrates. Well done! You have now only to consider how you shall win the Panathenza. Ion. That may also happen, God willing.</p>
+<p>Socrates. Your profession, O Ion, has often appeared to me an enviable one. For, together with the nicest care of your person, and the most studied elegance of dress, it imposes upon you the necessity of a familiar acquaintance with many and excellent poets, and especially with Homer, the most admirable of them all. Nor is it merely because you can repeat the verses of this great poet, that I envy you, but because you fathom his inmost thoughts. For he is no rhapsodist who does not understand the whole scope and intention of the poet, and is not capable of interpreting it to his audience. This he cannot do without a full comprehension of the meaning of the author he undertakes to illustrate; and worthy, indeed, of envy are those who can fulfil these conditions.</p>
+<p>Ion. Thou speakest truth, O Socrates. And, indeed, I have expended my ‘study particularly on this part of my profession, I flatter myself that no man living excels me in the interpretation of Homer; neither Metrodorus of Lampsacus, nor Stesimbrotus the Thasian, nor Glauco, nor any other rhapsodist of the present times can express so many various and beautiful thoughts upon Homer as I can.</p>
+<p>Socrates. I am persuaded of your eminent skill, O Ion. You will not, I hope, refuse me a specimen of it?</p>
+<p>Ion. And, indeed, it would be worth your while to hear me declaim upon Homer. I deserve a golden crown from his admirers.</p>
+<p>Socrates. And I will find leisure some day or other to request you te favour me so far. At present,’I will only trouble you with one question. Do you excel in explaining Homer alone, or are you conscious of a similar power with regard to Hesiod and Archilochus? 531</p>
+<p>Ion. I possess this high degree of skill with regard to Homer alone, and I consider that sufficient.</p>
+<p>Socrates. Are there any subjects upon which Homer and Hesiod say the same things?</p>
+<p>Ion. Many, as it seems to me.</p>
+<p>Socrates. Whether do you demonstrate these things better in Homer or Hesiod?</p>
+<p>Ion. In the same manner, doubtless; inasmuch as they say the same words with regard to the same things.</p>
+<p>Socrates. But with regard to those things in which they differ;—Homer and Hesiod both treat of divination, do they not? Ion. Certainly. Socrates. Do you think that you or a diviner would make the best exposition, respecting all that these poets say of divination, both as they agree and as they differ? Ion. A diviner, probably. Socrates. Suppose you were a diviner, do you not think that you could explain the discrepancies of those poets on the subject of your profession, if you understand their acreement? Ion. Clearly so. Socrates. How does it happen then that you are possessed of skill to illustrate Homer, and not Hesiod, or any other poet in an equal degree? Is the subject-matter of the poetry of Homer different from all other poets? Does he not principally treat of war and social intercourse, and of the distinct functions and characters of the brave man and the coward, the professional and private person, the mutual relations which subsist between the Gods and men; together with the modes of their intercourse, the phenomena of Heaven, the secrets of Hades, and the origin of Gods and heroes? Are not these the materials from which Homer wrought his poem?</p>
+<p>Ion. Assuredly, O Socrates. Socrates. And the other poets, do they not treat of the same matter? Jon. Certainly; but not like Homer. Socrates. How! Worse? Ion. Oh! far worse.</p>
+<p>Socrates. Then Homer treats of them better than they?</p>
+<p>Ton. Oh! Jupiter !—how much better ! ’</p>
+<p>Socrates. Amongst a number of persons employed in solving a problem of arithmetic, might not a person know, my dear Ion, which had given the right answer?</p>
+<p>Ion. Certainly.</p>
+<p>Socrates. The same person who had been aware of OEE the false one, or some other?</p>
+<p>Ion. The same, clearly.</p>
+<p>Socrates. That is, some one who understood arithmetic?</p>
+<p>Ion. Certainly. uae -</p>
+<p>Socrates. Among a number of persons giving their opinions on the wholesomeness of different foods, whether would one person be capable to pronounce upon the rectitude of the opinions of those who judged rightly, and another on the erroneousness of those which were incorrect, or would the same person be competent to decide respecting them both?</p>
+<p>Ion. The same, evidently.</p>
+<p>Socrates. What would you call that person?</p>
+<p>Ion. A physician.</p>
+<p>Socrates. We may assert then, universally, that the same person who is competent to determine the truth, is competent also to determine the falsehood of whatever 532 assertion is advanced on the same subject; and, it is manifest, that he who cannot judge respecting the falsehood, or unfitness of what is said upon a given subject, is equally incompetent to determine upon its truth or beauty ?</p>
+<p>Jon. Assuredly.</p>
+<p>Socrates. The same person would then be competent or incompetent for both ?</p>
+<p>Ion. Yes.</p>
+<p>Socrates. Do you not say that Homer and the other poets, and among them Hesiod and Archilochus, speak of the same things, but unequally; one better and the other worse?</p>
+<p>Ion. And I speak truth.</p>
+<p>Socrates. But if you can judge of what is well said by the one, you must also be able to judge of what is ill said by another, inasmuch as it expresses less correctly.</p>
+<p>Ion. It should seem so.</p>
+<p>Socrates. Then, my dear friend, we should not err if we asserted that Ion possessed a like power of illustration respecting Homer and all other poets; especially since he confesses that the same person must be esteemed a competent judge of all those who speak on the same subjects ; inasmuch as those subjects are understood by him when spoken of by one, and the subject-matter of almost all the poets is the same.</p>
+<p>Ion. What can be the reason then, O Socrates, that when any other poet is the subject of conversation I cannot compel my attention, and I feel utterly unable to declaim anything worth talking of, and positively go to sleep? But when any one makes mention of Homer, my mind applies itself without effort to the subject; I awaken as if it were from a trance, and a profusion of eloquent expressions suggest themselves involuntarily ? Socrates. It is not difficult to Suggest the cause of this, my dear friend. You are evidently unable to declaim on Homer according to art and knowledge; for did your art endow you with this faculty, you would be equally capable of exerting it with regard to any other of the poets. Is not poetry, as an art or a faculty, a thing entire and one? Ion. Assuredly. Socrates. The same mode of consideration must be admitted with respect to all arts which are severally one and entire. Do you desire to hear what I understand by this, O Ion? Ion. Yes, by Jupiter, Socrates, I am delighted with listening to you wise men. Socrates. It is you who are wise, my dear Ion; you rhapsodists, actors, and the authors of the poems you recite. I, like an unprofessional and private man, can only speak the truth. Observe how common, vulgar, and level to the comprehension of any one, is the question which I now ask relative to the same consideration belonging to one entire art. Is not painting an art whole and entire? Ion. Certainly. Socrates. Did you ever know a person competent to judge of the paintings of Polygnotus, the son of Aglaophon, and incompetent to judge of the production of any other painter; who, on the supposition of the works of other painters being exhibited to him, was wholly at 533 a loss, and very much inclined to go to sleep, and lost all faculty of reasoning on the subject; but when his opinion was required of Polygnotus, or any one single painter you please, awoke, paid attention to the subject, and discoursed on it with great eloquence and sagacity? Ion. Never, by Jupiter! ' Socrates. Did you ever know any one very skilful in determining the merits of Deedalus, the son of Metion, Epius, the son of Panopus, Theodorus the Samian, or any other great sculptor, who was immediately at a loss, and felt sleepy the moment any other sculptor was mentioned ? Z Ion. oI never met with such a person certainly. Socrates. Nor, do I think, that you ever met with a man professing himself a judge of poetry and rhapody, and competent to criticize either Olympus, Thamyris, Orpheus, or Phemius of Ithaca, the rhapsodist, who, the moment he came to Ion the Ephesian, felt himself quite at a loss, and utterly incompetent to judge whether he rhapsodised well or ill.</p>
+<p>Ion. I cannot refute you, Socrates, but of this I am conscious to myself : that I excel all men in the copiousness and beauty of my illustrations of Homer, as all who have heard me will confess, and with respect to other poets, I am deserted of this power. It is for you to consider what may be the cause of this distinction.</p>
+<p>Socrates. I will tell you, O lon, what appears to me to be the cause of this inequality of power. It is that you are not master of any art for the illustration of Homer, but it is a divine influence which moves you, like that which resides in the stone called magnet by Eudipides, and Heraclea by the people. For not only does this stone possess the power of attracting iron rings, but it can communicate to them the power of attracting other rings; so that you may see sometimes a long chain of rings, and other iron substances, attached and suspended one to the other by this influence. And as the power of the stone circulates through Pall the links of this series, and attaches each to each, so the Muse, communicating through those whom she has first inspired, to all others capable of sharing in the inspiration, the influence of that first enthusiasm, creates "a chain and a succession. For the authors of those great poems which we admire, do not attain to excellence through the rules of any art, but they utter their beautiful melodies of verse in a state of inspiration, and, as Lit were, possessed by a spirit not their own. Thus the composers of lyrical poetry create those admired songs of theirs in a state of divine insanity, like the Corybantes, who lose all control over their reason in the 534enthusiasm of the sacred dance; and, during this supernatural possession, are excited to the rhythm and harmony which they communicate to men. Like the Bacchantes, who, when possessed by the God, draw honey and milk from the rivers, in which, when they come to their senses, they find nothing but simple water. For the souls of the poets, as poets tell us, have this peculiar ministration in the world. They tell us that these souls, flying like bees from flower to flower, and wandering over the gardens and the meadows, and the honey-flowing fountains of the Muses, return to us laden with the sweetness of melody; and arrayed as they are in the plumes of rapid imagination, they speak truth. For a Poet is indeed a thing ethereally light, winged, and sacred, nor can he compose anything worth calling poetry until he becomes inspired, and, as it were, mad, or whilst any reason remains in him. For whilst a man retains any portion of the thing called reason, he is utterly incompetent to produce poetry or to vaticinate. Thus, those who declaim various and beautiful poetry upon any subject, as for instance upon Homer, are not enabled to do so by art or study; but every rhapsodist or poet, whether dithyrambic, encomiastic, choral, epic, or iambic, is excellent in proportion to the extent of his participation in the divine influence, and the degree in which the Muse itself has descended on him. In other respects, poets may be sufficiently ignorant and incapable. For they do not compose according to any art oS they have acquired, but from the impulse of the divinity within them; for did they know any rules of criticism according to which they could compose beautiful verses upon one subject, they would be able to exert the same faculty with respect to all or any other. The God seems purposely to have deprived all poets, prophets, and soothsayers of every particle of reason and nderstanding, the better to adapt them to their employment as his ministers and interpreters; and that we, their auditors, may acknowledge that those who write o beautifully, are possessed, and address us, inspired by the God. Tynnicus the Chalcidean is a manifest proof of this, for he never before composed any poem worthy to be remembered; and yet, was the author of that Pzan which everybody sings, and which excels almost every other hymn, and which he himself acknowledges to have been inspired by the Muse. And, thus, it appears to me that the God proves beyond a doubt, that these transcendent poems are not human as the work of men, but divine as coming from the God. Poets then are the interpreters of the divinities—each being possessed by some one deity ; and to make this apparent, ‘the God designedly inspires the worst poets with the sublimest verse. Does it seem to you that I am in the 535 right, O Ion?</p>
+<p>Ion. Yes, by Jupiter! My mind is enlightened by your words, O Socrates, and it appears to me that great poets interpret to us through some divine election of the God.</p>
+<p>Socrates. And do not you rhapsodists interpret poets ?</p>
+<p>Ion. We do.</p>
+<p>Socrates. Thus you interpret the interpreters?</p>
+<p>Ion. Evidently.</p>
+<p>Socrates. Remember this, and tell me; and do not conceal that which I ask. When you declaim well, and strike your audience with admiration; whether you sing of Ulysses rushing upon the threshold of his palace, discovering himself to the suitors, and pouring his shafts out at his feet; or of Achilles assailing Hector; or those affecting passages concerning Andromache, or Hecuba, or Priam, are you then self-possessed? or, rather, are you not rapt and filled with such enthusiasm by the deeds you recite, that you fancy yourself in Ithaca or Troy, or wherever else the poem transports you?</p>
+<p>Ion. You speak most truly, Socrates, nor will I deny it; for, when I recite of sorrow my eyes fill with tears; and, when of fearful or terrible deeds, my hair stands on end, and my heart beats fast.</p>
+<p>Socrates. Tell me, Ion, can we call him in his senses, who weeps while dressed in splendid garments, and crowned with a golden coronal, not losing any of these things? and is filled with fear when surrounded by ten thousand friendly persons, not one among whom desires to despoil or injure him? Ion. To say the truth, we could not. Socrates. Do you often perceive your audience moved also?</p>
+<p>Ion. Many among them, and frequently. I, standing on the rostrum, see them weeping, with eyes fixed earnestly on me, and overcome by my declamation. I have need so to agitate them; for if they weep, I laugh, © taking their money; if they should laugh, I must weep, going without it.</p>
+<p>Socrates. Do you not perceive that your auditor is the last link of that chain which I have described as held together through the power of the magnet? You rhapsodists and actors are the middle links, of which 536 the poet is the first—and through all these the God influences whichever mind he selects, as they conduct this power one to the other; and thus, as rings from the stone, so hangs a long series of chorus-dancers, teachers, and disciples from the Muse. Some poets are influenced by one Muse, some by another; we call them possessed, and this word really expresses the truth, for they are held. Others, who are interpreters, are inspired by the first links, the poets, and are filled with enthusiasm, some by one, some by another; some by Orpheus, some by Muszeus, but the greater number are possessed and inspired by Homer. You, O Ion, are influenced by Homer. If you recite the works of any other poet, you get drowsy, and are at a loss what to say; but when you hear any of the compositions of that poet you are roused, your thoughts are excited, and you grow eloquent ;—for what you say of Homer is not derived from any art or knowledge, but from divine inspiration and possession. As the Corybantes feel acutely the melodies of him by whom they are inspired, and abound with verse and gesture for his songs alone, and care for no other; thus, you, O Ion, are eloquent when you expound Homer, and are barren of words with regard to every other poet. And this explains the question you asked, wherefore Homer, and no other poet, inspires you with eloquence. It is that you are thus excellent in your praise, not through science but from divine inspiration. Ion. You say the truth, Socrates. Yet, I am surprised that you should be able to persuade me that I am possessed and insane when I praise Homer. I think I shall not appear such to you when you hear Socrates. I desire to hear you, but not before you have answered me this one question, What subject</p>
+<p>1 456 B does Homer treat best? for, surely, he does not treat all equally.</p>
+<p>Ion. You are aware that he treats of every thing.</p>
+<p>Socrates. Does Homer mention subjects on which you are ignorant?</p>
+<p>Ion. What can those be?</p>
+<p>Socrates. Does not Homer frequently dilate on 537 various arts—on chariot-driving, for instance? if I remember the verses I will repeat them.</p>
+<p>Ion, I will repeat them, for I remember them.</p>
+<p>Socrates. Repeat what Nestor says to his son Antilochus, counselling him to be cautious in turning, during the chariot-race at the funeral games of Patroclus.</p>
+<p>Ion (repeats).</p>
+<p>Airds 38 KAwOijva eirAckte ev) Sippy</p>
+<p>THK éx dpiorepa ToIov eed Tov detidy Trwoy</p>
+<p>Kévoa: duoxdAtoas, eltal ré of via xepolv.</p>
+<p>*Ev vicon 5€ Tot txmos dpiorepds eyxpingOhite,</p>
+<p>‘Os &amp;y roi wAnurn ye Spdocerat Expov ixéc Oa</p>
+<p>KvxAov moinroio" Aldov 8° GAéacOat ewaupeiv.</p>
+<p>dt. Y- 335.</p>
+<p>Socrates. Enough. Now, O lon, would a physician or a charioteer be the better judge as to Homer’s Sagacity on this subject?</p>
+<p>Ion. Of course, a charioteer.</p>
+<p>Socrates. Because he understands the art—or from what other reason?</p>
+<p>Ion. From his knowledge of the art.</p>
+<p>Socrates. For one science is not gifted with the power of judging of another—a steersman, for instance, does not understand medicine? Ion. Without doubt. Socrates. Nor a physician, architecture? Ion. Of course not. Socrates. Is it not thus with every art? If we are adepts in one, we are ignorant of another. But first, tell me, do not all arts differ one from the other? Ion. They do. Socrates. For you, as well as I, can testify that when we say an art is the knowledge of one thing, we do not mean that it is the knowledge of another.</p>
+<p>Ion. Certainly.</p>
+<p>Socrates. For, if each art contained the knowledge of all things, why should we call them by different names? we do so that we may distinguish them one from the other. Thus, you as well as I, know that these are five fingers; and if I asked you whether we both meant the same thing or another, when we speak mee = of arithmetic—would you not say the same?</p>
+<p>Ion. Yes.</p>
+<p>Socrates. And tell me, when we learn one art we must both learn the same things with regard to it; and other things if we learn another?</p>
+<p>Ion. Certainly.</p>
+<p>Socrates. And he who is not versed in an art, is not 538 a good judge of what is said or done with respect to it?</p>
+<p>Ion. Certainly not.</p>
+<p>Socrates. To return to the verses which you just recited, do you think that you or a charioteer would be better capable of deciding whether Homer had spoken rightly or not?</p>
+<p>Ion. Doubtless a charioteer.</p>
+<p>Socrates. For you are a rhapsodist, and not a charioteer ?</p>
+<p>Ion. Yes.</p>
+<p>Socrates. And the art of reciting verses is different from that of driving chariots?</p>
+<p>Ion. Certainly.</p>
+<p>Socrates. And if it is different, it supposes a knowledge of different things? Ion. Certainly. Socrates. And when Homer introduces Hecamede, the concubine of Nestor, giving Machaon a posset to drink, and he speaks thus—</p>
+<p>Olve Mpapvely, onely* ex) 8 atyeov xvi rupdy</p>
+<p>Kyat: xaAdxely* rapa 8% xp¢uvoy word tov.</p>
+<p>i. v' 639. does it belong to the medical or rhapsodical art, to determine whether Homer speaks rightly on this subject? Ion. The medical.</p>
+<p>Socrates. And when he says—</p>
+<p>"H Bt poAvBdalyy ixeAn és Bucody Ikaver,</p>
+<p>“H te at’ &amp;ypavAow Bods képas €upeuavia</p>
+<p>“Epxetat wunorio: per’ ixdbo: ipa pépovea.</p>
+<p>It. &amp;. 80. does it belong to the rhapsodical or the piscatorial art, to determine whether he speaks rightly or not?</p>
+<p>Ion. Manifestly to the piscatorial art.</p>
+<p>Socrates. Consider whether you are not inspired to make some such demand as this to me:—Come, Socrates, since you have found in Homer an accurate description of these arts, assist me also in the inquiry as to his competence on the subject of soothsayers and divination ; and how far he speaks well or ill on such subjects; for he often treats of them in the Odyssey, and especially when he introduces Theoclymenus the Soothsayer of the Melampians, prophesying to the Suitors—</p>
+<p>Aaipdviot, Tl eaxdy 1é3e xdoxere ; veri pév Spéwy 539</p>
+<p>Eidvata: xeparal re xpdowma Te vépbe TE yvia,</p>
+<p>Oluwyh St S€5ne, SeSdxpuvrar 5 wapecal.</p>
+<p>ElddéAwy re wAéov wpdBupov, xAeln St Kal abrAf</p>
+<p>‘lenévwy “EpeBosde bxdCépov* héAsos 5e</p>
+<p>Oipavod eardrwre, xarh &amp; emidéSpopev &amp;xAvs.</p>
+<p>Odyss. v. 351. Often, too, in the Iliad, as at the battle at the walls; for he there says—</p>
+<p>“Opus ydp op exfAGe wepnodéuevar ueuadow,</p>
+<p>Alerds iWenérns, éx” &amp;pirrepa Aady eépywr,</p>
+<p>Sownherra Spaxorvra pépwv ovixeros wéAwpov,</p>
+<p>Zwbdv, tr danalpovra* Kal ore AhOero xdpuns.</p>
+<p>Kée yap abtoy txorra cath ariOos rape Seiphy,</p>
+<p>"1dveOels dxlow 5 8° Grd Elev Ine xauale</p>
+<p>*Adyhoas S8bvnat, udow B eyxdBBar’ dulrg*</p>
+<p>Abrds 5¢ xAdytas trero rvots avéuouw. 2 dl, pw. I assert, it belongs to a soothsayer both to observe and to judge respecting such appearances as these. Ion. And you assert the truth, O Socrates. Socrates. And you also, my dear Ion. For we have in our turn recited from the Odyssey and the Iliad, passages relating to vaticination, to medicine and the piscatorial art; and as you are more skilled in Homer than I can be, do you now make mention of whatever relates to the rhapsodist and his art; for a rhapsodist is competent above all other men to consider and pronounce on whatever has relation to his art. ee</p>
+<p>Ion. Or with respect to everything else mentioned by Homer.</p>
+<p>Socrates. Do not be so forgetful as to say everything. A good memory is particularly necessary for a chapsodist. ——_— EO a aa ar ray</p>
+<p>Jon. And what do I forget?</p>
+<p>540</p>
+<p>Socrates. Do you not remember that you admitted the art of reciting verses was different from that of driving chariots?</p>
+<p>Ion. I remember. Socrates. And did you not admit that being different, the subjects of its knowledge must also be different? Jon. Certainly. Socrates. You will not assert that the art of rhapsody is that of universal knowledge; a rhapsodist may be ignorant of some things. Ion. Except, perhaps, such things as we now discuss, O Socrates. Socrates. What do you mean by such subjects, besides those which relate to other arts? And with which among them do you profess a competent acquaintance, since not with all? Ion. I imagine that the rhapsodist has a perfect knowledge of what it is becoming for a man to speak —what for a woman; what for a slave, what for a free man; what for the ruler, what for him who is governed. Socrates. How ! do you think that a rhapsodist knows better than a pilot what the captain of a ship in a tempest ought to say? Ion. In such a circumstance I allow that the pilot would know best. Socrates. Has the rhapsodist or the physician the clearest knowledge of what ought to be said to a sick man? Ion. In that case the physician.</p>
+<p>Socrates. But you assert that he knows what a slave ought to say?</p>
+<p>Jon. Certainly.</p>
+<p>Socrates. To take for example, in the driving of cattle; a rhapsodist would know much better than the herdsman what ought to be said to a slave engaged in bringing back a herd of oxen run wild?</p>
+<p>Ion. No, indeed.</p>
+<p>Socrates. But what a woman should say concerning spinning wool?</p>
+<p>Ion. Of course not.</p>
+<p>Socrates. He would know, however, what a man, who is a general, should say when exhorting his troops?</p>
+<p>Ion. Yes; a rhapsodist would know that.</p>
+<p>Socrates. How! is rhapsody and strategy the same art? Ion. I know what it is fitting for a general to say.</p>
+<p>Socrates. Probably because you are learned in war, O Ion. For if you are equally expert in horsemanship and playing on the harp, you would know whether a man rode well or ill. But if I should ask you which understands riding best, a horseman or a harper, what would you answer? Ion. A horseman, of course. Socrates. And if you knew a good player on the harp, you would in the same way say that he understood harp-playing and not riding? Ion. Certainly. Socrates. Since you understand strategy, you can 54¢t tell me which is the most excellent, the art of war or rhapsody ? Jon. One does not appear to me to excel the other. Socrates. One is not better than the other, say you? Do you say that tactics and rhapsody are two arts or one? Ion. They appear to me to be the same. Socrates. Then a good rhapsodist is also a good general. Ion. Of course. Socrates. And a good general is a good rhapsodist ? Ion. I do not say that.</p>
+<p>Socrates. You said that a good rhapsodist was also a good general.</p>
+<p>lon. did.</p>
+<p>Socrates. Are you not the best rhapsodist in Greece?</p>
+<p>Ion. By far, O Socrates.</p>
+<p>Socrates. And you are also the most excellent general among the Greeks?</p>
+<p>Ion. Iam. I learned the art from Homer.</p>
+<p>Socrates. How is it, then, by Jupiter, that being both the best general and the best rhapsodist among us, you continually go about Greece rhapsodising, and never lead our armies? Does it seem to you that the Greeks greatly need golden-crowned rhapsodists, and have no want of generals?</p>
+<p>Ion. My native town, O Socrates, is ruled by yours, and requires no general for her wars ;—and neither will your city nor the Lacedemonians elect me to lead their armies—you think your own generals sufficient.</p>
+<p>Socrates. My good Ion, are you acquainted with Apollodorus the Cyzicenian?</p>
+<p>Ion. Who do you mean?</p>
+<p>Socrates. He whom, though a stranger, the Athenians often elected general; and Phanosthenes the Andrian, and Heraclides the Clazomenian, all foreigners, but ; whom this city has chosen, as being great men, to lead its armies, and to fill other high offices. Would not, therefore, Ion the Ephesian be elected and honoured if he were esteemed capable? Were not the Ephesians originally from Athens, and is Ephesus the least of cities? But if you spoke true, Ion, and praise Homer according to art and knowledge, you have deceived me, —-since you declared that you were learned on the subject of Homer, and would communicate your knowledge ; to me—but you have disappointed me, and are far from keeping your word. For you will not explain in what you are so excessively clever, though I greatly desire to learn; but, as various as Proteus, you change from one thing to another, and to escape at last, you disappear in the form of a general, without disclosing your Homeric 542 wisdom. If, therefore, you possess the learning which you promised to expound on the subject of Homer, you deceive me and are false. But if you are eloquent on the subject of this Poet, not through knowledge, but by inspiration, being possessed by him, ignorant the while of the wisdom and beauty you display, then I allow that you are no deceiver. Choose then whether you will be considered false or inspired ? Ion. It is far better, O Socrates, to be thought inspired. Socrates. It is better both for you and for us, O Ion, to say that you are the inspired, and not the learned, eulogist of Homer. fey ib abs</p>
+<p><em>Scan pages 22–37 of the <a href="https://www.indianculture.gov.in/rare-books/title=Five_Dialogues/nid=2672171">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="symposium-or-the-drinking-party.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. SYMPOSIUM, OR THE DRINKING PARTY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. SYMPOSIUM, OR THE DRINKING PARTY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

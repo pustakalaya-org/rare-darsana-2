@@ -1,0 +1,424 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-2672171-text/introduction.html">
+<link rel="prev" href="five-dialogues.html">
+<link rel="next" href="plato.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a672fd51ab"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Five Dialogues (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="five-dialogues.html" class="md-nav__link">
+<span class="md-ellipsis">
+FIVE DIALOGUES
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="plato.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PLATO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="symposium-or-the-drinking-party.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SYMPOSIUM, OR THE DRINKING PARTY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-meno.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE MENO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="phado.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. PHADO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="phaedrus.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. PHAEDRUS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>Piato wrote no systematic treatise on philosophy, not because he was not a systematic thinker: all his writings are expressions of a single outlook on reality, a system which though it may perhaps show signs of development, yet always preserves its unity: but he expounded it in a series of dialogues each of which stands by itself complete. In each some separate aspect of life or reality, some separate problem for thought to unravel is the starting-point and centre of the discussion. Only the solutions have a common unity: for all these various problems when discussed lead the inquiry back to a conception of the relation between sense and thought which is the centre of Plato’s philosophy. The five dialogues in this volume, however, have been brought together because they all throw some light on a special side of Plato’s teaching, his doctrine of the place and importance of intuition or inspiration, however we ydescri at immediate element in thought which can be distinguished from that other element which is teachable and reducible to rules. In each of these dialogues, though for different purposes and from different points of view, Plato expounds that part of his system which has attracted the attention and admiration of great poets and lovers of poetry, and which when developed by later thinkers who lacked Plato’s devotion to exact logical thinking and his interest in science, proved the source of much later mystici As Plato wrote no systematic treatise on philosophy, so he wrote no esthetic. But these dialogues present the materials for a Platonic zsthetic, or rather for an zsthetic in accordance with the general principles of Platonic Philosophy, but which Plato himself would probably have disowned. For we must not forget that if of all philosophers Plato has proved pre-eminently the philosopher of the poet and the mystic, if his system has seemed to lovers of poetry to furnish an explanation</p>
+<p>1456 vii a*® ‘of the mysterious insight of the artist into reality, he was also the philosopher who proclaimed most insistently the ancient quarrel between philosophy and poetry, and in pursuance of that quarrel argued that art was an imitation of an imitation, three times removed from truth. While other philosophers have regarded art as an important activity of the human mind, to be studied like other activities dispassionately and impartially, Plato rarely refers expressly to Aart without denouncing it as a sham and a deception. The explanation of this paradox is not far to seek. Plato denounces art because he so intensely felt its power. He was himself both poet and philosopher, and the quarrel between poetry and philosophy was waged in his own breast. He could not afford to pay art the doubtful compliment of calling it an excellent purgative of fear and pity or a useful occupation for leisure time; he could not regard it as a necessary stage on the way to that full enlightenment which is philosophy. He knew that the claims of art were too imperious for it to submit to be consigned to a position of decent respectability. He felt that it claimed all or nothing. He would not give it all: for he could not be unfaithful to philosophy : so he must needs fiercely give it nothing. What, then, are we to think of these dialogues, and especially of the Symposium and the Phedrus, which seem so obviously to be devoted to the praise of inspiration and to breathe the spirit expressed inthe Poets, ...</p>
+<p>+. + men endowed with highest gifts,</p>
+<p>The vision and the faculty divine? ne poet in contrast with Plato the philosopher, as victories ey may be and are often regarded as the faith of Plato won by poetry in the quarrel with philosophy, which was to end in the denunciation of poetry in Republic, Book X, and the close, logical reasoning of the Parmenides and the Philebus, where the enthusiasm for beauty seems to have yielded entirely to the enthusiasm for science. Those who deplore the issue of the struggle, welcome the Symposium<sup id="fnref:p9-1"><a class="footnote-ref" href="#fn:p9-1">1</a></sup> jis view them as youthful aberrations to be condoned but regretted. An attentive reading of the dialogues, however, forces us to modify these views. It is not the case that Plato here makes statements about poetry which are inconsistent with his statements in other dialogues. Even in the myth in the Phedrus, where Plato classifies souls as having seen more or pes of truth, he puts the soul of the poet or imitator low down. Nor, again, is it possible to divide Plato’s system into poetical and non-poetical elements, and say that in these dialogues he emphasizes the more poetical as in other dialogues the more logical elements of his system. For what has always been regarded as the most poetic element in Plato—his theory of ideas—is his most important logical doctrine, and these dialogues, and in them many of the passages which seem most to glow with the enthusiasm of poetry, are of great importance to Plato’s logical theory.</p>
+<p>e truth is that if Plato is poetic, it is not because he ever subordinates philosophy to poetry, but because he takes what may be called a poetic view of knowledge. He emphasizes and asserts the importance in knowledge and in logic of the element of the immediate and the intuitive. While always insisting on exact argument and careful logical reasoning, he makes all reasoning depend finally on intellectual insight and vision which is immediate. Hence if we are to construct from Plato any theory of the function of poetry higher than the low one which he expressly assigns to it, it must be by following him in his appreciation of the logical importance of immediate insight, and then by showing how poetry can in its way claim a share in that philosophical insight. The latter part of the argument will not be Plato’s, yet it may be based upon Plato’s description of beauty. “This impossibility of separation will become clear if we notice shortly the manner in which these various dialogues touch the question with which we are concerned. The Ion is a short dialogue, which presents us with the main outline of the problem. Ion the rhapsode is a great interpreter of Homer. He can sway a whole multitude of people by his recitations. He claims to understand all passages in Homer better than any other man; but, Socrates argues, understanding and interpretation of special passages needs special knowledge, the knowledge of the carpenter or the physician, which Ion does not possess. If he can interpret Homer thus, it is not through knowledge but through inspiration for madness. The rhapsodist, then, must be either dishonest yor inspired. The subject of the Symposium is love. Socrates, when it comes to his turn to speak, reports the speech of Diotima, a wise woman of Mantinea. The lover and the philosopher are put together : for love is the desire for immortality in beauty : and as the beauty of the mind is higher than the beauty of the body, so philosophy is higher than earthly love. The vision of true beauty, described in language appropriate to the mystic vision, is the last stage of a progress from particular sensible beauty to universal intellectual beauty, which includes in its higher stages the beauty of the sciences, and ‘‘many fair and noble thoughts and notions in boundless love of wisdom.’ In the Meno we start from the logical side. Meno and Socrates are seeking for a definition of virtue, when Meno raises the logical difficulty as to how such search is possible. How can you inquire into what you do not know? Socrates answers by referring to a truth which he has heard from priests and priestesses and from poets, ‘‘such as the poet ’ Pindar and other inspired men.” The truth is expressed in the doctrine of reminiscence, that ‘‘all inquiry and learning / is but recollection.” It is then proved by a logical analysis of what is involved in the apprehension of geometrical truth. In the beginning of the Phedo Socrates says that he has been constantly warned in dreams that he ‘should make and cultivate music,” and that he had imagined “that this was only intended to exhort and encourage me in the study of philosophy, which has always been the pursuit of my life and is the noblest and best of music.” The proof of the doctrine of immortality, the subject of the dialogue, involves another proof of the doctrine of reminiscence, which in philosophical language would be described as an argument that experience involves a priori elements which cannot be derived from experience. The dialogue proceeds with an exposition of the theory of ideas, which is a very important statement of the main doctrine of Plato’s logic, and the final proof of immortality rests on the kinship of the soul with ) the ideas. In contrast with the Meno and the Phedo, the Pheedrus opens with a discussion bearing more nearly on the nature of poetry. The formal subject of the dialogue is the nature of rhetoric. It is illustrated by the famous speech in praise of the divine madness of the follower of the Muses, of the lover and of the philosopher, a myth in which the doctrine of reminiscence is introduced again and the vision described of true reality which all souls have experienced before birth. Philosophy is the recollection of that vision, and in that recollection beauty is made to play an especial part. Yet in the discussion on rhetoric which follows, the true rhetorician is described as having knowledge, and his knowledge as consisting in, not a recollection of previous vision, but the power of logical definition and division. We shall study, therefore, the doctrine of immediacy, not discriminating between its poetical or philosophical importance. The relevant passage in the Symposium occurs in Socrates’ account of the discourse of Diotima</p>
+<p>53 ff (pp. 220-222). She has explained how love is the desire for immortality in beauty, and how beauty of the soul is greater than beauty of the body. Then it is intimated that what is to follow is a more unusual and advanced revelation. The seeker after beauty, beginning with an appreciation of beautiful bodies, will consider that the beauty in one body is akin to that in another, and that therefore the beauty in er all bodies is one and the same. Then as he goes on, he will learn the oneness of the beauty of the soul with the beauty of the sciences, until “‘he come to a single science of this beauty.” That science will be known in this way. After contemplating beautiful objects gradually and in order, “on a sudden he beholds a beauty wonderful in its nature.” The description of this beauty marks its difference from beautiful objects. It is eternal, unproduced, indestructible: it is not like other things partly beautiful and partly deformed. Neither is it, like the beauty of sensible objects, in any way relative : nor can it, like feet and hands, be seen: “‘It is eternally of itself and in itself the same in form.”</p>
+<p>In this description and in what follows these points are to be noticed. Apprehension of this one beauty follows on study of beautiful objects, but is distinct from that study. The progress towards this one beauty begins with the reflection that beauty in one object must be the same as beauty in another. The search after it is the search for the unity in the many beautiful objects. The apprehension of it is called a sudden appearance; yet it is carefully described in a way which shows that appearance cannot be taken literally. Further, all other things are beautiful by participation in it. Compared with it their beauty is relative and comes into being and is destroyed. It has no part in the world of change, and hence in it the desire of the soul for immortality is satisfied. But when we would conclude from this that the lover of this real beauty must be like the poet who is able—</p>
+<p>“ To see a world in a grain of sand,</p>
+<p>And a Heaven in a wild flower;</p>
+<p>Hold Infinity in the palm of his hand,</p>
+<p>And Eternity in an hour ”— we have to remember that eternity and changelessness for Plato belong only to all realities apprehended by thought and not by sense, and to them only, and that the progress towards them is intellectual. His answer in the Meno (p. 91) to the difficulty that knowledge can neither be described as mere acquisition from without nor development from within, nor yet is it possible to discriminate without great difficulty the part played by external and internal, is that real knowledge is the eternal possession of the soul. What it knows it has always known. The office of the senses and the visible world is but to stir .this forgotten knowledge into recollection. ‘Since the soul is immortal and has been born many times and has seen the things of this world and of Hades and all things, there is nothing which she has not learned. So that it is no wonder that she should be able to recollect virtue and all other things, seeing that she has learned them previously.”</p>
+<p>is is the glorious truth which Plato has learned from priests and priestesses and poets.” But it is not accepted as a solution till it is proved by showing what is involved in the following geometrical reasoning by an untrained mind. Hence the doctrine does not mean what is confessed by Shelley when he says—</p>
+<p>“T knew</p>
+<p>That I had felt the freshness of that dawn,</p>
+<p>Bathed in the same cold dew my brow and hair,</p>
+<p>And sate as thus upon that slope of lawn,</p>
+<p>Under the selfsame bough, and heard as there</p>
+<p>The birds, the fountains and the ocean hold</p>
+<p>Sweet talk in music through the enamoured air.” For the other side of Plato’s doctrine of reminiscence is the unlikeness and the difference between the visible things now seen and the intelligible realities of which they remind us. When Plato at the end of his Meno makes the distinction between knowledge and true opinion, instead of saying, as might be expected, that when a man thinks rightly without being able to explain the reasons for his belief, he is remembering what he has learnt before but not remembering it all, he says that reminiscence is only of knowledge, not of right opinion. We recollect the cause, and it is ‘‘ the tie of cause” which transforms right opinion into knowledge. The Phedo emphasizes this distinction between the visible and the intelligible. The passage there (pp. 83-87) on the doctrine of reminiscence is much more explicit than that in the Meno. Socrates first observes that recollection always involves noticing ‘whether the reminding object in any way falls short in its resemblance to that which is recollected.” He then gives as his example the equal. We are reminded of the equal by stones and sticks and other things; but the equal is ‘‘something different beside all these.”” For equal stones and sticks sometimes appear unequal, but equality is never inequality. And he argues that in using the predicate “equal” of visible things, we are judging” them by a standard which cannot have been got from them, inasmuch as no visible things show more than an approximation to perfect equality. The notion of perfect equality itself, then, must be got elsewhere. We cannot get it without the senses, but ‘‘all the objects of the senses aim at real equality and fall short of it.” Therefore before we begin to experience anything we must have a knowledge of the real equality. The argument is not confined to equality. It holds of ‘the real beauty and the real goodness and justice and holiness, and all those things which in the process of asking and answering questions we seal with the title of ‘ the real’.””. Throughout the Phedo, as we have teen ee eee noticed, the argument asserts the kinship of the soul with these intelligible, changeless realities, the Platonic ideas. This kinship is the basis of Plato’s arguments for the immortality of the soul, but it also implies distinction between soul and body and distinction between the world of the senses and the world of thought. It is true that he often seems to describe apprehension of the ideas in terms borrowed from zsthetic experience. That was inevitable. For the apprehension of reality in philosophy, though immediate, is only reached at the end of a long process of reflection. No one who has not gone through such a process can have had experience of immediate intellectual apprehension, to such persons, therefore, Plato must describe it in forms of the only immediacy with which they are acquainted, that of zsthetic experience. Now the element of immediacy and intuition is so pre-eminent in art and so concealed in science, that when Plato asserts that all real knowledge is immediate, we easily think that he is saying that knowledge is to be found in art rather than in science. Nothing is further from his intention. It is true that he describes reality as vividly and immediately apprehended, but he is as eager to insist that we come to such immediate apprehension only by transcending the limitations of sense by the power of thought. Though the apprehension is immediate and its own evidence, it is reached in a definite way, which Plato is prepared to describe. This is intended in the expression “‘in the process of asking and answering questions’”’ of the passage quoted above. That means what Plato calls the logical process of dialectic. Perhaps the clearest account of the matter is given in a passage in the seventh letter. Plato is explaining in a spirit akin to his words in the Phedrus (p. 284) why his philosophy cannot be properly stated in words. He shows the defects of all our ways of representing reality. Names, examples and definitions are all defective and may all lead to error. That does not mean that we must acquiesce in the imperfection of thinking, but that we must test and examine all our thought by dialectic. If we do that, he says, after a long and difficult process of “rubbing our conceptions and perceptions together,”” suddenly insight and reason flash out, and we know reality as it is. The reality cannot be described, simply because our apprehension of it is immediate, but we can explain the necessary means towards that apprehension. Plato quarrels with art because in his view it emphasizes and attaches importance to just that sensible side of things, which thought must transcend, and so hinders the mind’s progress from sensible to intelligible reality, and also because the processes by which it reaches immediacy are not trustworthy and are as far as possible removed from those logical processes by which truth is attained. The tenth book of the Republic is mainly concerned with the first charge. In calling art imitation, Plato treats it as concerned with copying visible reality and that only. Some art is rightly liable to this charge, and the way in which some persons regard all art gives it added justification. At the beginning of the tenth book art is described as dangerous without the antidote of a right understanding of its function. As in the Jon, Plato is attacking art which claims to be a short cut to the knowledge possessed by science. In so far as the truth of art is taken to consist in the faithfulness of its representation of the sensible objects to which it refers, these criticisms are just. They seem one-sided because there is no examination of the claim which the artist would certainly make, namely, that art is not concerned with imitating the sensible, but, through the medium of the sensible, represents the eternal realities with which philosophy is concerned.</p>
+<p>Plato, in so far as he is explicit on the subject, declares that the eternal realities are to be apprehended in one way only, by hard thinking, yet in what he says of beauty there are undoubtedly suggestions of some such theory of the function of art as the artist might put forward. For that we must turn to the Phedrus, remembering only that his attack on the deceptive nature of art is never an attack on beauty; throughout the criticism of Book X he never speaks of beauty at all.</p>
+<p>The myth in the Phedrus is the second of two speeches on love. In the first speech Socrates attacks love in the name of reason and self-control. The second is a solemn recantation of this blasphemy. Love may be madness, but madness may be divine. A myth based on the doctrine of reminiscence explains this. The souls before birth are borne to a place beyond the sky. ‘‘Real existence, colourless, formyess and intangible, visible only to the intelligence which sits at the helm of the soul, and with which the family of true science is concerned, has its abode in this region. The mind, then, of deity, as it is fed by intelligence and pure science, and the mind of every soul that is destined to receive its due inheritance, is delighted at seeing the essence to which it has been so long a stranger, and by the light of truth is fostered and made to thrive, until, by the revolution of the heavens, it is brought round again to the same point. And during the circuit it sees distinctly absolute justice and absolute temperance and absolute science; not such as they appear in creation, nor under the forms to which we nowa-days give the names of realities, but the justice, the temperance, the science, which exist in that which is real and 2y3/ essential being” (Phadrus, p. 257). The souls then sink to earth, forgetting much as they fall, but on earth they take their real rank from their memory of the vision: and Plato puts together in the first class ‘the philosopher or lover of wisdom, the lover of beauty, the votary of the Muses and of love.” Here we find that separation between art as the pursuit of beauty and art as imitation, which we have noticed. For the ‘‘poet or any one of those concerned with imitation’? ranks low down in the sixth class. Plato explains the power of beauty later in the myth. Beauty moves the soul which sees it on this earth to a remembrance of its vision and a desire after truth, because beauty alone of all realities, is the same here as in the region beyond the sky. ‘‘Now in the likenesses existing here of justice and s iseet ence: and all else which souls hold precious, there is Yno brightness; but through the medium of dull dim instruments, it is but seldom and with difficulty that people are enabled in meeting with the copies to recognize the character of the originals. But beauty not only shone brightly in our view when in the heavenly choir we followed in the band of Zeus, but when we came hither, we found her, through the medium of our clearest sense, gleaming far more clearly than them all. For sight is the keenest of the senses, though it fails of distinguishing wisdom. For terrible would be the passion inspired by wisdom or by any other of those beloved realities, if they exhibited to the eye of sense any such clear resemblance of themselves as is the image afforded by beauty. No, to beauty alone is the privilege given of being at once most conspicuous and most lovely.” ( 246-247 This passage, of course, occurs in a myth, where Plato does not suppose himself to speak with philosophical accuracy ; but it expresses a doctrine which is of the essence of Platonism. Philosophy for Plato is a passion. The apprehension of truth needs qualities which are not primarily intellectual, and especially a persistent belief and faith in realities which can only be apprehended after a long and diligent labour. Before we can reach the goal of knowledge, we need to believe in that which we have not yet apprehended, and that faith is given by the appreciation of beauty. If it is not ‘the substance of things hoped for,” it is “the evidence of things not seen.’’ So in Plato’s scheme of education in the Republic, Plato says that the young who before they are capable of understanding reason, are trained to love and welcome beautiful things and to hate Zs things, will ** recognize and welcome reason when it 5 WZ, comes, for one so trained is akin to reason.” Though the final apprehension of reality, which is knowledge, is the work of thought and philosophy, it is beauty which first stirs the soul to turn towards these changeless realities to which she is akin. Further consideration might lead us to argue that if such a part can be played by beauty, then we shall learn more of reality from a representation which is beautiful, than from one which is not; and might make us claim a place for art alongside with those sciences which, as Plato says, use sensible objects as models or copies of the intelligible realities. But Plato himself never held this view of art. The vision of beauty, according to him, makes us act and feel rightly towards those realities which thought alone 4 apprehends, but it does not make us see them. His own practice of poetry is in agreement with this theory. For the myths of Plato are poems, and he uses myth to describe what is inaccessible to thought, and is careful to say of his myths that while he cannot guarantee the details, he is sure that the attitude which the myth produces in its hearers is the right one. So Plato makes Socrates end the long argument on immortality in the Phedo with a myth, of which he says: ‘No sensible man would insist that all is exactly as I have related. But seeing that the soul is immortal, I think it is right that a man should venture to think that something of the kind is true of our souls and their mansions. The venture is a noble one; and a man should chant this tale to himself as a solemn incantation.” There is no room here to give an account of the great influence of Plato on English poetry. The Symposium and the Phedrus played a large part in it. But in considering the Platonism of Spenser and the metaphysical poets of the seventeenth century, we must remember that it came from Italy ; that they read Plato with the help of Marsilio Ficino, as he read him with the help of Plotinus. Platonism of the Renaissance was largely a counterblast to Aristotelianism, and exaggerated emphasis was given to the differences between Plato and his disciple, little attention paid to their great general agreement. The result was a Plato devoid of logical theory, whose central doctrines are expressed in his myths. It would be absurd to deny the name of Platonist to Plotinus or Ficino, or to the Cambridge Platonists. Plato was their inspiration ; but we shall understand the real Plato better, if, without denying the doctrines which they attribute to him, rather rejoicing in their power and inspiration, we remember that’ they must be understood in a sense compatible with Plato’s devotion to mathematics and logical inquiry and his conviction that knowledge, however immediate and infallible, was only to be attained by hard and patient thinking.</p>
+<p>A. D. Linpsay. Note.—The translation of the Ion in this volume is by Shelley, and was first published in 1840 in Essays, Letters from Abroad, Translations and Fragments, by Percy Bysshe Shelley, edited by Mrs. Shelley. The translation of the Meno is by Floyer Sydenham, first published in 1773. The translation of the Phedo is by Henry Cary, published in 1848, and the translation of the Phedrus by J. Wright, first published in 1848. That of the Symposium is by Michael Joyce, first published in 1935.</p>
+<p>BIBLIOGRAPHY Translations :—The Republic: H. Spens, 1763; Davies and Vaughan, 1852, 1858, 1866 ; B. Jowett, 1851, 3rd edition 1888, 1908; T. Taylor, with Introduction by T. Wratislaw, 1894 ; W. L. Bryan and C. L. Bryan, 1898; Translation by Sydenham and Taylor, revised by W. H. D. Rouse (Methuen’s Standard Library), 1906; A. D- Lindsay, 1907, 1908. Laws: A. E. Taylor, 1934. Symposium : by Percy Bysshe Shelley, in Cassell’s National Library (with other pieces), 1887; 1905; F. Sydenham (with Io, Hippias, Alcibiades and Philebus, also separately), 1759-80 ; Birrell and Leslie, 1924; Michael Joyce, 1935- Meno: by R. W. Mackay, 1869; From the text of Baiter and Orelli (Oxford trans. of classics), 1880; with Apology and Crito, St. George Stock and C. A. Marcon, 1887. Phedo: by Theobald, 1713; Mme. Dacier (New York), 18333 C. S. Stanford, 1873; E. M. Cope, 1875 5 with one or more other works : 1675 ; 1730 (?)3 by T. Taylor, 1793; C- S. Stanford, 1835; with Introduction by W. W. Goodwin (parts only), 1879, 1887.5 F. J. Church, i880, 1886; H. Cary, Bohn, 1888 ; Lubbock’s Hundred Books, 34, 1892 ; Cassell’s National Library, 1888; reprint from w. Whewell, 1892 ; P. Duncan, 1928 ; W. Jowett, 1930. Pheedrus: T, Taylor, 1792; J. Wright, with Lysis and Protagoras, 1848, 1888. Works: Floyer Sydenham, 1759, 1776; T. Taylor and Sydenham, 1804; H. Cary and H. Davis, 1848-52 (Bobn), 19095 W. Whewell (Dialogues), 3 vols., 1859-61; B. Jowett, The Dialogues of Plato, 1871, 1875, 1892; H. M. Fowler, 1914.</p>
+<p>CONTENTS</p>
+<p>Ion . : 5 ‘ : x</p>
+<p><em>Scan pages 8–20 of the <a href="https://www.indianculture.gov.in/rare-books/title=Five_Dialogues/nid=2672171">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p9-1">
+<p>and the Phedrus as the achievements of the real Plato, the poet, won before the supposed coldness of old age had extinguished the glow of inspiration in him; those who rejoice in&#160;<a class="footnote-backref" href="#fnref:p9-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="five-dialogues.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: FIVE DIALOGUES">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+FIVE DIALOGUES
+</div>
+</div>
+</a>
+<a href="plato.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. PLATO">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. PLATO
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
