@@ -1,0 +1,641 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-2546048-text/introduction.html">
+<link rel="prev" href="version-of-the-exordium.html">
+<link rel="next" href="book-i-statement-of-the-commendable-in-morals.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a672fd51ab"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Practical Philosophy of the Muhammadan People (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="practical-philosophy-of-the-muhammadan-people.html" class="md-nav__link">
+<span class="md-ellipsis">
+PRACTICAL PHILOSOPHY OF THE MUHAMMADAN PEOPLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-notice-of-the-nature-origin-and-uses-of-the-following.html" class="md-nav__link">
+<span class="md-ellipsis">
+SOME NOTICE OF THE NATURE, ORIGIN, AND USES OF THE FOLLOWING TREATISE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="version-of-the-exordium.html" class="md-nav__link">
+<span class="md-ellipsis">
+VERSION OF THE EXORDIUM
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="book-i-statement-of-the-commendable-in-morals.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BOOK I. STATEMENT OF THE COMMENDABLE IN MORALS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-on-our-requiring-a-home.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. BOOK II. ON OUR REQUIRING A HOME
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CONCLUSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="addenda-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDENDA, &c.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>Gop saith, The heavens, the earth, and all that is between them, we created not in sport ;—and again he saith, Then think ye we have created ye in jest, and that ye are not to return to us? From the light thrown by these two important passages on each other, it is clearly evident to the.eye of investigation, that all the particles of being, all the essences of this existent world, which have been wooed and won from infinite nothing to the consummation of sensible presence, and ushered into the state of being in all the glitter of God’s own baptism, (and who is better to baptize us than God, whose servitors we are?) have each and all (agreeably to the text, I gave every thing its nature, and direction moreover,) an end as regards others, and an interest as regards themselves, which may be considered as their respective fruit. For the act of absolute goodness, and all justifiable acts, though not perhaps resting upon any design, are yet never void of influences, advantages, ends, fruits: both which propositions are established in the science of divinity* by proofs of definite nature and arguments of wide application.</p>
+<p>Now the proper end of man,” who is the abstract of all things, the model of models, and the quintessence of the world, is the vice-regence of God, as is clear from the text, Verily I am about to place @ vice-regent upon the earth; and again, He it is who placed ye as vice-regents upon earth; and that noble passage, We offered our trust to the heavens, the earth, and the mountains ; but they were loth to undertake it, and sought to be excused: man undertook it, and now hath he become ignorant and unjust, This trust if we impute to man’s reason or exertions, (as we find in the received commentaries,) let<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">1</a></sup><sup id="fnref:p80-2"><a class="footnote-ref" href="#fn:p80-2">2</a></sup> it be considered, as to the first, that both genii”’ and angels partake in reason with mankind; and as to the second, that the genii may vie with men in labour likewise: so that this undertaking would not be peculiar to mankind; whereas from the tenour of the passage we perceive such peculiarity to be intended. We must impute it then to its connexion™ with the vice-regence of God, the difficulties of which none but weak man was fitted to support</p>
+<p>“« The love of life my heart could never prove,</p>
+<p>Till farther burden’d with the life of love;</p>
+<p>That faith which yonder heavens declined to bear,</p>
+<p>Fell to the portion of an idiot’s care.” Now man’s title to the office of this vice-regence lies in his entire capacity for supporting contrary qualities, in such wise as to represent the contrary”<sup id="fnref:p81-1"><a class="footnote-ref" href="#fn:p81-1">3</a></sup><sup id="fnref:p81-2"><a class="footnote-ref" href="#fn:p81-2">4</a></sup><sup id="fnref:p81-3"><a class="footnote-ref" href="#fn:p81-3">5</a></sup> designations of God, and embody the twofold structure of this figural and intellectual world. As to the angels, although on the side of spirituality and its concomitants, the intuitions of knowledge, and all to which these lead, they are physically susceptible of the delights of reason; yet on the side of coporeality and solidity of substance they are entirely unprovided.° The heavenly orbs again, although according to the principles of philosophy they possess a reasonable mind," still the virtues of materialism of the Deity, at least the subsistence of matter by and in him; which indeed is a leading point in their pantheism.<sup id="fnref:p82-1"><a class="footnote-ref" href="#fn:p82-1">6</a></sup><sup id="fnref:p82-2"><a class="footnote-ref" href="#fn:p82-2">7</a></sup> such their minds are constitutional and innate, and their bodies exempt from conflicting conditions and differing propensities; so that they enjoy not that fluctuating movement through various steps and in divergent directions, that circum-lation®? through all the limits of imperfection, that shifting with the revolution of all things, so as to master the whole mass of reality in all its ramifications, which forms the essential peculiarity of human nature. In the outset of existence, advancing from the state of concretion to the stage of growth, and from growth to the state of animation,® it passes on to consummation in the rank of humanity. Here, when graced with equability of temperament and the due adjustment of bodily and spiritual powers, he becomes derivatively ; some from the moon, some from the sun, and some from the other planets,” &amp;c. With all the attention they had just then paid to phenomena, the Muslims could not venture to depart from the theories of their masters; unless it was to aggravate the importance of judicial astrology, to which in common with the Europeans of the same age they were much devoted.<sup id="fnref:p83-1"><a class="footnote-ref" href="#fn:p83-1">8</a></sup> like to the celestial orbs as touching both spirit and body; for to be intermediate between opposites is to be void of them. In the course of such his purification, his mind becomes figured with the pictures of past and coming events in their fragmentary aspects, even as are the spirits of the orbs: and this either from insight exercised into the world of patterns (for this world, in the opinion of the chief philosophers, may be perceived as well as conceived), or else from a retroversion of these pure pictures or. ideas continually thrown off by the reasonable soul to illuminate the conception ; after the fashion (as many philosophers think) of man’s bodily make, which rests on a principle of detrusion and propensity to revert. Advancing from this stage he practises a mental negation of all being but God’s—gains admittance to the transcendent rank of seeing unity*® and nothing else—and is<sup id="fnref:p84-1"><a class="footnote-ref" href="#fn:p84-1">9</a></sup> classed with the angels of the presence, nay, in a higher order even than they; and this withal, not confined or limited to a single spot, but empowered to pitch his tent and carry on his inquiries in any quarter he may choose.</p>
+<p>‘« My heart pursues it, lead where'er it may,</p>
+<p>Where the deer wanders or the beadsmen pray</p>
+<p>Too poor to satisfy my Maker’s claim,</p>
+<p>I walk in bondage,” and renounce my name.” And hence the fathers of our Catholic®* persuasion, whose powers were equal to any discussion, are unanimous in determining that the best of men are superior to the best of angels<sup id="fnref:p85-1"><a class="footnote-ref" href="#fn:p85-1">10</a></sup><sup id="fnref:p85-2"><a class="footnote-ref" href="#fn:p85-2">11</a></sup></p>
+<p>“ Tf thou art good enough to be a man,</p>
+<p>Thou ’rt too good for an angel; Adam's race</p>
+<p>Of whiten’d dust are shrines that angels worship.” *</p>
+<p>As to ordinary men compared with. ordinary angels, they give it the other way ; as we find in the most popular treatises, though some have pronounced differently. At any rate, that the best of angels are superior to ordinary men, is not to be questioned. There is a saying of his reverence Aly the accepted (who may be considered as a gate in the city of knowledge, and a gate to which the aspirants after certainty should particularly resortblessings and peace be with him!) that the Almighty had given to angels reason without desire and anger; to brutes desire and anger without reason; and to mankind gave both: so that if a man make desire and anger subject and obedient to reason, so as to reconcile them with reasoning perfection, he will rank above the angels: for into their perfection no inclination enters—nay, no choice; while men*® attain to it in spite of difficulties, and at the expense of labour and exertion. But if he allows his reason to be vanquished by desire and anger, he degrades himself beneath the brutes: for these in their failings are excused by the absence of an intellect to restrain them ; which excuse men have not.</p>
+<p>“« Adam’s race are thrifty gleaning</p>
+<p>Brute and angel join to leaven;</p>
+<p>Less than brute if earthward leaning,</p>
+<p>More than angel if toward heaven,” That contradiction which philosophers have acknowledged in the preference of men to angels, the. author of Siify*’ idioms has shown us how to re-<sup id="fnref:p87-1"><a class="footnote-ref" href="#fn:p87-1">12</a></sup><sup id="fnref:p87-2"><a class="footnote-ref" href="#fn:p87-2">13</a></sup> ‘move by adopting a middle course in this wise. Eminence differs from perfection ; being determined by proximity on the chain of being to the common source—by the prevalence of spirituality and the purity attending it; whereas perfection depends on mastery. Although, therefore, being less subject to interpositions and more governed by severalty, the angel may be the more eminent being, man, by reason of his mastery and comprehensiveness, is the more excellent and perfect one. Thus, on bringing together the opinions on both sides, opposition is turned into harmony, and difference removed; Grace is from the Most High.</p>
+<p>Now for men to realize this vice-regency, two things are necessary. 1. Mature wisdom, which is a term for perfection in knowledge. 2. Eminent ability, which is a term for perfection in practice. This position, however, is good only in case of their defining wisdom to be simply acquaintance with the condition of things; the nature of action taking it out of the class of things wherewith wisdom is concerned. In case of their defining it. to be the arrival of the soul at the utmost perfection attainable by it in the direction both of knowledge and practice, there would be no occasion for the last term. The vice-regence would then be accomplished by wisdom only,*? inasmuch as practice is included in it; which second definition is indeed the preferable one, because more agreeable to the original meaning: for wisdom, in its philological sense, would reside in the use of right language and right acts, That text likewise, Whoso gaineth wisdom, verily he gaineth great things, is more consonant to this latter explanation. Then, under the first definition, such expressions as, Verily thou art the knower and the wise, would belong to the class of largesse in consecutive terms: now surely it were better to take the collocation for an expansion rather than a repetition of the sense. That eulogy, too, which ancient philosophers used in respect of phi-<sup id="fnref:p89-1"><a class="footnote-ref" href="#fn:p89-1">14</a></sup><sup id="fnref:p89-2"><a class="footnote-ref" href="#fn:p89-2">15</a></sup> losophy, that, as far as might be, it was an imitation of God, comes likewise under the second meaning: for a complete imitation can only be effected by adopting all the properties of the divine nature; whereas it is clear that man by mere knowledge without practice** reaches not the height of that perfection: indeed we are told as much by that prophetical tradition, Knowledge without practice is a burden, and practice without knowledge a mischief. His holiness, the refuge of revelation,** prays God to save him from knowledge<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">16</a></sup><sup id="fnref:p90-2"><a class="footnote-ref" href="#fn:p90-2">17</a></sup><sup id="fnref:p90-3"><a class="footnote-ref" href="#fn:p90-3">18</a></sup><sup id="fnref:p90-4"><a class="footnote-ref" href="#fn:p90-4">19</a></sup> without practice when he says, Deliver me, O God, from knowledge that availeth not. Moreover, the meaning of that knowledge referred to in this interpretation of wisdom, is not the mastery of universal and received propositions, but an ascertainment of the ends of wisdom; whether acquired by experience and demonstration, as with the observative school, whom we call men of science, or by means of purifying and perfecting self, as practised by the school of self-denial,** whom we call men of attainment and merit. Both these classes are equally entitled to the appellation of wise; or rather the latter is the most eminent and exalted class; inasmuch as their advance on the steps of perfection is entirely due to divine favour—a graduation in that highest of schools, We made him learned, in learning from ourself, that approaches nearest to the inheritance of the Prophets, who embody the purity of all creation. In the latter path the thorns of doubt and the pitfalls of suspicion are less plentifully scattered; yet do both reunite in the termination at which they arrive, neither can any discrepance prevail between the professors of the two.<sup id="fnref:p91-1"><a class="footnote-ref" href="#fn:p91-1">20</a></sup> . Thus we are told that when Abi Saifd Abulkhair“ and Abi Aly Seena, (one the most accomplished mystic of his age, and the other the greatest of modern philosophers,) were thrown into each other’s society, after separating, one said, ‘‘ All that he sees I know,’’—and the other said, “ All that he knows I see.” The merits of this school, indeed, have never been questioned by any philosopher, but affirmed of all. Thus Aristotle says :** ‘“ These universal assertions are as it were the ladder leading to a desired height; whoso wishes to master them (by demonstration) must first acquire another nature.” The divine Plato, too, declared that he held a<sup id="fnref:p92-1"><a class="footnote-ref" href="#fn:p92-1">21</a></sup><sup id="fnref:p92-2"><a class="footnote-ref" href="#fn:p92-2">22</a></sup> thousand propositions which he could not prove. Shaikh Abi Seeni says, in his Makamat ool “Arifina®® (words to the wise), ‘“‘ He that wishes to know them must first graduate for entrance into the school of perception without presence—the school that arrives’ at the fountain head without being directed to its traces.” That sage divine Shahab odin Maktil,*! who revived the canons of the old philosophers, tells us in his Tulwihat (inscriptions) —‘ In the vacancy of delight (for so in the idiom of that school they name abstraction ™) I beheld Aristotle, and proposed to him several niceties in the investigation of perception, which is among the most abstruse questions of philosophy. After which he fell to extolling his master Plato, and went great lengths in his praise: I inquired whether any of us moderns had reached as high a rank. He answered, No, nor to a seventy thousandth part of his excellence. Thereupon I cited sundry philosophers of Islam, to none of whom he paid any attention, till I<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">23</a></sup><sup id="fnref:p93-2"><a class="footnote-ref" href="#fn:p93-2">24</a></sup> came to notice some of the school who look beneath the veil,** such as Janid of Baghdad, Abi Jazid Bistami, and Sahal bin Abdalla Tiistery. These, he said, are entitled to the name of philosophers, it is true—yet is this a course beset with sundry dangers and difficulties innumerable. Exposed to all the chances of infatuation, and the abysms of passion, the wayfarer is led astray, by nugatory inquiries and false suppositions, over all the wilderness of investigation ; and worst of all, when at some slight showing, like the mirage of the sandy desert which the thirsty man takes for water, he wanders from his path, nor ever gives up pursuit, till, when he has gone he finds not any thing, and, when acquainted with its emptiness, disappointment and<sup id="fnref:p94-1"><a class="footnote-ref" href="#fn:p94-1">25</a></sup><sup id="fnref:p94-2"><a class="footnote-ref" href="#fn:p94-2">26</a></sup> Many a guide will enter the desert in noon-day heat, but few are they who can ensure arrival ; and then a preceptor of this school (by which we are to understand one possessed of perfection and willing to impart it) is rarely to be met with; and the recognition of such a one (supposing him to exist) matter of debate and difficulty ; for the human perfections are only to be recognised by one who is himself possessed of them, just as the value of jewels is known only to a dealer in them.</p>
+<p>“ The phcenix’ triumph and the lapwing’s grief</p>
+<p>None can expound but he that knows their language.” The generality of men, led astray by fictitious form and unsubstantial exterior,</p>
+<p>“ Will risk a jewel, like the merest toy,</p>
+<p>And buy for sterling gold some base alloy.” At times, too, it will happen that one is deceived at the very outset by some specious but spurious object, and wastes his life in the service of what is worthless with the idea of its perfection, to the utter ruin of his character and fortune: God deliver us from inadvertence and delusion! Hence it was a practice with the early theorists to hold disputations with followers of the experimental road—a course essential in the pursuit of self-purification ; for, if entirely denuded of regular knowledge, the votary can never be secure from the opposite pitfalls of excess and deficiency, and can hardly avoid offences against reason and religion. In his ignorance, perchance, of the limits of equipoise, he may undertake too rigid an austerity, and so occasion the ruin of his constitution and the defeat of his capacity. Hence that declaration of his highness the director of both worlds * along the path of rectitude,—Never would God take the ignorant for his servant ; and again, There are two that I cannot support—the fool in his devotions, and the intelligent in his impieties.</p>
+<p>Since it appears, then, that the accomplishment of the vice-regence (which is the end of man’s creation) is connected and bound up with knowledge and practice, that science which proposes to ascertain the rules of conduct whereby this grand advantage is to be attained, may be considered the most important and most beneficial of any. Now this is practical wisdom, which philosophers have termed<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">27</a></sup><sup id="fnref:p96-2"><a class="footnote-ref" href="#fn:p96-2">28</a></sup> therapeutics of the mind ;® because, by the knowledge this gives us, we are able to maintain the equipoise in man’s perfected mind; which answers to the maintenance of health in his body.. And similarly, we are able to restore reasonable souls to their equipoise, in analogy with the removal of disease from their bodies. For bad qualities are diseases of the mind.</p>
+<p>On this topic the particulars to be adduced are these. The eminence of any science lies either in the dignity of its subject, or in the importance of its object and the advantages derivable therefrom, or in closeness of demonstration and argument: in all three of which reasons this science is distinguished by peculiar properties. Its subject is no other than the reasonable soul of man—seeing that it is from this (under the guidance of reflection and will) that actions do entirely originate, whether good and praiseworthy, or vicious and culpable. Now, the<sup id="fnref:p97-1"><a class="footnote-ref" href="#fn:p97-1">29</a></sup><sup id="fnref:p97-2"><a class="footnote-ref" href="#fn:p97-2">30</a></sup> eminence of man is clear from the tenour of the fore-going observations. Its end is to perfect this pearl of high order. And for advantage, what can be greater than that by means of which we elevate the human mind from the position of brute beasts, or lower than they, to a rank higher than the angels ? Hence certain of the eminent™ have termed it the philosopher’s stone ; for the vilest of existent things, as a bad man is, may by these means reach a station more exalted than any other conceivable production on which account it was that the ancient sages, whose wisdom had borrowed its lustre from the loop-hole of prophecy, directed the aspirant after excellence to commence with the science of moral culture ;** to proceed next to logic ;* next to mathe-<sup id="fnref:p98-1"><a class="footnote-ref" href="#fn:p98-1">31</a></sup> matics; next to physics; and lastly, to theology. Hakim Abi Aly Mashkovi,* however, would place mathematics before logic, which seems the preferable course; for by practising itself in the former, the mind becomes stored with distinctions; the faculties of constancy and firmness are established ; and its rule is always to distinguish between cavilling and investigation—between close reasoning and cross reasoning; for the contrary of all which habits those are for the most part noted who apply themselves to logic. without studying in some department of mathematics ; taking noise and wrangling for proficiency, and thinking refutation accomplished by the instancing of a doubt. This will explain the inscription placed by Plato over the door of his house: “‘whoso knows not the khuitarat® (geometry), let him not enter here.”’ On the precedence of moral culture, however, to all the other sciences, the acknowledgment is general and the agreement entire.<sup id="fnref:p99-1"><a class="footnote-ref" href="#fn:p99-1">32</a></sup><sup id="fnref:p99-2"><a class="footnote-ref" href="#fn:p99-2">33</a></sup></p>
+<p>It was a saying with the physician Hippocrates— “ An unsound body, the more you nourish it, the more it increases in ailment:” which may be significative of a similar predicament in the mind; which, when not purified from vicious dispositions, experiences an augmentation of depravity by acquiring the truths of science ; for it finds itself therein supplied with the material of pride and haughtiness, and empowered to carp at the good, and call the highest authorities in question — Whereas the reason of so many students stopping short at the various stages of recusancy, secession, depravity, and ruin, is entirely this, that they do not act upon the proverb,—Enter the house by the doors thereof :—they do not exert themselves in the outset on the culture of the morals; but, having heard that knowledge delivers men from the bond of conformity, and exalts them to the dignity of investigation, and not knowing the proper meaning of the assertion, they entertain the absurd notion, that knowledge is to release them from the bonds of the institute, and absolve them from the established canons of the church. With this, not rising to any deliberate estimate, but actuated entirely by the calls of passion and propensities of nature, they divest themselves of the shackles of the institute, which, to the sincere wayfarers of improvement, are ornaments rather than bonds—turn like brute beasts with unblushing cheek to drink and pasture—and, like the ravenous ones, bite with tongues more sharp than teeth at the reputation of their coevals, and the honor of their masters and predecessorsmen who are no less than the parents of their minds, and whose exertions must ever be gratefully acknowledged by the feelings of all genuine aspirants after perfection. Their next step is to renounce their belief in the miracles,“ which is itself (as we are informed by the text—Stupidity is closer to deliverance, than intellect which innovates,) one method of salvation; and not having arrived at any certain conclusion, like him whom demons have deluded, they remain in perplexity upon the earth, fluctuating in the midst of it, and belonging neither to these nor those. Of them it comes (among other ill consequences) that wisdom—the wine of paradise—the well-spring of the waters of life—held up as it is in so many passages of Scripture, and Sunnah, as entitled to our reverence and our gratitude—is exposed, through the vile nature of these triflers, (who may be described as bringing all honor into dishonor,) to<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">34</a></sup> the reprobation™ of its contemporaries: God deliver us and all the faithful from recusancy, and all other lapses in thought, word, and act: Power is not, nor strength, but in God; nor victory, except favour is displayed from God.</p>
+<p>A certain difficulty there is which may chance to overspread the mental vision, and prevent us from discerning the Hiri-like loveliness and angelic character of truths like these. This difficulty then it seems proper to examine, and endeavour its removal. It may thus be stated: the benefits of this art are then only to be realized when dispositions can be changed or altered—an hypothesis whichis far from self-evident ; its contrary being indeed more open to supposition; and from some expressions in the vehicles® of truth (as where the Prophet says —If ye hear that a mountain has changed its place, believe it: but if ye hear that a man has changed his disposition, believe it not; and again—He shall<sup id="fnref:p102-1"><a class="footnote-ref" href="#fn:p102-1">35</a></sup><sup id="fnref:p102-2"><a class="footnote-ref" href="#fn:p102-2">36</a></sup> assuredly return to that for which he was created)— it follows by extension of the sense that change of disposition is altogether impossible. According, too, to the principles of science, disposition follows temperament, and temperament we know is incapable of alteration; or if any one taking the opposite side should assert alteration of temperament on account of the contrariety of temperament observable in a single individual during every year, nay, every instant, it may be replied, every one has a latitude of temperament intermediary between a determinate point of excess and a determinate point of deficiency; and that in every one of the four humours. Now if a disposition enters into all the degrees of temperamental latitude, so that its cessation would necessitate that of the person’s identity, (without which existence would be impossible,’) such a disposition undoubtedly it were wrong to attempt altering.</p>
+<p>*“No washing can whiten the A®thiop’s skin.””<sup id="fnref:p103-1"><a class="footnote-ref" href="#fn:p103-1">37</a></sup><sup id="fnref:p103-2"><a class="footnote-ref" href="#fn:p103-2">38</a></sup> Thus, among the sayings of the Prophet, we find the following: Men have their metal like the metal of gold and silver :” those of you who were the worthy ones in the state of ignorance, will be the worthy ones in the state of faith, as soon as they embrace it. Hence we are to conclude that the root of virtue is purity of substance and excellence of physical material ; and that to endeavour after perfection, in spite of a coarse and mean original of nature, were like seeking to furbish glass into a ruby or emerald, or to polish iron into silver or gold, which of course is absurd.<sup id="fnref:p104-1"><a class="footnote-ref" href="#fn:p104-1">39</a></sup><sup id="fnref:p104-2"><a class="footnote-ref" href="#fn:p104-2">40</a></sup><sup id="fnref:p104-3"><a class="footnote-ref" href="#fn:p104-3">41</a></sup></p>
+<p>Such is the statement of the difficulty in its fullest aspect. To remove it, we must premise that a disposition is a mental attribute, occasioning facility in some certain act, without necessity for thought or reflection. An attribute is a quality that is rooted in the mind: as we know in inductive science a condition, if quick to alter, is called state ; if slow to alter, attribute. Now the cause of this disposition existing in the mind may be either of two: 1. Character*—where, from original make, a person’s temperament is such that the aptitude for a particular quality is greater than for others ; so that he is possessed by that quality on the slightest occasion,—as in the dry-hot for anger,”—in the moist-<sup id="fnref:p105-1"><a class="footnote-ref" href="#fn:p105-1">42</a></sup><sup id="fnref:p105-2"><a class="footnote-ref" href="#fn:p105-2">43</a></sup> hot for desire,—in the moist-cold for forgetfulness, — in the dry-cold for stupidity, and so on, as explained in treatises of philosophy and medicine.—2. Habit when in the outset having willed to accomplish any act, it repeat and practise the same till it is worn and used to the operation; so that the act is performed with ease in the absence of reflection, and, in short, becomes a disposition.”</p>
+<p>Some think that all the dispositions are characteristic, that is, are constituents of character, and incapable of change ; as we have explained in stating the difficulty. Others are of opinion, that some dispositions are constituent of character, and incapable of change ; and others, adscititious and changeable. Others again think that no disposition is either characteristic or contrary to character, but that the mind has absolute power over its own constitution, and that, in both the opposite directions ; whether with ease, which is when it is agreeable to tempera-<sup id="fnref:p106-1"><a class="footnote-ref" href="#fn:p106-1">44</a></sup><sup id="fnref:p106-2"><a class="footnote-ref" href="#fn:p106-2">45</a></sup> ment; or with difficulty, which is when it controverts temperament. Others again hold that in their original constitution men are linked with good ; acquiring evil qualities and becoming wicked only by the gratification of their desires and the prosecution of gain. This opinion also was reversed by that of an ancient school,””? who maintained that men, in their original constitution, were formed of an imperfect character—the soul in its own essence being of light mixed with darkness ; so that evil is implanted in its elementary material, and good it only admits by the intervention of instruction and discipline; and this, provided the evil portion be not in excess, and the dark prevail not over the light element. Galen’s opinion is, that some by character are good men, and some by character bad men, and some. capable of both ; which opinion of his own he thus demonstrates. If all human individuals were physically good, and evil be only an accident, still, that evil which is in them they must necessarily derive either from themselves or from others. In the first case, there must be in them some power necessitating evil; that is, they are not good in original character ; for this would be contradictory: or if there were in them both a power to good and a power to<sup id="fnref:p107-1"><a class="footnote-ref" href="#fn:p107-1">46</a></sup> evil predominating over it, the same repugnance follows to the proposition. In the second case, that of evil being derived from others, the same contradiction follows ; for those others must be physically bad: man therefore cannot be entirely good. Precisely the same argument he applies to disprove the proposition of their being all bad; and after mastering these two points, he goes on to say—With ocular demonstration, I can perceive that the character of some men compels them to good, nor can they in any way depart therefrom ; and these are few; and the character of others compels them to evil, neither can they in any way admit the good; and these are many: the remainder are intermediaries ; good in the society of the good, and bad in the company of the bad. Such is the demonstration of Galen, as adduced in the Akhlik-i-Nasiry *“—the subtlety of which, however, will not escape an in-<sup id="fnref:p108-1"><a class="footnote-ref" href="#fn:p108-1">47</a></sup> telligent mind. For, according to the principles of his philosophy,’? no determinate origin can be assigned to human individuals: in which case the incidence of evil in every individual instance might be from others, and so on, till its primary origin is never. fixed upon any individual who is to be considered bad in his own nature: for the connexion of causes is maintained unbroken; and this not supposititious, but actually in operation. And so of the second ‘division, where the incidence of good might be accounted for in the same manner. It has been suggested as probable by Shaikh Abi Seend in his Shafa,” that in consequence of elementary convulsions® occurring at the great cycles,® or of collapse, or something approaching to collapse, of the zones,® (supposing it to occur), or of intersub-<sup id="fnref:p109-1"><a class="footnote-ref" href="#fn:p109-1">48</a></sup><sup id="fnref:p109-2"><a class="footnote-ref" href="#fn:p109-2">49</a></sup><sup id="fnref:p109-3"><a class="footnote-ref" href="#fn:p109-3">50</a></sup> stitution of the heights and depths, &amp;c. &amp;c.,% those parts of the earth which admit of being populated and inhabited by living creatures (that is, the parts contiguous to the equator,)® may remain till a determinate juncture overwhelmed by sea, and the earth consist only of parts so swallowed, and an expanse unfit for habitation by reason of excessive obliquity ;*° and in such case animals and vegetables may be destroyed, and may afterwards originate by spontaneous production,” and not by generation. For<sup id="fnref:p110-1"><a class="footnote-ref" href="#fn:p110-1">51</a></sup><sup id="fnref:p110-2"><a class="footnote-ref" href="#fn:p110-2">52</a></sup> there is nothing to discredit the possibility of these species being spontaneously produced; since in many other species it is matter of ocular demonstration, that they do originate as well spontaneously as by generation ; as certain worms that are producible from human hair*—scorpions from exhalations—field-mice and sundry herbs from mouldfrogs from rain, &amp;e. Neither does it follow that because of others the spontaneous production does not take place during long intervals, that it- should not take place at all; for it may depend upon a determinate juncture occurring only after such intervals. The probability is, indeed, that universal epochs of this nature do occur to the world, and that the great resurrection is such an one. Nay, as succession and generation are dependent on voluntary acts, such as coition, and not on irresistible of terrestrial affairs. In the legends of Prometheus and Cecrops, in Lucretius, Virgil's Georgics, and Ovid's description of the Nile’s retirement, we find the same idea; which was worked out by the later Platonists into something like the Hindu Cosmogony, from which their master may have derived it,—not Avicenna, in whose age Hinduism was especially abominated by the Muslims. He took it doubtless from the ancient philosophy : the only wonder is, that he took it at all, the theory being considered impious when propounded by the French republicans in the nineteenth century. Ghazily (eleventh century) had good reason to reproach him with having been more an academician than a Muhammedan. It is said that hair confined in running water becomes vitalized.. tendencies, man must necessarily be provided with a capacity for spontaneous production to prevent the possibility of interruption to the species; for it is not absolutely certain that every individual will leave issue, nor therefore that any will. He then goes on to say, if any one will reflect on the principles of arts and sciences, he will perceive that they are all innovations ascribable to the reflection of a particular person ; the proof of their novelty being in this, that they are all in daily process of improvement; which quality of theirs he urges in proof of the human race recommencing after succession by generation has been interrupted. For many of the sciences are of such sort as could only be originated by peculiarly favoured persons, or by divine suggestion, exceeding the established bounds. The person that invented them, therefore, must clearly have been independent of them in his own behoof, and must have originated such inventions for the sake of others his fellow-creatures.®® So far our Shaikh ;—<sup id="fnref:p112-1"><a class="footnote-ref" href="#fn:p112-1">53</a></sup> and in this view, the argument of Galen is deserving of consideration ; though, after all, signs of contradiction may be found in it, and ample scope for differing remains. ° The modern school of philosophers incline to the opinion, that no disposition is either characteristic or contrary to character; because, as there is no disposition but admits of alteration, and no disposition admitting of alteration can be characteristic, it follows that there can be no characteristic disposi-<sup id="fnref:p113-1"><a class="footnote-ref" href="#fn:p113-1">54</a></sup> demonstration, that men acquire virtues or vices according as they keep company with good or bad: as in forming the behaviour of children, particularly such as may be kidnapped and carried from place to place, it is clear that discipline has immense influence on them; and that, with greater or less ease, according to their ability, they take up the dispositions of those about them. Indeed, were dispositions incapable of change, the faculty of discrimination and reflection would be utterly useless; discipline and punishment would be criminal, and the laws of institute and ceremonial void. And then Aristotle’s opinion was,” that the bad, by instruction and discipline, may be rendered good. That nothing really characteristic admits of change is clear ; for it cannot be questioned that nothing can alter the character of fluid, so that on the removal of obstacles it tend not downwards; nor the character of fire from the opposite of this. The assertion is indeed absurd, and these illustrations are adduced to show its tendency..</p>
+<p>Such and so put is the argument in the Akhlaki-Nasiry, which, likewise, as any proficient in obser-., vative philosophy will perceive, is open to controversy. For as to that association which he cites, in congenial instances however certain it may be, from ocular evidence, that dispositions are altered, it is equally so that certain dispositions in other persons are entirely unalterable, and particularly in regard to the perfections of the observative faculty; such as induction, retention, facility of comprehension, and the like. We may see that some persons, however much they may labour after them, effect nothing whatever; which is the case with most students in our own time.” On the strength then of this argument only, how can we affirm that no disposition is characteristic, and all dispositions are capable of change? In short, to admit it invariably is out of the question; and to<sup id="fnref:p115-1"><a class="footnote-ref" href="#fn:p115-1">55</a></sup> admit it partially would be of little use; and then what they allege as to the absurdity of the opposite inference, and the adduction of instances to show it —with respect to the discriminative faculty being contravened and suspended, discipline and castigation being abandoned, and their nullification following the notion that no disposition admits of change, —all this is on a par with asserting that the science of medicine is nugatory, if every ailment admit not of cure: that the assertion is nugatory, there can be no doubt.</p>
+<p>On the whole we may conclude, as Aristotle long, ago affirmed, that the bad may become good by discipline and correction: and although this influence be not a paramount one, yet by repetition of the means some effect must follow on the object; and if the evil in them be not altogether extinguished, it will at least be diminished. We find then, that in order to establish the advantages of this science, it is not necessary to assert that all dispositions are capable of change; it is sufficient if there be any yielding of disposition generally among mankind: just as in the science of medicine, any refusal to yield, if it occur, must be in rare dispositions and rare instances. And similarly the benefit of this science to mankind in general is evident from its tendency to diminish the amount of evil. In no wise then does it involve any supercession of the bas penalties and restraints of the institute ; because the inutility of remedy to one ailment or one person is no opprobrium to the science of medicine at large. If they say that on this showing there is no ground for troubling every person for the alteration of every culpable disposition, since possibly the particular disposition in the particular person may be incapable of change, I answer that, till the refusal to admit alteration be ascertained, it is the dictate of reason and religion to endeavour its alteration. In fact, we are told as much in the words, symbolic of truth, of the Prince of Men,* when he says,— Strive ye; for every one may attain to that for which he was constituted.</p>
+<p>That the reasoning of most writers in this science ‘ has been grounded on an assumption, must have been apparent in the course of this discussion. In another place this will be more clearly stated,*</p>
+<p>Meaning the inspired words of Muhammad : a short ejaculation or benedicite is omitted here and everywhere else where his name occurs. The Muslims never mention the name of any distinguished character without inserting a benedicite after it. In the version these are generally omitted. % That is, the vice-regence: see beginning of the Introduction, % The word in the original is the very converse—a concession; but this, by a technical use, they understand as coming from the antagonist, not from the party applying it; it is in fact equivalent to our petitio principii. % End of Sect. 1. Book i. together with an apology for the practice of such assumptions—always under reference to the will of Almighty God,” with whom rests all protection and all grace !​<sup id="fnref:p118-1"><a class="footnote-ref" href="#fn:p118-1">56</a></sup></p>
+<p><em>Scan pages 79–118 of the <a href="https://www.indianculture.gov.in/rare-books/title=Practical_Philosophy_of_the_Muhammadan_People:_.../nid=2546048">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p80-1">
+<p>Such appeals to the conclusions of other sciences are of constant occurrence throughout. See end of Introduction, note&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-2">
+<p>The first two texts are from the passages referred to in note 5; the third from chap. xxxiii. (Kurin.) The idea is characteristic of the Muslims and their religion—too daring throughout. The vice-regence was destined however for man in his purer state. After his fall, it could only be accomplished by a new adjustment of his circumstances and expectations, by subjecting him to the trials of life and the exactions of religion, In their ideas of natural corruption they go farther perhaps than the Christian Church; holding (as we shall see in Book iii.) that men are incapable of constituting society, unless this be arranged in the origin and supported in the process by divine favour.&#160;<a class="footnote-backref" href="#fnref:p80-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-1">
+<p>A powerful, passionate, and only half-reasoning order of creatures, more or less employed in modifying defective arrangements of matter. These fancies of the Arabs are sanctioned by the Kurfn, chaps. xxvii. xlvi. and lxxii., where some genii are said to have been converted by passages of the Kurfn which they accidentally overheard.&#160;<a class="footnote-backref" href="#fnref:p81-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-2">
+<p>See note 4. In order, that is, to accomplish the vice-regence.&#160;<a class="footnote-backref" href="#fnref:p81-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-3">
+<p>In the Exordium to Sect. 5. Book i. an instance is given, “He is the first and the last, the manifest and the hidden.” In Plato’s Parmenides the idea is worked out through every relation. The passage in the text contains their interpretation (from the Talmud). of the words of Genesis ii—‘ God created man after his own image.” This notion of theirs involves, if not the&#160;<a class="footnote-backref" href="#fnref:p81-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-1">
+<p>Contrary to the persuasion of the Christian Church; all Scripture passages implying the materiality of angels are resolved&#160;<a class="footnote-backref" href="#fnref:p82-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-2">
+<p>by the Muslims into illusion exercised on the witnesses. Milton however holds their dimensions reducible at will (Pandemonium), which notion, as well as the passage ‘millions unseen,” &amp;c. agrees very well with a verse of the Kurin, where we are told that, ‘there is no span in air or «ther unoccupied by a worshipping spirit.” Two angels, one to tempt and the other to support under temptation, attached to every man, (Kurdn c.1. and c. xiii. v. 13.) Two others were to raise them at the last day. 3} Inferred from continuity of motion and influence without perceptible external cause: this seems men’s earliest conclusion, and the origin of star-worship. Next comes the indefinite suspicion of some ratio of forces, (see Sect. 5, Book i.) though at the end of Sect. 2. Book iii. the motion is again said to be appetent: the opinions may indeed be held together. Plato (Anima Mundi), after resolving every thing into proportion, considers the orbs not only as vital, but the cause of vitality upon earth, dy ras Wuxds drippiras évdyaye, ras piv awd oehdvas, rdsde, &amp;c, “The spirits of which (creatures) she (nature) introduced&#160;<a class="footnote-backref" href="#fnref:p82-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-1">
+<p>Circu-lation has come to signify a voluntary rather than a passive movement, which is here essential. [Skt.] See two passages, middle Sect. 5. Book i. and Sect. 2. Book iii. ad fin. The words here used are carefully adapted to signify change either from previous states, or in the gradations of this one; hinting rather than affirming the transition they seem to have held. See the passage on Tenderness in Sect. 2 of Book i.&#160;<a class="footnote-backref" href="#fnref:p83-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-1">
+<p>Provided the opposites are states—not when they are faculties, still less when they are natures. Horace (‘‘ totus teres atque rotundus”) intends the same comparison. [Skt.] The first being the opinion of the speculative and the second of the experimental school—the first Platonic (Phidrus), though only developed by the later Platonists—the latter Aristotelian, — See Gillie’s Analysis, chap. ii. (on Imagination and Memory), with references.—Cf. Sect. 3. Book iii.</p>
+<p>[Skt.] This, the transcendental doctrine of Platonists as well as Pythagoreans, it was the object of Plato’s invaluable Parmenides to develope: take the conclusion—ty ei’ Zorw etre pi) forw, abrd re rat rdda, xal, &amp;e. &amp;e. ‘ According as one is or is not, itself and others, both to themselves and to each other, do all altogether exist or not exist, appear or not appear.”—Aristotle too says: “ The highest energy of intellect consists in contemplating the Divinity.” —Endemus 1. vii. c. ult.—(See Sect. 2. Book iii. ad fin.)&#160;<a class="footnote-backref" href="#fnref:p84-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-1">
+<p>An allusion to servitude for debt which all early communities seem to have held legitimate. Tacitus, Germ. xxiv. 5. Modified among the Jews, Exod. xxi. Levit. xxv. Deut. xv., and Egyptians, Genesis xlvii. 18—23. But then, as Tacitus observes, such slavery was very different from that of more advanced society. Muhammad discouraged the slavery of believers to each other, but it has always prevailed among his followers. In Turkey liberty may be publicly claimed, but the privilege is often waived,&#160;<a class="footnote-backref" href="#fnref:p85-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-2">
+<p>A tacit allusion to their sectarian denomination of Shiites, from a root signifying conformity in multitudes. Their opponents are the Sunnites, the former discrediting all representatives of Muhammad other than in the line of Aly; the second paying equal veneration to his predecessors and successors, and receiving for</p>
+<p>, i re authentic the Sunnah or digest of traditions compiled by them. The stronghold of Sunnetism was in Syria, where the Ummfyan caliphs: reigned to the prejudice of Aly’s line. The Turks, from their vicinity apparently to that quarter, adopted its persuasion. The prevailing feeling of the rest (far the majority) of Islam is, and always has been, to Shiitism. [Skt.] See note 5. After Adam's display of knowledge, the angels were commanded to fall down and worship him. All obey but Eblis, who is thereupon driven from heaven, and becomes the enemy of God and man. This old Arabic tradition is borne out by the opening to the book of Job: The author’s object in dwelling’ on these topics is to raise the reader's mind to the level of&#160;<a class="footnote-backref" href="#fnref:p85-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-1">
+<p>Not absolute perfection, but the nearest attainable approach to it, They very properly contemplate every thing that is in connexion with what it might be, and what it ought to be. See a passage in Sect. 4. Book i. on the real and virtual equipoise, from which it is clear enough that they do not hold the doctrine of perfectibility.;</p>
+<p>4. Sify: a term for the erotic and pantheistic school, borrowed apparently from the Greek copia. (See chap. ii. Book 11. ad fin.) Their idioms are taken from the expressions of earthly lovers ; these ranking next in vehemence of feeling to that with which they held themselves possessed. The Song of Solomon is&#160;<a class="footnote-backref" href="#fnref:p87-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-2">
+<p>a standard work with this school. Hence it is that books are-devoted (as that above) to developing, and of course limiting, the analogy. The author was Abdorazik of Kash, who wrote in the reign of Abi Saiiid, of the first Mogul dynasty: reign 1316- 1335.&#160;<a class="footnote-backref" href="#fnref:p87-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-1">
+<p>The paramount and universal virtue is here denominated Wisdom. Elsewhere, as in Sect. 5. Book i., it is taken to be Justice: this vagueness (which is only one of terms) will there be explained. The perfection of either implies the other, and perfection itself may be properly considered one or the other, according as man is regarded in an individual or social aspect. Plato and Aristotle, when writing politically, have in many passages given precedence to the latter; Plato, most specifically, Rep. iv., rovro evar &amp; maow exelvors ri Siva wapéoxer, &amp;c., taking Justice “‘ to be that which gives all the other virtues their power.” Cicero, on the contrary, with whom politics were a sore subject, consoles himself with the supremacy of Wisdom: ‘ Primus ille, qui in veri cognitione consistit, maxime naturam attingit humanam.”&#160;<a class="footnote-backref" href="#fnref:p89-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-2">
+<p>The first department, which consists in the knowledge of truth, haz most to do with human nature.” Offices i. 6, and again, ii. 2. [Skt.] 4 Ts this said in the old philosophy, eisdem verbis? I think not; though implied in a hundred places. Plato comes very near it (Phedrus), [Skt.] ripdvre nal pipotpevos els rd Suvardy [Skt.]&#160;<a class="footnote-backref" href="#fnref:p89-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-1">
+<p>Each lives in the reverence, and (as far as possible) the imitation, of his own God,” And again, é éxelvov NapBdvover ri 2 ral ra émrndeipara, xabdcor duvardy Geod avOpdry peraryev. “ From him they take their manners and their pursuits, as far as it is possible for man to partake of God.” But we have higher authority, Gen. iii. 22. ‘And the Lord God said, Behold the man. is become as one of us, to know good and evil.”&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-2">
+<p>Herein lies the banefulness of natural knowledge. Man is not so able to imitate as to understand—to execute as to devise.—&#160;<a class="footnote-backref" href="#fnref:p90-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-3">
+<p>If to do were as easy as to know what were good to be done, chapels had been churches, and poor men’s cottages princes’ palaces.” This imperfection it is the object of revealed religion not only (as above) to affirm, but in some respects to remedy, and in more to console. The imitation of God is an inspiring thought, but it can be nothing more.&#160;<a class="footnote-backref" href="#fnref:p90-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-4">
+<p>One of Muhammad’s most frequent designations, meaning that he was sent to punish the world’s dereliction of former Prophets: refuge of Prophet-hood is the technical rendering, a Prophet being that inspired person who is especially delegated to convert a people.&#160;<a class="footnote-backref" href="#fnref:p90-4" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-1">
+<p>Self-denial—a school which combined the Platonic love of virtue with the Stoic indifference to every thing else. Dowlat Shah tells us that Hakim Sandi, one of the earliest practical instances of this class, carried his carelessness about person and property to such lengths that his friends wept for him. In later times austerity was a sure road to veneration. wo #7 A much celebrated saying of his was Un! 5 a) ‘God and nothing else.” The second is known to Europeans in his character of physician and Aristotelian (though, like all sages in the east, he was every thing) by the name of Avicenna—lived 980-1036. (D’Herbelit.),&#160;<a class="footnote-backref" href="#fnref:p91-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-1">
+<p>Ethics, vi. 6. is on this subject. ‘Since the object of science is universal and demonstrable truth, and whatever is demonstrable must be founded on principles, it follows that there must be primary principles which are not science any more than they are art or prudence. * * * * It follows that intellect, operating on experience, is the only source from which these great and primary traths can be expected to flow.” (Gillie.) Some other passage is referred to in the text.&#160;<a class="footnote-backref" href="#fnref:p92-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-2">
+<p>So Plato is called, as being the greatest of natural divines. See note 19, Stns mon. [Skt.] “Arifina—a translation of the Greek word Gnostic, a school which, in point of fact, they much resembled.&#160;<a class="footnote-backref" href="#fnref:p92-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-1">
+<p>Shehrwerdy, thirteenth century, put to death by the Syrian Saladin for being more philosophic than orthodox (Stewart’s Catalogue) : hence his epithet Maktil, which means killed.&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-2">
+<p>See their notions of this in a passage of Sect. viii. Book i. Cure of Pride. [Skt.] A blind veneration for names is the besetting weakness of Muslim philosophers, old and recent. dejection are all he obtains&#160;<a class="footnote-backref" href="#fnref:p93-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-1">
+<p>O, fly the glimmer of these haunted plains;</p>
+<p>*Tis here the demon of delusion reigns.” [Skt.] So I have throughout rendered the expression [Skt.] y was This is one of the erotic phrases (see note 41) used to denote devotion to religious contemplation. The metaphor is as old as the inscription on the temple of Isis—‘‘I am all that has been or shall be, and mortal man has never raised my veil.” [Skt.] Janid was spiritual representative of Aly Razi the 8th Imim, as being head of a religious institution founded by him —(Dowlat Shah at Jalalodin Rimy). He and Tiistery were both hearers of Zul Niin, a still more celebrated mystic of the third century, A.H., or tenth A.D. (D’Herbelét.)&#160;<a class="footnote-backref" href="#fnref:p94-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-2">
+<p>The words in italics belong to a passage in the Kurin, interlaced as above with the author’s own. 5? Allnding to some fabulous legends, of which the Arabs had as many connected with the notes’and demeanour of their birds as the Grecks had of theirs.&#160;<a class="footnote-backref" href="#fnref:p94-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-1">
+<p>Men and genii; see note 27. Aly Raza, their eighth Imam, is usually styled Imim of men and genii.&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-2">
+<p>Said by Muhammad, in order to impress his followers with high notions of his infallibility. See Kurin, chaps. xxxiii. and Ixvi. Far different is the language of real inspiration, Job c. iv. 18. ‘Behold, he put no trust in his servants, and his angels he charged with folly.”&#160;<a class="footnote-backref" href="#fnref:p96-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-1">
+<p>A metaphor constantly used by the ancients, with whom it was likewise a general position, that passions were diseases of the mind. Cicero, Tusc. iii. 1—4. ‘* Est profecto animi medicina philosophia; qua Graci wd) appellant, ego poteram morbos.”&#160;<a class="footnote-backref" href="#fnref:p97-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-2">
+<p>Philosophy indeed is mental therapeucy; all that the Greeks name passions I might name diseases.” ‘With the exception, however, of Ovid's cure of love (which is half a joke), none of them ever attempted to reduce mental medicine to a science, as in i. 8. of this work. The use of equipoise in this passage is relative to the theory of morals developed i. s. 4. [Skt.] Particularly Ghazily, the most orthodox of all their doctors. His work on ethics is named w Olan LS ‘the alchemy of happiness,’ Age, eleventh and twelfth centuries.&#160;<a class="footnote-backref" href="#fnref:p97-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-1">
+<p>Only the scientific department. They began as boys with learning Arabic, the language of their Scripture, and of all standard works on science. The notion of beginning with morals as a science is very unsound. We are not to reason before we know how to reason. Moral is application—abstract science, exercise and method; and then their science of morals was confessedly deficient.—See end of Introduction, and of Sect. 1. Book i.</p>
+<p>[Skt.] This is the most general object of attention in the Muslim schools. The Arabs, being suddenly called from their deserts to all the duties and dignities of civilized life, were at first much The multitude of distinctions they were obliged to adopt gave dialectics an importance which they never lost.&#160;<a class="footnote-backref" href="#fnref:p98-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-1">
+<p>A writer on education in the tenth century, treasurer to Azdodoulat, the greatest potentate of his time. (D'Herbeldt.)&#160;<a class="footnote-backref" href="#fnref:p99-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-2">
+<p>Meant to represent yeaperpla, @ standing for y. The « and @ are in inverted order, the pe omitted, and the final [Skt.] added, like the Greek o, only for a final. c is more often the Greek y, as in yas xadd Lo, ds xaim. In lus God, we have another instance of the g. -&#160;<a class="footnote-backref" href="#fnref:p99-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>In a hundred passages in the Kurfin, Muhammad disclaims miraculous power; visions he professed to have sometimes, but no more. Chaps. xlii. and lili. The angels that fought on their side were wholly invisible, His followers, however, being pressed on this point by the Jews and Christians, searched his life for incidents which they could conveniently magnify into such.&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-1">
+<p>The passage resembles one in Xenophon’s Memorabilia, where the same charge is brought against the Greek sophists so much for the supposed fanaticism and intolerance of the Muslims! They too, it seems, had early their infidels, non-conformists, and free-thinkers.&#160;<a class="footnote-backref" href="#fnref:p102-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-2">
+<p>Meaning their Scripture or Kurin. He opens the case with scripture quotations, because it is the doctrine of the fanatic school, particularly of the Jebbiries or fatalists, who atterly denied free agency, and merged every thing into a series of actuations from the divinity. The real state of the question is well put by the author a little below—* Every one has a latitude of temperament,” &amp;c.&#160;<a class="footnote-backref" href="#fnref:p102-2" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-1">
+<p>See further on, at note 75.</p>
+<p>[Skt.] This is not an admitted point, as he seems to suppose ;—it would be argued on the other side, that if the intended identity were vicious, it might be superseded not only without prejudice to life, but with advantage to it. Identity of being has often been doubted..&#160;<a class="footnote-backref" href="#fnref:p103-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-2">
+<p>From Firddsi’s celebrated satire on Mahmid of Ghuzni, whom he taunts in these words with being the son of a vassal. These metrical passages, so constantly occurring, are all quotations from established authorities, though Persian reading is not yet exact enough to enable us to recognise many. This is what&#160;<a class="footnote-backref" href="#fnref:p103-2" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-1">
+<p>The cup of Jam” was dug from other mines:</p>
+<p>Why overtask the humble vase of clay ?” is meant in the Exordium by “ giving prelibations from the striking passages of those who look beneath the veil.”&#160;<a class="footnote-backref" href="#fnref:p104-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-2">
+<p>Plato had said before him, not only metaphorically but allegorically,—dAn’ 5 beds mdrrov, dorot pév hpdv leavol dpyeay, ypvody dy rh yeotou cuvéuter abrois’ bd ryudraro: dow" doo &amp; érlxoupos, apypor, &amp;e. &amp;e. “Such as were fit to govern, into their composition the informing divinity mingled gold, they being more esteemed than any; such as were to be military, silver; and iron and brass for husbandmen and other artisans.” The idea is as old as Hesiod, and therefore probably much older. The presumed fixity of human character which it typifies is indeed the origin of the institution of caste. See Sects. 3. and 4. Book iii. Plato (as above, Rep. iii.) allowed that the son would not always inherit the paternal stamp: perhaps the Hindu legislator took the best way of preventing this by presuming its impossibility, and forming all his institutions accordingly.&#160;<a class="footnote-backref" href="#fnref:p104-2" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-3">
+<p>Jamshid, fourth of the Kaianian dynasty, the Solomon of the Persians. His cup was said to mirror the world, so that he could observe all that was passing elsewhere—a fiction of his own for state purposes, apparently, backed by the use of foreign mirrors, Nizami tells us Alexander invented the steel mirror, by which he means, of course, that improved reflectors were introduced by the Greeks. Mirrors or reflectors were used for telescopy in the days of Archimedes, but not early enough to have assisted Jamshid, who belongs to the fabulous and unchronicled age. In the romance of Beyjan and Manija in the Shihnimeh, this mirror is used by the great Khasri for the purpose of discovering the place of that hero’s imprisonment.&#160;<a class="footnote-backref" href="#fnref:p104-3" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-1">
+<p>Used in its proper sense of moral mould or shape, from xapdece, ‘to grave or inscribe’-—the Arabic ue means, ‘he sealed or stamped.’ Character is currently used for reputation, which is at best only its expression, seldom a correct one,&#160;<a class="footnote-backref" href="#fnref:p105-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-2">
+<p>These terms belong to the humoral (which was once the universal) pathology: the last popular treatise on this is to be found in the discussions in Tristram Shandy on radical heat and moisture. It is now exploded, not because it was not true as far as it went, but because other influences have been brought forward, which reduce these to the class of symptoms and inter-&#160;<a class="footnote-backref" href="#fnref:p105-2" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-1">
+<p>Almost the words of Locke, u. chap. xxii. Sect. 10.&#160;<a class="footnote-backref" href="#fnref:p106-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-2">
+<p>Power or ability in man of doing any thing, when it has been acquired by frequent doing the same thing, is that idea we name habit. When it-is forward and ready upon every occasion to break into action, we call it disposition.”&#160;<a class="footnote-backref" href="#fnref:p106-2" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-1">
+<p>The old Magian,—the leading principle of which was revived in the heresy of the Manicheans, and entered likewise into the Gnostic system.&#160;<a class="footnote-backref" href="#fnref:p107-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-1">
+<p>The writer's difficulties here arise from following the ancients in théir erroneous mode of arguing upon ideas instead of phenomena. Evil (which is here injurious inclination) arises not from the nature of man, but from the nature of his relations with surrounding objects; that is, from material limitations and privations, which teach him to find his own gain in others’ loss; and thus by habit and association to take pleasure sometimes in others’ loss, even when unattended by any other advantage than the indulgence of such habit. Now habit being peculiarly under the influence of discipline, so is this last species of ill-feeling,—the only one of the two which is properly anti-social. The passage in the Akhlak-i-Nasiry is first section, second divison—On the Definition and Nature of Disposition.&#160;<a class="footnote-backref" href="#fnref:p108-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-1">
+<p>The Grecian or natural philosophy, scil., unenlightened by revelation, Avicenna, in the subjoined theory, attempts to reconcile the two: the word in the original is /i/sefia, representing of course [Skt.]&#160;<a class="footnote-backref" href="#fnref:p109-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-2">
+<p>One of Avicenna’s most celebrated works, comprising the whole round of the sciences. [Skt.] In the original lj,‘ from the Greek and Egyptian ridov.&#160;<a class="footnote-backref" href="#fnref:p109-2" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-3">
+<p>Those of the equinoctial precession. [Skt.] According to the Ptolemaic system (which is still in vogue in the East), the heavens are a solid cylinder or firmament, the fall of which was contemplated as possible. Hence Horace: “Si fractus inlabatur orbis.” “If the crystalline orb break up and drop upon him.”&#160;<a class="footnote-backref" href="#fnref:p109-3" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-1">
+<p>By gradual detrition and deposit. The process so much built on in modern geology ; yet familiar it appears to Avicenna in the tenth century. Plato has indeed hinted at it in his Critias, though with specific reference only to Attica: ri ris yjs * * ex ray typav droppéoy * * * del re Kind mepipptor els Bddos dgpavifera. ‘‘ The portion of land washed down from the heights, and constantly circumfused about the coast, disappears in the depths of the sea.”&#160;<a class="footnote-backref" href="#fnref:p110-1" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-2">
+<p>That is, one of the two zones adjacent to the torrid one. [Skt.] Obliquity in the sun’s rays that is; the old notion of the torrid and frigid zones being uninhabitable: it is amusing to find it held by persons writing perhaps in the torrid zone. ™ The periodical destructions we have in Plato’s Critias, (passage above, note 84) and Laws iii. ri modAds dvépdrav péopas yeyovévat xaraxdvepois re kat vdaors Kal Adows woddois. “ That repeated destructions of mankind had taken place by deluge, pestilence, and other ways.” The repeopling he attributes ordinarily to remnants of the race preserved in the mountains, &amp;c. Spontaneous production seems intended in the Critias, where he speaks of Hephaestus and Athene (personified heat and adjustment), as, dy- Spas dyabods dumoujoarres abréyGovas, “ creating (in Attica) an excellentindigenous race of men,” immediately after the first ordination&#160;<a class="footnote-backref" href="#fnref:p110-2" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-1">
+<p>That is, at the first origin of art and science many persons were already in the world to profit by it; that is, many were originated at once. This argument rests on a standard principle of their political reasoning (Sect. 1. Book iii.); namely, that without art and science not only society could not subsist, but not even a single individual. Hence it follows, that if art is invention, and the invention be not for the inventor, art, the inventor of art, and the multitude to profit by it, must all have been produced together. This reasoning would not apply to Adam, tion. A minor proof is that we see by ocular whom we see, in former notes, they suppose to have been divinely instructed in the necessary arts. The scriptural account of creation they hold intact; seeking, however, by this theory, to engraft these traditions respecting the progress of early society, which they found so fondly recurred to by their masters in philosophy, the Greeks. Of the priority of Egyptian and Phoenician civilization, by which these traditions are explained, they had no idea,&#160;<a class="footnote-backref" href="#fnref:p112-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-1">
+<p>This passage seems a sort of traditional extract from Aristotle, transferred from writer to writer till its real author was unknown. “Properties given by nature cannot be taken away, or altered by custom ; thus the gravity of a stone, which naturally carries it downwards, cannot be changed into levity, which would carry it upwards, were we to throw it in that direction ten thousand times; and fire, which naturally seeks the extremities, cannot be brought by custom to tend towards the centres The moral virtues, therefore, are neither natural nor preternatural: we are born with capacities for acquiring them, but they can only be acquired by our own exertions.” (Ethics, Arist. ii. 1. Gillie.) This conclusion he was the readier to arrive at for his distinction (abandoned by these writers) between the intellectual and moral virtues. (Ethics, v. 1. and vi. 7.) He never means to deny that intellectual habits are largely determined by unalterable constitution of intellect. Now moral habits being partly determined by intellectual ones, if the last are unchangeable in a greater degree, the first will be so in a lesser. [Skt.] Aristot. Pol. iv. c. 14. ‘Man only is disciplined by reason, and may be persuaded even to change bad habits by the influence of example and the conviction of argument,” The fault indeed of Grecian theories lay in attributing too much influence to law and discipline, and too little to circumstances of nature and situation: and hence, though for a time they achieved splendid victories over nature, their systems had no endurance, but were speedily overwhelmed by higher agencies.&#160;<a class="footnote-backref" href="#fnref:p113-1" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-1">
+<p>So universal among all literary classes in all places is the depreciation of the age they live in: the more invariable the less just.—1. They compare the achievements of innumerable ages with that of their own single one.—2. They see only the achieved, and not the achievements in preparation.&#160;<a class="footnote-backref" href="#fnref:p115-1" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-1">
+<p>In verse 25, chap. xviii. of the Kurfin, Muslims are forbidden to say they will do any thing without adding, “ If it please God.” For this reference to divine pleasure they have a particular term iti) (the making .one thing secondary to another—that is, man’s pleasure to God’s) and likewise a particular application of law, as in Hidayat, Book of Divorce, chap. iii. sect. 2.</p>
+<p>7580&#160;<a class="footnote-backref" href="#fnref:p118-1" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="version-of-the-exordium.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: VERSION OF THE EXORDIUM">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+VERSION OF THE EXORDIUM
+</div>
+</div>
+</a>
+<a href="book-i-statement-of-the-commendable-in-morals.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. BOOK I. STATEMENT OF THE COMMENDABLE IN MORALS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. BOOK I. STATEMENT OF THE COMMENDABLE IN MORALS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
