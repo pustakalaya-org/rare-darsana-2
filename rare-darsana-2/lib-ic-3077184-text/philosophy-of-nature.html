@@ -1,0 +1,532 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-3077184-text/philosophy-of-nature.html">
+<link rel="prev" href="past-and-present-in-contemporary-philosophy.html">
+<link rel="next" href="logical-atomism.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a672fd51ab"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>13. PHILOSOPHY OF NATURE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#131-philosophy-of-nature" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+13. PHILOSOPHY OF NATURE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Contemporary British Philosophy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contemporary-british-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTEMPORARY BRITISH PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editors-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+EDITOR’S PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-individual-and-his-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE INDIVIDUAL AND HIS WORLD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="life-and-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LIFE AND PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="critical-and-speculative-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CRITICAL AND SPECULATIVE PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="idealism-as-a-principle-in-science-and-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. IDEALISM AS A PRINCIPLE IN SCIENCE AND PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-function-of-metaphysics-in-scientific-method.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE FUNCTION OF METAPHYSICS IN SCIENTIFIC METHOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-philosophy-of-development.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE PHILOSOPHY OF DEVELOPMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="philosophy-and-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. PHILOSOPHY AND RELIGION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-our-minds-may-go-beyond-themselves-in-their-knowing.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. HOW OUR MINDS MAY GO BEYOND THEMSELVES IN THEIR KNOWING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="constructive-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CONSTRUCTIVE PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-ontological-idealism.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. AN ONTOLOGICAL IDEALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-philosophy-of-evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. A PHILOSOPHY OF EVOLUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="past-and-present-in-contemporary-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. PAST AND PRESENT IN CONTEMPORARY PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+13. PHILOSOPHY OF NATURE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="philosophy-of-nature.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+13. PHILOSOPHY OF NATURE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131-philosophy-of-nature" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 PHILOSOPHY OF NATURE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="logical-atomism.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. LOGICAL ATOMISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="why-humanism.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. WHY HUMANISM ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-implications-of-theism.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. SOME IMPLICATIONS OF THEISM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131-philosophy-of-nature" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 PHILOSOPHY OF NATURE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-13-philosophy-of-nature">Chapter 13: PHILOSOPHY OF NATURE<a class="headerlink" href="#chapter-13-philosophy-of-nature" title="Permanent link">&para;</a></h1>
+<h2 id="131-philosophy-of-nature">13.1 PHILOSOPHY OF NATURE<a class="headerlink" href="#131-philosophy-of-nature" title="Permanent link">&para;</a></h2>
+<p>PHILOSOPHY OF NATURE Born 1848; M.A. Cambridge; Emeritus Professor in</p>
+<p>University of London To reconstruct the idea of the world is not a modest undertaking, and perhaps few deliberately attempt it; but in some men the conditions and accidents of life, operating upon a reflective spirit, bring about such a reconstruction: beginning obscurely in patches here and there, as amendments to prevalent doctrine, it gradually overspreads and appropriates all the tendencies of their thought; it takes more or less definite form; and then some of them write it out. This was what happened to me. My father and mother were very religious and very tolerant; of the Independent communion, but not of sectarian disposition. The same may be said of my brothers and sisters, and I came far down in the family. In such an household, doctrinal definitions and the consequent doctrinal difficulties are generally appreciated, and any inmate with an inquiring mind and a turn for coherent thinking is liable to become very early a sort of theologian; and that is a sort of philosopher. In those days there was much dread of Geology in relation to the Creation and the Deluge; but these things, irrelevant to Christianity, troubled us not at all. Trouble began with certain doctrines which, as usually presented, were morally impossible. At my first school (a day-school) I met, at about the age of 9, two boys a little senior who shared with me a passion for Natural History. We collected birds’ eggs, moths and butterflies, shells and other “specimens,” and projected between us a Natural History of Cornwall, My section was to have been the Birds; and there still lies in my desk the preliminary classification I drew up; which was the beginning and also the end of my task; for I was sent to a boarding-school. My sense of scientific veracity was still imperfect; for having conceived a great affection for the Merlin, I could not leave it out of my tables, though well knowing it was no longer to be seen on our coasts. Let this confession at last disburthen my conscience. At the boarding-school there was no one to sympathize with me in Natural History; but our headmaster, an exceptional man, had himself a passion for Physics and Chemistry, and indulged his tastes in a small laboratory. These things were no part of the school-work, but he easily became weary of grammar and rudimentary mathematics, and sometimes transferred our class to the laboratory, where we passed happy hours with electric and galvanic apparatus and in the concoction of ‘‘ stinks.” There was not much positive acquisition from these glimpses of natural and physical science; but they awakened in me an interest in such things that has never slept, but has always directed my reading in leisure hours, and determined the character of my thoughts. At the age of 12 I went to a larger school, where cricket and football soon engrossed me almost to the exclusion for some time of everything else; though somehow a good deal of general information was acquired. Gradually, however, I became the victim of a passion for writing verses which in turn dominated my life, and lasted until it became clear to me that the verses were not poetry, whilst at the same time the reading of technical philosophy changed the colour and pattern of my thoughts. One effect of this obsession of rhyme and rhythm was to make me study the old poets, and another that it confirmed me in a slow habit of composition which has never been shaken off, and which was a great disablement in written examinations and in the attempt I once made to live by journalism. There were, however, about the time of leaving school, intervals in which with mixed feelings of duty, ambition and religious perturbation (needless to describe to those who have gone through it, and useless to those who have not) I read some introductions to philosophy—especially, as I remember, Hume’s Essays and Maurice’s Moral and Metaphysical Philosophy. The latter was lent me by my brother Edward, who, earlier, under similar stress, had found a high degree of satisfaction in Maurice’s devout but subtle and somewhat impalpable way of thinking. Maurice’s presence at Cambridge in the Chair of Moral Philosophy attracted us to that University. My brother took Anglican orders. At Cambridge, the lectures I recall with most gratitude were those of John Venn on Logic—an admirably lucid exposition of the virtues and vices of Mill’s methodology—and Henry Sidgwick’s on Ethics and the History of Philosophy. Sidgwick’s style and matter were perhaps somewhat too closely woven for lecturing purposes, difficult to get into notes, and too full of memorable things to be remembered without notes; but his scrupulous impartiality was a great lesson in the morals of criticism, and his keen and tireless examination of terms and arguments was a@ convincing demonstration of the difficulty of philosophizing, and of its necessity. His analysis of Descartes and Locke made me doubt whether anyone had ever been able to express himself consistently on such matters, or was ever likely to. Sidgwick’s books inadequately convey to us the brilliancy and versatility of his genius. He was extremely kind to me in many ways, and I revere his memory. Along with the usual courses of academic study, the reading of Spencer’s works did me a great deal of good; for nothing else gives such an impression of the unity of Nature. After graduating, I could not follow my brother into the Church as had been intended; but Theism still seemed to me the most natural way of understanding the world; and believing that the Unitarian communion might yet be open to me, I obtained a Hibbert travelling scholarship and went to Germany for a couple of years, residing at Leipsic and Heidelberg. The old hospitality of the German Universities is memorable to all who have shared in it, and one of them, at least, cannot believe that our present division from the Fatherland is beyond the power of healing. I was especially attracted by Kuno Fischer and Wundt. Kuno Fischer was an eloquent and brilliant expositor of the history of Philosophy, telling each man’s story better than he could himself; but he was not a critic: as you may see in his books, for they are in fact his lectures. Wundt was a most systematic lecturer, rather heavy, but full and thorough. His Psychology was a great advance upon anything then to be had at Cambridge; where that science did not yet greatly flourish. My reading, meanwhile, was chiefly in Kant’s imposing synthesis of inventions—establishing a balance of power between science and mysticism, and atoning for fatal destruction by illusory renovation. Next in Schopenhauer; on whom, in the enthusiasm of a first acquaintance, I purposed to write a book; till, on applying the critical method that Sidgwick had taught me, it became too plain that his principles were half-truths and his constructions fallacious. He is the least coherent of modern philosophers; but, considered as literature, his work is by far the most entertaining and stimulating. The result of these and kindred studies was that I no longer thought that Theism (in the usual sense of the term) could be coherently stated and defended; but it was some years before (under the influence of Spinoza and Darwin) an alternative clearly shaped itself for me. Soon after my return from Germany, Walter Wren engaged me to lecture to candidates for the Indian Civil Service; at first on Logic and Philosophy, later also on Economics and English Literature. It seems too much; but, in fact, the Literature was such a relief that it made the other work easier. It was said that the students thought so too. In 1903 I was appointed to the Grote Chair of Philosophy at University College, and began to give up my other employments. Of late years most of my time has been given to Psychology and Anthropology. Lecturing from notes, often very scanty ones, there was no result that could be published, and the supposition that has been made that my books, or any portions of them, are transcripts of my lectures is groundless; but in preparing lectures most of the ideas occurred to me from which a selection is given in my books; from which, again, a selection is offered in the following pages.</p>
+<p>PHILOSOPHY OF NATURE §1. THE many beliefs entertained by a community most people do not reflect upon or question: but contradictions amongst beliefs and disappointments of the expectations they raise are noticed by a few strong minds, and inquiry begins as to their truth. To evalue, confirm or reject, or reconstruct and extend prevailing beliefs is the task of Philosophy. Those that can be made definite, systematically consistent, verifiable by observation and acceptable to competent judges are held to be true; and such we call knowledge, or (in their most elaborate form) science; and whatever is thus recognized becomes a test of other beliefs. Philosophy, comprising at first the rudiments of all science, is by degrees confined to the most general considerations, about which there is least agreement. Untrue beliefs may, though criticized, survive for ages, because they hold not of experience but of fear and affection and true beliefs, for some appearance of inconsistency or incoherence, may be attacked and doubted. Our belief in the reality of the world and of the things around us has survived many assaults. It is observed that all things change, some faster, some slower, but that everything at last gives place to something else; and there is a prejudice that the transient cannot be real: that, again, some of the properties of a thing (colour, sound, odour) depend upon the presence of a sensitive witness, and in his absence cannot exist. They are, therefore, transient and conditional, and thus doubly unreal; for there is also a prejudice that the real must be unconditional. Other</p>
+<p>880 properties of a thing (mass, extension, movement) may still seem to be the thing itself everywhere and always, and so to be real. Inferred to be the permanent conditions of transient properties, they are called ‘primary,’ the transient ‘ secondary.’ But at last the primary qualities are also found to depend (as they are known) upon sensations of pressure and movement, and therefore to be conditional upon the presence of a sensitive subject—transient and unreal. That the real must be permanent and unconditional is a prejudice; for no one can point out any such thing. The transient and conditional is real as long as its conditions exist, and everybody regards it and treats it as real; and the world considered in this simple way I call empirical Reality. Very little reflection shows that secondary qualities are more conditional and less permanent than the primary; for they depend not only upon a sensitive subject or percipient, but also upon the physical situation: colours disappear with the light though resistances do not, and our own weight is a constant experience. And when investigation shows that secondary qualities depend on the primary, it also shows that they depend upon media between the percipient and things seen or heard. The pursuit of this investigation, with other related inquiries, leads to beliefs as to the internal structure of resisting, extended things, their granular structure of molecules, atoms, electrons in incessant movement, which can never themselves be perceived ; so that we pass out of the region of direct experience into a place of concepts. And this new world is regarded as more real (more permanent and less conditional) than anything that is perceived. Yet its reality depends upon our conceiving it according to the model of things perceived, and upon the possibility of drawing inferences from the conception of it that can be verified in perception: so that empirical Reality is never ‘‘ explained away” by, or even subordinated to, that which may be called conceptual Reality. § 2. All things in the world being analysable into qualities cohering or interfused in definite schemes, each at a certain<sup id="fnref:p336-1"><a class="footnote-ref" href="#fn:p336-1">1</a></sup> place and time, and all qualities being facts perceived (or conceived from perceptions) and grounded in some mode or modes of sensation, are apparently dependent on a percipient. What then becomes of them when not perceived? At night everything beyond our reach is lost. How can the earth have existed before it was inhabited? stars before they were discovered? As it is absurd to doubt that they existed then in some way, we imagine them as if we saw them: but their existence in that way being impossible, we can only think consistently of their existence as one condition of their actuality, needing a percipient to complete it. The degree of actuality to which the world can attain depends upon the capacity of the percipient ; so that it very gradually acquired its present empirical extent and riches as animal life developed, and perhaps with better endowed spectators it would be far richer. Nevertheless, the potential state of the world, considered by itself, is supposed to be unconditional, everlasting and universal, and therefore most real—transcendent Reality or Being. The world as perceived or conceived, being knowable in no other way, has sometimes been supposed to exist only in our minds. But this is a contradiction of experience; for the mind peculiar to each of us stands in contrast with the world that seems common to all. Still, if not in one’s own mind, it is in consciousness. Considering any quality, such as the blue of the sky, whether it belongs to the mind or to the world depends on our attitude toward it: we may regard it as objective quality or as subjective sensation. But the difference of attitude, whilst not affecting the quality-sensation as an abstracted experience, does affect its relations; for in one case it stands amongst other qualities of a thing in space, in the other case amongst feelings, ideas, conations not in space. In both cases it is in consciousness; but in the former case it is not in the mind but material; in the latter case it is in the mind or mental. If one thinks of objects in space as in some manner in the mind, one is apt to suppose that their appearance in space must be due to their having been ‘ projected’ (a word I have once inadvertently used) at some forgotten date, probably in infancy. But they never were in the mind. The differentiation of consciousness into objective and subjective is to be understood as a process of evolution. Consciousness in the simplest animals may be supposed to be some sort of sensitivity (unlike any that we now know) which is neither subject nor object, neither mental nor material. With advancing life, under different stimuli chemical and mechanical, there arose a variety of sensitive responses ; and then occurred an integration on the one hand, of elements which cohered with the sense of movement and resistance, kinesthetic reactions; on the othe. hand, of elements associated with the rudiments of pleasure and; pain and the ccenzsthesis. Thus appeared object and subject, matter and mind, contrasted regions of experiences following different laws. One must not pretend to say at what stage of animal life this difference first breaks out: possibly with the beginning of a nervous system in the Ca@lenterata. It grows very slowly; and the objective field of consciousness is for ages (indeed, until the rise of Man) far in advance of the subjective. A condor floating over foothills of the Andes has, no doubt, a comprehensive and definite view of the material world, but very little mind: for this develops with the variety of feelings, memories, purposes; so that even in an ape it is still very poor, and but little attended to. The perception of the world, then, or object-consciousness, is the greater part of the generic consciousness (the rest is primitive feeling and impulse) common to the higher animals; which is inherited by Man and innate, in the sense that its development in infancy depends upon experience chiefly as stimulus, hardly at all as source; and with very little stimulus (for he is generally asleep) in a short time it matures into as definite a presentation as he will ever know. This presentation differs for each of us, but not enough to prevent our agreeing upon it. Hence, when self-consciousness arises, in his third year, a child finds himself sharing with others in an orderly stable world, which he can; hardly imagine himself to have ‘projected’ and (normally) cannot suppose to be unreal. But his mind in its individuality is then only beginning to develop. The stability and order of the object-world are in such strong contrast with the instability and (on a cursory view) the irregularity of the mind, that it is difficult to think that they are inseparable fields of one consciousness. It is a difference in degree of organization as exhibited in the nervous system. The functions of that system’s perceptive structures are in great measure automatic; as is necessary for animals whose life depends upon dealing with events in the environment within narrow limits of time. But the structure of the cortex which subserves reflection is very loose, especially in Man, corresponding with the demands of a wider and more complex life, involving remote expectations and memories and a perpetual flicker and recombination of ideas of how to meet his ever-varying circumstances. Thus the objective and subjective fields of consciousness alike are what they are in adaptation to the conditions of animal and human life. The term ‘ consciousness’ has lately been made such a puzzle that I must explain that here it stands for all ideas, conations, feelings, perceptions, sensations, and the elements or rudiments of these, collectively or distributively: not a faculty by which they are known, nor a ‘diaphaneity’ in which they float “like pigments in oil.”” It is only in this way, by denotation, that the term can be elucidated; it cannot be defined by analysis, because the common character of ideas, sensations, etc., is simple. ‘ Awareness’ does not translate it; for of the greater part of consciousness (as we shall see) no mind is aware.? § 3. Our own consciousness accompanies the highest known organization of matter; and to other animals, vertebrate and invertebrate, we attribute: lower degrees of consciousness according to their grades of organization. This is generally accepted as a fact: if asked why fuller consciousness should accompany organization, I can only suggest that organization<sup id="fnref:p339-1"><a class="footnote-ref" href="#fn:p339-1">2</a></sup><sup id="fnref:p339-2"><a class="footnote-ref" href="#fn:p339-2">3</a></sup> is the means of bringing elementary processes into effective relation one with another. Many botanists agree with the poets who find some signs of consciousness in plants; for plants have organs analogous with our sense-organs, and respond to appropriate stimuli by purposive movements. In the inorganic world it is generally unrecognized ; but as the organic is built on the inorganic, there is no accounting for consciousness in the former unless in the latter it was already present; and experiments have shown that the behaviour of such things as tin or platinum wire, under certain modes of treatment, is remarkably similar to that of plants and animals under the same conditions (Bose). It helps us in this conception of the universality of consciousness in Nature to observe in our own experience degrees in the vividness and distinctness of sensations and feelings and marginal processes. There may be many more degrees beyond our experience, and there is no reason why degrees of consciousness should not be refined as illimitably as the elements of matter. The utmost refinements in either kind may well be related. Still, below some level of organization (say C@lenterata), though there may be many grades of consciousness, we can hardly suppose that it exists as a mind with the subject-object differentiation, or with the differentiation of cognition, feeling, conation.t Some degree of consciousness may be supposed to be related to every movement of every material thing; but what is the relation? We have seen that, for us, a material thing is a phenomenon in the objective consciousness of a subject; in the absence of a subject it is only a state of Being which needs the presence of a subject to actualize it. But the consciousness related to a material thing (mineral, plant or protozoon) is never known to a subject (a subject knows only its own consciousness), and therefore does not depend upon the presence of one. Therefore, in the absence of a subject, it remains with the state of Being which then remains. That is to say, if consciousness is related to every material thing, it appertains universally to the unconditioned and perdurable Being.<sup id="fnref:p340-1"><a class="footnote-ref" href="#fn:p340-1">4</a></sup></p>
+<p>This position solves three problems: First, the relation of the mind to the nervous system. Reflection shows that neither the nervous system nor any structure of it (say the brain) can be the cause of mental processes, sensations, feelings or ideas. Even if changes in the brain could be shown to be the antecedents of conscious processes (which is not the case), they would not be their causes: because the two processes are heterogeneous, and because the energy of changes in the brain is fully equated with physical effects. But if changes in the nervous system are phenomena of changes in Being, and consciousness accompanies those changes in Being, the correlation of brain with mind has a hypothetical justification. A second problem is presented by what to Biology may seem like the redundancy of consciousness. It has no inertia, mass or motion, cannot be considered as a mode of energy interchangeable with electricity, or heat, or any of the modes that are measurable. It cannot, then, reinforce, or inhibit, or in any way modify the physical changes that go on in the body: all whose processes from stimulus to reaction, however long or winding the chain, may be supposed to go on in the same way whether consciousness be present or not. Hence it has been called an ‘epiphenomenon.’ Its universal presence in animal, or (to keep to what we know) in human life, cannot be explained by its utility, nor, therefore, by natural selection. May we not, therefore, infer that, since it is everywhere present in human and (as most think) in the higher animal life, and yet is biologically useless, it is there because it is necessary, cannot be left out, an activity of Being which is found wherever Being is manifested, and which rises to self-consciousness wherever animal bodies reach a certain high level of organization.! The third problem is to find the origin of consciousness. Every one believes that a chicken is conscious; very few believe this of a new-laid egg; but some would grant it at one stage or another of the incubation. However, the gradual t Met. of Nat., chap. viii. § 2. development of the chicken can at no point explain the occurrence of consciousness. Similarly in the animal kingdom, the higher ranks are admitted to be conscious; but it is a common opinion that consciousness exists no lower in the scale than the level at which the presence of associative memory can be proved by an animal’s behaviour. Yet the advocates of this opinion do not think that memory (as consciousness) can have any influence upon action; it is not memory-images in the ordinary sense of the words, but ‘ brain-images’ that are supposed to do the work. Thus the “ criterion of consciousness’ has no meaning, and the limitation of consciousness by evidence of associative memory is arbitrary. If we admit the principle of continuity (ex nihilo nihil) for consciousness as we do for the processes of the physical world (and, if not, why not ?), there is no escape from the alternative of regarding consciousness as an universal activity of Being, which accompanies inorganic changes, is incorporated with certain molecules in protoplasm and in the simplest organisms, is inherited with the germ-plasm by one organism from another, and grows clearer and richer as organization proceeds.! § 4. It seems, then, that consciousness must be an essential, universal activity of the world: not of the world as a phenomenon, for that is a construction, or growth, in objective consciousness, and conditional upon the presence of a subject; but of the world as thing-by-itself. If, however, ‘thing-by-itself’ means the world apart from consciousness, and yet consciousness is an universal character of it, there seems to be a contradiction. The resolution of the difficulty is that, in speaking of the world as ‘ thing-by-itself,’ one means that it is not an object in consciousness. The consciousness that is an universal activity of Being or of the world (as inferred from our premises) is undifferentiated, neither subjective nor objective; and, if so, the World or Being is never an object to itself, except so far as minds arise from it to know it as a phenomenon. It is with but not for consciousness. At least, from the positions taken above, that is all I can infer.<sup id="fnref:p342-1"><a class="footnote-ref" href="#fn:p342-1">5</a></sup> This hypothesis of an. everlasting unconditional world with two characters or activities—consciousness and an Other (often called ‘force ’)—is, no doubt, very elusive. From its nature it can never be verified: for verification is either by introspection of our own subjective consciousness, or by perception of the phenomenon; and the ‘other’ of the world can never be given in either of these ways. In fact, it is not a possible object of knowledge, and (strictly) is never really thought at all. For thought implies relation, and a relation implies two terms. But in any judgment by which we may, try to determine the thing-by-itself, there is only one term, namely, some mode of experience, some conscious process or some phenomenon, and this is related to—a void. The thing, therefore, which by itself is only the potentiality of the phenomenon, needing the presence of a subject to actualize it, is not an object of knowledge or science but only of belief. Belief does not require experiential judgments of bilateral relationship; a symbolic word is enough for one of its terms: as we see in popular superstitions that ascribe events to ‘magic’ or ‘animism’; for these are nothing. They are vaguely imagined (like the thing-by-itself) as ‘forces’; but we know nothing of forces: our supposed experience of them is merely the sensation of effort—a natural illusion. The old phrases that described the thing-by-itself as a ‘ substratum,’ the ‘support’ of accidents, or that in which accidents ‘ inhere,’ have the same fault of borrowing all their meaning from relations of phenomena themselves. A judgment concerning the relation of phenomena to the thing-by-itself can never grapple the transcendent term. That term, therefore, seems to denote a superstition rather than knowledge. Nevertheless, I am not disposed to dismiss it to Limbo: superstitions have had important functions in human life; and this one (if it should be so classed) serves the purpose of a symbol (which most people seem to need) of that which is perdurable in the world in the absence of any perceiving subject. Perhaps another reflection may give it some help. Consciousness is the most certain of all things; the psychological study of Biology raises a strong probability of its existence in animals even where the differentiation of object and subject can barely have begun; if present at all in the inorganic world (as argued above) it must be undifferentiated. The whole of Nature having been in remote Pre-Cambrian days at that stage (which no one doubts), there was then no object or phenomenon. Therefore, if consciousness existed at all (as continuity requires) it must have belonged to the thing-by-itself ; which, therefore, also existed. It may be asked— Why should not consciousness have been self-existent ? I do not deny that possibility; but it is never known except as an activity or function: and so (by analogy) the thing-by-itself appeals to our belief as the necessary organ of that function. But, alas! ‘organ’ is a metaphor from experience. § 5. This notion of a perdurable, unconditional, transcendent reality is not constitutive of knowledge or experience: the fag-ends and gaps in experience cannot be patched or bridged with symbolic belief, but only by the ideal extension of experience itself. The unconditional is an indicative idea; it points toward something incomprehensible: an orectic idea of something we desire to grasp, but which is unattainable. It can never be anything but an imperfect idea. Supposing it to represent something, can we give it any content? First, if consciousness is its known activity, it must be related to the subjective experiences of change, succession, time, co-ordination. Secondly, if phenomena are its manifestation, we can hardly help assuming of it something corresponding with space, energy, causation, and may be tempted to follow these assumptions into all the detail of movement and configuration. But this would be merely to duplicate the phenomena. Our inferences from subjective experience, since this is the immediately known activity of the thing-by-itself, are far more secure than from objective experience, since this only represents the thing under the conditions of knowledge.' Cognition depends, empirically, upon a physical stimulus exciting sense-organs and their attachments in the brain (with<sup id="fnref:p344-1"><a class="footnote-ref" href="#fn:p344-1">6</a></sup> related areas), so that a percept is formed; ontologically, it consists of processes in that portion of Being manifest in the body, accompanied at every stage by their own consciousness, and in the cortex by the definite and regular sensation-pattern which presents an object in space. Volition depends, empirically, upon the subjective representation of a desired end, accompanying a process in the brain, which through motor nerves and muscles (with their own consciousness) effects a mechanical change in the external world; ontologically, the process occurs in the Being of these things. So much to show how the hypothesis works: but it leads to nothing. If consciousness is an activity of transcendent reality, our own subjective experience is not a phenomenon (though in Psychology it is convenient to call it so), but reality itself (for an activity of anything is the thing itself active). But our objective experience presents the world in phenomena, as the only way of knowing the world so far as it is other than consciousness. Subjective consciousness, therefore, cannot be dependent upon the body as a phenomenon; it is not an epiphenomenon: because the body, as phenomenon, exists only by cognition in objective consciousness. What, then, is the position of Physiological Psychology ? It is based upon inductions concerning the relations between bodily and mental processes, which have already been carried far enough to raise a strong presumption of the universality and constancy of such relations; and the nature of mind is such that without the aid of Physiology there can be no adequate science of it. Mental processes cannot be studied with enough clearness and constancy to yield a thorough continuity of events according to laws. Except in their time-relations, (duration and interval), they have no definite quantity; and so much that is involved in a process is usually (or always) subconscious, that measurement is impossible. To explain the mind which, whilst to some extent common to us all, is also peculiar to each, we turn to that upon which we can agree—physical fact, and often learn there of psychical</p>
+<p>Met. of Nat., chap. xi, §8. functions that are not open to introspection (e.g. of the semi-circular canals). Through Physiology, Psychology obtains the aid of the biological retrospect, biological laws and the comparative method. Through our bodies Society exists, and presents the data of Religion, Art, Polity and Morals. The world, then, is a conscious thing which, in the course of evolution, produces a differentiated consciousness in organized bodies, whereby it knows itself in phenomena, and in Man tends toward ever completer self-knowledge in the only way in which knowledge is possible. That which is universally conscious it would be convenient to call, in antique phrase, the Soul of the World ; and the emanation of it, which becomes known as animal body with animal or human mind, would then be the soul of such or such an animal: but this might lead to endless animistic Schwdrmerei. § 6. A transcendent Being, the consciousness and the agency of the whole world, is (so far) similar to God in the Berkeleyan philosophy ; but I see no way, within the limits of Philosophy, of carrying the conception further. For example, the interpretation of Nature, or of History, by final causes seems to lie beyond our power, if we admit that the course of phenomena, alike in the inorganic and organic worlds, agrees with the hypothesis of mechanism, in the sense that every event is determined by “the antecedent configuration of matter and energy”; though the explanation is far enough from completion. I am constitutionally incapable of thinking definitely about phenomena in any other way. But in the interpretation of human life by Ethics, or Politics, or popular reflection, we are guided by the idea of purpose; considering one’s own life, it appears that from purpose it derives its continuity and unity. Hence there is a strong prompting to interpret Nature in the same way; especially as we find there innumerable cases of the adaptation of living things to their environment, and that in many ways the environment may be represented as prepared for them. But we are discouraged by finding that interpretations by final causes<sup id="fnref:p346-1"><a class="footnote-ref" href="#fn:p346-1">7</a></sup> (at least, according to the type of human wisdom) are indefinite, fragmentary, and do not make a system; that the cases so explained are inconsistent, being adaptations impartially of good and evil (according to our ethics), to community of welfare and to ravin and parasitism; and being also unverifiable, they do not satisfy the criteria of truth. Meanwhile, the origin of adaptations in variation and natural selection is easier to conceive and free from the moral offensiveness of attributing them to purposeful predetermination. There is not room here to treat the matter adequately. Formerly, in discussing it, I spoke of ‘‘ Kant’s suggestion, that in the inwardness of Nature physical and final causation may be the same principle, as the only possible way of reconciliation ’’; but I have never been able to make this identity intelligible to myself. And then, turning from the world to the individual, we find that the appearance of purpose in his actions, as a principle independent of antecedent causation, is illusory: for it depends upon our omitting to observe that the idea of any end has itself antecedents in experience, from which it is plainly derived; and that the desire which reinforces it and leads to action, according to one’s character, is also an antecedent; and that the cerebral and other physiological processes correlative with the purpose and desire have their antecedents; so that, throughout, the routine of causation is undisturbed. If we allow ourselves to imagine a purpose of the world within our comprehension, none is more specious than the effort to attain to self-knowledge by the development of more and more highly organized minds ; and on this planet, at any rate, there is a manifest tendency to that result in the advance of human understanding. The greater part of mental evolution is intelligible as determined by natural selection. Until we arrive at Man, the intelligence of animals is plainly adapted to the circumstances of their lives, and no more than enough to enable them to obtain food, to propagate, and to avoid enemies. For the most part this is also true of Man; but t Met. of Nat., chap. xv. § 3. the achievements of some of our species, especially in science and philosophy, are such as cannot be shown, without much ingenuity, to be, by their survival value, ‘useful.’ They are, however, useful as culture (which has to some men become an end or even the chief good), and they may be imagined (by anyone who thinks it possible) to be a revelation of the World itself to Itself. §7. Imperfect, no doubt: but we also are obliged hitherto to put up with very imperfect self-knowledge. Nothing can be shallower than the human mind’s knowledge of itself. This necessarily results from our being at so late a stage of evolution ; for the conditions of efficient life require a co-ordination of the bodily organs and of consciousness more and more nearly approaching, at each moment, unity of control. Hence our subjective consciousness proceeds in a narrow file of presentations, which follow one another without our knowing how it happens, any more than we are aware of the mechanism by which our nerves and muscles drive a pen. The presentations, indeed, whether images or words, carry, or (rather) are regulated by, meanings derived from all our past experience; but the greater part of that is forgotten, and much of it (normally) is beyond recall. A symbolic character is common to all grades of cognition—perception, images and words. It is true that special study has done something to illumine the darkness of the latens schematismus and latens processus of the mind. But consider even a sensation of colour, which seems so simple, yet how great a synthesis it probably represents, developing in correlation with the eye and its central connections. It is reasonable to suppose that every cell that goes to constitute the body has its own consciousness, of which we are never distinctly aware, though each cell may contribute something to our total subjectivity ; and even in the central nervous system, with its prepared lines of connection, it is only in the cortex that consciousness becomes identified with ourselves, and only in the focus of attention that it is clear and coherent. If we try to imagine what happens in regions of the mind unconscious to self, whilst ideas are forming before they are presented, we must consider that each idea is highly complex and implies excitement in widely different parts of the brain, whose co-ordination is correlative with an idea. Until co-ordination is completed the idea does not exist ; there are only cerebral tendencies with their elements of the idea in an unknown condition. If completed ideas, of which a man is not conscious, exist in his mind, it must be that a co-ordination of elements has been completed in some region of his cortex which is shut off from the processes concerned in the principal focus of attention; and abnormal cases of plural personality, if co-conscious, seem to imply that two or more foci of attention are active simultaneously. But that “the unconscious ’”’ should at any time be full of complete ideas belonging to several systems is not easily conceivable. To that obscure region belong the ‘instincts’ and ‘ dispositions’ which we call upon to explain behaviour and character; but how or in what form they exist there we do not know. §8. However imperfectly we understand the human mind, we know enough of it to be aware that it holds an extraordinary place in the world, separated apparently by a wide gulf from the mind of the highest types of the Mammalia, to whom our physical relationship is manifest. I have tried to explain the changes, both physical and mental, that have occurred in our rise from among the apes by supposing that, whilst they have remained chiefly (but not exclusively) frugivorous, our own ancestor three or four million years ago betook himself to animal food and to the life of a hunter in order to obtain it. The early hunters banded together in attacking large prey, and so formed a pack (as it were, of wolf-apes), thus becoming gregarious. As animal prey could be found everywhere, they were able to leave the tropical forest, to which the anthropoids are confined, and to roam over all the world. Their bodies underwent the changes which we see to have taken place on comparing ourselves with a gorilla, because they are all advantageous to a hunter. Their minds underwent corresponding changes: becoming more intelligent in the circumventing of prey and, in time, discovering the uses of weapons and of fire and the ways of preparing them; more co-operative in social life, developing language and sub-mitting to manners. Every human society still has the constitution of the pack with leaders and followers, an object of pursuit, gregariousness, aggressiveness, emulation and suggestibility. A result of early mental development without the power of distinguishing false from true beliefs, was the growth of imaginations concerning magic and animism: delusions that threatened, and have done, much mischief, but which were strangely turned to good account. The hunting pack was controlled by the superiority of leaders and the fidelity of followers: without which there cannot be a pack. But a time came when hunting was for many tribes no longer the chief means of subsistence, so that the pack lost its utility and its natural organization ; and then (as our reports concerning backward peoples seem to prove) the control of the group and its social discipline came to depend upon the acknowledgment by its members of the magical powers of certain individuals (generally old men), whom on that ground they observed and obeyed. At higher stages of culture the power of magic seems to be superseded by that of animism; though in fact a great deal of magic is incorporated with animism. The tribe is then governed by a chief who is believed to be related to, or protected by, ghosts or spirits who have become gods." The control of primitive men by delusions was necessary because of their incapacity to understand the real reasons for social order and unity, and to desire these things for their utility. The constitution of society by leaders and followers gave advantage to those groups that produced the greatest leaders ; and therefore the valuable quality in breeding was not the production of high average endowments, but variability; whereby from time to time a few great men were born, whilst those of the average crowd were merely capable of following (loyal and suggestible), and a tail of defectives completed the population. A low average in character and t The Origin of Man and of his Superstitions, chaps. i., ii. intellect is the mortal disease of our race. Hence there is no clear insight into social conditions, and most of the work of the world is done under the influence of illusory egotistic passions, which nevertheless subserve (however imperfectly) social ends.t § 9. Society having been established, of all the institutions that maintain its life we may especially consider Art and Morals. From the more primitive peoples we learn that the Fine Arts originate in spontaneous attempts at designing, dancing, singing and mimickry, but that very early they are employed in the service of Magic and Religion: a magical use is generally assigned to the famous cave-paintings of the Old Stone Age; and throughout the world most of the history of the Fine Arts is part of the history of religious institutions that employ them. In the study of Aisthetics this is a necessary consideration. The tribe or State depends upon order and devotion to its cause; but many of the tribesmen are very imperfectly adapted to fulfil their part. The condition of human life is co-operation qualified by rivalry and self-assertion. So it was in the hunting-pack, and so it remains; though some nations come nearer than others to harmony. To secure order and devotion by force has been impossible for any government; and, therefore, Religion has maintained tribes and states, and the Fine Arts have grown up in support of Religion. They have assisted Religion to subdue mankind by the imagination. Until the last few hundred years nearly all great works of art have been accomplished in the service of gods or of kings (or States) allied with gods: in the building and adorning of temples and palaces the plastic Arts have flourished—Architecture, Sculpture, Painting; and, in the ceremonies therein performed, the rhythmic Arts—Poetry, Music, Dancing. From sporadic, personal, experimental beginnings (persisting in small matters) Art thus became, in its chief manifestations, nationalized and depersonalized. This is the foundation of the greatness of Art, not easy to understand in view merely of its t Natural and Social Morals, chap. ii. § 4. present condition. For as societies advance in stability and amenity most men find in their present worldly lot sufficient motives to maintain order and serve the State; and then Religion loses its political utility and authority, and the Arts lose the utility they had through Religion ; and they become (as we see them) once more personalized and denationalized, but with a vast inheritance of skill and learning and prestige, of noble subjects and noble forms of treatment. It remains to be seen what will happen if, with the spread of the modern spirit, new motives entirely supersede Religion, and the great inheritance of the Arts is adapted and exploited for the gratification of the average man. It was in the great ages that Art acquired the character summed up by Kant in his four moments of esthetic judgment: It is disinterested; for in national worship, though divine favour be its acknowledged purpose, yet neither artist nor worshipper seeks a private good, and to praise God and honour the king is a spontaneous expression of devotion and loyalty. Hence it has from its origin the form of purpose, but this is lost and forgotten in the performance itself. And judgments of such work are taken to be universal, because the practice is universal. Subjects and methods of treatment, slowly evolved, are by repeated trial adjusted to the national ideas and sentiments, and may remain unchanged for generations. Finally, such judgments, being universal, are felt to be necessary, particularly when subjects and methods have been consecrated by Religion. But if, in a degenerate age, they are disputed, rationally to justify them may be impossible; for they were founded upon sentiment and tradition, not on reason, and have now become personal and subjective judgments. Similarly, the emotions regarded as specifically esthetic, sublimity, pathos, beauty (each name covering a wide range of subtle feelings, never twice the same), are the exaltation, terror and affliction of those who celebrated the victories and tragedies of the gods and divine heroes, and the tranquillity of the issue in necessity and acquiescence. Emotions of all kinds excited by, or generating, the Fine Arts differ in tone and impulse from those of the same name (say fear or rage) as they originally exist as motives to action; and the change of quality must begin early in religious celebration: for when such celebrations are not to lead to further action, it is necessary that the emotions generated in their performance should subside with only an imaginary satisfaction; so that the performance becomes an end in itself. This is one of the alliances of Art with play.t § I0. Morality is derived from Custom (some customs, many having no relevance) ; and its rudiments appeared earlier than Art; for gregarious animals, whether in herd or pack, have their customs and enforce them. Custom, determining only external observance (that ‘‘this is done”), is, so far, non-moral; but in relation to rebellious personal impulses and desires it gradually generates a crude moral consciousness in the fear of penalties or in remorse for trespass. Custom is slow to change, and this is one source of its utility; for so slow, too, is the growth of self-directive character in the bulk of the population that custom remains to this day the chief ground of social stability. But intercourse with other tribes (chiefly) modifies or relaxes its rule, and reflection upon personal conduct gains a certain freedom and influence. Reflection interprets custom and seeks to rationalize it ; discovers that merit and demerit depend not merely on observance but upon the intention of the agent; names come into use for virtues and vices, and there is much proverbial wisdom. Religion in most tribes has some concern in enforcing good behaviour; though as it tends to treat religious observances as of equal obligation with moral duties, it is only those religions that conceive of God as definitely moral (presupposing moral ideas) that give effectual aid to morals and deliver moral doctrines. Religion profoundly modifies moral sentiment, and the thought that God sees the heart reinforces conscience. The results of reflection, thus accumulated from custom, popular enlightenment and Religion, supply (with personal ex-<sup id="fnref:p353-1"><a class="footnote-ref" href="#fn:p353-1">8</a></sup> periences) the data which Moral Philosophy has to criticize, define, explain and co-ordinate in some sort of system. It is essentially a study of common-sense, naturally evolved by experience and reflection as the foundation of social welfare. Hence innovation in practical doctrine is rare in Moral Philosophy, and is apt to be regarded with suspicion or even disapproval.? Since human life is purposive, every action aims at some good, and the ground even of divine commandments must be a good above all others, to which good actions are means. The first task of Philosophy is to discover this chief good, which, if found, will explain the nature of good actions and virtues as tending to secure it, and of bad actions and vices as tending to frustrate it; will justify all wise judgments, proverbs and prophetic sentences, as declaring means to this supreme end, and will thus rationalize the whole conduct of life. Several ends have been proposed as the Chief Good: all of them were put forward at the very beginning of Moral Philosophy and have found adherents ever since. They are Virtue or perfection of character, Philosophy itself, Happiness for oneself or for all the world. It has to be considered which of these gives the best explanation of the data (common-sense and experience) and best co-ordinates our efforts and aspirations. Men have often assumed that these ends are opposed one to another (especially Happiness and Virtue) ; but for the rationalization of the life of mankind as a whole, they must all be recognized as aspects or factors of the Total Good (Bonum Consummatum) ; because, in fact, different ways of conceiving of the good life are natural to different men and women—there exist moral species: and this is indicated by the spontaneous expression of these doctrines in the beginning and by their persistence from age to age. This position of mine has been called Relativism, but might as justly be described as toleration, which I account a virtue; and it is undeniable that each of the above conceptions of the Chief<sup id="fnref:p354-1"><a class="footnote-ref" href="#fn:p354-1">9</a></sup> Good has been freely and sincerely held by some men who led exemplary lives. Indeed, the lives that these apparently diverse ends co-ordinate are essentially the same: none of them is inconsistent with the recognized virtues; though one may be more than another favourable to this virtue or to that. And so far as the lives differ, each of them contributes something indispensable to the fulness of the world. Why, therefore, should one be eager to have others adopt one’s own view ? Who that knows himself can desire that everybody else should be cast in the same mould? Every student of the history of Philosophy must have learnt that whatever he thinks, it is probably wrong. For my part, I think Philosophy is the most definite and comprehensive End; or since this may seem a narrow, professional term, and few people can be ‘ philosophers,’ to avoid technical limitations, I say Culture, which may be sought by all who have leisure (as all should have): not a miscellany of accomplishments, but including above all the discipline of thought. Thought, besides its own good, is the condition of attaining all other Ends. As applied to the physical world, it obtains the knowledge which facilitates industry, remedies poverty and disease, and may control with inestimable advantage the breeding of mankind; in the social world it may rationalize polity, religion, law and ethics, and by enabling us to understand one another and ourselves, may assuage or bring to an end the dissensions of the nations. But I refer to Aristotle and Spinoza for the praise of Philosophy as the Chief Good. If, trespassing beyond our knowledge, we suppose that the end of Nature is the self-knowledge of the World, it is in Philosophy that this must be realized.1 Whatever End be chosen, the goodness of an action consists in its being the necessary means to it, in having a tendency to further the attainment of that end: that is to say, in being the cause, or a causal factor, of that effect. No unconditional rules can be laid down to govern our actions; because, in the complexity of actual life, actions that come under such terms t Met. of Nat., chap. xv. §4; Nat. and Soc. Morals, chap. ii. of honour as ‘Truth’ or ‘ Benevolence’ are liable to have their purpose frustrated by injurious circumstances. It is only by conceiving of actions as tendencies to procure the good that we can avoid the appearance of a conflict of duties. Moral reflection upon what we ought to do must discover what is best in view of all the circumstances known to us. Much less can conduct be defined by prohibitions—as “ no sensual excess,” ‘“‘no fraud,” “no aggression’’; for this is to conceal the real question—What (in this case) is excess? fraud ? aggression? Until these questions are answered, to forbid such things is tautology, for all these terms connote injurious actions. Such well-meaning negations have suggested the notion that Morality originated in the taboo; whereas positive customs are far earlier. Since Moral Philosophy is a study of Means and Ends, it is a study of causation, and does not differ from the Natural Sciences, except that its investigations are limited by the End. The principle of Prudence—" that a good has the same value in the present or in the future, other conditions being the same ’’—is absolutely true, because time is not itself a thing or a cause, and (apart from events that happen in it) can make no difference to any effect. Similarly, the principle of Justice—‘‘ that what is right for one is right for all’; and of Benevolence—“ that the good of one is as important as the good of another ’’—are true ; because abstract individuality (apart from each man’s accidents) comprises no difference of causation, and therefore makes no difference to any effect. Moral science, then, if methodically worked out, would present a system of primary and derivative laws of the tendencies of actions to promote the Chief Good. The derivative laws are the subject of Casuistry, now perhaps too much neglected. Hence the moral categories are all defined by causation: Free will is the acting upon one’s own choice, one’s own character being the decisive condition; Virtue is the quality of a character so far as it is a free cause of good actions; a good action is one that is a necessary means to the chief good; Duty is the necessity of an action in relation to the End under a sense of obligation that presents no assignable sanction; and so on.! § 11. The mention of “ free will’’ needs some explanation. It is agreed that, if a man (or his ‘ will’) is not free to choose what, in any case, he shall do, he is not a moral agent. But it is often supposed that human freedom is incompatible with natural law, and that, therefore, the universality of law (which I everywhere assume) is incompatible with a moral life; so that there seems to be a conflict between moral and physical principles. Now every man knows that when choice has to be made between two or more courses of action, he can represent to himself the possibility of adopting any one of them, that he can consider and weigh the consequences of each, and choose the one that seems to him best on the whole; and that, in doing so, he seems to himself a free agent. He forms his own purpose, and in pursuit of it he exerts his own energies. The “ testimony of consciousness” in this situation is not dubious; he acts freely according to his own character. A spectator, however, may doubt whether the agent is not under an illusion. ‘‘ According to his own character indeed,” he may say; ‘I knew what he would do. His character is the result of heredity and experience; and it is quite settled his friends trust him every time.” These two judgments of the incident may seem to be contradictory; but they are not, because they are really concerned with different matter. The spectator regards the agent as a moving body, a phenomenon, in relation to past experience of him and to biological principles. The agent does not think of these things, but of future events, over which he has some control, and of his own purpose and impulse. At the moment of choice the causes of the future are present, and the agent is one of them, able by moving his own body to determine (sometimes very disproportionately—having his finger on a trigger) the redistribution of matter and energy. That his character and consequent movements depend upon endless chains of antecedents which have brought affairs to this pass<sup id="fnref:p357-1"><a class="footnote-ref" href="#fn:p357-1">10</a></sup> does not occur to him; and if it did, it would not (if he were sane) affect his action; for what does it matter, seeing that he now prefers X to Y? If mechanical causes were self-conscious—say the piston of an engine—they also would feel free in exerting themselves according to their nature (as everything does), although acting without choice. The consciousness of freedom, therefore, is no illusion, but presents the fact ; and instead of being in conflict with causation, it is the consciousness of causation in a self-conscious agent pondering the future. If, indeed, an agent should suppose that his freedom implied an unconditioned character, there would be illusion. There are cases in which men feel as if their freedom were encroached upon or destroyed. The responsibility of a moral agent is the practical aspect of his freedom which interests others: it is his liability to be influenced in the moment of choice by foreseeing consequences of his action which will ensue from the behaviour of others, besides those consequences which would ensue (without their intervention) in the course of nature. In its most definite form it becomes legal or juridical ; and generally the consequences imposed upon the agent by social or political power are painful or intimidating. The agent, then, in view of these penalties, feels that his freedom is encroached upon; because he now chooses X, though, but for them, he would have preferred Y. But here he is mistaken; penalties imply a limit to his political freedom; but his moral freedom remains. If he chooses X from fear, it is because, in the circumstances, fear is a decisive quality of his character. Apart from that the situation is not compulsive many men have persisted in what they thought right (or even in self-will) in spite of penalties. Such was their character as free agents. But this does not imply the least infringement of natural law ; because, of course, it is true that character is the product of heredity and personal experience, and on its average stability all social confidence depends. Freedom from natura] law implies an uncaused cause, either as original creation, or as an interruption of the course of nature—a new beginning and (so far) a new creation. This is cosmological freedom, and its occurrence cannot be disproved; but it is irrational, in the sense that it ignores the usual assumptions of reasoning; and also because a genuine judgment concerning the unconditioned cannot be formed, since the place of one of its terms is empty. We have seen that judgments concerning Being have the same fault; but there is this difference, that an unconditioned cause is supposed to intervene amongst phenomena, whereas for Being no such claim is made. Causation, then, does not impair the sense or the fact of freedom in the moment of choice. But Fate or Predestination, if clearly conceived and believed in, would do so; for according to these doctrines the future does not depend upon our choice: events are already determined, not merely (as causation requires) in course of determination. It is true that few people ever really believe in such things. That character is the result of heredity and experience is, however, of the utmost significance for those who have to deal with a wrong-doer. Toward such an one the rational attitude of the injured person, or of the State, is profoundly affected by this truth. To understand all is not, indeed, to forgive all, but to seek without passion the wisest remedy. And experience has shown that the results of deterrent example and of schemes of reformation for the individual are disappointing, and that care must be directed to the earliest years of those who are born, and to the breeding of those still unbegotten, and to the elimination of the unadaptable, and to such a reformation of the State as to make every man’s experience a continual lesson in the good life.t Unfortunately, the reformation of the State and all our other problems continually grow more complex and difficult, whilst there is no corresponding expansion of ability amongst those who undertake to solve them.<sup id="fnref:p359-1"><a class="footnote-ref" href="#fn:p359-1">11</a></sup></p>
+<p>PRINCIPAL PUBLICATIONS Logic: Deductive and Inductive, 1898. Fourth edition, enlarged,</p>
+<p>1g14. An introductory Text-Book. The Metaphysics of Nature, 1905. Second edition, with Appendices,</p>
+<ol>
+<li>Natural and Social Morals. 1909. The Origin of Man and of his Superstitions. 1920.</li>
+</ol>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0330.jpg" alt="Page 330 of the scan: a picture, a plate or a page with little text." loading="lazy" width="537" height="808">
+<figcaption><strong>Scan page 330.</strong> Page 330 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0361.jpg" alt="Page 361 of the scan: a picture, a plate or a page with little text." loading="lazy" width="537" height="808">
+<figcaption><strong>Scan page 361.</strong> Page 361 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 330–361 of the <a href="https://www.indianculture.gov.in/rare-books/title=Contemporary_British_Philosophy:_Personal_State.../nid=3077184">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p336-1">
+<p>Metaphysics of Nature, chap. ivi. 1905.&#160;<a class="footnote-backref" href="#fnref:p336-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-1">
+<p>Met. of Nat., chap. vii.&#160;<a class="footnote-backref" href="#fnref:p339-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-2">
+<p>Met. of Nat., 2nd ed., app. B.&#160;<a class="footnote-backref" href="#fnref:p339-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-1">
+<p>Met. of Nat., chap. x. [Skt.] 2-3, and 2nd ed., app. B.&#160;<a class="footnote-backref" href="#fnref:p340-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p342-1">
+<p>Met. of Nat., chap. x. [Skt.] 3.&#160;<a class="footnote-backref" href="#fnref:p342-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p344-1">
+<p>Met. of Nat., chap. viii. [Skt.] 8.&#160;<a class="footnote-backref" href="#fnref:p344-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p346-1">
+<p>Met. of Nat., chap. x. [Skt.]&#160;<a class="footnote-backref" href="#fnref:p346-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p353-1">
+<p>Natural and Social Morals, chap. x. on “ Art and Morality.”&#160;<a class="footnote-backref" href="#fnref:p353-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p354-1">
+<p>Natural and Social Morals, chap. vi.&#160;<a class="footnote-backref" href="#fnref:p354-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p357-1">
+<p>Nat. and Soc. Morals, chap. v.&#160;<a class="footnote-backref" href="#fnref:p357-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p359-1">
+<p>Met. of Nat., chap. xv. [Skt.]&#160;<a class="footnote-backref" href="#fnref:p359-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="past-and-present-in-contemporary-philosophy.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 12. PAST AND PRESENT IN CONTEMPORARY PHILOSOPHY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+12. PAST AND PRESENT IN CONTEMPORARY PHILOSOPHY
+</div>
+</div>
+</a>
+<a href="logical-atomism.html" class="md-footer__link md-footer__link--next" aria-label="Next: 14. LOGICAL ATOMISM">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+14. LOGICAL ATOMISM
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

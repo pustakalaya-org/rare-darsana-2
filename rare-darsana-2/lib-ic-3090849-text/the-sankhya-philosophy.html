@@ -1,0 +1,428 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-3090849-text/the-sankhya-philosophy.html">
+<link rel="prev" href="yoga-philosophy.html">
+<link rel="next" href="the-nyaya-philosophy.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a672fd51ab"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. THE SANKHYA PHILOSOPHY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-the-sankhya-philosophy" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. THE SANKHYA PHILOSOPHY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Divine Wisdom of Indian Rishis (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-divine-wisdom-indian-rishis.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE DIVINE WISDOM INDIAN RISHIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yoga-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. YOGA PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. THE SANKHYA PHILOSOPHY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-sankhya-philosophy.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. THE SANKHYA PHILOSOPHY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-the-sankhya-philosophy" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 THE SANKHYA PHILOSOPHY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-nyaya-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE NYAYA PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="purva-mimansa.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. PURVA MIMANSA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="uttara-mimansa-vedanta-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. UTTARA MIMANSA VEDANTA PHILOSOPHY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-the-sankhya-philosophy" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 THE SANKHYA PHILOSOPHY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-the-sankhya-philosophy">Chapter 2: THE SANKHYA PHILOSOPHY<a class="headerlink" href="#chapter-2-the-sankhya-philosophy" title="Permanent link">&para;</a></h1>
+<h2 id="21-the-sankhya-philosophy">2.1 THE SANKHYA PHILOSOPHY<a class="headerlink" href="#21-the-sankhya-philosophy" title="Permanent link">&para;</a></h2>
+<p>kriti or matter in its subtle form as made up of 3 qualities, tranquility, activity and darkness, respectively. Then 23 tattavas or entities are counted up as spontaneously coming out of prakriti just as cream comes out of milk, or milk out of cow; prusha or soul is described as the 25th, but quite distinct from prakriti, though through the influence of the above mentioned 3 qualities of prakriti, prusha feels pleasure and pain when confined in the body.</p>
+<p>Kapila’s philosophy is written in the form of sutras or aphorisms and is divided into six chapters, The Ist chapter contains 164 sutras; the 2nd 47; the 3rd 84; the 4th 32; the 5th 129; and the 6th 70 sutras.</p>
+<p>Briefly speaking the first chapter explains what the terms bandha and moksha or confinement and salvation mean. The 2nd chapter solves the riddle of the universe, ¢. ¢., how it exists, beginning with the eternal germ prakriti, or matter. Also prusha or soul'is described as eternal and unchangeable and that all changes take place in prakriti, though Prusha seems to be influenced by them. The soul regulates all the functions of the body equally, but buddhi or intellect, the highest product of prakriti, is in soul’s immediate command and in direct contact. This is well explained in the following 47th sutra :—</p>
+<p>BAM a ai ae orate Mae ae Sense :— Although soul has an equal influence over all the senses, &amp;c., yet its foremost connection is with the intellect just asa Raja has an equal connection with his subjects but it is only his mantri (secretary) who comes in his contact most frequently. _ The 3rd chapter gives a full description of the 5 grosser elements called mahabhuta and also explains the two kinds of the body, i. ¢., sthula and sukshama or coarse and subtle. -The elements are as follows :—(1) Akasha or ether, its quality is sound and organ of sense, ear. (2) vayu or air, quality trangibility, organ of sense, skin. (3) Zaijas or heat and light, quality colour, organ of sense, eye. (4) Apas or water, quality taste, organ of sense, tongue. (5) Prithivi or earth, quality smell, organ of sense, nose. The sthula or outer body consists of (1) ras or chyle, (2) rakht or blood, (3) mans or flesh, (4) meda or fat, (5) astht or bone, (6) majja or marrow, and (7) shukr or semen. The swkshama or inner body consists of (1) 5 prans or vital powers, (2) 5 karma indrayas or organs of action, (3) 5 gyan indrayas or organs of sense, and (4) anthakran chatushtaya or manas, buddhi, chitta, and ahankara (organ of will-power, intellect, thinking faculty, and self consciousness).</p>
+<p>The 4th chapter contains some moral lessons full of allusions and illustrations. These moral lessons seem to me so useful that I think it will not be out of place if I quote a few of them here.</p>
+<p>we awaq aalaeare (1)</p>
+<p>Sense :—By right knowledge one becomes like the son of the Raja. The allusion is that a certain Raja’s son was stolen away in infancy by a Bheel or thief tribe man. The child having been brought up in Bheels’ family believed himself to be one of them,‘ but when he came to know that he was a Raja’s son, all of a sudden his inclinations of theft like habits vanished. In like manner man on getting right knowledge shall know his real nature.</p>
+<p>arafac an gueatg (3)</p>
+<p>Sense :—If discriminative knowledge (vivek) is not obtained by one (updesh) advice, such advice should be repeated just as Shuvet ketu received repeated instractions from Arwni and other Munis.</p>
+<p>faat ow ageragera (4)</p>
+<p>Vivek points out to both the Prusha and Prakriti just as the mother of a child, who was born and brought up when his father was away from home, pointed out to the child his father and to the father his child.</p>
+<p>feawaraer (7)</p>
+<p>When bad desires are extinguished by vivek, they never recur, just as when a hand is cut off from the body, no desire is felt to put it back there.</p>
+<p>ayaa qearaafa arent qeaeaq (13)</p>
+<p>Out of the many shastras and the many instructions received from the Guru (religious teacher) those only should be remembered and adopted which create vivek, just asa honey-bee visits many flowers and picks the honey.</p>
+<p>wafmaaaeg area aa areata (15)</p>
+<p>Clearfliness and other practices necessary for obtaining vivek, if not well observed do not produce any result just as a patient, if not obeying the physician’s directions seldom derives any benefit from medicine.</p>
+<p>wafe aeadtoaiaria wetfafery arate aya (19)</p>
+<p>By humility and observing perfect chastity and going to his teacher to read the Vedas, and by a continuance of these practices for a long time, vivek is obtained just as Indra obtained it.</p>
+<p>This is an Allegorical allusion, full mention of which is made in the Chhandogya upanishad chapter 8, seccion 7th to 12th. Once upon a time Jndra or Maghawan among the Devas or enlightened faculties, and Virochana among the Asuras or faculties covered with tama or darkness, went to Prajapati to learn the philosophy of soul. When they lived with him for 32 days (and not 32 years as is believed by some), Prajapati asked them, “With what intent do you abide here.” They replied. “To know soul, which is said to be free from the sin, decay, death or repinning.” “It is the being you perceive within the eye; it is Brahm, the deathless and fearless” said Prajapati. By this a certain yoga sadhan is alluded to.</p>
+<p>Virochana took it literally and instructed the Asuras to adore the outer body. It is in the nature of man to grasp the easier part of the truth first ; and this is one of the chief reasons why ordinary men follow the formalities of religion more readily and zealously, than ‘the deep mysteries of it.</p>
+<p>Indra, however, practised the sadhan and saw the inner shadow, but as it looked sometimes clear and sometimes unclear and at other times disappeared altogether, Indra doubted of its being deathless, and informed Prajapati of his doubts, who was glad to hear them and promised to explain soul again, directing Indra to stay for 32 days more and practise yoga. After which Prajapati explained soul as that which enjoys the dreamy state. It is an allusion to the Dyhanavastha of the yoga. Indra rigidly following these instructions came to know that fear, grief, &amp;c., are felt by the enjoyer of the dream, but soul is called fearless. With this doubt he again approached Prajapati, who after 32 days stay, again explained soul as that in which retiring, the sleeper does not dream and is at full rest. By this samadhi of the yoga is alluded to. Indra after realizing samadhi state, again came to Prajapati and said that the soul pointed out seemed to be quite un-conscious of its own self, ad) if dead for the time, and therefore can hardly be called deathless.</p>
+<p>Prajapati again promised to explain soul and asked Indra to stay for 5 days more. This time the period is shortened from 32 to 5 days, because after samadhi, asampragyata yoga, in which the soul is realized as fully conscious, is attained only with a little exertion. After 5 days Prajapati explained soul as quite distinct from the body, the latter being only an instrument for its enjoyment. Soul is wanifest when it comesocct innta with the material ‘objects, and un-manifest when it retires to the innermost recesses of the body. Intellect is the celestial eye of the soul, which when once beholds the soul in the innermost recesses of the body, by the practice of asampragyata yoga, can always after that behold it in outer world as well</p>
+<p>Any able disciple if living with an able teacher for 101 days as Indra did, can learn yoga and understand the philosophy of soul.</p>
+<p>a ara faadt ara aaq (20)</p>
+<p>No limit of time can be fixed for obtaining vivek. Vam Deva Rishi owing to his good sanskars (residua of former actions) got vivek in a very short space of time.</p>
+<p>facae Pa etaqatzat area ¥a BTaq (23)</p>
+<p>He who has got vivek, must always use it by giving up certain things (worldly pleasures) and adopting others (the path of salvation) just as a swan separates water from the milk and drinks the latter.</p>
+<p>aatrata atferataaz (27)</p>
+<p>The more the pleasures are enjoyed the more thirst is felt for them just as was the case with Saubhari ataf&lt; muni who re-marked at the time of his death that.</p>
+<p>“oraagat #4 walter araatt faa famafad vara waicat aft ace fad a mad Face aw"</p>
+<p>T have known it well to-day that desires never end tlll death; and the mind which is full of passions and desires can never receive the reflections of true knowledge.</p>
+<p>The 5th Chapter repeats many a truth and theory already explained in the foregoing chapters in the form of questions and answers. The 6th or the last chapter explains in an exhaustive way what the siddhanta or established conclusion and belief of the compiler is ; and ends with the following sutra.</p>
+<p>aut ant agfeafa: aura egfeefa: oqutd: (70)</p>
+<p>Sense :—Whatever may be the connection between Prusha. and Prakriti, it must at all cost be broken, in order to get rid of the. 3 fold pains,</p>
+<p>This last sutra of the last chapter has a connection with the first sutra of the first chapter, which is as follows :— wu fafrug-erarafaatacera gaara: (1)</p>
+<p>Sense :—A complete deliverance from three-fold pains is the summum bonum. All the pains existing in this world are classified {nto 3 kinds, viz -—</p>
+<p>(1) ‘STearfaraR or pains arising from bodily sickness or mental agitation.</p>
+<p>(2) sifwanfaen or pains sustained through other living beings such as jealous and envious men, ferocious animals, poisonous reptiles, &amp;c., &amp;c.</p>
+<p>(3) wifize fan or pains felt under the influence of heavenly bodies such as excessive heat, cold, rain, d&amp;c¢., &amp;c.; means and methods have been suggested as to how these pains could be completely avoided, the chief of them being the acguirement of knowledge of the true nature of all things, There are many temporary means to avoid the above pains, for instance, bodily diseases can be avoided by abstinence and cured by the help of a physician, and so with other pains. But these remedies cannot be procure” under all circumstances and at all times and at all places; besides, there is no guarantee that these pains once removed will not recur.</p>
+<p>Figuratively speaking Prakriti (matter) having been married to Prusha (soul) their conjunction produced as a first off-spring the triad of qualities ; each of these qualities which is only known by its effect, has numerous degrees of comparison ; and all the souls below men are believed to be covered with Tama or the quality of darkness of various degrees. It is only in human beings that the three qualities appear successively. It is also a rule that when one of these qualities predominates the other too merge into it; and they change at every moment like a weather-cock, by the slightest change in circumstances. The effect of good or bad diet, of good or bad company, of good or bad thoughts and actions greatly affect these 3 qualities. He who knows well this true nature of the qualities and constantly watches their changes, can by a little momentary exertion, always, or for a greater periud of time, associate with sattwa or tranquility ; and thus be in a state to enjoy all the best worldly comforts. In ordinary cases the lowest kind of men such as savages, &amp;c., are believed to be full of Tama or darkness of ignorance ; those in the higher grades, i.¢, who cultivate their intellectual powers and perform good acts with a view to enjoy their fruits (the worldly pleasures), such as followers of military profession and banking affairs; or who deal with trade, and commerce, with the management of the agricultural population, who adntirfister justice and maintain internal and external orders, &amp;c., are believed to be under the influence of Rajas or activity; while those heroic souls who perform good deeds for goodness sake, who spread morality and piety and are spiritual educators of the people and who themselves are constantly devoted to a study of the: science of life and the philosophy of the body and soul, are replete with satiwa or tranquility. It is this last class of men, who by continued association with satfwa can at last get rid of the influence of these qualities and can attain salvation or a complete deliverance from the three fold pains of the Sankhya Philosophy.</p>
+<p>THE NYAYA PHILOSOPHY.</p>
+<p>The word Nyaya means examining a thing very minutely by breaking it to pieces. The book is compiled by Gautama Rishi and is in fact a good treatise on Logic:</p>
+<p>There is an allegory of a beautiful description given in an old book, thé Shatapata Brahmin, in which night and moon are</p>
+<p><em>Scan pages 60–66 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Divine_Wisdom_of_Indian_Rishis:_Or,_an_Esse.../nid=3090849">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="yoga-philosophy.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. YOGA PHILOSOPHY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. YOGA PHILOSOPHY
+</div>
+</div>
+</a>
+<a href="the-nyaya-philosophy.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. THE NYAYA PHILOSOPHY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. THE NYAYA PHILOSOPHY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

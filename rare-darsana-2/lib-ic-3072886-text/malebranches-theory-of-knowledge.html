@@ -1,0 +1,546 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-3072886-text/malebranches-theory-of-knowledge.html">
+<link rel="prev" href="translators-introduction.html">
+<link rel="next" href="malebranches-metaphysic.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a672fd51ab"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. MALEBRANCHE’S THEORY OF KNOWLEDGE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-malebranches-theory-of-knowledge" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. MALEBRANCHE’S THEORY OF KNOWLEDGE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Dialogues on the Hindu Philosophy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translators-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLATOR’S INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. MALEBRANCHE’S THEORY OF KNOWLEDGE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="malebranches-theory-of-knowledge.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. MALEBRANCHE’S THEORY OF KNOWLEDGE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-malebranches-theory-of-knowledge" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 MALEBRANCHE’S THEORY OF KNOWLEDGE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="malebranches-metaphysic.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MALEBRANCHE’S METAPHYSIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. FIRST DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. SECOND DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THIRD DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. FOURTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. FIFTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. SIXTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. SEVENTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. EIGHTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ninth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. NINTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tenth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. TENTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eleventh-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ELEVENTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twelfth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. TWELFTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirteenth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THIRTEENTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourteenth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. FOURTEENTH DIALOGUE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-malebranches-theory-of-knowledge" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 MALEBRANCHE’S THEORY OF KNOWLEDGE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-malebranches-theory-of-knowledge">Chapter 1: MALEBRANCHE’S THEORY OF KNOWLEDGE<a class="headerlink" href="#chapter-1-malebranches-theory-of-knowledge" title="Permanent link">&para;</a></h1>
+<h2 id="11-malebranches-theory-of-knowledge">1.1 MALEBRANCHE’S THEORY OF KNOWLEDGE<a class="headerlink" href="#11-malebranches-theory-of-knowledge" title="Permanent link">&para;</a></h2>
+<p>ledge are undoubtedly Cartesian in character. He starts from the view that soul and body are substances whose positive attributes are mutually exclusive. The essence of body or corporeal reality is extension, and its properties can consist only in spatial relations, rest, movement and figure. The essence of mind, on the other hand, is thought or consciousness. It will be seen later that the modes of thought cannot be said to be as clearly involved in its essence as is the case with regard to the modes of extension. We know, however, by inner experience, that the mind can feel and will, judge, doubt, etc., and that these activities must be modes of the soul. Malebranche draws an elaborate parallel between mind and matter. The latter has two qualities,—namely, the capacity of receiving figure and the capacity of movement. So, too, the mind has firstly, the capacity of understanding, or of receiving ideas, and secondly, will, or the capacity of forming inclinations. The main object of this parallel is to show, in the first place, that the faculties which can be distinguished in mind, viz. understanding and will, are not to be conceived as separate entities, any more than the capacities possessed by matter, of receiving figures and of being moved, are distinct from matter ; and in the second place, to bring out the consideration that neither mind nor matter has any power or activity of its own, but that just as God’is the ultimate and real cause of all movements in the sphere of extension, so He is the universal cause of all ideas and inclinations.</p>
+<p>It follows that the mind is essentially passive. Will is secondary in character, is not included in the mind’s essence, and our knowledge of it is so obscure that we are unable to deduce its properties. The real nature of mind consists in a passive capacity of receiving ideas. The different modes of knowledge are merely different ways in which the understanding manifests itself. Three such modes are distinguished by Malebranche. Firstly, by pure understanding we know spiritual things, universals, common notions, ideas of perfection, e.g. the infinite Perfection, extension and its properties. Secondly, by the imagination we know material things in their absence, by means of “traces” in the brain. Thirdly, by the senses we know sensible objects, through impressions produced upon our sense organs, by the objects themselves when present, and by the animal spirits when absent. Sense and imagination are really the understanding when it is aware of objects through means of the organs of the body.t Judgment means for Malebranche, as for Descartes, acquiescence on the part of the will in what is presented to it by the understanding. The latter docs not judge but merely apperceives, and the will is free to give its consent or refuse it. The source of error, Malebranche argues, just as Descartes had done, lies in the will and not in the understanding.</p>
+<p>In all this there is hardly any advance on the teaching of Descartes. Between the two thinkers there are, however, some far-reaching differences, and these are due in the first place to the fact that Malebranche worked out much more thoroughly than Descartes had done the logical consequences of the Cartesian dualism of mind and matter; and, in the second place, to the influence of St. Augustine and neo-Platonism, or perhaps more generally to his profoundly religious sense of the dependence of the finite mind upon the Infinite and his desire to find in the divine reason the ground of the human intellect.</p>
+<p>Descartes does not appear to have fully faced the difficulties in his theory of perception which arise from the sharp separation of mind from matter. In the main his doctrine seems to have been that the soul, or mind, has within itself dispositions to ideas of extension, movement and figure; and that, on the occasion<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">1</a></sup> of certain movements or impressions, produced upon the sense organs and carried to the brain, these ideas arise in the mind, or are occasioned in it. The impressions or, as they were called by the latter Cartesians, corporeal species (cf. de la Forge) are not themselves known to the mind, but act merely as occasions or conditions of the knowledge of objects on the part of the mind. What happens, then, in perception is that bodies communicate movements to the sense organs and to the brain, i.e. to the pineal gland, where the soul is present, and thus excite in it the sensations of colour, etc., at the same time calling up the ideas of extension and movement, which ideas then take the particular determination, corresponding to and resembling the bodies which call them forth. Perception of an object, therefore, presupposes, firstly, a power in bodies to act on the mind and cause it to produce ideas, or to call forth ideas which are potentially in it, and, secondly, a faculty in the mind to give rise to ideas. But even in the writings of Descartes there are many passages in which the action of bodies is confined to providing occasion for the mind to call up the ideas innate in it. Be this as it may, Malebranche explicitly denies both these presuppositions. The ascription of forces to nature or of faculties to mind is duc, he argues, to our blind reliance on the evidence ofthesenses. Not onlyis mind unable to act on matter, or matter on mind, but all activity, either within the sphere of extension, or within the sphere of thought, is divine activity. Finite causes are at the most occasional causes The real cause of the movement which takes place, on the occasion of an impact, is God. So, too, the real cause of our ideas cannot lie in ourselves. Man cannot be a light unto himself, he insists, in the language of St. Augustine. The account of perception given by Descartes is therefore liable to the two-fold objection, (a) that it involves interaction between the two entirely disparate substances of mind and matter, and (b) that it ascribes to the finite mind a power which is inconsistent with the doctrine of ‘“‘ occasional causes ’’ when fully developed.</p>
+<p>In various places, Malebranche expresses dissatisfaction with Descartes’ views as to the nature of‘ideas. The definitions of the term “‘ idea” given by Malebranche and Descartes resemble one another very closely. Thus Malebranche says, an “idea” is “ ce qui est l’objet immediat ou le plus proche de l’esprit quand il apercgoit quelque objet.” For Descartes an “idea” is “ipsa res cogitata quatenus est objective in intellectu.’”’” Descartes often uses the term “idea” to represent sensory qualities. Thus, he speaks of the “‘ sensation ” or “‘ idea ’’ (sensus vel idea) of colour and heat. Malebranche’s definition would seem to comprise under ‘‘idea” all that we are aware of when we know an object, and in the case of an object of the senses this should include sense-qualities. Here, however, a distinction of great importance for his general theory must be noted. The sense-qualities are on Cartesian principles modifications of the soul, they belong, that is, not to the object apprehended, but to the subject. As such, they are not known by way of idea, but by inner feeling (sentiment intérieur). The term “‘idea’’ in Malebranche’s actual usage is restricted to the apprehended essence of a thing, to what in later phraseology might be described as the objective element in knowledge, which, in the case of bodies, would, of course, be extension. Now, with regard to essences, Descartes shows a good deal of hesitation. In some places (e.g. Méditations, V.) he speaks of them as eternal and immutable, independent of finite thought. In other places (e.g. Principles, Pt. I. LIX.) he regards them as abstractions or generalisations made by the individual, on the basis of his experience of individual objects. Further, essences, and it may be added laws, were regarded by Descartes as dependent upon the arbitrary will of God. Malebranche argues that, since they represent the essences of things, ideas are as such immutable, infinite, necessary, universal, and are, therefore, independent of any mind, finite or infinite. To this contention we will return later. Meanwhile, attention must be drawn to a further distinction which was familiar to some of the Cartesians, the distinction, namely, between the act of apprehending and the object or content apprehended. The former was designated sometimes by the term ‘‘ perception,” the latter by the term ‘‘idea.” There can be no doubt that underlying Malebranche’s theory of knowledge there was the implicit assumption that to knowa thing, the mind must, in some sense, be that thing, that, in other words, knowledge involved a kind of mystic union or identification of that which knows with that which is khown. On such an assumption, only an omnipresent being, a being ‘“‘ which was at the same time one and all things,”’ could know everything in and through himself. With regard to finite minds, on the other hand, the question arose, how acts which are necessarily temporal, changeable, finite, could know ideas which are, as we have seen, eternal, immutable, infinite. In his various writings, Malebranche is constantly reverting to this question. How can a finite being have modifications which represent the infinite? How can a particular being become so modified as to represent, for example, a figure in general, or the immensity of extension, or the infinite perfection? The finite being cannot be its own light. These words of St. Augustine are repeatedly reiterated by Malebranche in his discussions with Arnauld. It is clear that, along such a line of thought, the act or process of thinking is entirely separate from the content apprehended ; and it is likewise clear that it becomes difficult to say in what precisely that act consists. In the long run, it resolves itself into the mere presence of ideas to or the passive reception of them by, or a mystic union of them with, the finite soul. Malebranche adopts the solution of the problem that is furnished by St. Augustine. St. Augustine, too, was confronted with the necessity of accounting for the eternal validity and timeless character that attached to the rationes aterne, and he, too, distinguished between the act or process of knowing and the content or idea known. The former is an act or process of the individual who is aware, the latter is independent, necessary and unchangeable, and, as such, could not be due to the individual mind. The individual mind might, indeed, discover it, but could not be its source; man could not be a light unto himself. The solution of the difficulty St. Augustine found in the hypostatisation of truth and the ascription to truth of a reality over against the individual mind. Truth, the intelligible light, is God Himself. To.explain the possibility of knowledge on the part of the finite mind, St. Augustine made use of the neo-Platonic conception of illumination, or radiation. The finite soul is illumined by the eternal light. We see the eternal truths in God, in whom and through whom all things have being and light, in the Eternal Wisdom, the Divine Logos. Following Plotinus and the neo-Platonists, St. Augustine conceived of eternal truths as thoughts of the divine mind. The ideas were the archetypes and models of all that is created, the eternal immutable numbers, in accordance with which the world of change and succession was moulded, framed and regulated. True reality lay in them alone. All else exists or has being only so far as it participates in, or is an imitation of, the true reality of the mundus intelligibilis, Herein he is followed very closely by Malebranche. The universal necessity and the immutability of truths can only be accounted for, according to Malebranche, by the fact that we all share or participate in a common reason, that we see all things in God, that man is an animal rationis particeps in the sense that he is united with the universal Reason, which is co-eternal and consubstantial with God, a reason which contains the essences of all things and in which all things abide eternally.t</p>
+<p>Along this line of reflection, Malebranche is driven to deepen the distinction between essence and existence, and to develop a theory of truth which goes beyond that of Descartes. While Descartes thought that truths were dependent upon the arbitrary will of God as “‘souverain législateur,’’ Malebranche urges that such a view would make any real science impossible. The divine will itself is dependent upon the immutable order or relations which subsist between the ideas and which constitutes truth. God contains within Himself the “intelligible perfections ”’ of all things, possible or actual, and through them He knows their essences, while through His volitions He is aware of their existence. Truths are relations of equality or inequality between ideas, Thus, since it is true that 2-+2= 4, and false that 2+2=5, there is a relation of eqality between 2+ 2 and 4, and a relation of inequality between 2-+2 and 5. The relations are as immutable as the ideas themselves, and it is impossible that they should ever become false.</p>
+<p>Furthermore, Malebranche supplements this theory of truth with a theory of order or divine law which is the basis of morality. The relations which subsist between ideas are of two kinds. On the one hand, there are relations of equality or inequality in magnitude (gvandeur), and on the other hand there are relations of perfection. The perfections which are in God represent entities possible or actual, and are not all of equal value. Within the sphere of the ideas representing bodies and within the sphere of ideas representing minds there are infinite differences of degree of nobility. If it be asked how the infinite can admit of degree, Malebranche replies that there are similar rélations between infinite perfections as between finite things, and that all infinites are not necessarily equal. Just as we can discover the relations which subsist between incommensurable numbers, though we are unable to t Eclatyclssements, X, Médttations chrétiennes, 1. determine the relations in which they stand to unity, so we can determine to some extent the relations between the various infinite perfections. If these ideas are not of equal perfection, there must be an immutable and necessary order expressing relations of perfection. The order, however, is so far merely a speculative truth. But God loves His own substance necessarily. It is this love, indeed, which constitutes the Divine will, and the Divine will is determined in accordance with the immutable order of God’s perfections. It follows that this immutable order has the force of a law or moral imperative on God, and @ fortiort on us.t</p>
+<p>With the conception of an immutable order Malebranche connects his explanation of beauty. All beauty, at least the beauty which is the object of the intellect (esprit), is plainly an imitation of the immutable order. He instances painting and music. Sensuous beauty, however, is deprecated: “Il n’y a rien qui affaiblisse tant l’esprit et qui corrompe tant l’esprit.’’4</p>
+<p>The immutable order of ideas thus constitutes the divine reason, its wisdom and its justice. Not only so. Because our souls are intimately united with God, or, as Malebranche sometimes puts it, because God is “ the place of spirits, just as space is the place of bodies,”’ the essences in the divine intellect are also the immediate objects of the human mind. In truth, finite minds were called into being only to know and love God, and they can know things only in and through God. The idea of the Infinite underlies all our knowledge and is presupposed in it. Particular ideas are only participations in the general idea of the Infinite, just as created things are but imperfect participations in the Divine Being. All our knowledge is a determination of the knowledge we have of God, just as our volitions are determinations of the general tendency towards the Good or the love which God bears towards Himself out of the necessity of His own being. The ultimate basis of all knowledge is not the conception of a collective sum of being, arrived at by an amalgamation of the ideas of particular beings, but rather the conception of the Infinite, i.e. reality as a,whole, or the essence of reality, in which finite things only imperfectly participate. Descartes, too, had urged that the idea of the Infinite is prior t Traité de Vamour de Diew; Entretiens, VIIL; Eclaircissemenis, X; Médditations chyétiennes, IV ; Tratté de la morale.<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">2</a></sup> to the idea of the finite and is presupposed in it. Malebranche strenuously maintains that at the basis of all finite thought there lies the idea of the Infinite, that it is only in and through God that we know anything at all. The acts of perception or of knowing are individual, peculiar to individuals, though they may resemble one another; but the truths which we know are common to all, immutable, necessary and eternal, and, therefore, can have their being only in the eternal and immutable essence of the divinity.</p>
+<p>Along the line of thought just sketched, Malebranche follows pretty closely the doctrine of St. Augustine. But he differs from that doctrine with regard to our knowledge of sensible objects. He points out that, although St. Augustine had given a better explanation of the relation between soul and body than any of his predecessors, he had, nevertheless, erred in attributing sensible qualities to bodies, and, he adds, that the difference between body and soul was not clearly known until quite recently (depuis quelques années). Elsewhere he tells us that he had learnt the doctrine of ideas from St. Augustine. Apparently his aim was to effect a synthesis between the latter doctrine and the teaching of Descartes with respect to the relation between mind and body and the distinction between primary and secondary qualities. According to St. Augustine, individual objects were known by means of the senses; and, although the knowledge thus obtained, concerned as it was with the world of change and generation, could not be called knowledge proper, but was merely opinion, no doubt was thrown on the existence of the sensible world. Indeed, in a sens¢, even the eternal truths could be legitimately applied to the particulars of sense. The laws of number, for example, were the norms which we can use in dealing with tones, figures and movements. Similarly we can judge of material things in accordance with the laws of space and geometrical figures. This position Malebranche could not accept; he had inherited a distrust of the senses from Descartes, and he accepted the distinction drawn by Descartes between primary and secondary qualities. With regard to the latter, the senses, Malebranche argued, plainly deceive us, Colours, for example, are not really spread out over the surface of bodies, as the senses lead us to believe, but are sensations or modifications of the soul. The senses have, indeed, the valuable function of warning us of the existence of bodies, And the sensations which the soul experiences, on the occasion of their presence, serve as a “revelation” of great importance for the preservation of life, but they are false witnesses with reference to the real nature of bodies; in order to become aware of that real nature, we require an idea which is representative, in other words, we can only know things by seeing their archetype in the mind of God. Malebranche was, therefore, led to conclude, as against St. Augustine, that we see all things, including bodies, in God, and not merely general truths. B. intelligible Extension.</p>
+<p>In the earlier editions of the Recherche no use is made of this conception; and, as Arnauld pointed out, Malebranche often speaks as though in the mind of God there were the ideas of all things. Yet, since ideas are equivalent to the essences of things and the essence of all bodies is extension, the transition from ideas of sensible objects to one idea embracing them all was easily made. We shall see later how Malebranche endeavours to distinguish intelligible extension from the divine immensity on the one hand, and from what he calls local or material extension on the other. Meanwhile, we have to consider the way in which he conceives we arrive at a knowledge of particular objects by means of this idea.3 Intelligible extension is the essence or idea or archetype of matter. It is that in God which is the source of all that is real in bodies, the substance of God, in so far as such sybstance is representative of bodies. It is that which, in the phraseology of a later time, might be called the objective element in our apprehension of the material world. Sensible qualities, on the other hand, are subjective, particular, and do not belong to the essence of matter. Neither can they be its modifications, for its modifications can only consist of spatial relations, or relations of distance, as Malebranche calls them. By diverse applications of this idea, we are able to obtain, on the one hand, a knowledge of intelligible<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">3</a></sup><sup id="fnref:p34-2"><a class="footnote-ref" href="#fn:p34-2">4</a></sup><sup id="fnref:p34-3"><a class="footnote-ref" href="#fn:p34-3">5</a></sup> the other hand, a knowledge of sensible figures, i.e. of bodies. In the former case, we have a clear idea, a pure perception of intelligible extension, limited or bounded in certain definite ways. In the latter case, we have an idea of extension, similarly limited, but, in addition, there arise in the soul, owing to the laws of the conjunction of soul and body, certain modifications, i.e. feelings or sensations of colour and light. In other words, it is the sensible qualities, especially colour, which render it possible for intelligible extension to become sensible, and which enable us to get a knowledge of different objects out of the idea of extension which is the same throughout. Knowledge of objects, then, involves (a) an idea of extension, (b) a mass of sensations, which we mistakenly ascribe to the extension, but which are, in truth, modifications of the soul.</p>
+<p>Our awareness of movement is explained after a similar fashion. Since the volitions of God do not change, intelligible extension is not movable even intclligibly,—that is to say, the parts of intelligible extension always retain the same relation of distance to one another. If, however, an intelligible figure, rendered sensible by means of colour, is taken successively from different parts of intelligible extension, or, in other words, if we attach the same sensation of colour successively to different parts, we shall see the figure successively in different places, it will appear to us to be moving, although intelligible extension remains unmoved; and we are thus enabled to become aware of movement in actually existing material extension, though in intelligible extension, or in the essence of extension, as it is in the mind of God, there is no movement. C. The Knowledge of Our Own Minds.</p>
+<p>With respect to the knowledge we have of ourselves, Malebranche differs profoundly from Descartes and the stricter Cartesians. He agrees with them as regards the certainty of the existence of soul and of its distinction from the body. But while they thought the soul was better known than extension, Malebranche is of opinion that of the nature of the soul we are utterly ignorant. To know a thing is to have a clear idea of it, to know the modifications of which it is capable, the relations in which it stands to other things. Now, we have no idea of the soul, we do not, except by experience, know of what modifications it is capable. For example, if we had never felt pleasure or pain, we should not know whether the soul was or was not capable of them. We do not know the relations of minds to one another, nor the relations between the various modifications of the soul, e.g. pleasure and pain, heat and colour, nor even the relation of similar colours to one another. Nor do we know the real relation of the soul to the body, nor the nature of their union; and we could not tell whether the soul in itself, and apart from the body, was or was not capable of memory. Since thereisin the mind of God an idea of all things, there must be an archetype and model of all created souls; but this idea or archetype God does not disclose to us. We know by inner feeling (conscience ou sentiment intérieur) that we are; we do not know what we are.</p>
+<p>Some recent writers, notably Cassirer 1 and Novaro,? discern in this view of Malcbranche a determination to restrict the science of mind to the phenomenal. As a result of a critical analysis of the notion of substance, Malebranche, they think, is urging scientific investigators to give up the search for a “subject ”’ lying beyond the world of phenomena, and to confine themselves to the empirical subject. I do not conceive that this view can be substantiated. No doubt, seeing that there is no idea of the soul, there can be no @ priort or deductive science of psychology. But it is entirely misleading to represent Malebranche as an advocate of empirical methods in psychology. On the contrary, he pursues the ontological method. It is in God that he seeks to determine the nature of the human mind. His doctrine of parallelism, for example, is not a scientific hypothesis resulting from observed facts, but is based upon his metaphysical conception of the impotence of finite creatures and the omnipotence of God. So, too, he determines the nature of human inclinations not by observation but in accordance with a standard laid down by him as to what they ought to be consistently with the real end of man, namely, the glory of God.3 Moreover, it is difficult to see wherein Malebranche has criticised the notion of substance. He accepts it’from Descartes and defines it in the same way as Descartes had defined it. He<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">6</a></sup><sup id="fnref:p36-2"><a class="footnote-ref" href="#fn:p36-2">7</a></sup><sup id="fnref:p36-3"><a class="footnote-ref" href="#fn:p36-3">8</a></sup> assumes throughout that mind and body are substances; and, in his discussion of extension and matter, his point lies not in rejecting the notion of substance, but rather in proving that the substance of matter can be nothing but extension. Likewise, so far as the soul is concerned, he does not deny its substantiality ; he merely protests that we have no clear idea of it. The real motive of Malcbranche’s teaching in this connection was his fear of a pantheistic notion of the soul to which he felt himself drifting against his will. If we had an idea of ourselves, i.e. if we knew ourselves as in the mind of God, the conclusion that our individual existence is an illusion, that finite souls are but particular modifications of the divine or universal mind, could hardly have been resisted. D. Our Knowledge of Other Minds.</p>
+<p>Malebranche’s explanation of the way in which we come to know other minds than our own is still more precarious. It is clear that we cannot know them in themselves, or directly, for God alone can “ penetrate our minds and reveal Himself to us.” Neither can we know other minds through means of ideas ; for, as we have seen, although God contains within Himself the archetypes of all minds, He does not disclose those archetypes to us. The third method of knowledge called by Malebranche ‘‘ conscience” is unavailing here, since we can have no inner feeling of what is outside us. Considerations of this sort compel Malebranche tp say that we know other minds only by conjecture. I guess or infer that there are other minds similar to my own, because I sometimes have thoughts, not occasioned by my will, and accompanied by certain sensations, which lead me to conclude that they are due to beings resembling myself. It is true these sensations of sound and colour are entirely subjective, i.e. modifications of my mind, and do not warrant a belief even in the existence of bodies, and if they did, there would still be the possibility that God was making those bodies an occasion or’ instrument for the communication of ideas to my mind. Nevertheless, the ideas or thoughts which come to me in that way are such “as to lead me naturally to believe that there exists a mind similar to my own, which has conceived them and which has desired to communicate them to me.”! It would appear, then, that the only ground for our belief in the existence of other minds is such ‘natural inclination.”” Yet, as we shall see, Malebranche, differing in this respect from Descartes, refused to rely on such a natural inclination when dealing with the existence of bodies, and was compelled in the end to have recourse to faith for a proof of their existence. The existence of other minds must, therefore, be at least as problematic as that of bodies. E. Our Knowledge of God.</p>
+<p>Respecting our knowledge of God, it is somewhat difficult to get a clear account. In a sense, as we have seen, all our knowledge is knowledge of God, that is to say, all our knowledge is a particular determination of our knowledge of the Infinite, just as all our love is a particular determination of the general tendency towards the Good, or of the infinite love wherewith God loves Himself. On the other hand, our knowledge of ideas, immutable and eternal though they be, is not equivalent to a knowledge of the divine substance in itself. For, although the ideas constitute the divine reason, yet they do so merely in so far as it is representative of created things, merely in so far as it is capable of being participated in, or imitated, by them. In knowing, the intelligible perfections are communicated to us, but though we see them, we do not see God as He is in His absolute and individual reality. We see Him merely in so far as His perfections are representative of finite things and under the conditions attendant on finitude.</p>
+<p>It follows from the nature of the Infinite Being that there can be no idea representative of Him. God, or the Infinite, can have no archetype; Hc is Himsclf His own archetype. All things are seen in and through the Infinite, but the Infinite can be seen only in itself. Essence and existence cannot here be separated. The idea of being has no meaning without being; and, accordingly, the thought of the Infinite involves God's existence, for since nothing finite can represent the Infinite, we can only think of Him in Himself. It follows from what has been said that when it is asserted that we see God in Himself, the meaning is that we do so without the intervention of a<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">9</a></sup> representative idea, but not that we really attain to His simplicity or discover His perfections as they are in themselves. F. Some Critical Considerations.</p>
+<p>This account of the nature of knowledge may be scrutinised from two points of view. In the first place, we may ask whether, granting its pre-suppositions and within its own limits, the theory offers a consistent account of the way in which we arrive at our knowledge of the world of experience. In the second place, we may inquire into the validity of the assumptions or presuppositions upon which it is based.</p>
+<p>(a) The first question that arises is as to what precisely is meant by the potential inclusion of all figures in intelligible extension. Itisclear that figures are not actually contained in extension, as extension is contained in the mind of God, for, according to Malebranche, figures are only conceivable by means of movement, and God sees no movement in His essence. If, then, God is to see a certain figure of intelligible extension in order to apply it to our minds, He must limit intelligible extension, which in itself is figureless, in a certain way, but to do this He must have an idea of the figure which He wills to make. The general idea of intelligible extension helps us, therefore, here but little.</p>
+<p>The difficulties are enhanced in the case of our knowledge of particular objects. Such knowledge involves, as we have seen, (1) an idea of extension, limited in a definite way, and (2) a complex of sensations caused in us by God. Now, in the first place it may be asked, how God, who has no sensations in Himself, is able to call up sensations in my mind at all. Malebranche tells us that although God does not feel sensations yet He knows them, because He contains within Himself the archetypes of all minds, and can, therefore, see the modifications of which they are capable. But, since knowledge always implies immediate presence, and God can only know that which is ‘* within Himself,” it, is hard to discern how from the idea of the soul in which there is no pain or any other sensations, God can deduce the modifications of which such soul is capable. Malebranche is himself aware of this difficulty, and in the end he is compelled to take refuge in an asylum of ignorance. ‘My consciousness,” he says, “teaches me as well as other men that I suffer pain, and my reason tells me that God and God alone can cause me to suffer. But since neither I nor anyone else has a clear idea of the soul or of the archetype in accordance with which God created it, I cannot throw any light on this difficulty.” t</p>
+<p>In the second place, the sensations, being subjective, particular, not involved in the essence of the thing of which we are aware, ought prima facie to occur quite irregularly and contingently. How is it, then, that complexes of sensations always come together in my mind, in a fairly uniform manner, and not only in my mind, but also in other minds than mine? The answer is that God acts in accordance with certain necessary and universal laws,—in this connection in accordance with the laws of the communication of movement and of the conjunction of soul and body. Now, as we have seen, intelligible extension is similar throughout. What, then, determines God to call up in our minds, now one complex of sensations, and now another, must be the occastons, as Malebranche calls them, which regulate the exercise of the invariable laws, such occasions being in this case nothing but the presence of objects.</p>
+<p>Accordingly, there must be objects differing in character that determine God to act in different ways on different occasions in accordance with universal laws. But if this be so, the existence of objects becomes a metaphysical necessity, since without them no explanation could be given of the order and regularity of experience—a necessity which, as is well known, Malebranche refused to recognise. Further, the whole difficulty involved in our knowledge of the particular is not overcome, but only removed a stage further back. For if the order of our sensations be determined by objects as occasional causes, then God must know these objects, and must know them, not merely in their general character as extended, but as individual and particular. The knowledge of the particular is, therefore, still unexplained, at least so far as God is concerned, or at any rate is presupposed in the explanation of it that Malebranche offers. Arnauld’s story of the sculptor applies here. When the sculptor was requested by a friend for a picture or likeness of St. Augustine, he brought him a slab of marble and told him that he needed only to remove the superfluous matter to discover the likeness he wanted, forgetting that, in order to do this, it was necessary<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">10</a></sup> to know first of all what St. Augustine looked like. Arnauld pressed this difficulty with reference to the individual knower. In what way, he asked, can we know how to limit intelligible extension and clothe it with certain sensations so as to represent a certain object, unless we already have an idea of the object we want to know? Malebranche might conceivably have replied that it is not the individual who limits extension, and at the same time calls up sensations, but God or the Infinite who possesses ideas of all things, and also knows the modifications of which our soul is capable. But such a reply would have been unavailing against the difficulty urged above, for we have seen that in order to account for the regularity of our sensations, it is necessary that the universal laws in accordance with which God acts should be determined by occasional causes, that is to say, by the presence of objects of determinate character, which God must know in order to be able to act upon our minds in regular and orderly manner. Yct God can only know that which is within Himself, only His own ideas; and no ingenuity will render explicable, how out of these ideas—universal in character as they are—either the Infinite mind or our minds can arrive at a knowledge of the particular objects of our experience.</p>
+<p>Clearly, then, Malcbranche did not succeed in effecting the synthesis between the Augustinian or neo-Platonic doctrine of Ideas and the teaching of Descartes, which he desired in order to reach a comprehensive theory of a vision of all things in God. Our knowledge of the particular is so far from being explained that the question is forced repeatedly upon Malebranche whether the material world exists at all. God, His ideas, and the relations between them constitute the intelligible world; the soul and its modifications account for the sensible world. What need, therefore, is there for an external world to which no intelligible meaning can be assigned, a material extension which it is difficult to define, and which can hardly be distinguished from the intelligible extension, which alone is real? In dealing with this question, Malebranche reasserts the arguments used by Descartes in the same connection, e.g. the delusive character of ‘the senses, etc. Malebranche, however, is not, and cannot be, satisfied with Descartes’ solution. According active faculty of forming or producing these ideas, and such active faculty could not exist in me, seeing that ideas are produced in my mind without my contributing to their production, and often against my will. It must, therefore, Descartes argued, exist in a substance other than myself, which must be either a corporeal entity or God. But seeing that we have a strong persuasion that ideas arise from corporeal objects, and seeing that God has not given us any faculty whereby we can discover that such is not the case, it is clear that God would be a deceiver, if our natural inclinations did not lead us to the truth. This argument cannot, however, satisfy Malebranche, for, in the first place, he will not allow that corporeal things have an active power of exciting ideas in our minds, seeing that the only active power lies in God; and, in the second place, the argument based on the fact that God is no deceiver does not amount to a clear proof. We must not believe anything beyond what we are compelled to believe. Thus, when we see corporeal things we must conclude only that we see them, and that these visible or intelligible things really exist. Yet what reason have we for saying positively that there exists outside of us a material world resembling the intelligible world which we see? It is true that we see corporeal things as external to us. Still, do we not see the light outside us, and in the sun, and is it not, nevertheless, clear that light is a modification of our soul and does not exist in the external object at all? Our natural inclination is not evidence. Indeed, as Malebranche frequently points out, no clear and incontrovertible proof can be given of the existence of corporeal things. On the contrary, a demonstration may be given of the impossibility of such a proof, apart from what is offered us by faith. For a clear proof consists in the establishment of a necessary connection between the ideas which are being compared; and there is no such necessary connection between the infinitely perfect being and any created entity. God is abundantly sufficient unto Himself. ‘‘ Matter, therefore, is not a necessary emanation from the Divinity.”</p>
+<p>If corporeal things do exist, they must depend upon the volition of God; but whereas all God’s volitions are dependent upon the immutable order of His perfections, and are, so to speak, the expressions of the relations subsisting necessarily between the divine ideas, the particular volition to create the world is not a necessary consequence of the divine nature, for the notion of the infinitely perfect being involves, according to Malebranche, no necessary relation to a created world, and indeed excludes the possibility of such a relation. The existence of corporeal things is, therefore, arbitrary, and cannot be rigorously deduced from the nature of God. To save the existence of the material world Malebranche is compelled to have recourse to faith. There is no other way than revelation to assure us that God has willed to create corporeal things. ‘‘ To be fully convinced of the existence of corporeal things it is necessary not only to prove that there is a God, and that He is no deceiver, but also that He has assured us that He really did create them, and of this I find no proof in the writing of Descartes.”! Proof of this latter point can be found only in the Bible and the doctrines of the Church.2</p>
+<p>It would, I think, be a mistake to suppose that Malebranche’s belief in the existence of matter was philosophically insincere, or that when he speaks of creation he does so only to avoid conflict with the religious opinions of the time. Such was apparently the opinion of Novaro; but, as Pillon3 points out, Malebranche did not divorce reason from faith, but considered them to be closely connected, and spoke quite seriously of a union of two substances in man. And, as we shall see later, it was, in Malebranche’s opinion, the doctrine of creation which saved him from the pantheism of Spinoza.</p>
+<p>Nevertheless, it is clear that the existence of a material world becomes exceedingly problematic, and Berkeley, 4 referring to the followers of Malebranche, was justified in asserting ‘‘ that they should suppose an innumerable miltitude of created beings which they acknowledge are not capable of producing any effect in nature, and which, therefore, are made to no manner of purpose, since God might have done everything as well without them ; this, though we should allow it possible, must yet be a very unaccountable and extravagant supposition.” Similar objections were urged by Locke, Bayle, Arnauld, and De Mairan, all of whom pointed out that the material world could have no real place in Malebrgnche’s system, and, in addition, it ought to be noted that, though Malebranche does retain that world, he yet deprives it of all real power and of any sort of independent being.</p>
+<p>1 Ecl., VI. * Entretiens, VI. 8.</p>
+<p>3 L’Année philosophique, 1893. 4 Principles, § LIII. -</p>
+<p>(b) So far I have dealt with Malebranche’s theory of knowledge from the point of view of his own system. It is necessary now to examine its presuppositions and assumptions. In this connection, it will be well to consider the main arguments urged against Malebranche’s doctrine by Arnauld, in his book Des vraies et des fausses idées, and other writings. Arnauld detects most of the vulnerable points of the doctrine of representative perception, and furnishes a foundation for a thoroughgoing realistic theory of knowledge.</p>
+<p>The main burden of Arnauld’s criticism consists in the contention that the doctrine of representative ideas is based upon an assumption which is never submitted to examination, the assumption, namely, that direct knowledge of real things is impossible, and that therefore, a fertium quid, a representative idea, is needed to mediate between the mind and the objects known, Having assumed the need of “‘étres représentatifs,”” Malebranche, he points out, proceeds to inquire where they are to be placed, and by a method of exclusion or elimination concludes that they can be possessed by God alone. But the assumed impossibility of direct perception, Arnauld maintains, is really based upon a number of naive prejudices, none of which can stand the light of critical scrutiny.</p>
+<p>In the first place, it is taken for granted that the mind can only know ideas, can only know that which is like itself spiritual in character. This belief rests, however, on the unproved assumption that like can only know like. But what reason is there for thus restricting the realm of the knowable? Prima facie only non-being is incapable of being known, and to be knowable is a property inseparable from all that has being, It is, therefore, a mere prejudice to insist that the soul can only know ideas.</p>
+<p>In the second place, it is supposed that corporeal things cannot be known directly, because what is known must act upon the mind, and corporeal things are incapable of such action. But this again is based upon the implicit assumption that nothing can be known by the mind except that which can act upon it. How do we know that this is the case ?, To be known does not on the face of it involve an active operation at all.</p>
+<p>In the third place, it is assumed that the mind is passive,<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">11</a></sup> and can, therefore, have no knowledge on its own account. Such a contention is, however, inconsistent with Malebranche’s own teaching. For will and understanding are not on his own showing separate entities, but manifestations or expressions of the soul; and, accordingly, the admission that the mind is active in volition involves the admission that the mind as such is active. Moreover, when it is said that the mind is active, the meaning is that it has the capacity of knowing or thinking, and it is really quite as unreasonable to ask how the mind can think as it is to ask why extension is divisible, since the capacity of thinking and divisibility constitute the formal cause or nature, respectively, of mind and extension.</p>
+<p>In the fourth place, it is argued that what is known must be present to the mind or intimately united with it, and, since corporeal things cannot be so present to the mind, they cannot be directly known. This is based on an assumption that knowledge involves or consists in a kind of mystic union of the knower with the known. The word “ presence ’’ is, however, woefully ambiguous. The content of an act of knowledge is no doubt present or contained in that act. But such “ objective presence ’’ must not be interpreted after the manner of local presence or inclusion, on the analogy of an image or picture. For the relationship expressed in the term “ objective presence,” i.e. presence as a content known, is a relationship peculiar to the mind,—that indeed which constitutes its very essence,—and it cannot be expected that we should find analogous relations outside the mind. The word ‘‘ presence’’ is really misleading, and properly understood, the principle that to be known an object must be present to the mind is a bare tautology, amounting merely to the assertion that in order to know a thing it is necessary that the thing should be known.</p>
+<p>Arnauld is, in fact, prepared to give an analysis of the nature of apprehension (perception, as he calls it), which will obviate the need of assuming ‘‘étres représentatifs.” Every idea, he urges, though in itself a unitary whole, has yet two relations. In the first place, it is related to the soul which it modifies, i.e. it involves an act or process of the mind; in the second place, it is related to the thing known, in so far as it is ‘‘ objectively,” i.e. as a content of the mind, present to the mind. Apprehension is always the apprehension of a content. The act of apprehending includes or contains the content apprehended. But these two relations do not entitle us to speak of two different entities. We are not, in other words, entitled to hypostatise the idea in so far as it indicates the objective presence of an object to the mind, and regard it as something which has an existence, prior to all perception, and which must act upon the mind, in order to be perceived by it. In an act of knowing there is only one thing to which existence ought to be ascribed, the modification, namely, of the soul, the process or event of knowing ; but though this modification is the perception of something which is known, we are not concerned here with an additional entity, forming part of the sum of existence. The idea of the sun is the sun in so far as it is known, secundum esse quod habet in cognoscente; it is a way of knowing the sun, it is the sun in so far as it is in my mind, not formally as it is in the sky, but objectively, ive. as a content of an act of knowledge. But it is absurd to interpret this notion of an “intelligible ’’ sun, or an idea of the sun, as being a real existing object, standing between the mind and the real external sun, and rendering a knowledge of the latter for ever impossible.</p>
+<p>It follows that the act of apprehending and the content or idea apprehended, though distinguishable, are not separable, but are rather aspects of one and the same concrete fact. As against this position, Malebranche had argued, that while ideas are universal in content, eternal and immutable, the acts of the individual finite mind are temporal and changing, and from this disparity between the ideas and the acts of knowledge he concluded that they must be separate entities, the former existing in the mind of God, the latter being modifications of the finite subject. »But, Arnauld urges, if it be recognised that ideas are not separate existents, in some mystcrious manner fused with the mind, but that they are rather parts of a system of truth, ways in which we arrive at a knowledge of reality, there is no reason why an act which is individual should not be capable of apprehending that which is not individual. Malebranche’s difficulty is due, in other words, to his hypostatisation of ideas and to a false interpretation of the nature of ‘‘ objective’ presence. In another connection,! Arnauld points out that the universality and eternity of truths does not warrant us in hypostatising these truths and in regarding them as ‘‘ étres subsistants.” ‘‘ When we say a thing is always and everywhere, we may mean two t Régles du bon sens, Geuvves, Tome XL. things. We may mean that it has positive existence in all places and throughout all times, and in this sense God only can be said to be everywhere. On the other hand, we may mean that it is not attached to any place or time, and in this sense, every universal is always and everywhere. It is in this sense that the truth 2+ 3=5 is ubique et semper, and from this it does not follow that it is in God.” So with eternity. In one sense, the term is applicable to a being that has existence always, without beginning or end, and none but God can be eternal in this sense. On the other hand, “ many things are called eternal which are only in our mind, which are not existing beings, for the simple reason that they are not attached to any time. General terms, such as man in general, or a circle in general, etc., are eternal in this sense.’”?’ Arnauld might have added that this is no less true of a content which is particular than of one which is universal. In neither case is the idea a separate existence; in both cases the act or process of knowing is concrete and particular, but this circumstance does not preclude it from apprehending that which is of different nature from itself.</p>
+<p>To Malebranche, however, the credit is due of deepening the distinction between essence and existence and of laying stress on the universality and necessity of truth and its independence of the arbitrary will of God. He recognised that the essences of things are not to be identified with their existence. At the same time, this negative determination was insensibly transmuted by him into a mysterious and baffling positive. He tended to hypostatise the essences and to make them into veritable existences, forgetful of the fact that when this is done, they can, in the first place, no longer serve the purpose of accounting for the universality of knowledge, since as existences they cannot but be particulars; and, in the second place, that they stand between the mind and the world of particular, concrete fact, and render a knowledge of the latter for ever impossible. In other words, if the essences or ideas be regarded as having a transcendent existence, they are open to the charge which Aristotle brought against Plato’s Ideas, that they afford no explanation, on the ene hand, of the possibility and nature of knowledge, or, on the other hand, of the existence of a world of particulars,</p>
+<p>Part III A. The Nature and Attributes of God.</p>
+<p>Underlying Malebranche’s theory of knowledge, and indeed the whole of his philosophy, is the thought, that not only do we see all things in God, but that in a sense all things are in God. He himself describes his philosophy as a commentary on St. Paul’s text, ‘‘in Him we live, and move, and have our being.”</p>
+<p><em>Scan pages 26–47 of the <a href="https://www.indianculture.gov.in/rare-books/title=Dialogues_on_the_Hindu_Philosophy:_Comprising_t.../nid=3072886">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p27-1">
+<p>Cf. Recherche, Bk. I.,Ch. I. Despite the statement made by Malebranche that sense and thought are merely different forms of the understanding, the real tendency of his philosophy is to institute a sharp distinction of kind between them.&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>.Méditations chrétiennes, IV&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>figures, i.e. of the objects of the mathematical sciences, and on&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-2">
+<p>Toutes les créatures méme les plus matérielles et les plus terrestres sent en Dieu, quot-que d’une maniere plus spirituelle.”</p>
+<p>a See the Eclaircissements sur le troisieme livre de la Recherche, Ch. X,&#160;<a class="footnote-backref" href="#fnref:p34-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-3">
+<p>Ecl., Réponse &amp; Regis, Ch. IL; Entretiens; Réponse &amp; Arnauld.&#160;<a class="footnote-backref" href="#fnref:p34-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>Erkenntnissproblem, I., p. 558.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-2">
+<p>Die Philosophie des Nicolas Malebranche.&#160;<a class="footnote-backref" href="#fnref:p36-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-3">
+<p>Cf. Recherche, Bk. IV.&#160;<a class="footnote-backref" href="#fnref:p36-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>Meditations Mctaphysiques, p. 68.&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>Réflextons suv la Prémotion physique, IX. to the latter," my passive faculty of perception, i.e. of receiving ideas of sensible things, involved the existence of a corresponding t Méditattons, VI.&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>Cf. Guvures philosophiques de Antoine Arnauld, 1843, ed, Jules Simon. This volume contains also Malebranche’s Réponses.&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="translators-introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: TRANSLATOR’S INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+TRANSLATOR’S INTRODUCTION
+</div>
+</div>
+</a>
+<a href="malebranches-metaphysic.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. MALEBRANCHE’S METAPHYSIC">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. MALEBRANCHE’S METAPHYSIC
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

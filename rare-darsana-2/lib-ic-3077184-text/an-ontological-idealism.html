@@ -1,0 +1,506 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-3077184-text/an-ontological-idealism.html">
+<link rel="prev" href="constructive-philosophy.html">
+<link rel="next" href="a-philosophy-of-evolution.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a672fd51ab"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>10. AN ONTOLOGICAL IDEALISM - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#101-an-ontological-idealism" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+10. AN ONTOLOGICAL IDEALISM
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Contemporary British Philosophy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contemporary-british-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTEMPORARY BRITISH PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editors-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+EDITOR’S PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-individual-and-his-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE INDIVIDUAL AND HIS WORLD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="life-and-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LIFE AND PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="critical-and-speculative-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CRITICAL AND SPECULATIVE PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="idealism-as-a-principle-in-science-and-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. IDEALISM AS A PRINCIPLE IN SCIENCE AND PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-function-of-metaphysics-in-scientific-method.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE FUNCTION OF METAPHYSICS IN SCIENTIFIC METHOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-philosophy-of-development.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE PHILOSOPHY OF DEVELOPMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="philosophy-and-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. PHILOSOPHY AND RELIGION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-our-minds-may-go-beyond-themselves-in-their-knowing.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. HOW OUR MINDS MAY GO BEYOND THEMSELVES IN THEIR KNOWING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="constructive-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CONSTRUCTIVE PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+10. AN ONTOLOGICAL IDEALISM
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="an-ontological-idealism.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+10. AN ONTOLOGICAL IDEALISM
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-an-ontological-idealism" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 AN ONTOLOGICAL IDEALISM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="a-philosophy-of-evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. A PHILOSOPHY OF EVOLUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="past-and-present-in-contemporary-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. PAST AND PRESENT IN CONTEMPORARY PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="philosophy-of-nature.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. PHILOSOPHY OF NATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="logical-atomism.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. LOGICAL ATOMISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="why-humanism.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. WHY HUMANISM ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-implications-of-theism.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. SOME IMPLICATIONS OF THEISM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-an-ontological-idealism" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 AN ONTOLOGICAL IDEALISM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-10-an-ontological-idealism">Chapter 10: AN ONTOLOGICAL IDEALISM<a class="headerlink" href="#chapter-10-an-ontological-idealism" title="Permanent link">&para;</a></h1>
+<h2 id="101-an-ontological-idealism">10.1 AN ONTOLOGICAL IDEALISM<a class="headerlink" href="#101-an-ontological-idealism" title="Permanent link">&para;</a></h2>
+<p>Born 1866; Clifton, and Trinity College, Cambridge; Fellow of</p>
+<p>Trinity College in Cambridge.</p>
+<p>AN ONTOLOGICAL IDEALISM ONTOLOGICALLY I am an Idealist, since I believe that all that exists is spiritual, I am also, in one sense of the term, a Personal Idealist. For I believe that every part of the content of spirit falls within some self, and that no part of it falls within more than one self; and that the only substances are selves, parts of selves, and groups of selves or parts of selves. On the other hand, I should say that epistemologically I was a Realist. I should say that knowledge was a true belief, and I should say that a belief was true when, and only when, it stands in a relation of correspondence to a fact. I do not think that this particular relation of correspondence can be defined further, but it may be remarked that it is not a relation of copying or of similarity. Of facts I should say that whenever anything is anything, using both “ anything” and ‘‘is in the widest possible sense, it is a fact that it is so. I should define philosophy as the systematic study of the ultimate nature of reality. The phrase ‘‘ ultimate nature” distinguishes philosophy from science, which systematically studies the nature of reality, but not its ultimate nature. ‘Reality appears to me to be an indefinable quality, for which Being is another name. Nothing is unreal. When we say that the present Duke of London is unreal, what we mean is that the description “the present Duke of London” is a description which applies to nothing. Existence appears to me to be another indefinable quality, which is such that all which is existent is necessarily real, but all which is real is not necessarily existent. It has been said that propositions, possibilities, qualities, and relations are real without being existent. I do not think that the independent</p>
+<p>251 reality of propositions or possibilities can be justified. But qualities and relations (which may be grouped together under the general name of characteristics) are in themselves real without being existent. The qualities and relations of existent substances, however, may be called, as such, existent. I have confined myself to a study of the nature of existence. It is the existent alone which has any practical interest for us. And the nature of the existent involves the nature of all other reality, since, taking any quality x, it is clear that each existent thing must have either that quality or the quality not-x, whose nature depends on the nature of x. I have divided my system into two parts. The first admits only two empirical premises—‘‘ something exists,” and ‘‘ what exists is differentiated.’’” The rest of it professes to be entirely a priort. In the second part the results obtained in the first part will be applied to those general characteristics which empirical observation tells us are, or appear to be, true of various parts of the existent. We know empirically that something exists. This is given us in perception. (I use the words ‘‘ perception ”’ and “‘ awareness ” in the senses in which they are defined by Mr. Russell in his Mysticism and Logic.) And if it should be denied or doubted that anything existed, then the very assertion of or denial or doubt would show that, at least, the assertion in question existed. Existence is a quality. And it is evident that whatever exists must have some quality besides existence. The conception of quality is indefinable. For every positive quality, x, there is a negative quality, not-x, and one member of this pair can be predicated of everything that exists. Some qualities are Simple, and do not admit of analysis. Others are Compound, consisting of an aggregate of simple qualities. Others are Complex, which do not consist of simple qualities, but can be analysed and defined by means of simple qualities<sup id="fnref:p257-1"><a class="footnote-ref" href="#fn:p257-1">1</a></sup> and simple relations. (Negative qualities are complex.) The compound quality which is an aggregate of all the non-compound qualities possessed by anything may be called the Nature of that thing. I hold that the existence of qualities involves the existence of Substances. I should define a substance as that which has qualities and is related, without being itself either a quality of a relation, or having qualities or relations among its parts. (The first part of this is the traditional definition of substance. The last part is added to exclude facts.) By this definition many things would be called substances which are not usually called so, such as a sneeze or the group consisting of all red-headed archdeacons. Is there only one substance, or are there more? Here, for a second time, and the last in the first part of my system, I appeal to perception, which shows us that more substances than one exist. But, at the same time, all the substances which exist may be taken together as a single substance. Since there are more substances than one, they must exist in relations to one another—though, of course, relations also exist between qualities and relations, just as both qualities and relations have qualities. The conception of relation is indefinable, like the conception of quality. It is as fundamental as the conception of quality, and it is impossible to dispense with either of them in favour of the other. Every relationship generates a derivative quality in each of its terms—the quality of being a term in that relationship. In the same way a derivative relation is generated between any quality and the substance which has it, and between every relation and each of its terms. Thus infinite series of characteristics are generated, but these infinite series are not vicious. It seems clear to me that two substances cannot have exactly the same nature. (The difference, however, may not be a difference in original qualities, but may consist entirely in a difference of original relations, together with the difference in the derivative characteristics generated by those relations.) This result may be called the Dissimilarity of the Diverse. Substances, being particular, cannot be defined, but they may be described. A description which applies only to one substance is an Exclusive Description of it. An exclusive description which is entirely in terms of qualities and relations, without introducing undescribed substances, I call a Sufficient description. Since no two substances have exactly the same nature, every substance has an exclusive description, and it can be shown to follow from this that, to avoid a vicious infinite series, every substance must have a sufficient description. Some characteristics clearly imply others, since it is sometimes true that, if one substance has the characteristic X, that substance, or another which stands to it in some definite relation, will have the characteristic Y. This may be called Intrinsic Determination. But besides this there is a relation between all the characteristics of the same substance, such that, if any one of them were not a characteristic of that substance, we could not assert that any others of them were characteristic of that substance. This relation I have called Extrinsic Determination. The nature of a substance may be regarded as a unity compounded of the particular characteristics which constitute it. But it may be regarded with equal truth as a unity which is manifested in those characteristics. We now pass from the consideration of single substances to the consideration of Groups, By a Group I mean any collection formed of substances, or of collections of substances, or of both. The substances or collections which form the collection are called Members of the group. A group is distinguished from a Class, which is determined by a class-concept, while a group is determined by denotation. Any combination of substances or groups is a group, however trivial or unimportant the similarities and connections between its members. We must distinguish between the members and parts of a group. If we take the group of all the counties in Great Britain, Surrey is both a member and a part of it. England and Whitechapel are parts, but not members. The relation of Whole and Part appears to me to be indefinable. At this point we must introduce two further conceptions. A Set of Parts of any whole is any collection of its parts which together make up the whole, and do not do more than make it up, so that the whole would not be made up if any of those parts, or of their parts, should be subtracted. A group may have many sets of parts, and I use the term Content of the Group to designate that plurality which is identical in the various sets of parts of a Group. It follows from the definitions of a substance and a group that every group is a compound substance, but that several groups may be the same compound substance, e.g., the group of the counties of England and the group of the parishes of England are the same compound substance.. There is no group which contains all other groups, but there is one substance which contains all other substances. This substance is the Universe. By means of the conception of the universe we can show that extrinsic determination is more extensive than was previously asserted, and that every fact about any substance extrinsically determines every fact about every other substance. I pass to a position which is very vital to my system—the position that no substance is simple. It is possible that a substance is simple in some of its dimensions, but it could not be simple in all of them. This proposition appears to me to be self-evident and ultimate. I do not, therefore, attempt to defend it by direct arguments, though I believe that it is possible, by various explanations, to remove certain objections which might naturally be made to it. Every substance, therefore, will have an infinite number of sets of parts. When two sets are such that no part in the second falls within more than one part of the first, while at least one part of the first set contains two or more parts of the second, I call the first set Precedent to the second, and the second Sequent to the first. But now a difficulty arises. When the occurrence of the quality X determines intrinsically the occurrence of either the quality Y or the quality Z, but does not intrinsically determine whether it shall be Y or Z which does occur, let us say that X Presupposes the one of the two, Y or Z, which does actually occur. X may have more than one presupposition, and two of them may be such that when one of them is fixed to one of the alternatives, it implies the fixing of the other to one of the alternatives. Let us define the Total Ultimate Presupposition of X as being the aggregate of all the presuppositions of X after all those have been removed, the fixing of which is implied in the fixing of any of those which remain. It is clear that whatever has a presupposition must have a total ultimate presupposition. But I maintain that it can be demonstrated that the sufficient descriptions of the members of any set of parts of a substance, would except on one condition, have a presupposition without a total ultimate presupposition, which is absurd. The one condition on which this could be avoided must therefore be true. And that condition is that there must be some description of any substance, A, which implies sufficient descriptions of the members of all its sets of parts which are sequent to some given set of parts. I think that there is only one way in which this result can be attained. Let A have a set of parts, B and C. Let it be true, in the first place, that each of these parts has a set of parts corresponding to each set of parts of A. In the second place, let it be true that the correspondence is of the same sort throughout, and that it is such that a certain sufficient description of C, which includes the fact that it is in this relation to some part of B, will determine a sufficient description of the part of B in question. And in the third place, let it be true that the correspondence is such that, when one determinant is part of another determinant, then any part determined by the first will be part of a part determined by the second. I write B!C for that part of B which corresponds to C, and B!C!D for that part of B which corresponds to that part of C which corresponds to D, and so on. I call such correspondence a Determining Correspondence, since by it, with the help of sufficient descriptions of B and C, we can determine a sufficient description of B! C. I speak of C as the Determinant of B! C, and of B! C as the Determinate of C, or as determined by C. I say that B!C!D is Directly Determined by C! D, and Indirectly Determined by D. I call A a Primary Whole, and B a Primary Part. I call B!C a Secondary Part of the First Grade, B!C!D a Secondary Part of the Second Grade, and so on. If the conditions mentioned above are fulfilled, it follows that sufficient descriptions of the primary parts will determine sufficient descriptions of parts of parts of A through an infinite series. We shall then have fulfilled the only condition, by fulfilling which it is possible to escape from the contradiction which would otherwise be involved in the infinite divisibility of substance. And as there seems no other theory which would fulfil this condition, I hold that we are entitled to regard the theory of determining correspondence as true, and to assert that the universe consists of one or more primary wholes, which, again, consist of primary parts, whose further parts are determined by determining correspondence. It is not necessary, in order to establish determining correspondence, that each primary part should have parts corresponding to all the primary parts in its primary whole. It might have parts corresponding only to a certain number of them—e.g., to B and C, when the primary whole contained B, C, D, and E. Nor is it necessary that every primary part should be a determinant at all—though, of course, every primary part must be a determinate. If, as I believe, causation is to be defined as a relation of intrinsic determination between the occurrence of existing qualities, it follows that determining correspondence is a causal relation, and, consequently, that a network of causal relations spreads through every primary part of the universe, though it does not follow that the occurrence of every existing quality is causally determined. Determining correspondence also involves a classification of the content of the universe—into primary wholes, primary parts, secondary parts of the first grade, of the second grade, and so on. It can be shown that this classification is based on qualities which are of fundamental importance, and it may therefore be called the Fundamental System of the Universe. In order that the secondary parts may be diffierentiated by determining correspondence, it is necessary that the primary parts should be differentiated independently of determining correspondence. This could happen in several ways. It might happen by a difference in original qualities, or by a difference in the sort of relations in which they stand to other things. Or, again, it might happen by a difference in the terms to which they stood in certain relations—though this last method of differentiation could not be the only method applicable to all primary parts, since that would involve a vicious infinite. I now pass to the second part of my philosophy—as yet unpublished—in which the results obtained in the first part will be applied to those general characteristics which empirical observation tells us are, or appear to be, true of various parts of the existent. In this part of the system it is impossible to hope for the absolute demonstration of positive results. The most that we can do is to show that certain empirically-known characteristics will meet the @ priori requirements of the first parts, and that no other characteristic which we know or can imagine willdoso. But this will not assure us that the universe does possess these characteristics. For there may be others, which we have never experienced or imagined, which could also satisfy the 2 priori requirements. And it may be these latter which are found in part or all of the existent. But although we cannot attain absolute demonstration here, we may, I think, attain reasonable certainty. (With negative results we may be able to reach absolute demonstration. If we are certain @ priors that nothing with the the quality x can be real, we can be certain that any empirically-known characteristic, which involves the quality x, cannot be true of reality.) It seems to me that one empirically-known characteristic which cannot really belong to anything that exists is the characteristic of Time. I can only briefly summarize the argument which leads me to this conclusion, It is: that nothing can be really in time unless it really forms a series of Past, Present, and Future (which may be called an A series), as well as a series of Earlier and Later (which may be called a B series). But the A series involves a contradiction. For every term of it is both past, present, and future. And, on the other hand, the three predicates are incompatible. But, again, we cannot regard the time series as totally erroneous. The terms which appear to us as a temporal series connected by the relation “earlier than,” really do form a non-temporal series connected by another relation. (This I call the C series. It follows from what I have said that things are really in a C series, but not really in any A or B series.) ! We must also, I think, hold that nothing which exists can have the quality of being matter. My positive reason for holding this conclusion is that it appears impossible for anything which has the quality of materiality to have that determining correspondence between its parts which we have seen that all substances must have. This conclusion, however, can be supported by showing (as I have endeavoured to show in the third chapter of Some Dogmas of Religion) that the positive arguments put forward for the existence of matter are untenable. It also seems inevitable that we should reject the reality of sense data—I do not mean that we must deny that we have objects which we perceive, but that we must hold that those objects have not the nature which is usually connoted by the name, sense data. The ground for this assertion is, again, that nothing which has the quality of being a sense datum can have determining correspondence between its parts. This position, like that of the unreality of time, involves that perception is sometimes erroneous. (I use Perception to mean the direct awareness of any substance.) The unreality of matter does not involve erroneous perception, since we never perceive anything as being material, though we judge it to be material. What, then, shall we say about spirit? What, in the first place, do we mean by spirit? I should say that spirituality is the quality of having content—in the sense previously defined<sup id="fnref:p264-1"><a class="footnote-ref" href="#fn:p264-1">2</a></sup> —all of which is content of one or more selves. I should say that the quality of being a self is a simple quality which is known to me because I perceive—in the strict sense of the word—one substance as possessing it. This substance is myself. With regard to selves, I hold, further, that a self can be conscious without being self-conscious, and that it is possible for a self not to be self-conscious. I also hold that it is impossible for one self to be part of another self, or for two selves to have any common part. The activities which spirits have, or appear prima facie to have, are perceptions, awarenesses of characteristics, judgments, assumptions (the Annahmen of Meinong), images, volitions, and emotions. By perceptions, as I have said, I mean the awareness of any substance. But, since we can base judgments as to the characteristics of substances on our perceptions of those substances, we must conclude that, although we cannot perceive that the substance A has the characteristic X, we can perceive the substance A as having the characteristic X. There are three propositions about perception for which, I think, good reasons can be given. The first is that there is no intrinsic impossibility in a self perceiving another self, or a part of another self. The second is that a perception is part of a percipient self. The third is that a perception of the part of a whole can be part of a perception of that whole. Then it follows that perception could be a relation of determining correspondence. We might have a primary whole, all of whose primary parts were selves, each of whom perceived all or some of the selves in the primary whole, and also perceived all the parts of each self it perceived. And it might be the case that each self had only one perception of each perception, and that he had no other contents but these perceptions. And in this case sufficient descriptions would be determined, within each self, of parts within parts to infinity. For each part would be sufficiently described by the description that it was the perception which a given self had of a given self, or of a given<sup id="fnref:p265-1"><a class="footnote-ref" href="#fn:p265-1">3</a></sup> perception within a given self. In order that this should be the case, it would be necessary that each self should have a sufficient description which did not depend on determining correspondence. Such a description might be based either on qualitative or quantitative differences between the selves (or on both), combined possibly with differences in relations. It can be shown, further, that, while perception can thus give us determining correspondence, neither judgments, assumptions, images, or awareness of characteristics can do so. There must be some substances whose parts admit of determination to infinity by determining correspondence. For there can be no substance which does not meet this requirement, and we know that there are some substances. Only three sorts of substance appear to be given us in experience—matter, sense data, and spirit. We do not know, and we cannot imagine, any others. We have seen that no substance can really be matter or sense data. This does not absolutely prove that all substances, or any substances, are spirits. For perhaps some, or all, substances are of some other nature which we do not know and cannot imagine. But although we have not here any absolute demonstration, we have, I think, good reason to believe that all reality is spiritual—in other words, that nothing exists except selves, groups of selves, and parts of selves. What, then, about volition and emotion ? I hold, in accordance with a view suggested by Dr. Moore, that a desire or an emotion is primarily a cogitation of the object of desire or emotion, which has a further quality—ultimate, and irreducible to any other sort of quality—which makes it a desire or an emotion. I hold that perceptions, which are cogitations, can be volitions and emotions. Each of us has a perception of at least one other self. And 1 think that good reason can be shown for concluding that the relation in which a self stands to a self which it perceives is a relation of love—the percipient self loving the perceived self. By love I mean what is generally meant by the word—an emotion felt by one person towards another person. This is the fact which decides all other emotions. If I love A, I shall regard myself with reverence, because I love him. If I indirectly perceive B, by perceiving A’s perception of him, then, since I love A, and A loves B, I shall regard B with a feeling which may be distinguished from love by calling it affection. And I shall regard with complacency the parts of selves whom I regard with love, self-reverence, or affection. There remains volition. Our perceptions cannot be ungratified volitions, since their objects exist. But are they gratified volitions, or not volitions at all? This question is answered by our last result. We cannot but acquiesce in the existence of what we regard with love, self-reverence, affection, or complacency ; and the essence of volition is acquiescence. If our conclusions are correct, the universe consists of selves, arranged in one or more primary wholes, whose whole content consists in their perceptions of themselves and of each otherperceptions which have emotional and volitional qualities such as those in our present experience, but, there is reason to believe, much more intense in quantity than they are in our present experience. Are such selves immortal? If we take immortality to mean endless existence in time—and I think it should be taken in this way—it is clear that selves cannot be really immortal, since they are not really in time. But the question still remains whether, when they appear sub specie temporis, their lives will appear as having or not having an end in time. If the universe—the whole of that which exists—is of this nature can it include a self who is God? I use ‘‘God” to designate a being who is a self, who is good, and whose power is such that, whether he does or does not create all other selves, his volition can profoundly affect them. It is clear to begin with that there can be no one who is really the creator of the universe, since the created must be in time, even if the creator could be timeless, and since nothing is in time. Nor could there even be a being who, sub specie temporis, appeared as acreator. For this there are three reasons. In the first place, both God and the other selves would be primary parts, and they could not be dependent on God in any way in which God was not dependent on them. In the second place God's volitions respecting them, like all volitions of all primary selves, would be cogitatively perceptions, and therefore they would depend on their objects, and not their objects on them. In the third place, I think that it can be proved that, sub specie temporis, all selves begin simultaneously, so that God could not appear to be prior to the other selves in time. The first and third of these objections do not apply to the view that God, while not creating the rest of the universe, controls it, but the second objection would apply to this hypothesis alone. But, it might be said, it is certainly the case that the volitions of selves do appear to affect the state of the rest of the universe. And could there not be some self whose volitions had the appearance—which, though only an appearance, would be a phenomenon bene fundatum—of influencing the rest of the universe so profoundly that he would properly be called a god? There might be such a being, but there seems no evidence which should make his existence probable. And it must be noticed that, if our theory is true, the force of the argument from design would be greatly weakened, if not entirely destroyed, since it can be shown that a certain amount of order, and, as we shall see later, a certain direction towards the good, follows from the intrinsic nature of existence, and so does not suggest a conscious designer as its only possible cause. It is clear that, if this is the real nature of what exists, it appears to be something very different from what it is. (1) It appears to include matter and sense data, while really it includes nothing but spirit. (2) I appear to perceive myself, parts of myself, sense data, and nothing else. But in reality I do not perceive sense data, and I do perceive other selves and their parts. (3) I appear to have judgments, assumptions, and images, when in reality the whole content of myself consists in presentations. (4) Many of my volitions and emotions appear to be judgments, assumptions, or images, while in reality they are all perceptions. (5) All that I perceive appears to be in time, while in reality nothing is in time. Can we explain how reality should appear to be so different from what it really is? This will involve our accepting the possibility of erroneous perception. Even if part of our cognition consisted of judgments, some of the errors in appearance mentioned above must be put down to perception. And, if our theory is true, all our cognition is really perception, and so all error must fall in perception. But is it not an essential and self-evident characteristic of perception that there is no possibility that it should be erroneous? And, if we remove this characteristic from anything, do not we thereby declare that it is not perception ? But when we look more closely we see that our certainty as to the correctness of perception is only that what I perceive exists, and exists as I perceive it, at the time at which I perceive #t, and there is no certainty about any other time. Now we have seen that time is unreal. The condition ‘at the time at which I perceive it’’ must be translated into something else before it gives us the truth. And if that translation should allow for erroneous perception, we shall have achieved our end. It is clear, therefore, that the explanation of all error must be closely associated with the appearance of time. It is only possible for me here to state what my theory is, omitting both the arguments which seem to me to render it impossible to accept various alternative theories, and also the exposition of the way in which I think that this theory does explain satisfactorily in detail the difference of the appearance from the reality. The content of all selves, as we have seen, forms a system of perceptions which is determined by determining correspondence, and is in two dimensions—one dimension being the series of primary parts, secondary parts of the first grade, secondary parts of the second grade, and so on infinitely, while the other dimension is the series of parts in each grade. I believe that each of these parts is divided in another dimension into a series of other parts. The parts in this dimension are not determined by determining correspondence, and so must be simple parts, though, so far as I can see, there is nothing to determine whether their number is finite or infinite. (The series, as we shall see, is bounded at both ends, but might contain an infinite number of parts if there were no next terms.)</p>
+<p>I hold that in any perception, G!H, all these parts are states of misperception by G of H, while G! H, of which they are parts, is a correct perception by G of H. (By a correct perception I mean one which, while not necessarily perceiving H as having all the qualities which it does have, perceives it as having some of the qualities, which it does have, and does not perceive it as having any qualities which it does not have.)</p>
+<p>Each of these states in the misperception series of G!H will be a misperception of H as a whole. H, like G, will have such a series within him and will be perceived by G as having it. But part of the erroneous element of G’s perception of H will be to regard this C series as a B series, and consequently H will be misperceived by G as existing in time. (G, of course, can also perceive himself, in his perception G!G, and so misperceive himself as existing in time.) Any perception in G will perceive at present whatever in H is at the same stage in the series as itself. It will perceive as future or as past whatever is at a different stage in the series. The only perceptions which are apparent perceptions—that is, which appear to be, as they are, perceptions—are some of those which are at the same stage in the series as their percepta. All others appear, not as perceptions, but as judgments, assumptions, or images. But even perceptions which are at the same stage of the series as their percepta, appear in some cases, not as perceptions, but as judgments, assumptions, or images. What is the relation which connects the terms of the series —the relation which, when misperceived as temporal, appears as the relation of earlier and later? In view of the fact that the terms of the series are all states of misperception, while the whole of which they are parts is a state of correct perception, I believe that it can be shown that the terms of the series, though each a part of the whole, do not form a set of parts of the whole, and that no two of them can be mutually outside each other. The only alternative is that, of any two terms in the series, one must include the other. We have thus an Inclusion Series, whose terms are related by the related “included in,” and the last term of which will be G! H itself, which includes all the others. All the terms of this series, with the exception of G! H itself, which is correct, form a Misperception Series. And when the series is itself misperceived as being in time, the whole Inclusion Series acts as a C series—i.e. the series which is misperceived as a B series. The last member, however, G! H, can never appear as present. For it could only appear as present to a term which was at the same stage in a series as itself, ie. was a final term in a series. And as the final terms are not misperceptions, they could not perceive anything as being in time. It follows from the fact that the inclusion series appears as the time series, that the time series is limited at both ends, and that a finite number of durations which are next terms to each other will exhaust it, in the sense that from any point of it we shall reach either end of the series in a finite time. When we consider what is meant by the time series in different selves having a common C series, it follows that (in either direction) the final terms of the time series of all selves will appear, sub specie temporis, to be simultaneous. We have seen that the relations “ inclusion of ” and “‘ included in” appear, sub specie temporis, as “‘ earlier than,” and “ later than.” But which of them appears as which? It appears clear that, in the time series, the relation ‘‘ earlier than ”’ is more fundamental] than the relation “later than,” since it arranges the terms in the order of actual change. And when we look into the exact nature of the inclusion series, there is good reason, I think, to regard the relation “included in” as more fundamental to it than the relation of “‘ inclusive of.” And from these two results, I think that it is reasonable to conclude that it is the relation “ included in’’ which appears as the relation “ earlier than.” Then, in the inclusion series of H, it is H itself (which includes all the other terms, and is included in none of them), which, when the series appears as a temporal series, will appear as the latest term. (As this term contains all the content which is to be found in any part of the series, it may be called the whole of the series.) For the standpoint of any other term it will appear as future—never as past or present. From its own standpoint, however, it will not appear as present, but as timelessly eternal. For this case is not in the misperception series, and so cannot misperceive itself as in time.</p>
+<p>It follows that the whole is, not really future, since nothing is really temporal, but as really future as my breakfast to-morrow is future. We return to the question of immortality. After a finite time (speaking sub specie temports), each self reaches the term of the whole, beyond which there is no other. But that term is the end of the time series. When this term is looked at from the standpoint of any earlier term, sub specie temporis, it will be perceived as unending (which it is, since there is nothing beyond it in that direction), and as being in time. And since we shall reach a state which sub specie temporis is, an unending time, it will follow that, sub specie temporis, we are immortal. We are not really immortal, in the sense in which I have taken the word, but this is not because our lives really end (which they do not), but because their unendingness is not an unending duration in time. Thus the view, which has been maintained by some Christians, that heaven is both timeless and future, is not necessarily contradictory. On the other hand, while, sub specte temporis, our lives never end, they do begin. For in this direction the birth of the series is a zero of content, which is not a term of the series of inclusive contents. And therefore the whole series will, in this direction, be limited by something outside itself, and so will appear as beginning in time. How long, for each of us, the part of the series before, or after, the present life, is in comparison with that life, we cannot tell. But there seem empirical reasons for supposing that it is very great—that is that, sub specie temporis, a great length of time has passed from the beginning of time to the birth of my present body, and a great length will pass from the death of my present body till the attainment of the final term. There seem reasons to suppose that both these periods are divided up into a plurality of lives, separated from one another, as the present life of each of us is separated from all that goes before and all that goes after.' What can we say of the value in the universe, if our theory of the nature of the universe is true? People do not agree as to what qualities of the existent give it value. But I think that there would be general agreement that they would not include anything not included in the following list: knowledge, virtue, the possession of certain emotions, happiness, extent and intensity of consciousness, and harmony. We decided of the final states of the inclusion series—those states which were the wholes of the determining correspondence parts, as distinguished from their parts in the discussion of inclusion—that in them the whole content of each self would consist in perceiving selves and their parts, and perceiving them correctly, that all their perceptions would be states of acquiescence in what was perceived, that each self would love all the other selves he perceived, and that this would determine his emotions toward himself, towards the selves perceived by the selves whom he perceived, and to the parts of all selves. Now if this state of things is judged by any or all of the criteria of goodness enumerated in the last paragraph, it will be very good. It will not possess complete good, which is impossible, since there is always a degree of good greater than any given degree of good, but it will possess very much greater good than we ever now experience, and the good will be unmixed with evil. In all the other stages of the inclusion series, which are states of misperception, and whose nature will therefore be different, there is no guarantee that the states will be very good, or unmixed with evil. And since our present life is within those stages, we know empirically that they are partly good and partly bad. Can we estimate all the values in the universe, including both the final and the pre-final stages? The pre-final stages</p>
+<p>Cp. Some Dogmas of Religion, chap. 4. appear, sub specie temporis, as finite in time, the final stage as infinite in time. The value of any stage varies, ceteris paribus, according to its duration in time. But, as the final stage does not appear to itself as in time at all, we cannot infer directly that the value of the final stage is infinitely greater than that of all the rest. I think, however, that good reasons can be given for holding that the limitation or non-limitation of value depends on boundedness or unboundedness, and not on whether this appears sub specie temporis or not. In that case the final stage will have infinitely more value than the aggregate of all the others. And as the final stage is unmixed good, and the others are mixed good and evil, the universe as a whole and every self in the universe, is infinitely more good than bad, although the evil—what there is of it—is just as real as the good. There is, then, a state of very good and unmixed good, which, sub specie temports, must be regarded as lying in the future, and as being reached in a finite time, while it is itself endless. But the time required to reach it may have any finite length, however great, and we do not know how much evil may await us during that period. What we do know, if our conclusions are correct, is that all the evil of the future and the past are surpassed infinitely in value by the good which lies at the end of time.</p>
+<p>PRINCIPAL PUBLICATIONS Studies in the Hegelian Dialectic. Cambridge University Press, 1896. Studies in Hegelian Cosmology. Cambridge University Press, 1901. Some Dogmas of Religion. Arnold, 1906. A Commentary on Hegel's Logic. Cambridge University Press, 1910. The Nature of Existence, Vol.I. Cambridge University Press, 1921.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0255.jpg" alt="Page 255 of the scan: a picture, a plate or a page with little text." loading="lazy" width="537" height="808">
+<figcaption><strong>Scan page 255.</strong> Page 255 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0275.jpg" alt="Page 275 of the scan: a picture, a plate or a page with little text." loading="lazy" width="537" height="808">
+<figcaption><strong>Scan page 275.</strong> Page 275 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 254–275 of the <a href="https://www.indianculture.gov.in/rare-books/title=Contemporary_British_Philosophy:_Personal_State.../nid=3077184">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p257-1">
+<p>s The first part is contained in vol. i of The Nature of Existence, published in 1921. The second part will occupy vol. ii of the same work, which I hope to publish in 1926 or 1927.&#160;<a class="footnote-backref" href="#fnref:p257-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p264-1">
+<p>A fuller exposition of this argument may be found in my article, “The Unreality of Time,” Mind, 1908.&#160;<a class="footnote-backref" href="#fnref:p264-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p265-1">
+<p>Cp. my article on ‘' Personality,” in the Encyclopaedia of Religion and Ethics&#160;<a class="footnote-backref" href="#fnref:p265-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="constructive-philosophy.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. CONSTRUCTIVE PHILOSOPHY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. CONSTRUCTIVE PHILOSOPHY
+</div>
+</div>
+</a>
+<a href="a-philosophy-of-evolution.html" class="md-footer__link md-footer__link--next" aria-label="Next: 11. A PHILOSOPHY OF EVOLUTION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+11. A PHILOSOPHY OF EVOLUTION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,546 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-3077184-text/constructive-philosophy.html">
+<link rel="prev" href="how-our-minds-may-go-beyond-themselves-in-their-knowing.html">
+<link rel="next" href="an-ontological-idealism.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a672fd51ab"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. CONSTRUCTIVE PHILOSOPHY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91-constructive-philosophy" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. CONSTRUCTIVE PHILOSOPHY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Contemporary British Philosophy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contemporary-british-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTEMPORARY BRITISH PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editors-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+EDITOR’S PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-individual-and-his-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE INDIVIDUAL AND HIS WORLD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="life-and-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LIFE AND PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="critical-and-speculative-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CRITICAL AND SPECULATIVE PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="idealism-as-a-principle-in-science-and-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. IDEALISM AS A PRINCIPLE IN SCIENCE AND PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-function-of-metaphysics-in-scientific-method.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE FUNCTION OF METAPHYSICS IN SCIENTIFIC METHOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-philosophy-of-development.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE PHILOSOPHY OF DEVELOPMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="philosophy-and-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. PHILOSOPHY AND RELIGION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-our-minds-may-go-beyond-themselves-in-their-knowing.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. HOW OUR MINDS MAY GO BEYOND THEMSELVES IN THEIR KNOWING
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. CONSTRUCTIVE PHILOSOPHY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="constructive-philosophy.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. CONSTRUCTIVE PHILOSOPHY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-constructive-philosophy" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 CONSTRUCTIVE PHILOSOPHY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="an-ontological-idealism.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. AN ONTOLOGICAL IDEALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-philosophy-of-evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. A PHILOSOPHY OF EVOLUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="past-and-present-in-contemporary-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. PAST AND PRESENT IN CONTEMPORARY PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="philosophy-of-nature.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. PHILOSOPHY OF NATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="logical-atomism.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. LOGICAL ATOMISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="why-humanism.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. WHY HUMANISM ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-implications-of-theism.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. SOME IMPLICATIONS OF THEISM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-constructive-philosophy" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 CONSTRUCTIVE PHILOSOPHY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9-constructive-philosophy">Chapter 9: CONSTRUCTIVE PHILOSOPHY<a class="headerlink" href="#chapter-9-constructive-philosophy" title="Permanent link">&para;</a></h1>
+<h2 id="91-constructive-philosophy">9.1 CONSTRUCTIVE PHILOSOPHY<a class="headerlink" href="#91-constructive-philosophy" title="Permanent link">&para;</a></h2>
+<p>CONSTRUCTIVE PHILOSOPHY Born 1860; M.A. Glasgow and Cambridge ; Emeritus Professor of Philosophy University College, Cardiff,</p>
+<p>CONSTRUCTIVE PHILOSOPHY My philosophy, such as it is, owes most, I believe, to the teaching of Edward Caird. But I was always a somewhat recalcitrant pupil, in constant rebellion against what seemed to me his over-confident optimism. His disciple and successor, Sir Henry Jones, to whom also I owed a good deal, was even more remarkable than his master for the fervour of his convictions. Probably my own defect lies on the opposite side. Though I have never been altogether sceptical or pessimistic, yet I have always had a feeling that there were lions in my path—fundamental difficulties that have often seemed insuperable. Like Burke, I may say that mitor in adverswm has been my motto; and the path of my advance is already strewn with wreckage. Hence I cannot regard any of my writings as containing more than the least inadequate solutions of the great problems with which they deal that I was able to discover at the time when they were produced. Yet I have never been without the hope of finding more adequate solutions, and in what follows I intend to indicate the directions in which I am looking for further light. I am only feeling my way as yet, and am very conscious that I have not so far succeeded in expressing even the truths that I think I see in a manner that can be regarded as clear and convincing. More and more, however, I find myself coming into accord with Plato (especially as interpreted by Professor Burnet); and in most of my more recent writings I have been trying to give a modern setting to some of the leading ideas of his philosophy. My first publication was An Introduction to Social Philosophy. It came out in 1890, at a time when the problems of social teform had reached a somewhat acute stage; and it was an indication that one of my chief aims was to try to contribute something, if not to the solution of these problems, at least towards the orderly and reasoned exposition of them. I was aware then, however, and subsequent reflection has more and more convinced me, that it is impossible to deal satisfactorily with these problems without a clear conception of the essential nature and aims of human life; and that such a conception cannot be attained without some real insight into the general structure of the universe that we inhabit. Accordingly I passed as speedily as I could from Social Philosophy to Ethics, and then (much more slowly) from that to Metaphysics. The views at which I had gradually arrived some seven or eight years ago are most fully set forth in my Elements of Constructive Philosophy; and in the present short abstract it is to that book that I intend chiefly, though not exclusively, to refer. It seems convenient to arrange the material under five headings—Theory of Knowledge, Theory of Reality, Theory of Conduct, Social Philosophy, and Philosophy of Religion. 1. Theory of Knowledge-—With regard to this, the view that I take is one that has been very largely affected by the study of Meinong’s remarkable book Ueber Annahmen.* It may be best characterized as critical realism. By this I do not understand the doctrine that the objects that any individual apprehends exist, in the form in which he apprehends them, in some region that is completely independent of consciousness. What I mean is rather that to say that such objects are “in the mind” is a statement that can only be accepted in the sense that the mind really apprehends them; and that the question to what region they are properly to be referred awaits further consideration. They are at least not simply creations of the mind by which they are apprehended; and the conditions by which their origin, continuance and<sup id="fnref:p239-1"><a class="footnote-ref" href="#fn:p239-1">1</a></sup> disappearance are determined are not prima facie mental conditions. They arise, for the most part, within a spatio-temporal system, which may or may not be an independent four-dimensional physical universe, but is at least not simply the world of our own limited conscious experience; nor is it necessarily referred to some conscious experience other than our own. To what it is properly to be referred, is not a question that can be decided by purely psychological or epistemological considerations. That this is a very mild form of realism is evident from the fact that even so extreme a form of idealism as that of Berkeley, Malebranche, or Leibniz can hardly be said to be necessarily excluded by it. For even Berkeley recognized that the world that we apprehend is somehow communicated to us in an orderly way by God, and consequently does not simply exist either in God’s mind or in ours, but in some medium of intercommunication, which would seem to have at least temporal conditions of its own, not simply dependent on any of the minds between which the communication is effected. Similarly, when Malebranche maintains that we “see all things in God,” he appears to mean that we see all things in a comprehensive system which is not simply the system of our own consciousness, and is also not simply the system of a divine consciousness in any sense in which that consciousness can be separated from our own, but rather is a system that is essentially accessible to both, and consequently distinguishable from both. And, when Leibniz maintains that our universe is ‘‘ the best of all possible worlds,” he implies that there is an objective system of possible worlds, out of which the divine mind has somehow to make a choice. Thus, it hardly seems possible for any one to avoid being a realist in the sense that has been indicated. Every one has to recognize that there are extra-conscious conditions of our knowledge of objects; and indeed also that there are extra-conscious conditions (usually somewhat veiled by the use of the term “ sub-conscious’”’) in the conscious life of the individual subject himself. Even before the appearance of Meinong’s book, I had been led, in the teaching of Logic, to emphasize the objective significance of “ Meaning”; and more recent discussions have confirmed me in this attitude, though I believe that some of the statements in my Elements * with regard to it are in need of modification, or at least of amplification. Certainly the conception of meaning is very fundamental, both in psychology and in logic. Its significance in psychology has been well brought out by Professor Stout in his Manual of Psychology, where the main stages in the “ acquirement of meaning” are described and analysed. Psychologically, meanings may be said to be suggested; and the range of such suggestion is very wide, from such simple suggestions as that of a sweet taste by the sight of a lump of sugar to the elaborate suggestions that are called up by the song of a nightingale in Keats’ magnificent Ode. Such meanings are primarily subjective, and may vary indefinitely with different minds. For logical purposes, on the other hand, meanings are, as far as possible, definitely fixed. The possibility of this depends upon the fact that what we call the real world has a character that, though variable, varies in definite ways that can be accurately described and communicated from one mind to another. It is, as Plato urged, the presence of universals in the world that is apprehended that enables us to give fixity to our meanings, and thus makes objective knowledge possible. It is this fact also that forms the basis for the constantly growing conviction that the world that we apprehend is an orderly system—a conviction that has become very firmly rooted in the modern mind through the application of mathematical methods to physical processes and the possibility of accurate forecasts that has in this way been established. In order to make the significance of this more apparent, reference must be made to the nature of judgment. It is important to emphasize the objective reference in judg-<sup id="fnref:p241-1"><a class="footnote-ref" href="#fn:p241-1">2</a></sup><sup id="fnref:p241-2"><a class="footnote-ref" href="#fn:p241-2">3</a></sup> ment and to distinguish this from the subjective process of judging or believing. A judgment, rightly understood, is the expression of some relation between the things that we apprehend (which, in scholastic phrase, may be “entities ” or ‘‘ quiddities ’’), and is at least intended to hold good for every thinking being. “This sugar is sweet” conveys one meaning; ‘this sugar is bitter’’ conveys another. If the reference is the same, both as regards the physical object and the conditions of sentiency, the truth of one of these would exclude the truth of the other. But they both express intelligible meanings, which any conscious being who understands the use of the words would be able to apprehend. One of them, however, may fit the facts, as the right key fits a lock; the other, in that case, will fail to fit. To say that the meaning corresponds to the fact is somewhat misleading. What is “ meant ’’ #s the fact. Belief is sometimes taken as synonymous with Judgment. But it seems better to say that belief is the subjective fact involved in the entertainment of a judgment by some thinking being.2 The judgment, for instance, “this sugar is sweet,” may be entertained by one mind and rejected by another; by a third it may be entertained in some qualified sense, as “this sugar is moderately sweet.” The minds of thinking beings contain (explicitly or implicitly) extensive systems of such judgments, more or less firmly entertained; and these subjective systems may correspond more or less closely to the objective systems to which they are referred. It seems best to express this by saying that they may be more or less<sup id="fnref:p242-1"><a class="footnote-ref" href="#fn:p242-1">4</a></sup><sup id="fnref:p242-2"><a class="footnote-ref" href="#fn:p242-2">5</a></sup> from the truth of a judgment. Strictly taken, the judgment «when fully expressed) is either true or false; but it may be entertained by a particular mind in a form that is more or less correct. The study of judgment—i.e. of meaning—belongs to logic, that of belief to psychology; and it is confusing to mix up the two provinces. When Logic is thus conceived as being concerned with the implications of objective meanings, its close affinity with mathematics becomes apparent—an affinity, however, that is in some danger of being exaggerated. The relation between the two subjects appears to be that, while Logic is concerned ‘with the general problem of meaning and its implications, the various branches of mathematics are concerned with the detailed working out of the implications of particular modes of meaning. The exact significance of the results that are reached, as well as the validity of the processes that are adopted, have to be interpreted and tested by considerations that belong properly to logic.? We are now led to inquire how reality is to be conceived. 2. Theory of Reality.—The view to which I have been led on this subject may be characterized as that of critical realism or critical idealism indifferently. It is the doctrine that the extra-conscious reality to which our conscious experience refers has to be interpreted in terms of spirit, rather than in terms of matter. The grounds for this doctrine, as I have already indicated, are not simply psychological or epistemological, but are involved in the attempt to regard the objects of our experience as constituting a systematic order. It is possible, no doubt, to question whether they form such an order at all. As rational beings, however, we can hardly help seeking for an intelligible order in the world that we apprehend; and the considerable degree of success that the special sciences yield in the establishment of such an order encourages t Elements, Book I, chap. vi, especially pp. 104-5. Since that was written there has been much valuable work done on the borderland between logic and mathematics—notably in Dr. C. D. Broad’s book on Scientific Thought. I still think, however, that the logical interpretation of mathematical processes is in need of further consideration. us to hope that a complete order might ultimately be discovered. Now, it appears to be at least difficult to conceive of any intelligible order that should not have intelligence at its centre. How this basis for idealism differs from a more purely epistemological basis, may be illustrated by a reference to one of the earliest statements of the Neo-realist position by one of its ablest exponents. In an article in Mind? Dr. G. E. Moore urged that cups and saucers must be regarded as having some sort of existence independent of that of conscious spirits. With this, as already noted, we may heartily agree. On the other hand, it seems clear that without self-conscious spirits it would be almost as difficult to account for the existence of cups and saucers as it would be for that of Paley’s celebrated watch. The real question, in short, is not whether any universe might be supposed to exist without spirit, but rather whether such a universe as that which is known to us can be rationally interpreted without reference to self-conscious beings. This problem, however, belongs to the end rather than to the beginning of a philosophical construction. The more realistic aspect of experience has to be dwelt on first. In view of what has already been urged with reference to Truth, it is not necessary to enlarge at this point on the doctrine of Degrees of Truth and Reality. It must suffice to state that, just as I have been led to think that, instead of speaking of Degrees of Truth, it is better to speak of Degrees of Correctness in our beliefs, so it has seemed to me that there is a similar objection to speaking of Degrees of Reality. Instead of saying that what appears has some degree of reality, I think it better to say that every appearance is the appearance of some reality, but, being in general imperfectly apprehended, its true place in reality is not rightly discerned. It is implied in this way of speaking that reality is to be con- ***The Refutation of Idealism’? (Oct. 1903). See also Elements, Book I, chap. x, and article on “The New Realism and. the Old Idealism” (Mind, July 1904).<sup id="fnref:p244-1"><a class="footnote-ref" href="#fn:p244-1">6</a></sup> ceived as a systematic whole, which cannot rightly be regarded either simply as one or simply as many, but only as a many in one. This is another way of saying that the conception of Substance tends to drop out or fall into the background. It no longer seems fitting to speak, with Spinoza, of a single substance to which everything is to be referred, or, with Leibniz, of a multitude of independent substances. Rather it must be recognized that Berkeley was successful in his attack on material substance and Hume in his attack on spiritual; but the results of these attacks are not purely negative. What they lead to is a revised version of Plato’s doctrine of Forms. Such a revised version is by no means peculiar to myself. Mainly through the influence of German idealism, as represented by Hegel and, in a more qualified form by Lotze, it has come to be realized that a true universal is of the nature of a comprehensive system, which contains or implies particularity. Colour, for instance, is not to be thought of as an abstract quality, separable from particular instances—special varieties and shades of coloration—but as a comprehensive whole within which these particulars are included. Professor Stout has done much to elucidate this way of thinking, both by his excellent Essay on Error! and by his more recent paper on Universals and Propositions,? to both of which I am greatly indebted. I have used the term “ Orders’”’ to express the systematic way in which different qualities fall into place within a comprehensive whole.3 It must be admitted, however, that the continuity displayed in the case of colours is, to a large extent, lacking in the other sensible qualities. Even in the case of colours, if we mean by colours those that are actually apprehended, the continuity is incomplete. All existent things are finite. They are a particular<sup id="fnref:p245-1"><a class="footnote-ref" href="#fn:p245-1">7</a></sup><sup id="fnref:p245-2"><a class="footnote-ref" href="#fn:p245-2">8</a></sup> selection out of a conceivable infinity. This is a point that will be referred to later. This way of thinking seems to help a good deal towards the understanding of relations. Somewhat unnecessary difficulties appear to me to have been raised about these, chiefly owing to the tendency to regard things as independent substances or entities prior to their relations to one another. From the point of view that is here adopted, the priority belongs rather to the systematic whole, and the relations are involved in its structure. Within a systematic unity, for instance, there inevitably exist such relations as that of more and less, containing and being contained, priority and posteriority, outside and inside, and the like. It may be well to note that, since the time when my Elements were published, the advances in physical science have tended powerfully to support the general conception of the structure of our universe to which I pointed. Professor Whitehead’s admirable book, for instance, on The Concept of Nature seems to show that the old view of the physical system as consisting of separate substances has been as completely abandoned in physical science as in idealistic philosophy. It has given place to the conception of a system of qualities undergoing changes in regular ways within a four-dimensional spatio-temporal system. A view of the same kind has been very thoroughly worked out by Professor Alexander in his book on Space, Time and Deity. Such views are, in the main, quite in harmony with my conception of Orders. It may be well to note also that, when the physical system is conceived in this way, the old difficulty about the interaction between mind and body seems to disappear. The reluctance to recognize such interaction was largely due to a materialistic conception of the nature of ‘‘energy.” If we recognize that the doctrine of the conservation of energy simply means that there is a certain quantitative equivalence between the potentialities of movement at different times, there seems no reason why this equivalence should not be found in movements connected with conscious choice as well as those that belong only to the sphere of mechanical transformations. It would still remain true that the movements connected with volition differ from those that are purely automatic, just as those that are connected with the manifestations of light differ from those that are connected with heat or with what is called gravitation. I urged, however, in my Elements,s that the spatio-temporal system has to be regarded as limited. This was maintained on purely philosophical grounds—chiefly on the ground referred to above, viz. that all existent things, as distinguished from pure forms or orders, are finite; and I was not able to bring forward anything very definite in support of it from the point of view of physical science. I referred to the not altogether convincing arguments of Lord Kelvin; and had to admit that an opposite view has been maintained by some writers of repute; but I am now able to claim much more decisive support. Whatever may be the final interpretation of the discoveries of Einstein—a matter on which I must confess that I am still a good deal in the dark—it is clear at least that his views point definitely to a limitation in the spatio-temporal system. The recognition of such a limitation seems to involve that it should be regarded as only a partial aspect of a larger whole—what I call the ‘‘ Cosmos,” as distinguished from “‘ our Universe.’ The attempt to deal with the conception of such a Cosmos, however, is necessarily of a highly speculative character; and it is not possible to deal with it without the use of the conception of Value. Hence I think it best to reserve what has to be said about it in this abstract for notice under the heading of ‘‘ Philosophy of Religion’’; and in the meantime to interpolate a few notes about my method of dealing with Ethics and Social Philosophy. 3. Theory of Conduct.—My Manual of Ethics, being designed as an introductory book for students, was necessarily occupied largely with accounts and criticisms of the views of others; and, even in its more constructive parts, I thought it right to t See Elements, pp. 257-61, and article in Mind on “Mind and Body October 1911). » P, 362. follow, as closely as possible, the general treatment of the subject in Green’s Prolegomena—that being the book with which I was most nearly in agreement. I did not entirely agree with Green’s philosophical basis, which appeared to me to be too largely dominated, both in its metaphysical and in its more purely ethical aspects, by the doctrines of Kant; and I now regret that I identified myself with his position as closely as I did. The conception of self-realization now seems to me too subjective a basis for Ethics; and I am unable to accept the doctrine that the only ultimate good is goodness. Even from the first I was more inclined to lay stress on the conception of intrinsic value, and to think that the supreme value must include Truth or Insight and Beauty or Loveliness as well as Goodness or Love; and further reflection has convinced me that, if any single term is to be used to characterize it, Beauty (at least in the sense in which the Greeks used the term 70 xaddv) is less inadequate than any other: I am now inclined to regard the good life as consisting essentially in the effort to create and conserve what is beautiful. Though it is only in more recent years that I have become fully persuaded of this view, yet it was substantially the view that I had more or less"in mind from the outset, and that I used, in particular, in the criticism of Hedonism, to which I devoted a good deal of attention both in the Manual and in the Introduction to Social Philosophy. With most of what I wrote on this subject I am still in agreement, especially with the contention that pleasure is neither that which has value nor the criterion of value but only the consciousness that something that we value (or that some aspect of our complex<sup id="fnref:p248-1"><a class="footnote-ref" href="#fn:p248-1">9</a></sup><sup id="fnref:p248-2"><a class="footnote-ref" href="#fn:p248-2">10</a></sup> The conception of a “‘ Universe of Desires,” which I emphasized a good deal in the Manual,t was meant to bring out the fact that our valuations depend on a general attitude of mind; and that, in this sense, moral progress consists, as Nietzsche expressed it, in a ‘‘ transvaluation of values ’’—though I did not agree with the particular way in which Nietzsche thought of this ‘‘transvaluation.” It is in a similar sense that Ruskin’s saying may be accepted, that ‘‘ morality is good taste ’"—i.e. that it depends on right valuations. The Socratic doctrine that ‘‘no man is willingly deprived of the good” can also be accepted in the sense that no one willingly parts with what he values; but his valuations may belong to a somewhat crude “‘ universe.” Self-realization I should not now be inclined to describe as the end, but rather as the necessary condition for the realization of the supreme values, and as one aspect of these values.? 4. Social Philosophy.—If I am right in thinking that the ultimate aim of right conduct lies in the effort to create what is beautiful, the ultimate basis of social life would seem to be found in the fact that this creation is essentially a co-operative creation. I now believe that it would be best to make use of this conception rather than that of a social organism or a general will or even of a common good. On the whole, however, whichever of these conceptions we set out with leads almost inevitably to the same results. But the conception of co-operative creation leads more directly to the recognition of the three main directions in which social ends have to be pursued—viz. the control of the forces of nature to subserve human purposes, the subjugation of the animal passions in human nature itself, and the development of man’s own rational or spiritual being. These ends cannot be altogether separated from one another; but they give rise to the three main aspects of a commonwealth—the economic or industrial, the political or legal, and the educational or spiritual. I have<sup id="fnref:p249-1"><a class="footnote-ref" href="#fn:p249-1">11</a></sup> emphasized these distinctions in all my chief writings on social questions ;* but latterly reflection on the work of Dr. Steiner and on the significance of the caste system in India has led me to realize more fully its importance. In my earliest book 2 I laid a good deal of stress on the value of the Guild system of organization ; and I still entertain considerable hopes of the achievement of important results from the adaptation of that system to the conditions of modern life; though I cannot go so far as some of the later Guild socialists do in thinking of it as a panacea for all our ills. I do not think that my attitude with regard to this can properly be described as one of socialism at all, except in the sense in which socialism means simply the repudiation of pure individualism. From the first, and throughout, I have been opposed to the emphasis on the State as the exclusive or main form of community, and have urged the importance of international unity; and from the first I have recognized the supreme importance of religion as a basis for the kind of unity at which we ought to aim.3 I have never been able to believe that any mere machinery, such as that of a League of Nations, could serve as a substitute for the conception of human brotherhood which a purified religion can alone support. The growing sense of unity among the English-speaking peoples seems to me to hold out a more genuine prospect of an ultimate federation of the world than any number of leagues could yield. The ultimate basis of community must be spiritual, rather than legal. 5. Philosophy of Religion.—Religion, in its most fully developed form, seems to mean devotion to what is regarded as having supreme value or worth. No doubt, most actual forms of religion fall somewhat short of this; but they nearly all approximate to it in some degree. A complete religion may<sup id="fnref:p250-1"><a class="footnote-ref" href="#fn:p250-1">12</a></sup><sup id="fnref:p250-2"><a class="footnote-ref" href="#fn:p250-2">13</a></sup> be taken to imply the conviction that the real Universe is a Cosmos—i.e. a perfectly beautiful whole. The conception of a Cosmos is, however, difficult to apply to the Universe as we know it, on account of the apparent contingency of some of its aspects and the evil that seems to be contained in others. ‘This difficulty may be at least partly met by the recognition that the supreme value necessarily includes a creative activity by which its being is sustained. This implies a selective process and consequently imperfection in the earlier stages of existence. Evil may be interpreted as opportunity for creative action. Applied to the Universe as a whole, this view leads to the conception of a creative Imagination. In my Elements ! I connect this conception with Plato’s image of a Demiurge. I was not aware, when that was written, that a similar view was being put forward by Mr. Douglas Fawcett in his book on The World as Imagination; nor perhaps had I sufficiently realized to what extent a conception of this kind had been anticipated by Fichte in the closing phase of his philosophical development. In the attempt to apply the conception to the Universe as a whole I was greatly exercised by the problem of Time, and was led to suggest the view of a return of Time into itself2 I now think that it would be better to think of the time process as absorbing all that has value in the past stages of its development. Whether this should be taken as involving the conception of personal immortality, I had not fully determined at the time when the Elements were written; nor have I now any quite clear view on that subject. But I am led at least to think that the saying of Howison, that unless there is a ‘“‘ creation of creators’”’ there is no creation (a view more recently emphasized by Dr. Ward) may be accepted in the sense that any real creation must be of the nature of a<sup id="fnref:p251-1"><a class="footnote-ref" href="#fn:p251-1">14</a></sup><sup id="fnref:p251-2"><a class="footnote-ref" href="#fn:p251-2">15</a></sup><sup id="fnref:p251-3"><a class="footnote-ref" href="#fn:p251-3">16</a></sup><sup id="fnref:p251-4"><a class="footnote-ref" href="#fn:p251-4">17</a></sup> be entitled to say, with the French poet, that ‘‘ chaque homme fait dieu un peu avec sa vie.” In this sense also the view of Professor Alexander may be accepted, that ‘‘ Deity’ comes at the end, rather than at the beginning, of the evolutionary process. But it seems to be a necessary postulate of an idealistic conception of the Cosmos that all that has ultimate value in individual lives must be somehow conserved in the supreme realization. This conservation, however, might be conceived in several different ways. I agree, however, with Sir Henry Jones in thinking that the main conceptions involved in a religious view of the Universe are best regarded as hypotheses, and not as dogmas. But, if they are the only hypotheses that make our Universe intelligible, one seems entitled to entertain them with a considerable degree of belief. The distinction that I drew in the Elements * between hope and belief is perhaps really only a distinction of degree. Most of our scientific beliefs are of a similarly hypothetical character; but of course these are not of so much importance in the conduct of life—at least for the majority of mankind; and hence it is not so difficult in their case to acquiesce in an ignoramus, or even in an ignorabimus. But I see no reason for thinking that we must rest for ever in such an attitude with regard to the more philosophical hypotheses.</p>
+<p>PRINCIPAL PUBLICATIONS An Introduction to Social Philosophy. MacLehose, 1890. A Manual of Ethics. Clive, 1893. Elements of Constructive Philosophy. George Allen and Unwin,</p>
+<ol>
+<li>Outlines of Social Philosophy. George Allen and Unwin, 1918.</li>
+</ol>
+<p>* Pp. 468-72</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0237.jpg" alt="Page 237 of the scan: a picture, a plate or a page with little text." loading="lazy" width="537" height="808">
+<figcaption><strong>Scan page 237.</strong> Page 237 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0253.jpg" alt="Page 253 of the scan: a picture, a plate or a page with little text." loading="lazy" width="537" height="808">
+<figcaption><strong>Scan page 253.</strong> Page 253 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 236–253 of the <a href="https://www.indianculture.gov.in/rare-books/title=Contemporary_British_Philosophy:_Personal_State.../nid=3077184">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p239-1">
+<p>In referring specially to Meinong, I do not mean to undervalue the help that I have derived from the writings of Alexander, Moore, Russell, Lloyd Morgan and others; nor do I mean to imply that what these writers have emphasized had been altogether ignored by those who are commonly described as idealists.&#160;<a class="footnote-backref" href="#fnref:p239-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p241-1">
+<p>t See Elements, Book I, chap. x. Also article on ‘' The New Realism and the Old Idealism "' (Mind, July 1904).&#160;<a class="footnote-backref" href="#fnref:p241-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p241-2">
+<p>Second edition, pp. 91-8. correct. In this way the correctness of a belief is distinguished&#160;<a class="footnote-backref" href="#fnref:p241-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p242-1">
+<p>Elements, Book I, chap. ii.&#160;<a class="footnote-backref" href="#fnref:p242-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p242-2">
+<p>Elements, Book I, chap. v. It must be confessed that it is difficult to express this distinction in English, because the word ‘‘ judgment,” by its very form, suggests the mental act of judging (i.e. believing). The German “ Urtheil ” is freer from this defect. 2 +2 = 4 is a true judgment, when rightly understood: 2-+2=5 is a false judgment; but my particular way of entertaining the former judgment may be very erroneous. The distinction that I have been trying to make still appears to me to be a sound one; but it requires much more explanation than it is possible to give in such an abstract as this.&#160;<a class="footnote-backref" href="#fnref:p242-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p244-1">
+<p>Elements, Book I, chap. viii, and article on ‘The Meaning of Reality’ in Mind (Jan. 1914). It is probable that a good deal of what I have written on this subject calls for reconsideration. t In the volume on Personal Idealism.&#160;<a class="footnote-backref" href="#fnref:p244-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p245-1">
+<p>Published by the British Academy. I believe that the view set forth by Professor Stout in that paper is not, in any essential respect different from my own.&#160;<a class="footnote-backref" href="#fnref:p245-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p245-2">
+<p>See ‘Sketch of a philosophy of Order” (Mind, April 1913) and Note on ‘ Universals and Orders’ (April 1922); also Elements, Book I, chap. vii.&#160;<a class="footnote-backref" href="#fnref:p245-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p248-1">
+<p>nature values) has been attained.&#160;<a class="footnote-backref" href="#fnref:p248-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p248-2">
+<p>See Elements, pp. 283, 292. The English word “ beauty ’’ tends, I think, to be understood in a more limited sense than the Greek expression. I have referred more fully to this subject in a paper on “Spiritual Value’ in the International Journal of Ethics, April 1923. The emphasis that I have laid on the esthetic aspect of experience has brought me into somewhat close relation to the theory that Professor J M. Baldwin has called Pancalism. But I prefer to call it Cosmism. s Fifth edition, pp. 47-9.&#160;<a class="footnote-backref" href="#fnref:p248-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p249-1">
+<p>For the general treatment of Value, see Elements: Book II, chap. vii. Also Introduction to Social Philosophy, second edition, Note at end of chap. iv.&#160;<a class="footnote-backref" href="#fnref:p249-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p250-1">
+<p>Introduction to Social Philosophy, chap. vi; Outlines of Social Philosophy, Book I, chap. i, [Skt.] 3; article on “The Three-fold State” in Hibbert Journal, April 1922.&#160;<a class="footnote-backref" href="#fnref:p250-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p250-2">
+<p>Introduction to Social Philosophy, second edition, pp. 77-9. [Skt.] See especially Outlines of Social Philosophy, Book III, chap. fi.&#160;<a class="footnote-backref" href="#fnref:p250-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p251-1">
+<p>creative evolution ” in which, at the higher stages, the created beings work out their own salvation.3 Perhaps we may even&#160;<a class="footnote-backref" href="#fnref:p251-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p251-2">
+<p>Pp. 374 seq.&#160;<a class="footnote-backref" href="#fnref:p251-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p251-3">
+<p>P, 451.&#160;<a class="footnote-backref" href="#fnref:p251-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p251-4">
+<p>See article on “‘ The Idea of Creation” in Hibbert Journal, January 1923. This is, however, only a rough sketch of a view that I hope to develop more fully.&#160;<a class="footnote-backref" href="#fnref:p251-4" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="how-our-minds-may-go-beyond-themselves-in-their-knowing.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. HOW OUR MINDS MAY GO BEYOND THEMSELVES IN THEIR KNOWING">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. HOW OUR MINDS MAY GO BEYOND THEMSELVES IN THEIR KNOWING
+</div>
+</div>
+</a>
+<a href="an-ontological-idealism.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. AN ONTOLOGICAL IDEALISM">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. AN ONTOLOGICAL IDEALISM
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

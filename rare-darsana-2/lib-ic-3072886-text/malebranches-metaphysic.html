@@ -1,0 +1,543 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-3072886-text/malebranches-metaphysic.html">
+<link rel="prev" href="malebranches-theory-of-knowledge.html">
+<link rel="next" href="first-dialogue.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a672fd51ab"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. MALEBRANCHE’S METAPHYSIC - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-malebranches-metaphysic" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. MALEBRANCHE’S METAPHYSIC
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Dialogues on the Hindu Philosophy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translators-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLATOR’S INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="malebranches-theory-of-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. MALEBRANCHE’S THEORY OF KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. MALEBRANCHE’S METAPHYSIC
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="malebranches-metaphysic.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. MALEBRANCHE’S METAPHYSIC
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-malebranches-metaphysic" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 MALEBRANCHE’S METAPHYSIC
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="first-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. FIRST DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. SECOND DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THIRD DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. FOURTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. FIFTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. SIXTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. SEVENTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. EIGHTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ninth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. NINTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tenth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. TENTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eleventh-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ELEVENTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twelfth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. TWELFTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirteenth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THIRTEENTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourteenth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. FOURTEENTH DIALOGUE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-malebranches-metaphysic" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 MALEBRANCHE’S METAPHYSIC
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-malebranches-metaphysic">Chapter 2: MALEBRANCHE’S METAPHYSIC<a class="headerlink" href="#chapter-2-malebranches-metaphysic" title="Permanent link">&para;</a></h1>
+<h2 id="21-malebranches-metaphysic">2.1 MALEBRANCHE’S METAPHYSIC<a class="headerlink" href="#21-malebranches-metaphysic" title="Permanent link">&para;</a></h2>
+<p>God is described by him often in terminology which would identify the divine nature with mere indeterminate being, e.g. the being of beings (étre des étres), the universal being. At other times, God is described as ens realissimum, containing within Himself all that is real in finite things, actual and possible, though not exhausted in them, and not partaking in their limitations. Using Platonic language, he speaks of finite things as made up of being and non-being, while in the infinitely perfect being there is no non-being. God possesses whatever there is of positive reality in all things, without their limitations. The divine being is, at the same time, one and many, comprising an infinity of different perfections, each containing all the others without any real distinction, and all constituting a perfect unity.</p>
+<p>Malebranche conceived the existence of God as an immediate certainty. While Descartes had proved the existence of God by a process of inference from the idea of God, as from effect to cause, or from essence to existence, in the sense that existence being a perfection, it is involved in the idea of that which is the most perfect, Malebranche urged that no process of inference is here required, that to think of God is sufficient to prove God’s existence. For although we know all things in and through ideas or representative beings, we cannot know God in the same way. There is no idea of God, no archetype which can be representative of Him. Being and the idea of being, existence and essence, are here identical. There can be no “tre représentatif ’’ of God other than God Himself.</p>
+<p>God, or the Infinite, containing within Himself the perfections of all things, and yet remaining a simple and individual essence, is incomprehensible to the human mind. Nevertheless, we may, by reference to the idea of an infinitely perfect being, discover some of His attributes. In the first place, we may inquire whether God can be described as res cogitans. God, as has been already indicated, contains within Himself the orders of truth and righteousness, and has, therefore, knowledge and volition. What precisely the nature of these processes may be we cannot tell, even in the case of finite minds, since there is no idea of the soul. But it is clear that there are important differences between our modes of knowing and those of God. Thought for us involves, at any rate, the distinction between the act or process of thinking and the content, or idea, as Malebranche calls it, of which by means of the former we become aware. Now, this idea is in the mind of God, while the act or perception is peculiar to each individual. Is there, then, a similar duality in the case of God? It would appear that in God the ideas are in some incomprehensible manner fused and united in His single essence, allowing of no distinction, and in that case self-consciousness is not applicable to God’s essence. If, on the other hand, emphasis be laid upon that aspect of Malebranche’s teaching in*which he makes use of the conception of a hierarchy of ideas, constituting the two orders of truth and righteousness, it becomes still more obvious that God is not a self-conscious personality, but a system of Ideas, such as we find in the philosophy of Plato.</p>
+<p>With regard to the will, similar difficulties arise. Malebranche realises that the Divine volition cannot consist in a determination by anything outside of God, and he urges that it is rather the invincible love which God has for His own substance, the satisfaction and beatitude which He finds in His own perfection. Now, will, as we are familiar with it, in our own experience, involves always the presence of ideas, together with the recognition of a reality with which those ideas stand in contrast ; we have, as Mr. Bradley puts it, an existing -notself, together with the idea of its change. But anything of this kind is utterly precluded in the case of God, as conceived by Malebranche. Again, God is eternal, immutable, and the acts of God’s volition are likewise eternal and immutable. Yet acts which do not involve any change are simply not acts, as we know them. It seems clear that, of God, as conceived by Malebranche, we may say, as Spinoza said of Substance, that “the intellect which would constitute the essence of God must differ foto cwlo from our will and intellect, nor can they agree in anything save in name, nor any more than the Dog as a celestial constellation and the dog as a barking animal agree.”’ !</p>
+<p>In the second place, it may be asked whether God can be described as res extensa. God is said by Malebranche to possess the attribute of immensity. Thereby the omnipresence of God is indicated, His power of being one and many, of penetrating all things and conferring upon them being, His possession of all perfections in indissoluble, distinctionless unity. And Malebranche tries to throw some light on this incomprehensible attribute by comparing it with eternity. God is eternal, and, although times and moments succeed one another in His eternity, He is all that He is, without temporal succession. So God is immense, and though corporeal things are extended in His immensity, He Himself is not extended. He fills all His substance without local extension. In His existence and duration there is no past and no future; in His immensity there are no parts and no divisions. God is all that He is whenever and wherever He is. He is not so much in the world as the world is in Him, just as etetnity is not so much in time as time is in eternity. Malebranche insists that by the omnipresence of God he does not mean merely that God exercises activity everywhere ; the analogy of the presence of the soul in the body does not seem to him appropriate. In truth, the soul is not in the body, nor the body in the soul. Both alike are in the divine substance, minds in the divine reason and bodies in the divine immensity.</p>
+<p>The divine immensity is not to be identified with intelligible extension. The former, indicating as it does the mystic presence in God of all perfections in indissoluble unity, is quite incomprehensible to the finite mind. The latter, on the other hand, is essentially, as its name indicates, intelligible. It is t Ethics, Pt. I, prop. 17. Scholium. the idea of matter, that in God which is representative of corporeal things, the ground of all mathematical relations, the’ archetype or model, in accordance with which God created the material world. Intelligible extension is thus distinguished, firstly, from the divine immensity, and, secondly, from local, material, or created extension. In his discussion with Arnauld and De Mairan, Malebranche was driven to elaborate these distinctions in order to free himself from the charge of Spinozism which these critics brought against him. Arnauld urged that it follows from Malebranche’s teaching that God is extended, or that He contains extension within Himself, ‘ formally ” and not merely ‘‘ eminently.’”” Malebranche himself had argued that the idea of extension could not be in the finite soul, on the ground that this would make the soul material. Yet, ** objectively,” or as a content of mind, the idea of extension might well be in the finite mind, without the latter thereby becoming extended or material. It followed, therefore, that by presence in the mind, Malebranche, when he argued in the way indicated, must have meant formal or actual presence, but in that case to say that God contains intelligible extension in His mind, amounts to saying that God is extended. Malebranche replied that extension exists in God, not merely in ideal fashion, but effectively (effectivement), yet he will not have it that it exists in God formally. It is clear, however, that he is here quite uncertain of his ground, and ultimately he takes refuge in the unknowableness of God. God, he says, contains the idea of matter “eminently,” but this idea is not a modification of God, for God can have no modifications. Again, the idea or essence of matter is not identical with the existence of material things. It is, indeed, characteristic of God’s infinitude that He contains within Himself all that is real in finite things, but finite things are not modes of His being, but rather imperfect imitations of their essences in His mind.</p>
+<p>The subject is further dealt with in the ninth Méditation, the Entretien d’un Philosophe avec un Philosophe chinots, and above all in the correspondence with De Mairan.t Is not, De Mairan asked, local‘or material or created extension the model or “affection”? of a substance, a substance which in itself<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">1</a></sup> is not locally extended but which admits of modifications, in the form of locally extended bodies, and is not intelligible extension, the substance of which they are modifications? Admittedly the idea of extension is infinite, eternal, necessary; but since we can assert of anything that which is clearly involved in the idea of it, it follows that extension is identical with God, for otherwise there would be an infinite substance, which yet is not God. Moreover, this infinite substance must be the essence of corporeal things, unless it can be shown that the extension which is involved in our conception of corporeal things is an extension other than that which is called by Malebranche intelligible. If you deny that we can infer the nature of a thing from the idea which is representative of it, then it would no longer follow that God Himself is infinite. On the other hand, if, per tmposstbile, it is maintained that intelligible extension is merely an idea of God, an idea without an ideatum, then of what avail is it to argue about the existence of corporeal things? Is it not clear that there can in such case be no corporeal things, and that the revelation of which Malebranche speaks is deceptive in their regard ?</p>
+<p>Malebranche’s answer is a troubled and evasive one. Spinoza’s mistake lay, according to him, in confusing the ideas of things with the things themselves. No doubt the idea of extension, i.e. intelligible extension, is eternal, necessary, infinite, and, therefore, in God, is in fact God, for all that is in God is consubstantial with Him; but created extension is neither eternal nor infinite, and so far from its possessing necessary existence, we only know that it exists by means of revelation, natural or supernatural. From the idea of extension the transition cannot be made to the existence of an infinite extension. Only the properties of a thing can be deduced from its idea, not its existence; for the existence is not a part of its essence, but is dependent upon the will of God. The created world is not a modification of God, for the Infinite can have no modifications. Not only so. Particular bodies are not modifications of the idea of extension, but are parts of created extension. The ‘‘ modes ” of extension are its figures, yet it is meaningless to speak of Rome and Paris as modifications of extension. Spinoza is making an incorrect use of the conception of ‘‘ mode,” and his identification of intelligible with created extension is due to his unwarranted rejection of the notion of creation. Malebranche here ignores the proofs furnished by Spinoza of the impossibility of creation consistently with the definition of Substance. And he himself often speaks of finite things as participations in the divine substance. It is difficult to see what advantage this word has over the term ‘“‘ mode” or “modification.” Participations are, no doubt, distinguished by him from parts, but then Spinoza would never have said that Substance had parts, and indeed he showed clearly that it could have none. All that Malebranche says with regard to the divine immensity applies equally well to Spinoza’s notion of Substance. The former term is, in fact, used by Spinoza in the Cogitata Metaphysica. The comparison of immensity with eternity and the denial of temporal succession and local extendedness to God find a close parallel in the distinction that Spinoza makes between duration and eternity and his description of quantity, number, etc., as mere aids to the imagination and as not belonging to Substance sub specie eternitatis.t Once more, Malebranche argues, as we have seen, that from the idea of infinite extension, we cannot infer that the extension of which the world is made is infinite, despite the Cartesian principle that what we can assert of anything whatever is involved in the idea representative of it. But, if from an idea admittedly infinite we cannot infer necessary existence, then doubt might be thrown on the existence and infinitude of God, and even if a plausible case could be made out for regarding the idea of God as an exception in this respect, it would still follow that if material extension exists, it must be infinite, since infinity is involved in the idea which is répresentative of it. But, as we have seen, Malebranche admits, although on the evidence of faith, the existence of the material world, and if the material world exists there must exist an infinite substance outside of God, which on Malebranche’s premises should be impossible. It is true he denied the infinity of the material world, but it is hard to see how the denial can be justified. It would seem, then, that Malebranche does not succeed in refuting the argument of de Mairan, that, logically developed, the theory of intelligible extension leads to the doctrine of Spinoza. Malebranche himself appears to have been aware of the weakness of his position, for the later letters are full of evasions, and in the end he frankly appeals to faith: ‘‘ Le vraie fidéle n’écoute</p>
+<p>§ Ethics, 1. prop. 15. Scholium, and Letter to Myer. pas seulement ceux qui attaquent la foi, de peur d’étre embarassé par des objections qu’il ne pourroit pas resoudre; car perdre la foi, c’est tout perdre, et la foi ne vient que par la revelation et non de la speculation des idées claires, des mathematiques et des nombres.’’! The vital point of Malebranche’s answer consists, however, in his insistence upon the fact of creation. Yet, in dealing with this notion, he simply takes refuge in the unknowableness and omnipotence of God. Sceing the idea of extension within himself, God can create something that corresponds to it. How the will of God has such power we cannot say, since we have no clear idea of what constitutes the divine power and will. Thus the whole world of particular fact is left unexplained. It is, moreover, difficult to see why the volition to create the world should be arbitrary, while all other volitions of God are determined by the immutable order of His perfections ; and this question seems to be all the more troublesome, because Malebranche was in the end compelled to suggest means—though theological in character—whereby the created world has been made worthy of the divine will, so that the inquiry is forced upon us whether, this being so, the creation of the world must not be regarded as following necessarily from the divine nature.</p>
+<p>To return now to the further enumeration of God’s attributes. Since God is infinitely perfect and contains all reality within Himself, He is independent and cannot be determined by anything outside Himself. It follows that He is also unchangeable. In the thoughts and volitions of God there is no succession ; He knows all and wills all by an eternal, immutable act. The whole world-process is duc to general laws established by God from all eternity. The changes observable in the universe are due not to changes in these laws, but to the action of “ occasional”’ causes. The difficulty of this position will be dealt with later. Meanwhile, it is to be observed that, in Malebranche’s view, the immutability of God does not conflict with His freedom. The volitions of God are determined by the immutable order of His perfections, yet this means that God is determined not by outward circumstances but by the excellence of His own nature. Malebranche rejects the “‘ liberty of indifference’ that was ascribed to God by Descartes. ‘‘ Ce<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">2</a></sup> faux principe que Dieu n’a pas d’autre régle en ses desseins que sa pure volonté, répand des ténébres si épaisses qu’il con-’ fond le bien avec le mal, le vrai avec le faux, et fait de toutes choses un chaos ot l’esprit ne connait plus rien.’”’? God cannot will that what is false shall be true, nor can He act in a way which does not conform with the immutable order of His perfections—a contention which has, as already noted, important bearing upon Malebranche’s view of knowledge. B. God’s Relation to the World.</p>
+<p>Having dealt with the attributes of God, as He is in Himself, at any rate in so far as the human mind can reach that which is in essence incomprehensible, Malebranche further tries to deal with God in His ‘‘ ways,” and to show how God goes, so to speak, outside Himself. Here he is profoundly anxious lest he should be involved in the meshes of the ‘‘ wretched ” (le mtsérable) Spinoza. ‘‘ We are,’”’ so Aristes represents Spinoza as maintaining, ‘‘but we are not made. We are a necessary emanation from the divine being. We form a part of the divine being. The infinitely perfect being is the universe, is the assemblage of all that is.” It was to escape from this danger that Malebranche was so strenuous in emphasising the notion of creation. He tries to prove that the universe is not uncreated. Sometimes he argues that matter cannot be a necessary emanation from the divinity, because God is fully self-sufficient—an argument which is certainly far from convincing, since, if matter is in some way involved in the divine nature, it would constitute part of the abundance wherewith He is satisfied and not something external to Him and requiring Him to come out of Himself in order to attain satisfaction. Similar considerations apply, perhaps, to the argument insisted on by Malebranche in the ninth Médttation, the Entretien avec un Philosophe chinois, and elsewhere. If matter were uncreated, he urges, God could not move it, for He could only move it if He had knowledge of it, but He can only know it if He Himself gave it being, seeing that nothing can act upon Him, or illumine Him from the outside. Movement and creation, in fact, alike depend upon God and involve an activity of the same kind. Movement means successive creation, on the part of God, of a corporeal thing in different places. God does not make things and then com-</p>
+<p>* Cf. Eel. dla Recherche, VIL, X.. municate to them a moving force. The moving force of bodies consists in the efficacy of Him who gives them being incessantly and successively in different places. All activity, however small, is divine and infinite. It follows, then, that if God did not create matter, He would not be able to move it, and that either there would be no movement or change, or else change would have no producing cause, and there would be no wisdom regulating it. It would not be difficult to show that, even accepting Malebranche’s doctrine of creation, it would be no easy matter to reconcile change and movement with the immutability which is one of God’s attributes. No doubt this obstacle remains in any pantheistic doctrine. But the above arguments surely have force only against the position that matter is uncreated and likewise something foreign or external to the divine substance, in which case, certainly, God could neither know nor move it. They do not apply as against the view that extension is an integral element in or, as in Spinoza’s metaphysic, an Attribute of the divine Substance, for in that case no action from the outside world would be required to render it possible for God either to know or to move matter. As regards the whole doctrine of creation, Malebranche was in the end compelled, as we have seen, to take refuge in an asylum of ignorance. We have no right to ask, he urges, how being can come from non-being. God is omnipotent, and, having the idea of extension within Himself, He can create something that corresponds to it. Though Malebranche emphatically re-pudiated all arbitrary factors when dealing with the nature of truth, he is, strangely enough, content to base his explanation of the entire world of particular facts upon “‘ arbitrariness of production ” on the part of God. C. The Theory of Occasionalism.</p>
+<p>To understand move fully the relation, as Malebranche conceived it, between God and the created world, we must deal with his doctrine of causality. In this connection, his work exhibits close continuity, logical and historical, with that of Descartes. The very definition which Descartes gave of substance, as a thing which exists in such a way as to need nothing else in order to exist, showed that there could only be one substance. Descartes, indeed, pointed out that the term “substance” does not apply to God and finite things univocally. He was, however, content to leave the problem thus raised by saying that finite things exist only by the concourse of God.t The dependence of finite things upon God becomes apparent also in Descartes’ doctrine of continuous creation. Time, according to Descartes, is discrete in nature, and its parts are mutually independent, so that “from the fact that we are now it does not necessarily follow that we shall be a moment afterwards, unless some cause, namely, that which produces us, shall, as it were, continuously reproduce us, i.e. conserve us.”2 This argument was, as we shall see, used by the Cartesians in support of the doctrine of occasionalism. Further, Descartes regarded matter as identical with passive extension, and, therefore, as in itself inert. Movement had thus to come to it from the outside. Movement, or transference of a body from one vicinity to another, was distinguished from force which was the cause of such transference. The general cause of all movement was God, who created matter along with motion and rest, and who now by His “ concourse ”’ alone preserves in the whole the same amount of motion and rest that He had originally assigned to it. In addition there were particular causes, “‘ by which it happens that each of the parts of matter acquires the motion that it had not before.” Descartes does not explain what precisely is meant by the “ concourse of God”; and it is easy to see that, logically developed, what he is here saying would lead to the view that God is the only force, and that corporeal things are merely instruments of the divine activity.</p>
+<p>Finally, there is yet another line of consideration followed by Descartes which is perhaps historically the most important for the development of the doctrine of occasionalism—namely, that which arises from the disparate character assigned by him to mind and matter and the difficulty of their being brought into connection with one another in the processes of knowing and willing. That Descartes himself recognised the difficulty is evident from the often quoted sentence, ‘“‘ the human mind is not capable of conceiving the difference of essence between soul and body and at the same time their union, for it would then be necessary to conceive both as a single being and at the same time as two different beings, which is a contradiction.’ 3 + Principles, Pt. I, LI. 2 Ibid., Pt. I, XXI.<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">3</a></sup></p>
+<p>The members of the Cartesian School dealt with all the points to which I have been referring. Here only a brief summary can be given of the views of the more representative Cartesians of whose influence upon Malebranche there can be no manner of doubt.</p>
+<p>I note, then, firstly the views of De la Forge,! whose position may be summed up thus:</p>
+<p>i. In the sphere of extension all real efficacy and power reside in God. Corporeal things are only secondary or occasional causes which determine the activity of the first cause, in accordance with certain laws.</p>
+<p>2. The apparent action of the mutually disparate elements of extension and thought upon each other is explained by the intervention of God, who institutes a union between them. It docs not imply interaction but merely a parallelism due to the will of God.</p>
+<p>3. Voluntary ideas and voluntary movements are caused by the soul itself. This somewhat inconsistent exception is made in the interests of freedom.</p>
+<p>Even the amount of real power which is thus with hesitation left to the finite subject is denied by Cordemoy.? The real cause of the movement of corporeal things is God, who acts in accordance with inviolable laws. Our will is merely the “occasion”? which determines God to turn the movements initiated by Him in certain material entities in the direction we desire.</p>
+<p>Similar lines of thought were pursued, apparently independently, in Holland, by Clauberg and Geulincx, but whether they exercised any influence on the reflection of Malebranche is uncertain. Malebranche devotes a considerable portion of his writings to the subject, but in the main his arguments are the same throughout. The idea of force or power in finite things is unintelligible. In the case of God, force or efficacy ss conceivable, for God’s will being absolute, His volitions must necessarily be followed by their effects, but there is no contradiction in the action of a finite think not being followed by any effects Real causation involves either partial or entire creation out of nothing, and such creation is only possible for<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">4</a></sup> God. Regularity of succession docs not prove necessity of connection, nor does it warrant us in assuming the existence of forces within corporeal things, or in imagining that they can of themselves determine the rate and direction of their own movements. To attribute forces to corporeal things evinces gross anthropomorphism and involves the ascription to them of sensations like our own and of an intelligence truly marvellous. Even in the case of our voluntary movements, we must not assume a necessary connection between our volition and our movement. ‘‘ Autre chose est effort, autre chose est efficace.””</p>
+<p>After the manner of Descartes and de la Forge, Malebranche uses the conception of continuous creation. Creation and conservation are one and the same act. God is, therefore, the cause of a corporeal thing’s existence at all times and at all places. Since movement is the existence of a corporeal thing successively in different places, it is necessary that the cause which gave it being in the place in which it was at first should continue to give it being in all the places which it may successively occupy during transportation. The cause of local movement is, accordingly, the same as that which gave it being.</p>
+<p>Similar considerations apply to the problems of body and mind. If a corporeal thing is unable to move another corporeal thing, still less can it move the mind. Neither has the soul any power or efficacy of its own. It can neither produce ideas nor initiate movements. There is no real union between the soul and the body. It is with God alone that we are truly united ; and just as God is responsible for all the changes in the physical world, so He is the source of all the faculties of the soul. Finite minds and bodies are secondary or occasional causes. There is no interaction between them, but there is a correspondence between their modifications, because God acts in accordance with certain laws which bring about such correspondence. Thus, the laws of the communication of movement explain all the changes in the material world and the occasional cause which determines thte exercise of these laws, i.e. the distribution of movement in the shock or impact of corporeal] things. In like manner, the laws of the conjunction of soul and body account for the mutual dependence of the modifications of these two substances; and, in this case, our desires are the occasional causes of the movement of our bodies, and our attention is the occasional cause of the ideas which we receive from God.</p>
+<p>It will be apparent that Malebranche’s occasionalism is a natural and legitimate development of Cartesian principles. Some recent writers find, however, in Malebranche’s doctrine the origin of the problem of Hume and Kant, and are of opinion that Malebranche reaches what they call the modern scientific view of a causal nexus, a view which refuses to enter into questions of necessary relationship and confines itself to the discovery of descriptive or empirical laws. Malebranche and Hume, they argue, agree in regard to the following two points :-— x. That the notion of causality rests upon our experience of sequence.</p>
+<p>2. That there is no necessary connection between cause and effect. But Malebranche escapes, it is maintained, from Hume's scepticism in a manner analogous to that of Kant. He starts with the notion of Being in general which is to be conceived, after the analogy of a logical system, as the ground of all change. Being, or the system of reality, is an objective thought, and, being identical with itself, is the source of the constancy and uniformity of nature. In this way, the category of causality has an objective significance, and is not merely a category of the understanding. When Malebranche speaks of God as the only force, he does so, it is urged, only as a protest, under cover of theological expressions, against the occult forces ascribed to finite things, and in order to prove that God is the highest ground and that the laws of nature are His constant volitions. Some of the writers referred to, notably Novaro, dismiss the influence of Descartes, de la Forge, Cordemoy and other Cartesians as of little importance, and claim for Malebranche the discovery of a conception of causality identical with that of modern scientific writers. Such an interpretation is not, however, faithful to the spirit of Malebranche’s teaching. Even if it were adopted, the interpretation would fail to furnish us with a consistent theory; for the question would at once arfse whether a ground which is admittedly unintelligible can be called a ground. If God, or Being, is to be conceived as the ground of all change, then all the processes of change ought to be shown to follow logically from that ground. But, so far is this from being the case, that Malebranche has difficulty in explaining how change is possible at all, consistently with the unity, identity and immutability of the divine being. God, he says, does not change; God’s decrees are eternal and immutable; nevertheless, the effects of these decrees are infinite and produce thousands upon thousands of changes in the universe. This explanation, difficult enough upon any interpretation of occasionalism, loses all meaning if we adopt Novaro’s view. For, then, the occasional causes themselves become parts of the process whereby the objective thought unfolds itself, and in that case we cannot ascribe change to them and, at the same time, insist on the immutable character of the divine activity. Further, Novaro has entirely ignored the immense difference that really subsists between Hume and Malcbranche in regard to causality. Malebranche does not, in truth, deny a necessary connection between cause and effect. He simply insists that such necessary connection is to be found only between one unique cause, namely, God, and all effects; and, as against this position, Hume was clearly right, when, in discussing this very point, he insisted that force is no more intelligible in the divine being than in any other being. It is true Malebranche himself admits that the divine power is inexplicable; but throughout he takes refuge in the thought of God’s omnipotence and insists that between the will of God and its effects there must be a necessary connection, since God’s volitions are bound to be efficacious. It remains to add that Novaro dismisses much too lightly Malebranche’s doctrine of creation as a mere concession to religious opinions. Reljgion and philosophy were not so sharply divided in Malebranche’s thought. He did not suppose that religious dogmas were out of harmony with the principles of reason. Natural revelation and divine revelation were on a level in this respect. The deliverances of both had to be accepted as ultimate data. There are, it is true, many pantheistic elements in Malebranche’s philosophy, but there can be no doubt that he himself resisted and resented such tendencies, or that it was his desire to conceive of God as a personal self-conscious being, and consequently that the doctrine of occasionalism was by him seriously intended to offer an explanation of change and movement on strictly theistic lines.</p>
+<p>Does occasionalism offer a rational solution of its own problem? It must be admitted that the difficulties which it sought to resolve, the difficulties arising out of the unintelligible character of force or agency, and of the disparate character of mind and matter, are not disposed of by having recourse to God, in whom the problem recurs anew and to whom everything is possible only because God is incomprehensible. If force, or agency, be unintelligible in finite things, it is, as Hume urged, equally unintelligible in the divine being; and if things of disparate nature cannot act upon oneanother, it is difficult to see how the movement of our bodily organs, for example, or the movement of any material body, can determine God to reveal ideas to us, or how the presence of ideas in our minds can enable God to move our bodily organs. The intervention of God is nothing short of a miracle and cannot in any sense be said to constitute a rational explanation. To some extent, this had been already pointed out by Fontenelle.2 The same difficulties, he argued, come to the front when we are told that a corporeal thing is set in motion because God wills it so as when we are told that it is set in motion by another corporeal thing. In the former case, I can see merely that it is so because God wills it, but this a mere necessity of fact, while as to the why and the wherefore I am utterly ignorant, and, “s'il fallait entenare ces sortes des comment-la je ne trouverai pas que Dieu méme fut une cause véritable d’aucun effet.”</p>
+<p>But, perhaps, the most serious objection which can be urged against occasionalism is that it virtually reduces all finite things, both minds and corporeal things, to non-entities, or, at the most, to modifications of the divine being. It is in and through God alone, as we have seen, that we know, love or feel; but if so, God is everything and man counts for nothing; man’s existence becomes something to which no intelligible meaning can be assigned. Again, as Fontenelle pointed out, all the arguments that Malebranche urged against attributing efficacy to finite beings might with equal justice be urged against their existence.</p>
+<p>Malebranche argues that though secondary causes have no t Malebranche himself sometimes admits this. Cf. Réponse a Régis (Paris, 1693), Ch. II., p. 35. “‘ On ne doit pas exiger de moi que j’exphque plus clairement la maniére dont Dieu agit sans cesse dans les esprits. J’avoue que je n’en sais pas davantage.”<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">5</a></sup> efficacy of their own, they nevertheless serve the purpose of determining the activity of God, in virtue of the general laws which God has prescribed to Himself. But, since the “occasions ” themselves are expressions of the divine activity, and would not have come to be had it not been for that activity, it is clear that they are mere instruments or means employed by God to produce certain effects. Thus, an impact is the occasional cause of the movements of corporeal things, our desires and our attention are the occasional causes of our ideas and the movement of our bodily organs; but since God is also the cause of the impact of corporeal things, of our desires and of our attention, the term “occasion ” loses its meaning, and we are left with a series of phenomena succeeding one another in regular order—an order in which the divine activity finds expression. It is thus apparent that along this line of thought Malebranche’s position leads to a thoroughgoing pantheism, such as was worked out by Spinoza. Moreover, in the light of these considerations, it is clear that Malebranche was not justified in throwing the burden of all that could not consistently be ascribed to God upon finite things. God is eternal and immutable, he argued, when he wished to explain the fact of change, and only His effects change. Yet, if the effects themselves are expressions of the divine activity, change in them involves change in God. Similarly, in order to justify the irregularities we observe in the world, Malebranche has recourse to the general character of God’s mode of operation. God, he says, acts only by means of general volitions, but these volitions are determined to activity by occasional-causes. Thus, for example, God alone is the cause of movements, yet God only moves corporeal things on the occasion of an impulse or impact. But, as Arnauld points out, the contention would only be plausible, if corporeal things came into contact of their own accord; but if the impact or encounter of corporeal things, like all effects in nature, is due to the volition of God, the explanation loses its meaning; and even if a combination of millions of occasional causes were necessary to bring about, say the fall of a fruit, God would not on that account cease to be the cause of the fall of that fruit. It is, in short, a flagrant contradiction to insist that God is the sole cause of everything that takes place in the world and, at the same time, to urge that God only acts</p>
+<p>Arnauld, Réflextons philosophiques et théologtques, I. aS a universal cause, whose general volitions are determined to activity by the changeable desires of His creatures or by the impacts of corporeal things, and to assign to the occasional causes everything that we find to be contradictory of the attributes of God.</p>
+<p>The difficulties involved in making God the sole principle of activity were most keenly felt by Malebranche himself when dealing with the problem of freedom. Will is the faculty of receiving inclinations, and, as we are incapable of modifying ourselves, these inclinations must come to us from God. Now, God can have Himself alone for the end or motive of His activity, and God’s will is nothing but the infinite love which He has for His own substance. He also loves created things in so far as they participate in His being or imitate His perfections. He loves them in accordance with the degree of perfection to which they attain, since He loves nothing except in accordance with the immutable order of His perfections. Such immutable order is not only the inviolable law of the divine will, but also the “natural and necessary’ law of all intelligent minds, since God could not give to created beings a will which would tend whither His own will does not tend, or which would love things not in accordance with the relations in which they stand to His own substance, which He loves infinitely. Hence, by their very nature, finite minds must love God, and it is this natural movement towards the Good which God incessantly impresses upon us that, properly speaking, constitutes our will. Of our will we are not masters, since we cannot but wish for our own happiness, secing that we cannot but love the Good. Indeed, in so far as we follow the tendency towards the Good, it is not we ourselves who act, or at any rate our action cannot be distinguished from that of God. Nevertheless, Malebranche thinks that man is free, for man is master of his will in regard to particular goods. The movement towards the Good in general is impressed upon us by God “ invincibly ;”” but, since no particuJar good can exhaust all that is contained in the general Good, God does not move us necessarily or invincibly towards the love of any particular good, and we have, therefore, the power to accept or reject it. Bcing united with God who contains the perfections of all things, we are able to think or to have an idea of anything we want, so long as our mental capacity is not absorbed by passions or feelings due to occurrences in our bodily organisms; and, accordingly, when any particular good is presented to us, we have the power of suspending our judgment, or of calling up the ideas of other goods or of the supreme Good, and of comparing the particular good before us with the supreme good ; and it is this power which constitutes our freedom.</p>
+<p>Malebranche is quite aware of the difficulties of the solution. Thus, in the Méditations Métaphysiques he says: “ J’ai de la peine a comprendre comment moi qui suis sans action et sans mouvement, je puis m’arreter a un bien particulier ”; and, in truth, it is impossible to see how the solution can be maintained consistently with his general position. He admits that it is God who moves us towards the Good in general, represents to us the ideas of particular goods, gives us a feeling of those particular goods, and moves us towards them; nevertheless, he insists, we have the power, by means of an act of attention, to call up other ideas and so suspend our judgment. But surely this act of attention must itself ultimately be due to God, since it involves at least an arrest of the movement towards the particular good at the moment before us, and such an arrest is a veal act which cannot be ascribed to the finite mind consistently with the principle that God alone is the author of all our modifications. The sole reason which Malebranche offers, in support of his contention, is that we have an inner feeling of our freedom, just as we have of pleasure and pain. If we doubt our freedom, he adds, because we have no Clear idea of it, we should also doubt our feelings of pleasure and pain, and indeed our existence, since we are only aware of our existence by an inner feeling. Yet Malebranche himself has warned us against placing any reliance upon our feelings, e.g. our feeling of effort, when dealing with the problem of causality, and is there any reason why we should trust our inner feelings more in this connection ? And further, on Malebranche’s own showing, feelings of pleasure and pain and sensations often deceive us, since they cause us to attribute sensible qualities to external things and to imagine that they are initiated by ourselves, whereas in truth they are initiated by God. May not a similar argument apply to the feeling we have of freedom? Finally, it should be noted that Malebranche takes away with one hand what he has given with the other. There is, he says, nothing real in our actions. When we give positive consent to a particular good, this act of positive consent is merely a continuation of the movement implanted in our ‘minds by God. Only when we consent to a sinful impulse is the action our own; but even then there is nothing real in our action, it is a mere ‘“‘ défaut,’’ “une cessation d’examiner,” “‘un acte immanent qui ne produit rien de physique dans notre substance,” ‘‘un acte qui ne fait rien.” If, however, this be so, it can only be a mere semblance of freedom which is left to us, and it becomes clear that all which is real and positive in the finite mind is lost and absorbed in the divine activity. D. Malebranche’s Speculation in relation to Neo-</p>
+<p>Platonism, Cartesianism, and the Monadology of Leibniz.</p>
+<p>The main difficulties in the philosophy of Malebranche, it will now be manifest, centre round the questions arising in regard to the relations between the finite and the infinite, the particular and the universal. The hypostatisation of ideas or essences and the ascription to them of a veritable existence rendered a knowledge of the particular inexplicable and the existence of the particular unintelligible. The world of finite things can find no real place in Malebranche’s system, apart from recourse to the doctrine of creation, and on his own showing creation is an arbitrary act and docs not follow necessarily from the immutable order of ideas which constitutes the divine mind. Moreover, in ascribing existence to the ideas, Malebranche makes it impossible to understand how God can be a self-conscious being and to. avoid the conclusion that God is other than a system of Ideas, such as we find in the philosophy of Plato.</p>
+<p>Where he is not following St. Augustine and the neo- Platonists, Malebranche’s teaching may be regarded as following logically from the teaching of Descartes. The essential principles of method, the emphasis on the significance of clearness and distinctness, the mathematical or mechanical explanation of nature, are common to both philosophers. Malebranche retains, too, the dualistic theory of mind ard matter despite his doctrine of intelligible extension. There are, however, as we have seen, important points of difference between them, and recently the tendency seems to be to emphasise these points of difference. Some French writers have even spoken of Malebranche’s ‘“‘ anti-Cartesianism.” Now, there can be no doubt, that in their deeper attitude to the problems of philosophy, Malebranche and Descartes do differ profoundly. Descartes aimed at separating metaphysics from religion and theology. He may have thought them quite compatible, but nevertheless he tried to keep them apart. Malebranche, on the contrary, aims to bring about their fusion and union. Religion was for him thoroughly rational, metaphysics essentially religious. ‘‘ La religion c’est la vraie philosophic.”* He did not think they could ever conflict with one another. The data of religious experience furnished by revelation and the traditions of the Church were on a level with all other data of experience and had to be included and interpreted in any rational philosophical system.? Moreover, metaphysical speculation was not for him, as it was for Descartes, merely a search for truth. It was a means of communion with the Eternal Reason, the Divine Logos, a means of sharing in that vision which is salvation. While in Descartes’ works the idea of God is fundamental, yet the existence of God is after all a matter of inference, and in a sense God remains a deus ex machina, standing outside the systematic unity for which Descartes was in search, for Malebranche, on the other hand, our knowledge of God is direct, is indeed the basis of all knowledge whatsoever. Throughout Malebranche’s writings there is evident his sense of our dependence upon God, his intense desire to be in union with God. His whole theory of ideas is profoundly influenced by this attitude and is conceived in a neo-Platonic fashion utterly alien to Descartes’ philosophy, in a fashion indeed wnich has made some writers speak of him as the Christian Plato. At the same time, a deeper examination of his system will, I think, lead us to endorse the view of Professor Adamson and Professor Dawes Hicks that the characteristic features of Malebranche’s doctrines are logical and even necessary developments of Cartesian principles. Along various lines of reflection, he tends to consume mate the absorption of the finite in the Infinite, which was the logical tendency of Cartesianism. In the first place, the doctrine of occasionalism leads irresistibly to the conclusion that whatever of reality there is in finite activity is a manifestation of the divine activity. In the second place, the doctrine of intelligible extension and the divine immensity</p>
+<p>2 Traité de Morale, Ch, II. a Ci. Entretiens, XII. renders unnecessary the assumption of the existence of local ‘or material extension, i.e. of finite things. In the third place, the restriction of knowable ideas to corporeal things and the refusal to admit the existence of an idea of the soul are due, as we have seen, to the well-grounded fear that the admission of such ideas as that of the soul would lead to the conclusion that finite minds are but ‘“‘ modes” of the divine mind. Thus, the hypostatisation of the essences would seem to leave both finite minds and finite things in a precarious position. The historical interest of Malebranche’s system consists, therefore, in the thorough manner in which it exhibits the latent tendencies of Cartesianism. In many respects he goes beyond Descartes, e.g. in the profound distinction between essence and existence, in the insistence upon the universality and necessity of truth and its independence of the arbitrary will of God. He does not, however, succeed any better than Descartes had done in bringing the parts of his system together into a coherent whole. Whilst in Descartes’ system God remains outside the world, in Malebranche’s philosophy the world remains outside God, though logically his thought would seem to require that God should be the essence or substance of the world.</p>
+<p>In many important respects, especially in his theodicy, Malebranche anticipated Leibniz. The theory of occasionalism as worked out by him does not imply, as Leibniz so frequently urged, and as is sometimes maintained now, a series of miracles at every moment, for God, according to Malebranche, acts in accordance with general volitions, i.e. general laws. The adaptation of movement to ,ideas, for example, is the result of the laws of the communication of motion and the laws of the conjunction of body and soul, and God, having once laid down these laws, the rest follows as a matter of strict necessity. Thus interpreted, the theory of occasionalism comes very near to Leibniz’s own doctrine of pre-established harmony. So much is, indeed, admitted by Leibniz himself. Thus in a letter to De Montmort! Leibniz writes, ‘I do not find that the opinions of Father Malebranche are very far removed from my own. The transition from occasional causes to pre-established harmony does not appear to be very difficult.” Malebranche also anticipated Leibniz’s views with regard to Providence and t Trois lettres 48 M. Remond de Montmort, Opera Philosophica (Erdmann), Pp. 704.. with regard to optimism. After the manner of Leibniz he believed that God contemplated a series of possible worlds and: chose from amongst them the best possible. After the manner of Leibniz, too, he insisted on the importance of general volitions for explaining many apparent evils as due to the generality of God’s “‘ ways.”” But while Malebranche was compelled, in order to make the finite world worthy of God, to have recourse to theology and the mystery of incarnation, Leibniz avoided the difficulty of reconciling the divine omnipotence and wisdom with the apparent imperfection of the finite world by means of his notion of the infinite perfectibility of the universe. The latter notion does not appear in Malcbranche’s writings.</p>
+<p>It remains to add that the difficulties with regard to the fundamental problems of metaphysics with which Malebranche is confronted recur in a new form in Leibniz’s speculation. Leibniz’s ‘‘ possibilities ’’ really correspond to Malcbranche’s “essences.” To effect the transition from essence to existence, Malebranche, as we have seen, has to invoke the aid of the divine will. This is precisely what happens in the handling of the problem by Leibniz. For Leibniz, too, the world of monads is contingent, is “‘ called ’”’ into existence by the divine will as distinguished from the divine understanding. Even the principle used by Leibniz in this connection of the ‘‘ choice of the best’ is foreshadowed by Malebranche. Yet what precisely it is that constitutes the mode of transition from the world of possible essences to actual entities neither Leibniz nor Malebranche is able to say. Morcover, the relation that subsists between finite substances and God is left by Leibniz far from clear. Though he was anxious to defend the substantiality and independence of the individual, he speaks of finite monads as “ products or fulgurations of the divinity from moment to moment,” or as ‘‘ proceeding from God by a kind of emanation,” and in some passages he adopts quite clearly the doctrine of continuous creation. No more than Malebranche was he able to combine within the compass of one system both the independence of individual finite beings and the omnipresence of God.</p>
+<p>Similar difficulties come to the front, if we approach the problem from the point of view of the theory of knowledge. Leibniz had occasion more than once to criticise the conceptions of Malebranche.t Generally it may be said that while Malebranche held that we see all things in God, Leibniz maintained that each monad sees all things in itself. Leibniz will not have it that the ideas which we have are in God, but insists that they merely correspond to the ideas in the mind of God. He admits that external objects cannot be immediately known by us, but, he argues, we know them through modifications in our souls. The disparity between the infinite character of some ideas and the finite character of our modifications does not present any difficulty to him. That which “expresses ”’ something, for example, a figure that expresses a number, need not resemble that which is expressed. He allows, however, that the theory that we see all things in God is true in the sense that whatever is positive in our ideas is ultimately due to the continuous action of God on our minds. Apart from the difficulties occasioned by the notion of the activity of the supreme monad on other monads, it is clear that, if the view be taken seriously, the existence of particulars becomes at once problematical, since God’s activity might well be exerted even without them, and, in point of fact, Leibniz frequently asserts that the development of each monad takes place as though only that monad and God existed. Once more, the conception of each monad as mirroring from its own point of view the whole universe required for its presupposition the doctrine of pre-established harmony, and from that doctrine the doctrine of occasionalism, as it emerged from the hands of Malebranche, was at no great remove.<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">6</a></sup> DIALOGUES ON METAPHYSICS</p>
+<p>AND ON RELIGION The soul and its distinction from the body—The nature of ideas—The world in which our bodies dwell and which we survey is quite different from the world which we see.</p>
+<p>THEODORE. Well, my dear Aristes, since you insist, I needs must talk to you of my metaphysical visions. But in order to do so, I must first take leave of this enchanting scene which</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0071.jpg" alt="Page 71 of the scan: a picture, a plate or a page with little text." loading="lazy" width="564" height="891">
+<figcaption><strong>Scan page 71.</strong> Page 71 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0072.jpg" alt="Page 72 of the scan: a picture, a plate or a page with little text." loading="lazy" width="564" height="891">
+<figcaption><strong>Scan page 72.</strong> Page 72 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0073.jpg" alt="Page 73 of the scan: a picture, a plate or a page with little text." loading="lazy" width="564" height="891">
+<figcaption><strong>Scan page 73.</strong> Page 73 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 48–73 of the <a href="https://www.indianculture.gov.in/rare-books/title=Dialogues_on_the_Hindu_Philosophy:_Comprising_t.../nid=3072886">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p51-1">
+<p>Ci. Méditations Métaphysiques et Correspondance de N. Malebranche avec J. J. Dortous de Maivan, sur des sujets métaphysiques. Ed. by Feuillet de Conches, 1841.&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>t Méditations Métaphysiques et Correspondance de N. Malebranche avec J. J. Dovious de Mairan, 1841, p. 147.&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>Cf. the first two letters to Elizabeth in the spring of 1643. (Euvres, Tome IX, pp. 123-35.) t Tratté de l’esprit de l'homme.&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>Le Discernement de V'dme et du corps, 1666,&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>Doutes sur le systéme physique des causes occasionelles (1686).&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>Entretiens de Philavete et d’Artste, Gerhardt, Vol. 6; Eine Priifung von Locke's Urtheil tiber Malebranche, Ibid.; Meditationes de Cognitione, veritate et Ideis, Ibid., Vol. 4.&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="malebranches-theory-of-knowledge.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. MALEBRANCHE’S THEORY OF KNOWLEDGE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. MALEBRANCHE’S THEORY OF KNOWLEDGE
+</div>
+</div>
+</a>
+<a href="first-dialogue.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. FIRST DIALOGUE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. FIRST DIALOGUE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

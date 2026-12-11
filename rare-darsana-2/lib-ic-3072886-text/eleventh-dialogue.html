@@ -1,0 +1,603 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-3072886-text/eleventh-dialogue.html">
+<link rel="prev" href="tenth-dialogue.html">
+<link rel="next" href="twelfth-dialogue.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a672fd51ab"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>13. ELEVENTH DIALOGUE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#131-eleventh-dialogue" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+13. ELEVENTH DIALOGUE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Dialogues on the Hindu Philosophy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translators-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLATOR’S INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="malebranches-theory-of-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. MALEBRANCHE’S THEORY OF KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="malebranches-metaphysic.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MALEBRANCHE’S METAPHYSIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. FIRST DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. SECOND DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THIRD DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. FOURTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. FIFTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. SIXTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. SEVENTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. EIGHTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ninth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. NINTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tenth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. TENTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+13. ELEVENTH DIALOGUE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="eleventh-dialogue.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+13. ELEVENTH DIALOGUE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131-eleventh-dialogue" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 ELEVENTH DIALOGUE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="twelfth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. TWELFTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirteenth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THIRTEENTH DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourteenth-dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. FOURTEENTH DIALOGUE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131-eleventh-dialogue" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 ELEVENTH DIALOGUE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-13-eleventh-dialogue">Chapter 13: ELEVENTH DIALOGUE<a class="headerlink" href="#chapter-13-eleventh-dialogue" title="Permanent link">&para;</a></h1>
+<h2 id="131-eleventh-dialogue">13.1 ELEVENTH DIALOGUE<a class="headerlink" href="#131-eleventh-dialogue" title="Permanent link">&para;</a></h2>
+<p>The same subject continued—General Providence in the arrangement of bodies and the infinitely infinite combinations of the physical with the moral, of the natural with the supernatural.</p>
+<p>THEODORE. Have you, Aristes, made any attempt to compare the first impression of movement which God communicated to matter, the first of His proceedings in the universe, with the general laws of His ordinary providence, and with the various works which were to be preserved and developed through the efficacy of those laws? For it is from this first impression of movement that we must consider God’s action; that is, from the point of view of general Providence; for God never repents, never belies His own nature. Have you looked, then, from this point of view upon the beautiful order of created beings and upon the simple and uniform action of the Creator ?</p>
+<p>ARIsTEs. Ycs, Theodore, but my view is too short. I have discovered a good deal of land, but withal so confusedly that I do not know what to say to you. You have raised me to heights too high for me. One makes discoveries from a distance, but one does not know what one sees. You have lifted me, so to speak, above the clouds, and I am dizzy when I look down.</p>
+<p>TueEoporeE. Ah well, Aristes, let us come down a little.</p>
+<p>THEOTIMUS. But too low down we shall see nothing.</p>
+<p>ArisTEs. I beg of you, Theodore, a little more detail.</p>
+<p>THEODORE. Let us descend, Theotimus, since Aristes desires it. But let none of us three forget our point of view; for it will be necessary to ascend as soon as our imagination has been a little reassured and strengthened by some details nearer to the senses and more within our reach.</p>
+<p>I. Recall to mind, Aristes, the bees we spoke about yesterday. This little animal is a wonderful piece of work. How many different organs, what order, what connections, what relations</p>
+<p>18 273 between all the parts! Do not imagine that it has less parts than the elephant. Apparently it has more. Comprehend, then, if you can, the number and the marvellous interplay of all the contrivances of this little mechanism. It is the feeble action of light which frees these contrivances ; it is the mere pressure of objects which determines and regulates all their movements. Judge, then, from the construction of these small animals formed with such accuracy, finished with such diligence, not of their wisdom and foresight, for they have none, but of the wisdom and foresight of Him who has gathered together so many contrivances and has arranged them with such wisdom in relation to so many diverse objects and so many different ends. Assuredly, Aristcs, you would be wiser than any philosopher that ever lived if you knew exactly the reasons of the construction of the parts of this little animal.</p>
+<p>ARISTES. I believe it, Theodore. That is already more than we can grasp. But if such great skill and such profound intelligence are needed for the formation of a simple fly, how marvellous is then the production of an infinite number of them contained within one another and consequently decreasing constantly in size in geometrical progression whose common ratio is a thousandth, since one of them produces a thousand, and that which contains is greater than that which is contained ? This staggers the imagination, but let the intellect recognise the wisdom of the author of so many wonderful things !</p>
+<p>THEODORE. Why, Aristes? If the small bees are of the same organic structure as the large ones, whoever conceives a large one can conceive an infinite number of them contained in one another. It is, then, only the multiplicity and the small size of these closely similar animals which ought to increase your admiration for the wisdom of the Creator. But your imagination is struck with wonder when it sces on a small scale what it has been accustomed to see only on a large scale.</p>
+<p>ArIstes. I thought, Theodore, that I could not have too much admiration.</p>
+<p>THEODORE. Yes, but one should admire for good reasons. Do not fear; if admiration pleases you, you will find enough scope for it in the multiplicity and smallness of these bees contained in one another.</p>
+<p>ArIsTES. How so then ?</p>
+<p>THEODORE. Because they are not all alike.</p>
+<p>ArisTEs. I thought so myself; for what evidence is there to show that the grubs of these flies and the eggs of these grubs have as many organs as the flies themselves, as you assert they have?</p>
+<p>II. THEopoRE. But you are wrong, Aristes, for, quite on the contrary, the grubs have all the organic parts which flies have, yet they have in addition those which are essential to grubs, that is to say, those which are absolutely necessary to render them able to seek, devour, and prepare the nourishing juice of the fly which they carry with them and which they preserve through the instrumentality of the organs and under the form of a grub.</p>
+<p>ArisTEs. Indeed! According to this way of looking at the matter grubs are more wonderful than flies; they have more organic parts.</p>
+<p>THEODORE. Yes, Aristes, and the eggs of the grubs are more wonderful than the grubs themselves, and so on all along theline. So that the flies of this year had more organs a thousand years ago than they have at present. There is a strange paradox for you! But observe, it is easily seen that the laws of the communication of motion are too simple for the construction of organic bodies.</p>
+<p>ARISTES. That is true,asit appears to me. Itisa great deal if those laws are sufficient to explain their growth. There are people who maintain that insects come from putrefied objects. But if a fly has as many organic parts as an ox, I should prefer saying that this big animal can be made out of clay to maintaining that flies are generated out of rotten flesh.</p>
+<p>THEODORE. You are right. But since the laws of movement are not enough to account for the construction of complex bodies, possessing an infinite number of organic parts, it follows necessarily that flies are contained in the grubs out of which they spring. Do not, however, Aristes, imagine that the bee, when as yet in the grub from which it is to come forth, has the same proportions of size, solidity and configuration between its parts as it has when it has come forth, for it has often been noted that a chick’s head, for example, when within the egg and when it appears under the form of a grub is much larger than the rest of the body, and that the bones acquire consistence later than the other parts. I maintain merely that all the organic parts of bees are formed in their grub stage, and are so well adapted to the laws of motion that through their own construction and the efficacy of these laws they can grow, without God intervening again, so to speak, by an extraordinary providence; for it is in this that the incomprehensible wisdom of the divine providence consists. It is this alone which can justify the frequent generation of monstrosities, for God may not perform a miracle in order to prevent their coming to be. At the time of the Creation He constructed animals and plants for all future generations ; He laid down the laws of motion which were necessary to make them grow. Now He rests, for all He has to do is to follow these laws.</p>
+<p>ArIsTES. What wisdom there is in the general providence of the Creator !</p>
+<p>THEODORE. Would you like us to ascend a little to a point of view whence we can make a survey of the marvels of Providence ?</p>
+<p>Artistes. I am there already, it seems to me, Theodore. I admire and adore with all the respect of which I am capable the infinite wisdom of the Creator in the variety and incomprehensible accuracy of the different motions which He has once forall communicated to this small portion of matter, within which He has formed in one stroke bees for all generations—nay, why do I say bees ? an infinity of grubs which may be looked upon as animals of a different species, and has supplied them within so small a portion of space with non-sensuous food in thousands of ways which are altogether beyond us ; all this by reference to the laws of motion, laws so simple and so natural that, although God does everything in the ordinary course of His providence by their means, it seems as though He never touches anything, never intervenes anywhere—in a word, that He is at rest.</p>
+<p>THEODORE. You find then, Aristes, that this procedure is divine, and more excellent than that of a God who were to act at all moments by means of particular volitions, instead of following such general laws; or who, in order to free Himself from the care of governing His work, were to give souls to all flies, or rather intelligences sufficiently enlightened to form their bodies, or at least to guide them according to their needs and to regulate all their work ?</p>
+<p>ARIsTEs. What a comparison !</p>
+<p>III, THEODORE. Courage then, Aristes. Cast your glance further still, At the moment when God gave the first impression of movement to the parts of this small portion of matter out of which He made bees, or any other insect you please, for all generations to come, do you think He foresaw that a certain one of these animals which was to be born in a certain year was on a certain day, a certain hour and under certain circumstances, to direct its eyes to someone with the object of a vicious passion, or imprudently to put itself in the nostrils of a horse and cause this horse to make a movement fatal to the best Prince of the world who will thereby be thrown and killed—a tragic death, and involving an infinity of sad consequences ; or, in order not to combine the physical with the moral, for this involves difficulties the solution of which depends upon certain principles which I have not yet explained, do you think that God foresaw that this insect was through a particular movement to produce something monstrous and irregular in the purely material world ?</p>
+<p>ARISTES. Who can doubt that God foresaw all the consequences of this first impression of motion, which in an instant gave rise to a whole species of a particular insect ? He even foresaw in a general way all the consequences of the infinite and quite different movements which He could have communicated to this same portion of matter. He foresaw in addition all the consequences of all the combinations of this portion of matter with all the others and their different movements on the assumption of every possible kind of general laws.</p>
+<p>THEODORE. Admire, then, Aristes, adore the depth of the wisdom of God who has thus regulated this first impression of movement given to such a small portion of matter, after an infinite number of comparisons of relations, all laid down by an eternal act of His intelligence. From this portion of matter pass to another and from it to a third, traverse the whole universe, and in one comprehensive glance judge of the wisdom infinitely infinite which has regulated the first impression of movement through which the whole universe was formed in all its parts and for all time ; formed, too, in such a manner that it is assuredly the most beautiful work that could be produced by the most general and the simplest means; formed in such a manner, rather, that the work and the means should express the perfections which God possesses, and in the possession of which He is glorified better than in that of any other work produced in any other way.</p>
+<p>ARISTES. What an abyss! what immeasurable depths! What a number of relations and combinations of relations He had to consider in the first impression of matter in order to create the universe, and to adapt it to the general laws of motion which God follows in the ordinary course of His providence ! You have brought me veritably to a point from which one can discern the infinite wisdom of the Creator.</p>
+<p>THEODORE. Do you know, Aristes, that you see nothing as yet ?</p>
+<p>ArIstEs. How nothing ?</p>
+<p>IV. THEopoRE. Much, no doubt, Aristes; but this is as nothing when compared with the rest. You have glanced over the infinitely infinite combinations of the movements of matter. But combine the physical with the moral, the movements of the body with the volitions of angels and of men. Combine in addition the natural with the supernatural, and bring all this in relation with Jesus Christ and His Church, for since the latter is the principal of God’s designs, it is not likely that in the first impression which God communicated to matter He should have neglected to regulate His action in accordance with the relation which such movements would have with His great and main work. Realise, then, with what wisdom it was necessary to regulate the first movements of matter, if it be true that the order of nature is subordinate to that of grace, if it be true that death overtakes us now in consequence of natural laws, and that there is nothing miraculous in a man finding himself crushed when a horse falls upon him, for you know it is upon the happy or unhappy moment of death that our eternity depends.</p>
+<p>ARISTES. Gently, Theodore. It is God who regulates this moment. Our death depends upon Him. God alone can bestow upon us the gift of preservation.</p>
+<p>V. THEODORE. Who doubts it? Our death depends upon God in several ways. It depends upon God because it depends upon us; for it is in our power to leave a house which threatens ruin, and it is God who has given us the power. It depends upon God because it depends upon His angels, for God has given to the angels power and has entrusted them with the commission of governing the world, or the external side, so to speak, of His Church. Our happy death depends upon God because it depends upon Jesus Christ, for God has given us in Jesus Christ a chief who watches over us, and who will not allow death to overtake us unhappily if we beseech Him in a fitting manner for the gift of continuance. But do you not think that our death also depends on God in this sense that He has regulated and produced that first impression of movement, one of the results of which is that a certain house shall collapse at a certain time and under certain circumstances? Everything depends upon God, because it is He who has established all causes, free as well as necessary, and because His foresight is so great that He makes use of the former as happily as of the latter, for God has not communicated His power to minds at haphazard ; He did so only after having forescen all the consequences of their movements as well as those of matter. Moreover, everything depends upon God, because all causes can act only through the efficacy of the divine power. Finally, everything depends upon God because He can interrupt by means of miracles the ordinary course of His providence, and because He never fails to do so when the immutable order of His perfections requires it, I mean when what He owes to His immutability is of less importance than what He owes to His other attributes. But we shall explain all this with greater precision in the sequel. Understand then, Aristes, that our safety is already assured in the interconnection of causes, free as well as necessary, and that all the effects of general Providence are so linked together that the smallest movement of matter may in consequence of general laws coincide with an infinity of considerable events, and that each event depends upon an infinity of subordinate causes. Admire, then, once again the profundity of God’s wisdom, who before taking the first step certainly compared the first movements of matter not only with all the natural or necessary consequences, but for still stronger reasons with all the moral and supernatural consequences, on all possible assumptions.</p>
+<p>ArisTes. Assuredly, Theodore, from this point of view I discern a wisdom which has no limits. I understand clearly and distinctly that general Providence bears the character of an infinite intelligence, and that it is incomprehensible quite in another way than those who never examine it imagine. A Providence based on an absolute will is less worthy of the infinitely perfect Being ; it bears in a lesser degree the character of the divine attributes than that which is regulated by the inexhaustible treasures of wisdom and foresight.</p>
+<p>VI. THEODORE, That is what I wanted you to see. Let us come down now to some details, in order to refresh your mind, and in order to render accessible to your senses a portion of the things which you have just conceived. Have you never amused yourself by feeding in a box some caterpillar or other small insect which is commonly believed to undergo a transformation into a butterfly or fly ?</p>
+<p>ArIsTEs. Oh, Theodore! all at once you descend from the great to the small. You keep on coming back to insects.</p>
+<p>THEODORE. I do so because I am very glad that we should be admiring what everybody despises.</p>
+<p>ARIsTES. When I was a child I remember finding silkworms. I took a delight in watching them making their cocoons and burying themselves alive in them, only to revive after a while.</p>
+<p>TueEotimus. And I, Theodore, have at present in a box full of sand an insect which amuses me, and the history of which I know to some extent. Its Latin name is formica leo (ant-lion). It transforms itself into one of those kinds of flies which have long bellies, and which are called, I think, demoiselles.</p>
+<p>THEODORE. I know what you are referring to, Theotimus, but you are mistaken in believing that it transforms itself into a demoiselle.</p>
+<p>TueEoTImus. I have seen it, Theodore; this fact is established.</p>
+<p>THEODORE. And the other day, Theotimus, I saw a mole being transformed into a blackbird. In what way do you think does one animal become transformed into another? This is as difficult as the formation of insects out of a little putrid flesh.</p>
+<p>THEoTIMUS. I understand you, Theodore; the formica leo does not transform itself, but merely strips itself of its garb and arms ; it casts its horns with the aid of which it makes holes and seizes the ants which fall therein. In fact, I have noticed these horns in the burrow, which the insects make for themselves in the sand, and from which they come out no longer in the character of a formica leo, but in that of a demoiselle, or in a form more magnificent.</p>
+<p>THEODORE. Quite so. The formica leo and the demoiselle are not, properly speaking, two animals differing in kind: the first contains the second, or all the organic parts of which it is made up; but observe, that it possesses in addition what it needs for seizing its prey, obtaining food for itself, and pre-paring for the other a fitting nourishment. Let us now try to picture to ourselves the mechanism which is necessary for the movements accomplished by this little animal. It moves backwards in a spiral line, burying itself all the while in the sand, so that, throwing back the sand which it takes up with its horns at every one of its movements, it makes a conical burrow at the bottom of which it hides itself, its horns open and are ready to seize ants and other animals which cannot keep their hold when on the brink of the burrow. When the prey escapes it and makes sufficient effort to cause it to apprehend its loss, it overwhelms it and crushes it by throwing sand upon it, and through this means makes the sides of the burrow more steep. Then it seizes the prey, draws it under the sand, sucks its blood; and, taking it between its horns, throws it away as far as possible from the burrow. Finally, it constructs for itself, in the finest and most mobile sand, a perfectly round tomb, decorates it very nicely in preparation for its death, or rather for resting at ease, and finally after a few weeks it is seen coming out in all its new glory and in the shape of a demoiselle, after having thrown off the several coverings and skins of the formica leo. Now, how many organic parts are necessary for these movements ? How many vessels are needed to carry the blood upon which the formica leo and its demoiselle feed? It is clear then that this animal, having stripped itself of all these parts in its tomb, has a much smaller number of organs when it appears under the form of a fly than when it is seen under that of a formica leo, unless one should be inclined to maintain that organs can be formed and adapted to one another in consequence of the laws of movement. For to suppose that God has commissioned some intelligence to provide for the needs of these insects and preserve their species and always to form new ones out of these would be to humanise the divine Providence and to make it bear the character of a limited intelligence.</p>
+<p>ARISTES. Assuredly, Theodore, there is a greater diversity of organs in the formica leo than in the fly, and for the same reason in the silkworm than in the butterfly, for these worms also strip themselves of many skins, because they give up a sort of head, a large number of feet, and all the other organs required for searching, devouring, directing and distributing the food adapted for grubs and butterflies. Similarly I see that there is more art in the eggs of grubs than in the grubs themselves, for, granted that the organic parts of grubs are in the egg, as youe say, it is clear that the whole egg involves more art than does the grub alone, and so on ad infinitum.</p>
+<p>THEODORE. I wish you had read M. Malpighi’s book on the silkworm, and what he has written about the formation of a chick within the egg.t You would see perhaps that what I am telling you is not without foundation. Yes, Aristes, the egg is the work of an infinite intelligence. Men do not find anything in the egg of the silkworm, and in the egg of a hen all they see is the white and yolk and perhaps the chalaze or knots; yet they take them for the germ of the chick. But...</p>
+<p>ARISTES. What! the germ of the chick! Are you referring to what one finds immediately on opening an egg, which is white and somewhat hard and rather unpleasant to eat?</p>
+<p>THEODORE. No, Aristes; it is one of the knots which serves to keep the yolk suspended in the white in such a manner that in whatever way the egg be turned that side of the yolk which is the least heavy, or where the chick is, should always be upright against the warm breast of the hen. There are two of these knots which are attached on one side to the point of the egg and on the other to the yolk, one at each end.</p>
+<p>ARISTES. What a wonderful mechanism !</p>
+<p>THEODORE. In this there is not much intelligence. But you can see from this that more art and skill is required for the formation of an egg and all that it contains than of a mere chick, since the egg contains the chick, and has in addition its own particular structure.</p>
+<p>VII. Conceive then now, if you can, I beg of you, what ought to be at present the construction of the organs of the egg or of the grubs which are to be butterflies six thousand years hence in consequence of the laws of motion. Admire, too, the variety of the organs of all the grubs and all the eggs which are contained in one another for all this time. Try to picture to yourself what the food could have been upon which the grubs and butterflies of to-day fed six thousand years ago. There is a great difference between the form of a demoiselle and that of a formica leo, but perhaps there is an equally great difference between the formica leo and the egg which contains it and so on. The silkworm feeds upon the leaves of the mulberry-tree, but the small grub contained within the egg feeds upon nothing;</p>
+<p>t De Bombyce, it has near it all that it needs. It is true that it does not always eat, but it maintains itself without eating, and it has been maintaining itself for six thousand years. It is looked upon as strange when certain animals spend the winter without any food. How marvellous isit, then, that silkworms should husband theirs so exactly, and that it should not fail them except when they are strong enough to break through their prison wall, and when the mulberry-trees have put forth tender leaves whereupon they can feed anew!</p>
+<p>How wonderful is Providence in having enclosed, for example, within the eggs from which the chicks are hatched all that is needed to make them grow and even to feed them during the first days after they are hatched! For, as they do not yet know how to eat, and drop all that they peck up, the yolk of the egg, a half of which is not used up, and which remains in their stomach, feeds them and strengthens them. But this same Providence is seen even better in the neglected eggs which insects drop everywhere. It is necessary either that the hen should hatch its eggs itself, or that the industry of man should come to the rescue ; but even if the insects’ eggs are not hatched, the insects do not fail to come out very successfully. The sun through its heat stimulates them, so to speak, to devour their food at the same time as it prepares fresh food for them, and as soon as the grubs have broken through their prison walls they find themselves in an abundance, in the midst of young buds or tender leaves adapted to their needs. The insect to which they owe their birth has taken care to put them into a place suited for them, and has left the rest to the more general order of Providence. One insect lays its eggs underneath a folded leaf, attached to a branch, for fear that it might fall down in the winter; another fixes them in a safe place near their food; the demoiselle formica leo hides them in the sand, sheltered from the rain; most of them drop them in the water. Ina word, they all put them in places where they can have their wants provided, not through any particular intelligence which guides them, but as a result of the arrangement of the parts making up their mechanism, and in consequence of the general laws of the communication of motion.</p>
+<p>ARISTES. It is incomprehensible.</p>
+<p>THEODORE. Quite true; but it is well to understand clearly that the providence of God is absolutely incomprehensible.</p>
+<p>VIII. TuEotrmus. I must tell you of an experiment which'I have made. One day in the summer I took a small piece of meat, put it in a bottle, and covered it with a piece of silk. I observed that various flies came and laid their eggs or their grubs on the silk, and that as soon as they were hatched they gnawed through the silk and dropped upon the meat, which they devoured in a short time. As, however, this smelt badly I threw it all away.</p>
+<p>THEODORE. In this way flies come from that which is putrefied. They lay their eggs or grubs on meat and forthwith fly away; the worms feed on it and the meat gets putrid. When these grubs have gorged themselves they enter into their cocoons and come out as flies, and on this ground most men believe that insects come from that which is putrefied.</p>
+<p>THEOTIMUS. What you say is certain; for I have several times put some meat upon which no flies had yet been into a hermetically sealed flask, and I have never found any grubs in it.</p>
+<p>ARISTES. But how is it that so many large grubs are to be found in all kinds of fruits ?</p>
+<p>THEODORE. They are full grown when we find them, but they were small when they came into the fruit. Search thoroughly und you will discover some little hole or scar in the skin. But let us not dwell any longer upon the proofs which are furnished to show that these animals owe their origin to putrefaction, for these proofs are so weak that they do not deserve refutation. Mice are found in newly made vessels or in a place where previously there were none. Hence it follows that this animal must have been generated out of matter in a state of putrefaction, as though these animals were forbidden to attend to their wants during the night, and to pass over the planks and over the ropes into boats, and from them into the large ships, or as though the vessels would not be built elsewhere than on the waterside! I cannot understand how so many people of good sense can fall into so gross and palpable an error on such slender evidence ; for what can be more incomprehensible than that an animal should be formed by nature out of putrefied flesh? It is infinitely easier to conceive that a bit of rusty iron might be transformed into a perfect watch; for there are infinitely more contrivances and more delicate ones in a mouse than in the most complicated timepiece.</p>
+<p>ArIsTEs. Assuredly, we cannot comprehend how a machine ‘which is composed of an infinite number of different organs, perfectly well adapted to one another and intended for different ends, can be the effect of the simple and natural laws that all bodies must move-in the line of least resistance; for this law is much more calculated to destroy the machine than to produce it. Neither can we comprehend how animals of the same species, following one another in regular succession, could all be contained in the first of them.</p>
+<p>THEODORE. If one does not understand how this can be, one understands at least that it is not impossible, since matter is infinitely divisible; but one will never understand how the laws of movement can produce bodies made up of an infinite number of organs. One finds it sufficiently difficult to conceive how these laws can bring about their growth little by little. What one does see quite well is that the laws in question can destroy them ina thousand different ways. One cannot see how the union of the two sexes can be the cause of pregnancy; but one can understand that this is not impossible on the assumption that the bodies are already formed. But that this union should be the cause of the organisation of the parts of the animal and of a particular animal, it seems to me one can see quite well is not possible.</p>
+<p>ARISTES. I have heard, nevertheless, that M. Descartes had begun a treatise on the formation of the foetus, in which he attempted to explain how an animal can be formed from the mingling of the semen of the two sexes.</p>
+<p>THEODORE. The rough sketch given by this philosopher may help us to understand how the laws of motion are sufficient to bring about the gradual growth of the parts of an animal. But that these laws should form such parts and link them together is something that no one will ever prove. Apparently M. Descartes recognised this himself, for he did not press his ingenious conjectures very far.</p>
+<p>ARISTES. His undertaking was somewhat bold.</p>
+<p>THEODORE. Very bold, if he intended to give an account of the construction of animals, as God has made them; for they have an infinite number of appliances which he ought to have known before looking for the causes of their formation. But apparently he did not think of this; for he would not be wise who should seek to explain exactly how a watchmaker makes a watch without knowing beforehand of what parts this watch is composed.</p>
+<p>AxisTEs. This philosopher would, perhaps, have done better to explain the generation of plants rather than that of animals by means of the laws of motion.</p>
+<p>IX. THEODORE. Bynomeans. The undertaking would have been equally impossible. If the seeds did not contain in miniature what we sec on a large scale in plants, general laws could never render them fertile.</p>
+<p>ARISTES. Plantsin the seeds, an apple-tree in a kernel! One always finds it rather difficult to believe these things, though one knows quite well that matter is infinitely divisible.</p>
+<p>THEOTIMUS. I have made an experiment which has contributed a good deal to convince me of it. Not that I believe, by any means, that, for example, the apple-tree which is in the germ of the kernel has the same proportions of magnitude and other qualities between its branches, leaves and fruits as large trees have; and assuredly Theodore does not maintain this either. J maintain merely that all the organic parts of the apple-tree arc so formed and so well adapted to the laws of motion that through their own construction and the efficacy of these laws they can grow without the aid of a particular providence.</p>
+<p>ARIsTES. I understand your opinion quite well. Tell us about your experiment.</p>
+<p>TueEoTiImus. I took, Aristes, about a score of the largest beans. I opened two or three, and I noticed that they were made up inside of two parts easily separable from one another, and which I found are called its cotyledons (or lobes) ; that the germ was attached to both of these lobes; that on one side it ended in a point tending outwards, and that on the other it was hidden between the lobes. That is what I saw at first. I sowed the other beans so as to make them germinate and to see how they grew. Two days afterwards I began to dig them up. I continued for fifteen days, and I noticed distinctly that the root was contained in that part of the germ which tends outwards and which ends in a point; that the plant was contained in that part of the germ which passes between the two lobes ; that the root was itself a plant which had its roots in the substance of the two lobes of the bean from which it derived its food ; that when it sprouted into the earth as plants do in the air, it abundantly furnished to the plant the necessary juice; that the plant as it grew passed between the lobes, which, after having contributed to the growth of the root, changed into leaves and protected the plant from being injured by the air. In this way I convinced myself that the germ of the bean contained the root of the plant and the plant itself, and that the lobes of the bean were the store in which this small plant had already been sown and already had its roots. Take, Aristes, some of these large beans which are eaten in the beginning of the summer; open them gently; and examine them carefully. Without a microscope you will see to some extent what I have just been telling you. You will soon discover the first leaves of the plant in that small part of the germ folded up between the two lobes.1</p>
+<p>ArIstEs. Iam ready to believe allthis. But that this seed contains the plant which we may see in twenty years is something which it is difficult to imagine, and which your experiment does not prove.</p>
+<p>THEOTIMUS. That is true; but we already see that the plant is in the seed, we see even without the aid of a microscope that even in the winter the tulip isin the bulb. We cannot at present see in the seed all the parts of the plant. Well, Aristes, we must try to imagine them. We cannot imagine how the plants which will appear twenty years hence are in the seed. We must try to conceive it; at least it is conceivable. But one does not see how plants can be formed solely in consequence of the general laws of the communication of motion. One cannot imagine how this can be so; one can still less conceive it. What reason, therefore, can one adduce in favour of it and against the view which Theodore has just put before us ?</p>
+<p>Artistes. I should be very much inclined to believe that God preserves animals and plants by means of particular volitions, if Theodore had not pointed out to me that to remove from Providence its simplicity and generality would be to humanise it and to make it bear the character of a limited intelligence. We must, therefore, give up this idea and believe that God in the first impression of movement which He communicated to matter distributed it so wisely, that in one stroke He formed all animals and all plants for all generations. This is possible, since matter is infinitely divisible. And this is what has happened since this procedure is more worthy of the infinitely perfect Being than any other.</p>
+<p>TuHeEotimus. Add to this, Aristes, that Scripture teaches us that now God rests, and that at first He did not merely make the<sup id="fnref:p292-1"><a class="footnote-ref" href="#fn:p292-1">1</a></sup> plants of the first year of the creation, but also the seeds for all the others. ‘‘ And God said, let the earth put forth grass, herb yielding seed and fruit-tree yielding fruit after its kind, wherein is the seed thereof, upon the earth.”’! These last words, ‘wherein is the seed thereof,’’ added to these: ‘‘And on the seventh day God ended His work which He had made,’’2 indicate, it seems to me, that God, in order to preserve His creatures, no longer acts as He did when He made them. Now He acts in two ways alone, either by means of particular volitions or by general volitions or laws. He does nothing now, therefore, but follow His laws, unless He has good reasons which compel Him to interrupt the course of His providence—reasons which I do not believe you could find in the needs of animals or of plants.</p>
+<p>X. ArisTEs. No, doubtless not; for even if they were decreased by half their number, there would be only too many of them. For, pray tell me, Theodore, of what avail are all those many plants which arc useless for our purpose, all those insects which annoy us? These small animals are the work of an infinite wisdom, I grant. But it is exactly this fact which is the source of my difficulty; for why produce so many excellent things to feed the swallows and devour our buds? Isit, Theodore, because the world would not be as perfect as it is if caterpillars and small insects did not strip the trees of their fruits and leaves ?</p>
+<p>THEODORE. If you judge, Aristes, of the works of God solely by their relation to you, you will soon blaspheme against Providence; you will soon entertain strange opinions about the wisdom of the Creator.</p>
+<p>ArisTEs. What! Is it not for the good of man that God has made everything ?</p>
+<p>THEoporE. Yes, Aristes, for the sake of that man to whom God has subjected everything without any exception; for the sake of that man of whom St. Paul speaks in the second chapter of the Epistle to the Hebrews. God has made everything for the sake of His Son, everything for the sake of His Church, and His Church for His sake. But if He made flies for man, He did so assuredly in order to annoy and punish him, Most animals have parasites peculiar to them, but man has this advantage over them, that there are many different kinds for him alone, so true is it that God has made everything for him.</p>
+<p>» Gen. i. 11. 2 Ibid. ii. 2. It is in order to devour his corn that God made locusts. It isin order to sow his fields that He gave wings as it were to the seed of thistles. It is in order to wither his fruits that He produced insects differing infinitely in kind. In this sense, if God did not make everything for man, He came pretty near doing so.</p>
+<p>Observe, Aristes, the infinite foresight of God. In accordance with this foresight, He was bound to regulate all His designs. Before giving to matter that first impression of movement which formed the universe for all generations, He knew clearly all the consequences of all the possible combinations of the physical with the moral, on the basis of all kinds of suppositions. He foresaw that under such and such circumstances man would sin, and that his sin would be communicated to all his posterity in consequence of the laws of the conjunction of soul and body. Hence, because He willed to permit this fatal fall, He was bound to make use of His foresight and to combine the physical with the moral so wisely, that all His works should give rise between them and for all generations to the most beautiful harmony possible. And this marvellous harmony consists partly in the order of justice, that man having revolted against the Creator, which revolt God foresaw was bound to occur, all creatures should revolt so to speak against him, and punish him for his disobedience.2 That is why there are so many different animals waging war upon us.</p>
+<p>XI. AristTES. What! Before man had sinned, had God already prepared the instruments of His vengeance? For you know that man was created only after everything else had been created. This seems to me very harsh.</p>
+<p>THEODORE. Before his fall man had no enemies. His body and everything in his environment were in submission to him; he suffered no pain against his own will. It was just that God should protect him by means of a special providence, or that He should put him under the guardianship of some tutelary angel, in order to prevent any grevious consequences of the laws of the communication of motion. Had man preserved his innocence, God would always have had the same care for him, for He never fails to deal justly with His creatures. But now! do you not desire God to make use of His foresight and to choose the wisest<sup id="fnref:p294-1"><a class="footnote-ref" href="#fn:p294-1">2</a></sup><sup id="fnref:p294-2"><a class="footnote-ref" href="#fn:p294-2">3</a></sup> combination possible between the physical and the moral? Do you desire an infinitely wise Being not to make His action bear the character of His wisdom, or to have made man and have tried him before making the creatures which inconvenience us, or finally to have changed His plan and reformed His work after the fallof Adam? God, Aristes, never repents, never belies Himself. The first step which He takes is regulated by the foresight of all that is to follow it. Nay, indeed, God only decides to take this first step after having compared it not only with what is to follow it but with an infinity of other suppositions and other combinations of all kinds of the physical with the moral, and of the natural with the supernatural.</p>
+<p>Once again, Aristes, God foresaw that man under such and such circumstances would revolt. After having compared everything, He thought that He ought to permit the Fall. I say permit because He did not compel man to fall. Hence by a wise combination of the physical with the moral He had to make His action bear the mark of His foresight. But, say you, has He, then, before the Fall prepared the instruments of His vengeance ? Why not, if He foresaw this Fall and willed to punish it? Had God made man unhappy when innocent, had He made use of those instruments before the Fall, one would have had cause for complaint. But is it forbidden to a father to keep some rods ready for chastising his child, especially if he foresees that the child will not fail to disobey him? Ought he not even to show him these menacing rods in order to keep him on the path of duty? Can one doubt that bears and lions were created before the Fall? And is it not enough to believe that these cruel beasts whom God uses now for our punishment respected in Adam his innocence and the Divine Majesty ? But if you find it ill that before the Fall God should have prepared instruments for punishing it, console yourself; for by His foresight He also found the remedy for this evil before it had occurred. Certainly, before the Fall of the first man God had already designed to sanctify His Church through Jesus Christ ; for St. Paul teaches us that, in their marriage which preceded the Fall, Adam and Eve were the symbol of Jesus Christ and His Church. ‘“‘ This is a great mystery; but I speak concerning Christ and the Church,”’’! the first Adam being, till his Fall, the figure of Him that was to come.? God’s foresight being</p>
+<p>\: Eph. v. 32. * Rom. v, 34. infinite, everything, Aristes, is regulated in accordance with it. God permitted the Fall. Why? Because He foresaw that His work retrieved in a certain manner would be of greater value than the same work as at first constructed. He laid down general laws, in accordance with which the fields were to suffer from ice and hail; He created cruel beasts and an infinite number of very incommodious animals. Why ? Because He foresaw the Fall. He instituted an infinite number of marvellous connections between all these works. He typified Jesus Christ and His Church in a thousand ways. This is an effect and a sure indication of His foresight and wisdom. Do not think it ill, then, that God made use of His foresight, and that He has once and for all wisely combined the physical with the moral, not for the short time during which the first man was to preserve his innocence, but having regard to him and all his children as they were to be to the end of all generations. Adam could not complain of the animals devouring one another, while they rendered to him, as their sovereign, the respect which was his due. Rather was he bound to learn from this fact that they were only brutes, incapable of reason, and that God had distinguished him from among all His creatures.</p>
+<p>XII. Artistes. I thoroughly appreciate what you are saying. God had good reasons for the creation of large animals capable of punishing us. But why so many small insects that do us neither good nor evil and the mechanism of which is perhaps even more wonderful than that of the large animals, a mechanism, moreover, which is hidden from us, and which does not cause us to recognise the wisdom of the Creator ?</p>
+<p>THEODORE. Without stopping to prove to you that there is no animal, however small, which cannot in one way or another stand in some relation to us, I reply that the main design of God in the formation of these small insects was not to do us any good or evil by their means, but to adorn the universe with works worthy of His wisdom and of His other attributes. Most men despise insects, but there are some who have regard for them. Apparently, the angels themselves admire them, But even if all intelligent minds ignore them, the fact that these small animals express the divine perfections and render the universe more perfect in itself, though less comfortable for sinners, is sufficient reason for their creation, granting that God was able to preserve them without multiplying His ways ; for God has assuredly made the most perfect work by the simplest and most general means. He foresaw that the laws of movements were sufficient to preserve in the world any species of insects you like. He willed to make all possible use of His laws in order to render His work more finished. He, therefore, made from the very first whole species of this insect by means of a wonderful division of a certain portion of matter ; for it is necessary always to bear well in mind that it is by means of movement that everything is effected in bodies, and that, in the first determination of movements, it was a matter of indifference to God whether the bodies should be made in one way or another, there being no general laws of the communication of movements before bodies had come into contact with one another.!</p>
+<p>ARISTES. I see that, Theodore. A world filled with an infinity of animals small and large is more beautiful and reveals greater intelligence than another world wherein there arenoinsects. Now, such a world does not cost God, so to speak, any more than another, nor does it require a more complex and particular Providence, and consequently it bears just as well as any other world the character of the divine immutability. It should not, therefore, surprise us to find that God has made so large a number of insects.</p>
+<p>XIII. THEODORE. What we are saying now, Aristes, is general in character and does not exclude an infinity of reasons which God had for making the world in the way He did.</p>
+<p>ARISTES. I must tell you, Theodore, of a thought which occurred to me when you spoke of the apparent transformation of insects. Worms creep upon the earth. There they lead a sad and debasing life. But they make for themselves a tomb whence they come out glorious. I thought that by this God desired to typify the life, death and resurrection of His Son, and even of all Christians.</p>
+<p>THEODORE. I am very glad, Aristes, that this thought should have occurred to you, for though it seems to me quite sound, I should not have dared to propose it to you.</p>
+<p>ARISTES. Why not ?</p>
+<p>THEODORE. Because it has something base in it which displeases the imagination. Besides, this word alone,—namely,<sup id="fnref:p297-1"><a class="footnote-ref" href="#fn:p297-1">4</a></sup> worm or insect,—when joined to the great idea which we ought to have of the Saviour, may excite ridicule; for I suppose you know that the ridiculous consists in the junction of the small with the great.</p>
+<p>ARISTES. Yes ; but what seems ridiculous to the imagination is often very reasonable and just ; for often enough do we despise what we do not know.</p>
+<p>THEODORE. Quite true, Aristes. The lily of the field which we neglect is more finely arrayed than Solomon in all his glory. Jesus Christ did not fear ridicule when He advanced this paradox. The imagination is satisfied, as well as the reason, when one compares the magnificence of King Solomon with the glory of the resurrected Jesus Christ. Butit is not satisfied when one seeks in the beauty of the lilies an image of the Saviour. Nevertheless, Solomon’s magnificence was but the work of man, whereas it is God who has given to the flowers all their adornments.</p>
+<p>ARISTES. Do you think, then, that God has typified Jesus Christ in plants as well as in insects ?</p>
+<p>THEODORE. I believe, Aristes, that God has connected everything with Jesus Christ in a thousand different ways, and that created things not only express the divine perfections, but are also as much as that is possible emblems of His well-beloved Son. The seed which one sows must, so to speak, die in order to be resuscitated and yield its fruit. I think that this is a natural symbol of Jesus Christ, who died in order to come to life again gloriously. ‘“‘ Except a corn of wheat fall into the ground and die, it abideth alone: but if it die, it bringeth forth much fruit.” !</p>
+<p>THEOTIMUS. One can make use of whatever one likes for the purpose of comparisons. But it does not follow on that account that God desired to symbolise Jesus Christ by means of all the things which have but an arbitrary relation to Him.</p>
+<p>THEODORE. If I did not know, Theotimus, that God’s principal design is Jesus Christ and His Church; that nothing is acceptable to God except through Jesus Christ ; and that it is in Jesus Christ and through Jesus Christ that the universe subsists, because there is no one but Jesus Christ to sanctify it, extract it from its profane state, and render it divine,? I should look upon what I now take to be natural symbols as arbitrary and quite unworthy comparisons. Yes, Theotimus, I believe that</p>
+<p>1 John xii, 24. 2 Dialogue IX, 6. God had Jesus Christ so much in view when He formed the universe that perhaps the most wonderful thing in providence is the relation or connection which it establishes incessantly between the natural and the supernatural, between what happens in the world and what occurs in the Church of Jesus Christ.</p>
+<p>XIV. ARIsTEs. Assuredly, Theotimus, that in the transformations of insects God desired to symbolise Jesus Christ is a fact which stares us in the face. A worm is despicable and impotent; was not Jesus Christ despised? ‘‘ But I am a worm and no man; a reproach of men and despised of the people.”* Was He not burdened with our infirmities and our weakness ? “Surely He has borne our griefs and carried our sorrows.”2 A worm shuts itself up in its tomb and revives sometime afterwards without being corrupted. Jesus Christ, too, died and rose, without His body having been subjected to the power of corruption; ‘‘ neither did His flesh see corruption.” 3 The resurrected worm has a body which is, so to speak, all spirit. It does not creep, it flies. It no longer feeds upon putrefied things, it only seeks flowers. It has nothing despicable; a more magnificent adornment it could not have. In the same way Jesus Christ rose from the dead, and was overwhelmed with glory ; He rose into the heavens, He no longer crept about, so to speak, in Judea from village to village. He wasno longer subject to the weakness and infirmity of His laborious life. He rules over all the nations, and can break them as one breaks an earthen pot, as the Scripture saith. Supreme power was given to Him in heaven and upon earth. Can it be said that this analogy is arbitrary? Assuredly it is natural.</p>
+<p>THEODORE. You are forgetting, Aristes, some points of resemblance too close to be neglected.</p>
+<p>ARISTES. What are they ?</p>
+<p>THEODORE. These worms before their transformation keep on growing. But flies, butterflies and generally everything that flies after having been a worm, all that has undergone transformation, remains ever in the same state.</p>
+<p>ARISTES. It is so because on earth one can keep on increasing one’s merits, whereas in heaven one remains as one is.</p>
+<p>THEODORE. I have noted that insects do not procreate unless they are resuscitated and, so to speak, glorified.</p>
+<p>t Ps, xxii. 6. 2 Isa. iii, 4. 3 Acts it, 31. 4 Ps, cx,</p>
+<p>ArisTes. You are right. It is because Jesus Christ only sent the Holy Spirit to His Church, only rendered it fruitful, after His resurrection and after He had entered into possession of His glory. ‘For the Spirit was not yet given,” says St. John,? ‘‘ because Jesus was not yet glorified”; and Jesus Christ Himself said, ‘‘It is expedient for you that I go away: for if I go not away, the Comforter will not come unto you; but if I go, I will send Him unto you.”2 I am no longer surprised that God has made such a large number of insects.</p>
+<p>THEODORE. If God takes pleasure in His work, Theotimus, it is because He sces everywhere in it his well-beloved Son; for we ourselves are acceptable to God, only because we are expressions of Jesus Christ. Matter cannot, through the modification of which it is capable, express exactly the inner disposition of the saintly soul of Jesus, His charity, His humility, His patience. But it can very well imitate the different forms which His adorable body assumes. And I think that the honour which the arrangement of matter, that symbolises Jesus Christ and His Church, does to the love of the Father for the Son is greater than the honour which any other arrangement might do to His wisdom and to His other attributes.</p>
+<p>ARISTES. Perhaps even it isin the arrangements of matter suited to typify Jesus Christ that there is most skill and intelligence ; for when a living animal makes for itself a tomb in order to shut itself up therein and to rise from it gloriously, can one conceive a more wonderful mechanism than that through which these movements are executed ?</p>
+<p>TueEoTimus. I quite see your point, and, moreover, Theodore, I believe that God has even symboliscd in the dispositions of bodies those of the saintly soul of Jesus, and principally the excess of His love for His Church; for St. Paul teaches us3 that this violent passion of love which causes one to leave one’s father and mother for the sake of one’s wife is an image of the excess of the love of Jesus for His spouse. Now, though animals, strictly speaking, are incapable of love, they express in their movements this great passion and reproduce their species almost in the manner of men. They, therefore, typify naturally this violent love of Jesus Christ, which caused Him to shed His blood for His Church. In fact, to express emphatically and vividly the</p>
+<p>© John vii, 39. + Ibid, xvi. 7. 3 Eph, v. folly of the cross, the annihilation of the Son of God, the excess of His love for mankind, a blind and wanton passion, so to speak, would be necessary, a passion which knows no limits.</p>
+<p>ARISTES. Let us admire, then, the incomprehensible wisdom of the Creator in the wonderful relations which He has established amongst His works, and let us not regard as useless those created things which perhaps do us neither good nor evil; they render God’s work more perfect ; they express the divine perfections; they are symbols of Jesus Christ. It is that which constitutes their excellence and their beauty.</p>
+<p>THEODORE. Quite so, Aristes. But since God loves His creatures only in proportion to the relation in which they stand to His perfections, only in so far as they are expressions of His Son, let us be perfect as our Heavenly Father is perfect, and let us shape ourselves in accordance with the model which He has given us in His Son. It is not enough for Christians to typify Jesus Christ as the animals and material things do, or even as Solomon did by the outward show of a brilliant glory. It is necessary to imitate His virtues, those virtues which He practised during His humiliating and painful life, those virtues which are suitable for us whilst we creep upon the earth, well knowing that a new life is reserved for us in heaven, where we expect our glorious transformation. ‘‘ For our conversation is in heaven; from whence also we look for the Saviour, the Lord Jesus Christ: who shall change our vile body, that it may be fashioned like unto His glorious body.”</p>
+<p>t Phil, iii, 20, 21.</p>
+<p><em>Scan pages 278–301 of the <a href="https://www.indianculture.gov.in/rare-books/title=Dialogues_on_the_Hindu_Philosophy:_Comprising_t.../nid=3072886">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p292-1">
+<p>Cf. L’Anatomue des Plantes, by M. Grew and M., Malpighi.&#160;<a class="footnote-backref" href="#fnref:p292-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-1">
+<p>t Recherche II, ch. vii, and the Eclaircissement on this chapter,&#160;<a class="footnote-backref" href="#fnref:p294-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-2">
+<p>Eccl. xxxix. 35.&#160;<a class="footnote-backref" href="#fnref:p294-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p297-1">
+<p>Dialogue X, 17.&#160;<a class="footnote-backref" href="#fnref:p297-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="tenth-dialogue.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 12. TENTH DIALOGUE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+12. TENTH DIALOGUE
+</div>
+</div>
+</a>
+<a href="twelfth-dialogue.html" class="md-footer__link md-footer__link--next" aria-label="Next: 14. TWELFTH DIALOGUE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+14. TWELFTH DIALOGUE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
