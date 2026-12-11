@@ -1,0 +1,552 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-in-ernet-dli-2015-189086-text/chapter-vii-the-yoga-sutras-of-patanjali.html">
+<link rel="prev" href="part-ii-yoga.html">
+<link rel="next" href="part-iii-a-comparison.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a672fd51ab"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. Chapter VII / THE YOGA SUTRAS OF PATANJALI - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-chapter-vii-the-yoga-sutras-of-patanjali" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. Chapter VII / THE YOGA SUTRAS OF PATANJALI
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Yoga And Western Psychology (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i-analytical-therapy.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART I / ANALYTICAL THERAPY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-analytical-therapythe-present.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Chapter II / ANALYTICAL THERAPY—THE PRESENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-what-causes-people-to-undergo-analysis-and-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Chapter III / WHAT CAUSES PEOPLE TO UNDERGO ANALYSIS AND YOGA TRAINING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-the-sense-of-insecurity-and-the-search-for-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Chapter IV / THE SENSE OF INSECURITY AND THE SEARCH FOR GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-the-development-of-analytical-analytical-theory.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Chapter V / THE DEVELOPMENT OF ANALYTICAL ANALYTICAL THEORY AND TECHNIQUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART II / YOGA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. Chapter VII / THE YOGA SUTRAS OF PATANJALI
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-vii-the-yoga-sutras-of-patanjali.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. Chapter VII / THE YOGA SUTRAS OF PATANJALI
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-chapter-vii-the-yoga-sutras-of-patanjali" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 Chapter VII / THE YOGA SUTRAS OF PATANJALI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="part-iii-a-comparison.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART III / A COMPARISON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix-modifications-of-the-thinking-clear-thinking.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Chapter IX / MODIFICATIONS OF THE THINKING CLEAR THINKING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-the-five-obstacles.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Chapter X / THE FIVE OBSTACLES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-overcoming-the-obstacles-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Chapter XI / OVERCOMING THE OBSTACLES: THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii-overcoming-the-obstacles-concentration.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Chapter XII / OVERCOMING THE OBSTACLES: CONCENTRATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii-suggestion-and-contrary-production.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Chapter XIII / SUGGESTION AND CONTRARY PRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv-the-seer-and-the-seen.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Chapter XIV / THE SEER AND THE SEEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv-the-progressive-development-of-consciousness.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Chapter XV / THE PROGRESSIVE DEVELOPMENT OF CONSCIOUSNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi-conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Chapter XVI / CONCLUSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bibliography-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIBLIOGRAPHY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-chapter-vii-the-yoga-sutras-of-patanjali" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 Chapter VII / THE YOGA SUTRAS OF PATANJALI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-chapter-vii-the-yoga-sutras-of-patanjali">Chapter 5: Chapter VII / THE YOGA SUTRAS OF PATANJALI<a class="headerlink" href="#chapter-5-chapter-vii-the-yoga-sutras-of-patanjali" title="Permanent link">&para;</a></h1>
+<h2 id="51-chapter-vii-the-yoga-sutras-of-patanjali">5.1 Chapter VII / THE YOGA SUTRAS OF PATANJALI<a class="headerlink" href="#51-chapter-vii-the-yoga-sutras-of-patanjali" title="Permanent link">&para;</a></h2>
+<p>who do read them find them for the most part incomprehensible. There exist several English translations, but where these have been made by Hindus the phraseology used is very misleading to the European reader, and where they have been made by English students the endeavour to render them intelligible has often led to a very wide departure from the original. As it is essential to my purpose that the substance of the sutras should be accessible to my readers, } have ventured to make a paraphrase of the four books or chapters of Patanjali. This paraphrase does not pretend to be an accurate translation or even an authoritative rendering, but merely a careful interpretation of one aspect of their meaning. That they have other and deeper meanings f am fully aware.<sup id="fnref:p104-1"><a class="footnote-ref" href="#fn:p104-1">1</a></sup></p>
+<p>THE SUTRAS</p>
+<p>BOOK I 1.1 Now an exposition of Yoga is to be made. 2. Yogats attained by gaining complete mastery over the mind and emotzons. 3. The individual then becomes aware of himself. 4. Ordinarily he ts identified with or lost in his own confused picture of life. COMMENT. Sutras 2 and 3 state the fundamenta thesis of the science of yoga. Ordinarily a man is lost in his own confused thought and feeling, but when yoga is attained the personal consciousness becomes stilled ‘like a lamp in a windless place’, and it is then possible for the embodied spirit to know itself as apart from the manifestations to which it is accustomed, and to become aware of its own nature. This thesis obviously involves the whole philosophical position of the sankhya theory of the universe. As has been stated, purusha and prakriti, spirit and matter, life and form, are regarded as interdependent; and just as in Christian dogma spirit does not exclude the idea of spirits or souls, so here purusha is one and fundamental, and yet there are purushas or individual spirits, linked to forms provided by the form-building principle or prakriti. These forms are manifestations of the three gunas, the three types of energy which are the<sup id="fnref:p105-1"><a class="footnote-ref" href="#fn:p105-1">2</a></sup> three aspects of prakriti—tamas or inertia, rajas or activity, and sattva or rhythm. It should be noted that the idea of form as energy manifesting in a given way is wholly familiar to present day science. The gunas are active at every level of personal consciousness, physical, emotional, and mental. They are automatic, and when linked to an individual purusha or human soul they give it vast and varied experience but tend to blinc it to its own true nature. This is discussed in Book I], sutras 17-25, and in Book IV, sutras 31-4. 5-6. The activities or states of the personal consciousness are five. It may be engaged in clear thinking, wn con- Jused thinking, in fancy, in sleep, or in memory. 7. Right knowledge 1s obtained by direct observation, or by the use of reliable information, or by accurate tnference from eather of these sources. 8. Confused thinking is a false conception of a thing whose real form does not correspond to that concepiion. y. Fancy ts a notion founded on a knowledge conveyed by words alone, and having no object corresponding to it in reality. COMMENT. Some commentators imply that fancy partakes of the nature of verbal delusion, as even after discerning the absurdity involved in a verbal expression not in accordance with fact, people yet ' deal with it as ifit were actually based on sense perception. It depends on circumstances whether any serious error results from this or not; fer example, we say the sun rises and sets, but no serious harm results from the use of this ‘fancy’. Fantasy, as the western psychologist employs the term to-day, would fall under the head of confused thinking; but actual delusions come under the head of fancy rather than of fantasy. 10. Sleep is the automatic withdrawal of consciousness Srom the external. COMMENT. The trained yogi can induce this condition by will, in which case it is called trance. 11. Memory is a right recollection of experience. 12-13. Yoga is attained by the control and ultimately the suppression at will of all forms of thinking, and is gained by determined and sustained effort coupled with increasing detachment and dispassion. 14. Alt first tt is achieved spasmodically, but in tim and with steady effort it becomes an habitual state. COMMENT. The sutras from 15 to the end of Book I are concerned with definite stages or phases of consciousness which result from the practice of yoga. They are difficult for us to understand because we are unaccustomed to such definiteness in regard to states of consciousness. In order that the next thirty-seven sutras may convey some meaning to ' the western reader I propose to indicate in brief what these states are.</p>
+<p>Samadhi, or meditation, is of two kinds, conscious and unconscious. The object of the yogi is to attain to unconscious samadhi, and this is done by strenuous practice of conscious samadhi. Conscious samadhi is characterized by the fact that in it there is consciousness of the thinker and the thought as being apart. There are four stages of conscious samadhi. I. The first stage is concerned with objects and sense impressions. In this stage, as in the other three, there are two modes of concentration, known as the argumentative and the non-argumentative. These two modes are fairly easily understood by the ordinary student in so far as they affect the lowe: stages ofsamadhi. Thus, in concentrating on some object such as a seed, it is possible to consider its attributes and to let the mind move round it and form ideas and inferences about it. This is argumentative concentration. It is further possible with practice, to hold the mind pe? fect!y sdll on the object, without making any statements or inferences about it. This is non-argumentative concentration, and can be sustained by the untrained mind for a brief moment only. Il. The second stage of sam&amp;chi is concerned not with objects and sense impressions, but wits causes and ideas lying behind external chenor. +1 &lt;., III. The third stage is concerned with the gunss (see p. 80) and especially with satrva, ic. rhythm or equilibrium. This is called joyous meditation, because to attain a purely sattvic or rhythmic state of consciousness is to be in a state of joy. Sattva is regarded as the cause which enables the senses to perform their functions, and hence this form of samadhi is said to be an exercise in cognizing the instrument of cognition. Those who succeed in mastering fully this third stage arc said to be videha, or free from the bonds of matter. IV, The fourth stage is concerned with purusha, the cause of all causes, the knower. The yogi in this stage is no longer conscious of the known, but only of the knower, and is very close to the goal of unconscious samadhi. He is said to be prakritilaya, i.e. he is free in prakriti or dissolved in prakriti; but he has nat achieved his goal, which is to rise beyond prakriti or to escape the bondage of the activities of the matezal universe. Beyond these four stages of conscious samadhi, which a.e regarded as means to an end, lies unconscious samadhi, a state of pure purusha or pure being in which there is bliss and freedom, but no objective consciousness of knower or known.<sup id="fnref:p109-1"><a class="footnote-ref" href="#fn:p109-1">3</a></sup> 17. There are four stages of conscious samadha concerned respectively with external phenomena, with the causes of phenomena, with rhythm or joy, and with the sense of being or purusha. 18. The next stage involves the suspension of all mental activity. (i.e. Unconscious samadhi.) 19. The person who attains to these forms of concentration! before arriving at complete detachment of spirit Srom the phenomenal world still has his thinking determined for him by the sequence of external phenomena. He becomes caged, or as one who has entered a burning building of which the starrs collapse behind him. COMMENT. Thatis to say, the yogi who attains to the third and fourth stages of conscious samadhi and goes no further is trapped, because he cannot return to the ordinary consciousness of mankind, and yet he has not reached his true goal. 20. The student who intends to reach the goal of true detachment must be willing to sacrifice all other objectives, and must have energy, accurate memory of past experience, and discrimination. COMMENT. The insistence on ‘memory’ as a necessary qualificatior for yoga is noteworthy. The ancient commentaries on the sutras indicate that by memory is meant the capacity to recall past experience as it really was, free from glamour and emotional confusion. It will be recognized that to t i.e. to the third and fourth stages of conscious samadhi. attain this capacity is one of the main objects of analysis. 21. Detachment is most rapidly attained by those who know how io use the will. 22. Some would-be students are but dabblers, some are serious in their efforts, but only the few are entirely one-pointed. 23. Among various ways of attaining yoga, one of the quickest is through complete devotion to God. 24-5. God is a spirit, untouched by human modifications, in whom ts infinite that omniscience which in man ts but a germ. 26. God is not limited by time. 27. The Sacred Word OM represents Him. 28-9. By concentrated reflection on the idea of God there comes a Exowiedge of Him and a gradual overcoming of the obstacles io _poga. 30. The obstacles in the way of the man who sets out to attain yoga are ill health, boredom, doubt, carelessness, laziness, woridly-mindedness, incapacity to perceive what is required, the tendency to be led off into side issues after a certain measure of success has been attained,! and inability to stay the course. 31. Pain, mental distress, nervous disorders, and irregular breathing accompany these obstacles or causes of distraction.<sup id="fnref:p111-1"><a class="footnote-ref" href="#fn:p111-1">4</a></sup> COMMENT. In yoga practice great importance is given to breathing, and this will be more fully discussed under sutras 46-55. To prevent the nervous conditions mentioned in sutra 31, and to steady the mind Patanjali suggests various means: 32. Those may be prevented by steady and intense concentration on some subject. 33. Also by the deliberate practice of such attitudes of mind as sympathy, compassion, cheerfulness. 34. Or by the practice of pranayama, the science of breath. 35-9. Or by meditation upon any engrossing sensory eXxperience, or upon an impersonal subject such as the quality of peace, or upon some divinely perfect being, cr upon the experience obtained in dream and in sleep, or upon any deeply congenial sudject. COMMENT. The yogi regards dreams as being significant, and considers that deep ar.c dreamless sleep is not a blank, but contains useful experience for those who have the skill to understand it. 40. The student whose mind is steadied by meditation obtains mastery which extends from the atomic to the infinite. 41. When the modifications of the mind have all been stilled, then the consciousness, like a pure crystal, takes the colour of what it rests on, whether that be the perceiver, the perceiving, or the thing perceived. COMMENT. The theory of understanding here presented is taken from vedanta teaching. Tookaram Tatya says: “The internal organ (i.e. the understanding principle) is there compared to water, in respect of its readiness to adapt itself to the form of whatever mould it may enter, As the waters of a reservoir, having issued from an aperture and having entered by a channel the basins, become four-cornered or otherwise shaped just like them, so the manifesting internal organ having gone through the sight or other channel to where there is an object... . becomes modified by the form of the... object. This altered state of the internal organ is called its modification. This manifestinginternal organ, whilst it is regarded as moulding itself upon an object, is regarded as at the same time manifesting it—or revealing it as a mirror does.’! COMMENT. Sutras 42-51 deal with the four stages of conscious samadhi and the final attainment of unconscious samadhi. (See comment, pp. 103 et<sup id="fnref:p113-1"><a class="footnote-ref" href="#fn:p113-1">5</a></sup><sup id="fnref:p113-2"><a class="footnote-ref" href="#fn:p113-2">6</a></sup> 45. dn the two further stages of samadhi analytical thought 1s no longer possible. COMMENT. This sutra in the original is very obscure, but its general meaning is that in profound meditation thought is transcended. 46. These forms of samadhi are conscious and are described as ‘meditation with seed’. 47. In the highest stage of conscious samadhi there 15 complete absorption and contentment. 48-9. Ai this stage knowledge is gained by intuition and ts completely reliable. The intuitive method 1s one of direct cognition, and 1s supertor to that of inference and testimony. (Sec sutra 7.) 50. In thes staie of consciousness all ideas are gradually generalized into one, which 1s as a stationary spectacle before the spectator. 51. When the statronary spectacle ts also removed, unconscious samadhi or meuitution without seed is attained. (See sutra 18.)</p>
+<p>BOOK II The first book of the Yoga Sutras having dealt in a general way with the subject of samadhi and the nature of the goal to be aimed at, the second proceeds to give rather detailed directions intended for those who wish to attain the goal but require preliminary training. For the western student this is the most significant and intelligible of the four books. It deals with two main subjects, namely the initial difficuitics in the practice of yoga, and the relation between the soul or seer (i.e. that which sees) and the objective world. As before said, the basic idea of yoga is that the soul is immersed in the objective world, the eternal deeply entangled in the transient, the real in the unreal; and man’s task is to disentangle himself in such a way that the soul becomes a spectator of the drama of his own experience. This disentanglement does not necessarjly involve a withdrawal from active participation in life. It may take this form, but equally it may result in a state of ‘recollectedness’, to use the Christian term, in which the individual participates in life but is not immersed in it. 1-2. The preliminary exercises for those who wish to practise yoga include discipline or relaxation of ten-ston, study or aspuration, and resignation to God. These lead to the acquirement of habitual samadhi and to the overcoming of the obstacles thereto. coMMENT. The Sanskrit word here rendered as ‘discipline’ suggests the killing out of bondage to instinctual life, and is commonly translated as ‘mortification’. Claude Bragdon! translates this as ‘the discipline of the senses’. It refers immediately to the ordinary ascetic practices of fasts and pen-</p>
+<p>™ Introduction to Loga, p. 86. ances; ut the underlying idea is that the student must by some means relax the emotional tension and ambivalence which holds him gripped to the externa: satisfactions and dissatisfactions of living. By resignation to God is implied not so much devotion to a personal deity as an attitude of accepiance of life, obediaace to the personal guru o1 teacher, and a willingness to sacrifice all other aims to the ove aim, the a:tainment of liberation. 3. jive obstacles stand in the way of attainment, viz. ignorance, sense of being or self-esteem, desire, averston, and the will to live. 4. Ignorance is the cause of the other four. The five cbstacles are suspended or dormani in the_yogt who has aitained to the higher stages of conscious samadhi; they are under control in tie earnest student; they ebb and flow in the consciousness ef the ordinary man. COMMENT. The idea is that the ordinary man is at the mercy of the cbstacles, at one moment in the grip of a pleasurable sensauon, at the next shaken by anger or distaste. Only in the highest state of unconscious samadhi are the obstacles transcended. 5. Ignorance is a mental s.ute-11 which the wlusory is mistaken jor reality, thit which ws apparent for the real. 6. Sense of being is the identification of the seer with the instruments of knowledge. COMMENT. The idea is that the true ‘T’, the ego, the spirit, purusha, identifies itself habitually with the desires and with the physical body. The man who says ‘I am hungry’ means that his body is hungry. The spirit cannot be hungry. When he says ‘I am angry’, he is identifying the spirit with the emotional nature. It is this identification of purusha with the instruments of its manifestation, viz.senses emotions and mind, which causes a man to feel that his personal needs, his emotions of liking and disliking and his opinicns are of supreme importance and urgency. Therefore sense of being is often rendered as self-assertion, self-esteem, egotism. For the reader with some knowledge of Sanskrit terminology it is worth noting that this sense of being is not ahankdra, but asmita. Ahank4ra is a sense of self attained in the highest stages of conscious samadhi.! 7. Desire is the dwelling on pleasure.? 8. Aversion ts the dwelling on pain. 9. The will io live is universal, deeply embedded in all COMMENT. The ancient commentators say of the will to live: ‘It is a feeling from which none is free, from the lowest worm to the highest sage; nay, even so-called inanimate nature is not free from it. It is<sup id="fnref:p117-1"><a class="footnote-ref" href="#fn:p117-1">7</a></sup><sup id="fnref:p117-2"><a class="footnote-ref" href="#fn:p117-2">8</a></sup> not produced in beings by education of example, but is purely innate.”! 10. The latent seeds of these obstacles are eradicated only when the student has reached his goal. 11. The actual manifestation of the obstacles can be prevented by tntentness of the mind on some one thing. (See 1. 32.) 12. The obstacles are to be overcome because they are the source of karma and hence of rebirth. COMMENT. It is because a man longs for pleasure and fears pain, feels his own personal importance and has an intense desire to live, that all his actions, good and bad, are performed; and hence he piles up reactions to his actions, i.e. karma, which necessitate rebirth and fresh experience. This experience will be pleasurable or painful according to the actions which have occasioned it, but—and at this point the eastern view is very foreign tc the western mind—whether the results of actions are pleasurable or painful their automatic recurrence is equal!» to be avoided.<sup id="fnref:p118-1"><a class="footnote-ref" href="#fn:p118-1">9</a></sup> 16. Although the student is not able to avoid the consequence of his previous actions, he will, in proportion as he gains insight, refrain from manufacturing fresh causes. 17. The basic cause of all karma ts the identification of the self with experience and environment. COMMENT. At this point the writer diverges from the consideration of preliminary yoga training and enters upon a brief philosophical discussion of the relation between the self and the external world, the seer and the seen, purusha and prakriti. 18. The seen, the phenomenal universe, whether visible to the eyes or envisible, is the result of the interaction of three forces,! motion, inertia, and poise or rhythm. The interweaving of these builds the elements and organs of nature which exist for the sake of spirit, purusha, and are the means of the evolution of consciousness. COMMENT. These elements and organs are elaborately studied in the sankhya philosophy. They are twenty-five in number, and are called the tattvas. 19. These three forces are inherent at all levels of cun- SCLOUSNESS. COMMENT. This sutra has direct reference to the four stages of conscious samadhi, and indicates that the gunas are not transcended in anyof those four states. It also refers in general to the spatial reality of thought and emotion. (See Ch. VI.)<sup id="fnref:p119-1"><a class="footnote-ref" href="#fn:p119-1">10</a></sup> 20. The seer, purusha, exists as pure capacity for awareness, but appears to use the intellect as a means of contacting experience. 21. Nature has no ulterior purpose of her own. The only reason for her existence is the perception of her by the seer. 22. Yet there is objective reality in the universe, for tt ts the common source of all experience, and does not cease to exist because one soul ceases to be bound by it. 23. The self-identification of the seer with phenomenal experience 1s inherent in the nature of things. Although it is the cause of the obstacles, yet it is necessary in order to kindle the spark of self-consciousness into full activity. 24. Man’s unconsciousness of his real nature, t.e. his state of ignorance, is the cause of this identification. 25. The goal to be aimed at is the destruction of ignorance by right knowledge. Its attainment constitutes complete liberation (i.e. katwvalya). 26. The means of attainment 1s ever-increasing discrimination. 27. During the process of attaining to liberation there ts a sevenfold enlightenment. COMMENT. This sevenfold enlightenment is not explained in the sutras, but its nature is well known to eastern students. It is explained by Dvivedi as being a cessation of the following states of mind: (1) desire for knowledge; (2) desire for freedom; (3) desire for bliss; (4) desire to do one’s duty; (5) sorrow; (6) fear; (7) doubt. It might be described as the final expulsion of the sense of inferiority, of fear, and of insecurity. From this point the writer returns to a direct consideration of preliminary yoga. 28. By practising the preliminary exercises comes enlightenment, since the overcoming of the obstacles leads to the attainment of discrimination. 29. These preliminary exercises are:</p>
+<p>(1) The practice of harmlessness, 1.¢. obedience to the moral law.</p>
+<p>(2) Discipline, ice. obedience to the spiritual law.</p>
+<p>(3) Posture.</p>
+<p>(4) The regulation of breath.</p>
+<p>(5) Withdrawal or abstraction.</p>
+<p>(6) Concentration.</p>
+<p>(7) Deliberation.</p>
+<p>(8) Contemplation. COMMENT. The first five of these exercises are dealt with in Book II, the last three in Book Ill. Of these eight the first five constitute a discipline of life, and the last three are actual meditation exercises or stages. Each of these eight exercises is elaborated in subsequent sutras. 30. The moral law includes abstention from kaling,<sup id="fnref:p121-1"><a class="footnote-ref" href="#fn:p121-1">11</a></sup> tentment, mortification or discipline, study and resignation to God. (See tt. 1.) 33-4. In order to eradicate undesirable thoughts, habits of mind, and emotions, the student ts recommended to meditate upon their opposite. Their eradication is valuable not only because it makes for progress in yoga, but also because such thoughts produce misery. COMMENT. The next section of the sutras of Book I treats in detail of the results of self-training in the five stages of preliminary discipline. As regards obedience to the moral law, it is assumed that the yogi, like the Christian saint, interprets this law in the sense of the Sermon on the Mount and not in that of the Mosaic Commandments. Thus non-killing means complete and universal kindliness, non-lying and non-stealing imply an honesty and truth of crystalline clarity in all relations to life. 35. When the student has acquired perfect kindliness, all beings, men and animals and birds, approach him without fear or reserve. 36. The iruth-dealing man tends to draw truthfulness Jrom those about him in subtler and subtler degrees, until a true thought becomes effective at rts own level. 37. When avidity for possessions 1s overcome he receives in abundance at all levels. 38. Perfected continence gives vigour and creative copactty. 39. When desirslessness is attained, there comes an understanding of the plan of life and the reason for existence. COMMENT. That is to say that the man who lets go his clutch on life understands life.! 40-1. Spiritual discipline also has its appropriate results: through purity of body and mind comes a true perception of relationships, a ceasing from infatuation with bodily intercourse, a surmount ing of all loneliness, which makes possible communion with the soul (purusha). 42. From contentment the student gains supreme happiness. COMMENT. Contentment, i.e. acceptance of conditions, acceptance of other people as they are, and of himself. 43. From discipline—i.e. one-pointed willingness to sacri- Jice all for an end—there come spiritual capacity and occult powers. 44. From study or fervent aspiration there arises a link with the deity. 45. By subordinating the personal will entirely to the interior will perfection in samadhi is achieved. coMMENT. The concluding sutras of Book II are in their obvious interpretation concerned with the technical yoga postures of the body and breathing exercises. In the east, where these postures and exercises are commonly practised and found very beneficial by all serious students of yoga, it is this aspect of the sutras that is usually emphasized by<sup id="fnref:p123-1"><a class="footnote-ref" href="#fn:p123-1">12</a></sup> writers and commentators. They have, however, an obvious further application of still greater importance. 46. Aneasy and steady bodily position is necessary for prolonged meditation. 47. A suitable posture should be acquired by gradual effort, and when tt has been acquired the mind can then be detached for tts true work. 48. The fruit of right poise is the capacity to remain balanced between the pairs of opposites. 49. When this is gained there follows the right guidance of the life currents, the control of the incoming and outgoing breath. 50-5. These sutras deal with the science of breath-control known as pranayama, and the results thereby atiained. COMMENT. The wora prana implies to the eastern student much more than breath. It is the vital energy that is in all forms, and may be termed life-force. Its most obvious manifestation in the human physical bodyis the motion ofthelungs. The student of yoga is taught that by scientific control of the life-force or prana in the body, i.e. by the regulation of the breath, it ispossible to obtain mastery over deep-seated forces in consciousness as well as in external nature. The process has been very much elaborated and those who wish for details can find themin The - Mysterious Kundalini by Dr. Rele and The Serpent<sup id="fnref:p124-1"><a class="footnote-ref" href="#fn:p124-1">13</a></sup> Power by Sir John Woodroffe. For our purpose it is sufficient to say that breath is first made rhythmic and then suspended, the latter condition inducing trance in extreme instances. During the training in breath-control the student is instructed how to withdraw his consciousness from sense contacts, sight, hearing, etc., so that it remains suspended in a condition of pure thinking without an object. It will be noted that this process is parallel to the description given of the four stages ofconscious samadhi. Pranayama isa technical aid to the attainment of the higher stages of samadhi. A warning is almost invariably given that exercises in pranayama demand the help of an experienced teacher.</p>
+<p>BOOK III</p>
+<p>INTRODUCTORY COMMENT</p>
+<p>This book deals entirely with the last three of the eight preliminary exercises enumerated in Book II, sutra 29, namely concentration, deliberation, contemplation, and with the results which are to be obtained by practising them.</p>
+<p>These three exercises are called respectively dharana, dhyana, and samadhi, and the term samyama is used todesignate the three collectively considered. Their practice leads to the state called conscious samadhi, and hence they are sometimes called exercises in conscious samadhi. Sutra. 1. Concentration is holding the attention fixed upon an object. 2. Sustained concentration upon one object is deliberation. COMMENT. The implication of this sutra in the original is that the mind takes on the shape of the object of deliberation. For the understanding of many of these sutras it is important constantly to remember the easte:n conception of thought (mind) as being a subtle type of energy capable of building up forms. The western student is apt to regard these statements about mind as metaphorical when they are in fact intended to be taken literally. 3. When all consciousness is lost save that of the shape on which the mind 1s fixed, this state 1s contemplation. COMMENT. This third stage is regarded by the commentators as a somewhat dangerous one, since it may easily lead to mediumistic trance. (See further note on sutra 8.) These three stages of concentration are clearly distinguished in Sanskrit by three definite terms, which to the eastern mind have a scientific accuracy. Western mystics have recognized the same stages and applied to them a variety of nomenclature. The three words used above, concentration. deliberation, and contemplation, have merely been selected by the writer as appropriate, and are not necessarily in line with the terms used by such authorities as Evelyn Underhill or Baron von Hiigel. The sequence of experience is the important fact, namely, that there are three stages leading on to a fourth state. 4. These three stages taken sequentially on one object are called samyama. 5. Samydma results in lucid knowledge. 6. Jé ts progressive and can be applied at various levels. 7. Samydma ts the first step in true yoga, the five preliminary exercises merely leading up to this. 8. But samydma is still not the goal. (See 1. 19.) COMMENT. The practice ofsamyama is one by which the mind becomes tuned in to the object of study, so that insight into it is developed and a wide range of correlated ideas become available. The person who develops the faculty ofsamyama has a creative understanding of anything to which he applies this faculty. Many apparently supernormal powers are due merely to a deeper interior knowledge such as may be obtained by the practice of samyama. The third stage has its dangers, since it can result in passive trance, which is a state of auto-hypnosis and is entirely unproductive. The next four sutras analyse the development of mental control from another angle. 9. When controt of mind 1s achieved in the face of distraction, then the mind takes on a one-pointed form, which is itself a modzfication or trend in the mind. 10. By habitual practice the point of balance at which such one-pointedness dominates can be sustained at will. 11. The mind has two inherent tendencies, to consider many things and to become one-pointed. The quality of sustained one-poiniedness leads to samadhi. 12. Then, by further achievement of balance between inertia and activity in the mind tiself, a point is finally reached where all mental processes are transcended. COMMENT. The remainder of Book III deals chiefly with the use ofsamyama in obtaining special knowledge, and explanations of its technique. 13. Since matter, space, and time are the basic requisites of manifestation, tt follows that any factor in the mani- Jested universe may be taken as known when at a given moment its substance, form, and rate of change are cognized. coMMENT. This triplicity—matter, space, and time—refers again to the gunas. In the original Sanskrit version these gunas are subtly referred to in the three previous sutras, but in a manner that is practically untranslatable.<sup id="fnref:p128-1"><a class="footnote-ref" href="#fn:p128-1">14</a></sup> Sutras 16-49. COMMENT. Since, as has been said in sutra 13, any factor in the manifested universe may be taken as known when its three qualities are fully cognized, it follows that ifit is possible to gain this cognition in respect of any object or idea complete comprehension and mastery follow. The object then becomes the subject to the mind of the yogi. As the mind itself is a manifestation of the three gunas, the yogi can obtain mastery over the gunas by the discipline of the mind in samyama. This leads on naturally to the control of other manifestations of the gunas external to the personal consciousness of the yogi, and ultimately to the control of all natural forces. This is the technical explanation of the occult or mysterious powers of the yogi called siddhis, such as control of pulse, heart-beat, etc., telepathy, levitation, supernormal physical strength, and the direction of physical forces at a distance (telekinesis). Sutras 16 to 49 for the most part enumerate the objects upon which samyima should be made in order to develop special powers. There seems no particular point to be gained by enumerating these in full. , Suiras 50-6. COMMENT. The student is frequently reminded throughout these sutras that the siddhis or occult powers are a definite hindrance to unconscious samadhi or liberation (kaivalya). The concluding five or six sutras deal with the results of renunciation of interest in these powers, and the development of illumined discrimination through a right understanding of the relation between the spirit itself (purusha) and the balanced life (sattva) of the individual. Such discriminative knowledge discerns the difference even between apparently similar objects, transcends time and space, and is omniscient. When this is attained without attachment to any other state or power kaivalya or liberation is achieved.</p>
+<p>BOOK IV This fourth and final book is more purely metaphysical than the other three, and is largely concerned with a problem about which a vast amount has been thought and written in the west, namely the relation of mind to spirit. It expounds from the eastern point of view the arguments for the existence of a self or soul which is behind the mind and directs it. It is by the conscious realization of the true relation between the three factors, purusha or spirit, mind, and external phenomena, that the yogi attains his goal of kaivalya or liberation, and hence it is fitting that the exposition of yoga should end with a discussion of this relation. Because this book is very abstruse in its substance, and because in detail it is not germane to the subject under discussion, it has been thought better in some cases to summarize the general drift of several sutras rather than to attempt a detailed rendering of each one. The point that needs to be stressed as of particular significance to the general subject under discussion is that in the science of yoga the analysis of mental and emotional automatism is regarded as merely a preliminary exercise leading on to the discovery of the real nature of spiritual consciousness, i.e. of purusha. That this discovery is not an inevitable result of the overcoming of the obstacles is admitted, just as it is recognized that ‘complete’ analysis does not necessarily result in self-direction. The east suggests that further use and application of methods previously described, such as more complete detachment and deeper insight into the laws of nature, will ultimately bring about a direct experience of spirit (purusha) as the basic factor in human consciousness.<sup id="fnref:p131-1"><a class="footnote-ref" href="#fn:p131-1">15</a></sup> 2. The changes thus brought about in a man’s body and soul are due to natural processes set up by these causes. 3. Good deeds are not the direct cause of this change, but they prepare the way for tt by removing obstacles, just as evil deeds obstruct the change by creating obstacles. COMMENT. This sutra can also be rendered as follows: “The apparentimmediate cause is not the true cause of the siddhis. External behaviour merely removes obstacles.’ 4. One who has mastered the siddhis has the power of manifesting in various bodwes simultaneously. 5. But these bodies are all under the control of his own mind. 6. When the siddhis are mastered by the practice of samadhi, then that which results from the siddhis does not create fresh karma. COMMENT. In sutra 1 the siddhis are said to be attained in five different ways, but sutra 6 indicates that only the last method, that of samadhi, is safe for the man who desires to be free from rebirth. For if occult powers are obtained by drugs, ascetic practices and the like, the soul is not really free, and in that case the powers may result in binding him more closely to the necessity for rebirth. Sutras 7-16 deal with the law of cause and effect.. 7-8. Although the yogi, by detachment, has transcended the law of cause and effect (karma) in relation to his actions, in the case of the ordinary man all thoughts and deeds bring about results in due course. g. The effect of any action may be in abeyance for an indefinate period of time, but when suitable circumstances arise tt will become manifest. COMMENT. The meaning of the sutra is that although no cause can be without effect, suitable and congruous circumstances must arise before the effect can be felt. The analyst sees this truth daily in his practice, for the effect of childish happenings may be latent for many years, and then, owing to relevant circumstances, may suddenly become active. To the Hindu the sutra conveys the idea that karma, be it pleasurable or painful, incurred in any one life will not be fulfilled until an incarnation occurs suitable for its fruition. 10. The law of cause and effect is inherent in mind, and ts coexistent with mind. 11. The yogi who has attained liberation (katvalya) is no longer in bondage to mental limitations (ignorance)</p>
+<p>and hence 1s able to transcend this law. 12-16. Yet the law of cause and effect and the world of phenomena in general do exist independently of the consciousness of the yogi. COMMENT. These sutras summarized above have for their purpose the negation of the idea which prevails in certain schools of eastern as of western philosophy that the world of phenomena has no real existence except in the mind of the thinke’. Sutras 17-26 deal with the relationship of the seer to the mind. 17. In order to know an object it 1s necessary for the mind to be able to reproduce that object in menial maiter. 18. The seer (purusha) is constani and not subject to modifications and is therefore able to observe the modifications of the mind. COMMENT. Sutras 19, 20, 21 adduce various proofs of the existence of the seer apart from the mind. 19. Lt is possible for the seer to know or cugnize the mind as a thing apart. 20. The seer is necessary, since the mind cannot be aware of itself as an object. at. The theory of multiplicity of minds cognizing each other would result in confusion. 22. The identification of the consciousness with the self _ or seer brings awareness of the mind as an object. 23. The mind reacts both to the seer and to the seen. COMMENT. ‘The western world is familiar with the idea of mental processes being stimulated by external objects; the east adds to this the conception that the mind is also capable of reacting to the impulses of the spirit, or purusha, the seer. From the Hindu point of view there is ne real knowledge without this twofold process. 24. Though the mind has its automatic reactions, directed thinking 1s the result of tts association with purusha. 25. Desire for knowledge as to the nature of the self is extinguished when the distinction between the self and the mind has been experienced. 26. Then the mind turns from attachment to the extei nal world and 1s bent toward liberation (kaivalya). COMMENT. Sutras 27-34 deal with samadhi and kaivalya and the cessation of bondage to the gunas. 27. The state of kativalya is necessarily intermittent at first as distractions recur. 28. But these can be overcome by the methods already indicated. 29. Lf to full discriminative knowledgets added supreme non-attachment, then thé yogt achieves a state called the ‘cloud of virtue’ which 1s the true spiritual consciousness. 30. Then comes freedom from distraction, and the bondage of the gunas is transcended. 31. Then in consequence of the infinity of knowledge the knowable becomes small. 32. The work of the gunas is now fulfilled. COMMENT. It is here understood that the work of the gunas is finished for the yogi. (See p. 128, sutras 12-16.) 33. Time and space are transcended by the seer. 34. When the qualities of nature (gunas), having fulfilled their object, are re-absorbed, consciousness abides in ats own essence; this 1s kaivalya, comMENT. The following is a commentary expressed in Hindu phraseology which conveys the eastern sense of sublime fulfilment indicated in this closing sutra ‘Nature’s task is done, this unselfish task which our sweet nurse Nature had imposed upon herself. As it were, she gently took the Self-forgetting soul by the hand, and showed him all the experiences in the universe, all manifestations, bringing him higher and higher through various bodies, till his glory came back, and he re-membered his own nature. Then the kind mother went back the same way she came, for others who also have lost their way in the trackless desert of life. And thus is she working, without beginning and without end. And thus through pleasure and pain, through good and evil, the infinite river of souls is flowing into the oceaa of perfection, of self-realization. Glory unto those who have realized their own nature; may their blessings be on us all.”!​<sup id="fnref:p136-1"><a class="footnote-ref" href="#fn:p136-1">16</a></sup></p>
+<p>PART If A COMPARISON</p>
+<p>Cnapter VIET</p>
+<p><em>Scan pages 104–136 of the <a href="https://archive.org/details/in.ernet.dli.2015.189086">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p104-1">
+<p>The word sutra means ‘a collection of rules’; but it has been anglcized by long usage, and applied to the separate verses of a collection.&#160;<a class="footnote-backref" href="#fnref:p104-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-1">
+<p>] have followed Dviveds’s numbering of the sutras.&#160;<a class="footnote-backref" href="#fnref:p105-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-1">
+<p>15. When complete disentanglement from the phenomenal world ts attained, then non-attachment has been reached. 16. A still hegher ccadition of consciousness is attainable wherein nothing exists other than purusha.&#160;<a class="footnote-backref" href="#fnref:p109-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-1">
+<p>eg. occasionally yoga practices develop in the student a certain degree of psychism (shown in clairvoyance, automanc writing, etc.) which may fascinate and distract him,&#160;<a class="footnote-backref" href="#fnref:p111-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-1">
+<p>seq.) 42. In medtiation that ts concerned with external objects and sense impressions, the argumentative stage consists in thinking about the object and pondering its aspects and tts meaning. 43. In the non-argumentative stage this associative process ceases, and there follows complete absorption in the</p>
+<p>idea tiself. 44. The same two processes take place in meditation on</p>
+<p>causes and abstract ideas.&#160;<a class="footnote-backref" href="#fnref:p113-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-2">
+<p>Yoga Philosophy of Patanjal (p. 6).&#160;<a class="footnote-backref" href="#fnref:p113-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-1">
+<p>} Dvn edi, p. 10.&#160;<a class="footnote-backref" href="#fnref:p117-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-2">
+<p>cf. Lust is the resting in the sense of enjoyment: The luga Sutras of Patanjah, by Charles Johnston. 13. The karma of past actions is unavcidable and afferts caste, length of life, and pleasaniness ov tainfulacss af experience. 14. Whether karma ts pleasurable or peinsui deper ds on tne nature of the acts that caused tt. 15. But to the enlightened all rebirth i: misery.&#160;<a class="footnote-backref" href="#fnref:p117-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-1">
+<p>Dvivedi, p. a2,&#160;<a class="footnote-backref" href="#fnref:p118-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-1">
+<p>Le. the gunas-rajas, tamas, sattva.&#160;<a class="footnote-backref" href="#fnref:p119-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-1">
+<p>lying, stealing, incontinence, and covetousness oF greed. 31. This law is of universal obligation. 32. The spiritual discipline consists of purification, con-&#160;<a class="footnote-backref" href="#fnref:p121-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p123-1">
+<p>‘te thar loveth his life shall lose it’ (John xii. 25).&#160;<a class="footnote-backref" href="#fnref:p123-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p124-1">
+<p>This translation follows that of Johnston.&#160;<a class="footnote-backref" href="#fnref:p124-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-1">
+<p>14-15. All things exist potentially in prakritt, hut can be manifested only through the injinitely varied interweaving of the three gunas.&#160;<a class="footnote-backref" href="#fnref:p128-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p131-1">
+<p>1. A man may possess the siddhis as a gift from birth, or through taking certain drugs, or by reciting incantations, or by practising certain physical austerities, or as the result of samadhi.&#160;<a class="footnote-backref" href="#fnref:p131-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-1">
+<p>Raja Yoga, by Vivekananda, publ Kegan Paul.&#160;<a class="footnote-backref" href="#fnref:p136-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="part-ii-yoga.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PART II / YOGA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PART II / YOGA
+</div>
+</div>
+</a>
+<a href="part-iii-a-comparison.html" class="md-footer__link md-footer__link--next" aria-label="Next: PART III / A COMPARISON">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+PART III / A COMPARISON
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
