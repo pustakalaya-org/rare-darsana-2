@@ -1,0 +1,599 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-in-ernet-dli-2015-280011-text/the-maitrayany-upanisad.html">
+<link rel="prev" href="the-mudgalopanisad.html">
+<link rel="next" href="the-vajra-sucikopanisad.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a672fd51ab"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>16. THE MAITRAYANY-UPANISAD - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#161-the-maitrayany-upanisad" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+16. THE MAITRAYANY-UPANISAD
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">English Translation Of The Samanya Vedanta Upnanishads (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-samanya-vedanta-upanisad-s.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SAMANYA VEDANTA UPANISAD-S
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translators-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLATOR’S NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-aksy-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE AKSY-UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-adhyatmopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE ADHYATMOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-anna-purnopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE ANNA-PURNOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-atmopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE ATMOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-atma-bodhopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE ATMA-BODHOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ekaksaropanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE EKAKSAROPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-kausitaki-brahmanopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE KAUSITAKI-BRAHMANOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-garbhopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE GARBHOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nir-alambopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE NIR-ALAMBOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-paingalopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE PAINGALOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-pranagni-hotropanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE PRANAGNI-HOTROPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mantrikopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE MANTRIKOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mahopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE MAHOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-muktikopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE MUKTIKOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mudgalopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE MUDGALOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+16. THE MAITRAYANY-UPANISAD
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-maitrayany-upanisad.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+16. THE MAITRAYANY-UPANISAD
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#161-the-maitrayany-upanisad" class="md-nav__link">
+<span class="md-ellipsis">
+16.1 THE MAITRAYANY-UPANISAD
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-vajra-sucikopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE VAJRA-SUCIKOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sarirakopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE SARIRAKOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-s-uka-rahasyopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE S'UKA-RAHASYOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sarva-saropanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE SARVA-SAROPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-savitry-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE SAVITRY-UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-subalopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE SUBALOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-suryopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE SURYOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-skandopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. THE SKANDOPANISAD
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#161-the-maitrayany-upanisad" class="md-nav__link">
+<span class="md-ellipsis">
+16.1 THE MAITRAYANY-UPANISAD
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-16-the-maitrayany-upanisad">Chapter 16: THE MAITRAYANY-UPANISAD<a class="headerlink" href="#chapter-16-the-maitrayany-upanisad" title="Permanent link">&para;</a></h1>
+<h2 id="161-the-maitrayany-upanisad">16.1 THE MAITRAYANY-UPANISAD<a class="headerlink" href="#161-the-maitrayany-upanisad" title="Permanent link">&para;</a></h2>
+<p>SEEKING AFTER THE KNOWLEDGE OF THE</p>
+<p>-ATMAN BY ONE DETACHED FROM —</p>
+<p>Wortpry EXISTENCE</p>
+<p>The king of the name of Bild -ratha. having 7 installed his eldest son in his kingdom, resorted tothe forest, considering this body to be mortal (and transient) and with a detached frame of mind. There, engaged in severe penance, he stood with his arms. uplifted, intently looking at the Sun. Then, after the lapse of a thousand years, a certain Vala-khilya Sage, the lord S'akdyanya, (the son of Sakayana), who had realized the Atman (through: the denial of every thing apart from the Atman), reached the vicinity of Brhad-ratha, burning, as it were, the ignorance of the king completely with his radiance resembling smokeless fire. The sage addressed the king thus: “ Do thou rise. Do thou rise (out of thy penance) and choose the object of thy desire.” Prostrating himself before the sage, the king said, ““O Lord! I am no knower of the Atman, while thou art the knower of the Truth (of the Brahman). We shall, therefore, listen to thy exposition of that truth. Do thou, explain to us the truth of the Atman.” The sage replied, “Do thou not ask me about this matter, which cannot, in the first place, be interrogated upon. O Aiksvaka! do thou choose as a boon any other desire of thy heart, even if it should be one difficult of attainment by thee.” Prostrating himself at the feet of S’akdyanya, the king spoke in the following Gatha, (verse). (1)</p>
+<p>THE GATHA IN DISPARAGEMENT OF WORLDLY</p>
+<p>EXISTENCE</p>
+<p>Of what use, O Lord! are desires indulged in for gratification, in this putrid and worthless body, which is a conglomerate mass of bone, integument, tendon, marrow, flesh, semen, blood, mucus, tear, rheum of the eye, faeces, urine, wind, bile, and phlegm. Of what use are desires indulged in for gratification in this body, which is afflicted with lust, anger, greed, delusion, fear, sorrow, spite, grief at the separation of the dear ones and at the occurrence of a calamity, thirst, hunger, dotage, death, disease, anguish and the like. We see all this, (whatever is mortal or capable of being eaten), is verily perishable, as for example, these flies, gnats, and other lower orders of beings, perish like the grass in a short while, having come into existence only to die. What of these? (Let these pass, again, into obscurity). Others, great archers, emperors, and kings, such as Su-dyumna, Bhiuri-dyumna, Indradyumna, Kuvalayads'va, Yauvanas’va, Vadhriyas’va, Asva-pati, S'as'a-bindu, Haris’-candra, Ambarisa, Ananukta, Svayati, Yayati, Anaranya, and Uksa-sena {of the solar race), Marutta, Bharata, and others (of the lunar race), after giving up their immense wealth and power, have departed from this world on to the world yonder, the entire host of their relations looking helplessly on. Then, let these also pass, as serving no useful purpose. Yet others there are, such as the Gandharva-s, the Asura-s, the Yaksa-s, the Raksasa-s, the Bhita-hordes, the Pis’dca-s, the Uraga-s, and the Graha-s, whose dissoultion we see (or hear of). While such is the case, of what avail are desires indulged in for gratification in this body? Of what use are yet other desires (such as, for the wealth of the immensely wealthy guardians of the quarters)? Of a like nature are occurrences, such as the drying up of vast oceans, (of which we hear as taking place during periodical Pralaya-s of the world), the bodily sub-mergence of huge mountains, the movement of the Pole-star from — its fixed position and its consequent aberration, sub-mergence of trees as well as lands en masse (beneath the surface of oceans), and the falling off of celestials from their high places in the heavens. In this cycle of existence, wherein (the knower of the Brahman, who knows, through the wide range of his knowledge reaching as far as the Brahma-loka, the real nature of the Brahman) in the attitude, ‘I am that (Brahman),” of what use are desires indulged in for gratification to one, who, by being addicted to them, is seen to revert unto this existence over and over again? O Lord! I am verily like the frog in a reservoir of water of the form of a well. Do thou deign to reclaim me, who am really disgusted with all this. Thou alone art the final resort for us, (for me and men of my type), that a er EF have fallen into this miserable worldly existence. (2-7).</p>
+<p>PRAPATHAKA II IMPARTING INSTRUCTION ABOUT THE PaARA- AND</p>
+<p>THE APARA-BRAHMAN UNTO ONE, WHO IS</p>
+<p>DISGUSTED WITH WoORLDLY EXISTENCE</p>
+<p>Then, the lord Sakayanya, being immensely pleased (with the intense detachment of king Brhad-ratha, replied unto him thus: ‘‘O great king Brhad-. ratha, the crest of the flag of the race of Iksvaku-s! Thou art well-known as a knower of the Atman, ag one who has discharged his duties and as the worthy son of a noble father, king Marut, by name. As for the Atman, (that thou desirest to be enlightened on), which glorious Lord should be described unto thee (as the Atman)?” So asked he of the king and continued thus: ‘‘ That (glorious entity, the Paramatman), which, remaining in the innermost recess of the heart and impeded by what is extraneous, rises up greatly disturbed and at the same time remaining quite at ease, dispels the darkness (of ignorance) investing it, (even as the sun, shining in all its glory from within and obstructed in its onward course by the world outside, rises up in his chariot for careering across the heavens, and getting tired of his perpetual journey in his capacity as the indicator of time and at the same time engaging himself untiringly in the task of dispelling the darkness, which characterizes the night), that is the -Atman, (that forms one type of the Brahman). Again that glorious (non-differentiated ‘entity, the other type of the Brahman), (the Kita-sthatman), (that remains tranquillized, on the cessation from functioning of the mind and the organs of perception and action, which are but its creatures), which, after rising upwards (through the Brahma-nadi in the crest), out of this body, reaching [through Arcis, (radiance) and the like paths, the Viraja and being purified at its sight, getting access to] the proximity of the transcendent radiance (of the Brahman, from such close proximity), merges with the form of the Brahman, that is identical with the Atman;” go said he, ‘‘ This transcendent radiance alone is the immortal, this alone is the fearless, this alone is the Brahman.” : (2) Tue ATMAN, THE SUPREME CONTROLLER OF THE</p>
+<p>Bopy</p>
+<p>Then, (after thus expounding the nature of the 4 Brahman, the Sage Sakayanya said unto the king thus): \: “This lore of the Brahman, this lore of all the Upanisad-s, O king! was expounded unto us, (the Vala-khilya-s, known for their perpetual celibacy), by the I ' lord Maitreya. I shall presently relate that unto thee.” The reputed sages, the Vala-khilya-s (of the size of the thumb), who had their sins completely destroyed, (through their austere penance), who were possessed of high spiritual power, (due to the intense heat- ¢: energy of the solar disc, wherein they had their movements) and endowed with perpetual celibacy, (due. to the powers of action, perception and ideation of their outer and inner senses ever being turned upwards, through the practice of Yoga), are heard of in the scriptures. They, (the Vala-khilya-s), spoke unto Brahman, (the creator), as follows: ‘‘O Lord! this body is non-sentient like a cart. Yoked with what sentient power does it appear to be sentient? By which power — transcending the senses and the intellect is this great influence of turning what is non-sentient into sentient exercised ? O Lord! pray do thou tell us, who is the installer of this power, through the influence of which, this body is endowed with sentience ?”” Whereupon the Lord Brahman made reply unto the Vala-khilya-s asfollows: “‘ That reputed entity that is acclaimed by the scriptures as transcending all things, that entity which is the pure one (transcending all inertia), (it being transparent sentience), the hallowed, (transcending mobility), the void, (bereft of the three Guna-s), the tranquillized, (with all illusions abated), rid of the powers of non-sentient action, subject to no higher control than its own, which is endless, (not being subject to limitations of space and time), wasteless, immobile, eternal, originless and dependent on its own resources, stands on its own greatness, (by the negation of everything else). It is through this Atman that the body stands established as sentient. It is the same (Atman) that animates this (body).” Whereupon they asked him thus: ‘“ How can this body, (which is really non-existent), be animated and infused with sentience in this manner by an impeller of this type, who is devoid of volition ? How can there be such an impeller as this? Pray do thou explain all about this.” The Lord replied unto them thus: (3, 4)</p>
+<p>Tue ATMAN AS THE PuRUSA PRESIDING</p>
+<p>OVER ALL</p>
+<p>“The same (Paramatman), that is subtle, ungraspable and imperceptible, thatis symbolically represented as the Purusa, (looked upon by the knower as filling all the microcosms and macrocosms, with the Jiva- and the Is'a-tattva-s, though indivisible by himself, after assuming the Turya-state and becoming the all-controller), envelops the body, with a view to enter it as it were, preceded by intelligence, which forms -a part of his own nature, (véz., sentience) and endows the body with full sentience, as if rousing one who has fallen asleep, in order to restore him to the state of full cognition, and thus activates the body. This part of (the sentience of) the Atman, this Ksetra-jfia, (the conscious principle of the corporeal frame), recognizing the corporeal frame of every being as the sphere of his activity, is sentience alone, having as his indices aspiration, apprehension and application. This alone is the creator of the phenomenal world and the cognizer of the Universe and its real nature. By this primordial cause of sentience alone has this body been endowed with sentience as it were. This (Atman) again is the supreme controller (of the body and the phenomenal world by having recourse to his powers of non-sentient action, knowledge and desire).””. Whereupon the sages asked (Brahman) thus: “O Lord! how is it possible for this (Atman) of such (an indivisible) nature to remain in parts?’? Unto them Brahman replied thus: (5)</p>
+<p>THE ENTRANCE, BY THE ATMAN, INTO</p>
+<p>ALL CREATED BEINGS, IN THE CHARACTER</p>
+<p>OF PRANA</p>
+<p>This (Paramatman), that is verily the Praja-pati, (creator), this alone remained before the creation. This (Paramatman) did not delight in remaining alone and pondered awhile over himself (in the attitude, “Let me become many.”) (That omniscient, unfettered entity, out of its own free will, or as if in sport,) created innumerable creatures. The creator saw his creatures standing life-less like a log of wood and not recognizing him as their creator and did not delight at such a sight. He then thought unto himself thus: “Let me enter into their bodies with a view to rouse them into life.’ Then turning himself into what resembled air, he entered the interior of their bodies. He did not enter them as one. He, who is said to be the Prana, the Apana, the Samana, the Udana and the Vyana (vital airs), having divided himself into (the said) five parts, entered their bodies, with the powers of action, knowledge and desire, in accordance with the nature of each type. (6)</p>
+<p>THE REAL ForM OF THE FIVE VITAL</p>
+<p>AIRS</p>
+<p>Then, that vital air, which courses upwards from the nose is the Prana. That, which courses downwards through the nostrils is the Apana. That, which propels the dense fluid-food downwards, so as to reach the Apana, (alimentary) region and which conveys (and distributes) the rarefied (digested) fluid-food evenly among the several organs and parts of the body is the Samana. That which causes drink and food to be swallowed and vomitted is the Udana. That with which all the (seventy-two thousand) Nadi-s, (vessels, nerves, tubes and their ramifications) are pervaded is the Vyadna. (In this manner, through the entry of the power of action, all creatures of the Atman are \~ activated). Bers (7)</p>
+<p>THE REAL FORM OF THE VAIS'‘VA-NARA-FIRE</p>
+<p>Then, the vital air, known as the Upams’u, sets on the vital air known asthe Antar-yama. Likewise the Antar-yama sets on the Upams'u in itsturn. Due to their impact, in the middle of the Nadi reaching up to the ear, there is generated heat, which heat is the Purusa (of the gross body) and which Purusa again is the Vais’va-nara-(fire of the bowels). (The identity of the Purusa of the gross body with the Vais’va-narafire) has been related elsewhere, (in another Sruti, thus :) ““ This Agni is the (fire, known as) Vais’va-nara. This fire occurs in the interior of the Purusa (of the gross body). By this fire is the food (in the bowels) cooked (and rendered digestible), the food which is eaten. Out of this (fire in the bowels) is produced the sound, which the Purusa hears inwardly, with his ears closed. [As sound is caused by fire, (in accordance with the other S'ruti-s,—‘‘The Prana is of water, the vocal organ is of fire.”—“ Fire having become the vocal organ, entered the mouth”)—the existence in the bowels, of the Vais’va-nara-fire, is established beyond doubt by the sound heard inwardly.] When the Purusa holding sway over the internal fire, has his exit, (out of the Purusa of the gross body), then he, (the former Purusa), does not hear this inward sound. [From the above is established the identity of the Purusa of the power of action holding sway over the gross body, with the Purusa of the power of sentience, controlling the internal fire right through the period of origin, continuance and cessation of the gross body and the internal fire.] (8) THe PARAMATMAN OF THE CHARACTER OF THE</p>
+<p>JiVATMAN OF THE Gross BoDyYy</p>
+<p>The Purusa, (the Paramatman), who entered, in this manner, (the interior of the body), after splitting himself into five parts, (viz., the Prana and other vital airs, and attained the form of the Vais’va-nara-fire, for the upkeep of the gross body), (that same Purusa, the Jivatman of the gross body, endowed with the powers of action and sentience), placed in the cavern of the heart, (like treasure in a treasure-house), endowed with the apprehending mind, possessed of the sheath of the vital airs of diverse forms and ever truthful in his volitions, (such volitions proving invariably faithful), is verily the reputed Paramatman. That (Paramatman), standing in the interior of the heart of the Purusa (of the gross body), not having achieved the gratification of his desire, conceived thus—‘‘ Let me attain the object of my desire’. Then having pierced through these (individual gross bodies), of his own accord, by means of the five rays (emanating from himself and} issuing out of these gross bodies, (the Atman) enjoys the objects of his desire. These reputed rays (of the Atman) are the organs of perception, (such as the ear and the like), assuming the form of the reins. The organs of action, (such as the vocal organ and the like), form the horses. The gross body alone is the chariot. The mind is the charioteer. The illusion created by latent desires is the whip. Lashed with that whip, this body-chariot verily moves round and round, like the © potter’s wheel turned by the potter. This body, which is non-sentient like a chariot, is activated (and made to appear) as if possessed of sentience, only by this (Atman), with his rays. This (Atman) is therefore the supreme controller of this (Purusa of the gross body) {Thus it follows that the Paramatman remains as the supreme controller in the gross bodies of all beings, with a part of his own playing the role of the Jivatman, the Purusa of the gross body.] (9)</p>
+<p>ATTACHMENT TO WORLDLY EXISTENCE, ONLY</p>
+<p>APPARENT IN THE PARAMATMAN</p>
+<p>This reputed Paramatman, (that enters with a part of himself, in this manner, all bodies of his own creation, comprising the microcosm and the macrocosm) only apparently moves in every one of these bodies, as though subject to the influence of this (body-chariot), as if overpowered by the fruits of actions (meritorious and sinful, of the body) of a white and a dark colour, {leading to prosperity and misery, respectively). This Paramatman, who, because of his indistinctness, subtlety, imperceptibility, incomprehensibility and absence of individuality, is not subject to any Upadhi-s, (distinctive attributes operating as limitations of time, space and substance) and is by himself incapable of actions of any kind, is, however, reduced to the position of a doer of actions, (with actions attributed to him out of sheer ignorance). (10)</p>
+<p>THe Pure Form oF THE ATMAN</p>
+<p>(Though apparently activating), this Paramatman, that is pure, (being devoid of the flaw of ignorance), _ profound (because of his fulness), immobile (like a mountain), without smear, (such as of sin), undistracted (because of his being devoid of action), non-aspiring (because of the non-existence of things apart from himself), stands as witness, (indifferent to anything that may happen about) and at the same time apparently enjoying the fruits of his own actions and hiding himself behind the veil of the three Guna-s, (rhythm, mobility and inertia and their concomitants, name, form, action, doer and the like), (but really remaining without such a veil), stands (as the Brahman alone), stands (as the Brahman alone). . (11)</p>
+<p>-PRAPATHAKA III</p>
+<p>THe ReaL ForM OF THE BHUTATMAN,</p>
+<p>COURSING THROUGH WORLDLY EXISTENCE - Then the Vala-khilya-s said unto Brahman thus: “© Lord! In this manner, thou hast indicated the _ greatness of the Paramatman as of this nature, vez., directing the course of the world and yet not being attached to it. In that case, is there a Paramatman, other than and differing from the one indicated by thee, who, being overpowered by the fruits of his own actions, (meritorious and sinful), of a white and of a black colour, (leading to prosperity and misery), reaches the wombs of good or bad mothers, as the case may be and thereby attains the superior state of not reincarnating at all again, or the inferior state of coursing through an endless series of reincarnations and in consequence whirls round and round, being overwhelmed with the two states of existence ? Of the two, which is the real Paramatman, the one transcending worldly existence altogether or the other, who, somehow or other, courses through worldly existence, of the one or the other variety?’ Unto them the Lord replied thus: “ Verily there exists another type of Paramatman, differentiated from the Paramatman just now indicated by me and that is known as the Bhutatman, (the Atman of beings), who, being over- — powered by the fruits of his own actions, (meritorious and sinful), of a white and of a black colour, (leading to prosperity and misery), reaches the wombs of good and bad mothers, as the case may be, and thereby attains the superior state of not reincarnating at all again or the inferior state of coursing through an endless series of reincarnations and in consequence whirls round and round, being overwhelmed by the two kinds of existence. Another explanation is given of the aforesaid. By the term, ‘‘Bhtta”’, are indicated the five non-quintuplicated subtile elements. The body is said to be the aggregate of these subtile and gross elements, (the gross body being made up of the first three of the five gross elements, the subtle body of air, and the innermost subtlest body of ether). What is said to be the Atman of the body is said to be the Bhutatman. There is the Atman, (the sentient part) of this body (made of the innermost subtlest ether), resembling a tiny drop (of oil) spread over a Puskara (lake). It is the Purusa (in the innermost ether of the body) that is overpowered by the diverse latent properties derived from Prakrti. On account of such overpowering, he (the Purusa), attains the state of thorough delusion, even as a piece of the clearest crystal becomes tinged, when set on by different colours. Without perceiving the supreme controller of action, (the Ktta-stha), established in himself as the non-deluded, (non-changing, immanent, innermost Sutratman), being satisfied with the impact of the stream of attributes (of matter), such as rhythm, (mobility and inertia) and their concomitants, (sound, touch, form, taste, and smell) and consequently contaminated and rendered flurried, fickle, greedy, passionate, distracted, and full of individuality, ever affected by regard for persons denoted by the words, such as “I” and ‘‘ He”, and pride of possession of property and power, indicated by the words, ‘‘ Mine”’ and ‘‘This’’, and other similar conceptions, (this Purusa _of) the Bhutatman binds the bondless, innermost Atman through the Atman, (the mind), (and brings about self- - inflicted bondage), even as a fowler would a bird, by means of a net, and whirls round and round, overpowered by the fruits of his previous Karma. (1, 2) OTHER TESTIMONY FOR THE EXISTENCE OF THE</p>
+<p>BHOTATMAN</p>
+<p>Then, (what has been said above about the Bhutatman) has been said in another place, (in some other Upanisad). This Bhitatman is verily the doer, while he, who causes actions to be done by the organs of the body is the innermost Purusa, (the Antar-yamin), (that resembles the power of attraction immanent in a piece of magnetic iron). Even asa mass of iron, which is made to yield to fire, (by being heated in a furnace), when hammered by the workers, (black-smiths), assumes manifold shapes, even so this Bhutatman, when he is made to yield to the innermost Purusa, (the Antar-yamin), and forcibly acted upon by the Guna-s, assumes diverse states. The three Guna-s, (rhythm, mobility and inertia), reacting on (the diverse orders of beings generated _ from) the four thousand millions of Yoni-s, (wombs), there is verily the possibility of the triplication of (beings, animate and inanimate, assuming) diverse forms. (These thousands of millions of beings possessed of) tig the three properties are prompted by the Purusa, even as the potter’s wheel is turned by a potter. Even as, when a mass of iron is being hammered, it is (the iron and) not the fire that is made to yield (and turned to diverse shapes), even so this Purusa, (the Antar-yamin), does not yield (and abide in millions of wombs), merely because he is conjoint with the Bhutatman. (3) ANOTHER TESTIMONY FOR THE DIVERSITY OF THE</p>
+<p>BuHoOoTATMAN</p>
+<p>Again, it has been said also elsewhere, (in some other Sruti), that this body is generated by the intercourse of man and woman alone, and when closely looked into, is verily forsaken by the Atman abiding therein, as being a veritable hell. It has issued out of the urinary passage, is a bundle of bones, is daubed on with flesh and bound with the integument, is well-packed with many impurities, such as faeces, urine, bile, phlegm, marrow, fat, serum and others, ultimately turning out to be a veritable store-house, (filled with</p>
+<p>Ng hc the various causes that contribute to bondage, such as, delusion, ignorance and the like). (4) ANOTHER TESTIMONY FOR THE POSITION THAT THE</p>
+<p>BHUTATMAN IS ONLY THE GROSS Bopy</p>
+<p>Again, it has been said also elsewhere, (in some other Sruti), that this Bhatatman, attended with the following qualities, innate and extraneous, viz., delusion, fear, sorrow, sleep, sloth, vulnerability, dotage, grief, hunger, thirst, niggardliness, anger, scepticism, ignorance, spite, whimsicality, cussedness, attachment to children and other kith and kin, fondness of the company of women, close-fistedness, violence, dalliance, perverted vision, envy, lust, want of fortitude, fickleness, covetousness, hoarding tendency, partiality to friends, coveting after others’ women, aversion for objects of pleasure not to one’s taste, partiality for objects of pleasure which are to one’s liking, and other qualities appealing to one’s. mobility and completely overpowered by them, attains. for that reason diverse forms, attains for that reason diverse forms—Thus. (5).</p>
+<p>PRAPATHAKA IV ABSENCE OF ESCAPE FROM WORLDLY EXISTENCE</p>
+<p>WITHOUT RECOURSE TO THE PRACTICE OF</p>
+<p>RIGHTEOUS CONDUCT</p>
+<p>‘Then, (the Vala-khilya-s), that had attained perpetual celibacy, through the control of the organ of speech and other organs of action and perception, as well as the mind and other inner senses, being filled with wonder, approaching (Brahman) at close quarters. addressed him thus: ‘“‘O Lord! Pray do thou impart instruction unto us. Thou art our only resort. There are no others. Who is the guest of this Paramatman, by paying attention to whom, this (Bhttatman) will be merged in this Paramatman, after giving up all attention to this (worldly existence)?” Thereupon, Brahman replied unto them thus:] ‘It has been said also elsewhere, (in some other Srruti), that the only means of safeguarding the Bhutatman from having the tortuous course of swirling in worldly existence, is (the acquisition<sup id="fnref:p449-1"><a class="footnote-ref" href="#fn:p449-1">1</a></sup> of the knowledge of the truth of the Brahman, culminating in the state of aloneness, attainable through the consummation of the fruits of) righteous conduct previously accumulated, even as the only means of warding off facing the couped-up waters of the tidal bores in estuarial rivers, (which recur at frequent intervals), is to resort to the wide expanse of the ocean. Otherwise the frequent recurrence of death (following birth and once again birth following death and so on) can by no means be warded off in the case of the Bhitatman. Death does not spare him who is tethered like a cow, with the cords of actions by no means bearing wholesome fruit; him who is devoid of the initiative to act in his own interest, like a caged prisoner ; him who is amidst great horrors of various kinds, like one who is in the clutches of Yama in hell ; him who is exulting over his wife and children, like one intoxicated with drink; him whose mind is swirling, like one in the grip of his sins; him who is stung by adversity, like one bitten by a big cobra; him who is blind with passion, like one groping in pitch darkness; him who is full of deceit, like a conjuror; him who is full of false perception, like a dreamer; him who is insipid, like the core of a plantain tree; him who changes his guise every moment, like the actor on the stage; and him, who puts on a fanciful mask, like a wall painted with variegated designs. Then what is said to the same effect follows. Objects of sensual pleasure, such as sound, touch and the like, are veritable snares. The Bhutatman lured by their charms, will not — remember to the least extent the most exalted state (of remaining as the Brahman alone). (1) PRACTISING ONE’S OWN DHARMA, THE ONLY FoRM</p>
+<p>OF COUNTERACTING THE BANE OF</p>
+<p>WORLDLY EXISTENCE</p>
+<p>This is verily the rule relating to the protection of the Bhutatman, (from the danger of worldly existence). What is known as the Vidya (of the truth of the Atman), that alone is the safeguard. The means to be adopted therefor is the entering into the stages of life prescribed for the purpose by the S’astra-s, and pursuing the course of right conduct, laid down for the performance of daily austerities and the like. The course of right conduct, only when pursued as prescribed, sustains all things relating to one’s own Atman. Even as the main trunk of a tree supports the other branches and by so supporting grows upwards, even so, the prescribed course of conduct, by sustaining all things relating to one’s own Atman, contributes to his (the Bhatatman’s) attaining the most exalted state of the Brahman. Otherwise, (for want of such sustenance), the Bhutatman falls down (like the tree). This alone is the Dharma, (course of conduct), prescribed in the Veda-s (and their divisions and subdivisions), for the diverse classes of men, in their various stages in life. By transgressing the said course, no one becomes an adept. He who remains faithful to his course, he alone is known as an austere sage. This has been said also elsewhere. For him who is devoid of austerity, there is neither the attainment of the knowledge of the Atman, nor the expiation (of sin) through pure conduct). Thus says the Sruti. (Hence it follows that) through austerity is attained rhythm, (wherefrom spring knowledge, detachment and other good qualities). From rhythm is attained the mind © solely absorbed in the aspect of the Brahman. Through such mind is attained the perception of the Atman. With the attainment of the state of the Atman, one renounces. (No one returns thereafter to worldly existence anymore). (2)</p>
+<p>LIBERATION ONLY TO ONE WITH A CLEAR MIND</p>
+<p>There occur the following verses: Even as fire, when no fresh fuel is added on to it, gets abated in its own source (the burnt fuel), even so with the extinction of functioning (in things apart from the Brahman), the ‘mind gets tranquillized in its own source, (the Kuta- -sthitman). To the mind, that is tranquillized in its own source, that develops the desire of the form, “I existence am alone,’ and is not deluded by the objects of sensual pleasure, false phenomena, (such -as the body and the like) that are apart from the Atman, and follow in the wake of accumulated Karma and the like, appear like a mirage, so long as knowledge of the peerless Brahman has not dawned. (With the - dawn of the sun of such knowledge, the darkness of false perceptions vanishes, leaving the counterpartless _ ‘Brahman alone as the residual substratum). Themind =—__ alone is worldly existence, (hiding the absolute truth of the Brahman from view). One should, therefore thoroughly uproot it with great effort, (through the study of the various systems of Vedanta and with the growing conviction that there is no mind apart from the Brahman). On whatever has one set his mind, that alone he ultimately becomes. This ancient truth should be preserved as a profound secret. It is verily through the transparency of the mind, that the Yogin destroys the clusters of good and bad Karma. Hence, one with a transparent Atman, (mind), by taking his stand on the peerless Atman alone, achieves the imperishable bliss (of the Brahman). Should the mind of one attached to sensual pleasures, to the point of being completely saturated with them, be likewise absorbed in the Brahman, then, who will not be liberated from bondage? (Bondage is verily generated by the mind straying outwards and not facing the innermost Atman, that is nondifferentiated from the Brahman). The mind is verily of a twofold character, the pure and the impure. The impure mind is full of desires and misconceptions, while the pure mind is devoid of them. When the mind, (through the strength of Yoga), attains the state of non-mindedness, by being rendered devoid of the defects of inactivity and perplexity and also rid of fickleness, then it attains the highest state of the Brahman. The mind should be restrained, only till it seeks its repose in the Brahman, in the cavern of the heart, with the ignorance of the Atman and the concomitants thereof completely destroyed. Only this is the right kind of perception and the right type of the climax of liberation. All other expositions made about liberation and bondage are laboured ones, found only in books. It is impossible to describe, adequately in words, the bliss the Yogin would attain from his mind, purified and purged of all its impurities, through Nir-vikalpa-samadhi, (ecstatic trance of the changeless variety) and ever seeking repose in the Brahman. That bliss is realized by the Yogin, at the time of Samadhi, of his own accord, through his inner sense, that has assumed the aspect of the Brahman. Even as water mixed with water, is water alone, as fire mingled with fire is fire alone, as the ether (of the pot), when mixed with the vast expanse of ether, (when the pot is broken), is ether alone and none of these (mixed up elements) stands differen- _ ‘tiated from the other (ingredient mixed), even so the mind, when turned inwards and absorbed in the Atman, _ ig the Atman alone. The Purusa with his mind so absorbed is liberated. The mind alone is the cause of bondage and liberation of all human beings. The mind \~ engrossed in worldly pleasures is said to lead to _ bondage, while the mind freed from the influence of such pleasures is said to lead to liberation. (3)</p>
+<p>RESORTING TO THE Lorp, FOR TRANQUILLIZING</p>
+<p>3 _ THE MIND- . - Then the Kautsyadyant-stuti, in praise of the Lord, © the cluster of Mantra-s (of that name), the seer of which is the sage of that name, intended for the attainment of tranquillization of the mind: “ Thou art Brahman, (the creator), thou art verily Visnu, (the sustainer), thou art Rudra, (the destroyer), thou art Praja-pati, (the protector of thy progeny), thou art the fire, Varuna and Vayu, thou art Indra, thou art the Moon, thou art Manu, (the progenitor of the human race), thou art Yama, (the god of death), thou art the earth, thou art the unswerving Acyuta, thou takest thy stand in the celestial world, for carrying out thine own high purpose, (of remaining as the Brahman alone) and for the purpose of the natural well-being of the world at large, out of thy grace. My salutation unto thee, O Lord of the Universe! the Atman of the Universe, the doer of the work of the Universe, the enjoyer of the Universe, the originator of the Maya (illusion) of the Universe thou art. Thou art the one that delightest in the play of the Universe, the Great Lord. My salutation unto thee, the tranquillized Atman, wherein all things apart from the Atman seek their final repose. My salutation unto thee, the profoundest of all secrets, the imcomprehensible, the immeasurably blissful, the originless and the endless ’”’—thus. (4)</p>
+<p>Tue ATMAN ASSUMING THE FORM OF THE. -</p>
+<p>PHENOMENAL WORLD, WHEN SUBJECT</p>
+<p>TO LIMITATION</p>
+<p>All this (phenomenal world of created things) was verily one indivisible darkness at first, (before creation and) thereafter, that darkness, being lifted and stirred to action by the Paramatman, (the all-witness), attained instability. This was verily the form of mobility, (wherein darkness stands abated). That mobility, when stirred to action, became unstable. This was verily the form of darkness. That darkness again, when lifted, assumed a form different from darkness. This was verily the form of rhythm, (wherein there was neither mobility, nor darkness). This rhythm alone was then stirred to action. That assumed a form different from rhythm, (that of the Bhima-linga indicated by abundant radiance of the essence of mobility and rhythm). This then is the Amga, (essential part), (of the Brahman), possessed of sentience alone, the Ksetra-jfia, (the conscious principle in the corporeal frame) of every Purusa (of the gross body), standing as the Kita-stha and having as his indices, - aspiration,' apprehension, and application, the progenitor of the phenomenal world. The primary bodies of the Ams’a of the Brahman are (the Svaraj), Brahman, (the Samraj), Rudra and (the Viraj), Visnu. Then what is the mobile part, (the radiance of the Bhtiima-linga), is the reputed Lord Brahman, (the creator). What is the inert part of the same is the reputed Lord Rudra. What is the rhythmic part of the same is the reputed Lord Visnu. This Ams’a, (the radiant Bhima-linga), (the Atman that is the prime cause), though one only, becomes three-fold, (through the three bodies aforesaid), then becomes eight-fold, (of the form of the-eight Vasu-s), then becomes eleven-fold, (of the — form of the eleven Rudra-s) and then twelve-fold, (of the form of the twelve Aditya-s) and last of all becomes innumerable, (of the form of the countless beings of the phenomenal world). Being thus produced in numberless forms, that (Atman) alone moves inside and outside these beings generated out of himself. Hence he is the main-stay of all beings and their supreme controller. This Atman remains both inside and outside, [as the Ams‘a, (essential part) and the Amsin, (the whole), though really impartible], remains both inside and outside. (5)</p>
+<p>[This Upanisad, which is the Thirty-sixth among the 108 Upanisad-s and forms part of the Sdima-veda, under the pretence of determining the real character of a Brahmana, expatiates on the state of the non-qualified Brahman].</p>
+<p>INTRODUCTORY EULOGY OF THE VAJRA-SUCi</p>
+<p>I shall presently relate the Vajra-stci-s’astra,</p>
+<p><em>Scan pages 432–457 of the <a href="https://archive.org/details/in.ernet.dli.2015.280011">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p449-1">
+<p>The initial portion of this Prapathaka, within rectangular brackets, occurs. ‘as an additional passage in two of the collated editions of this Upanisad.&#160;<a class="footnote-backref" href="#fnref:p449-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-mudgalopanisad.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 15. THE MUDGALOPANISAD">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+15. THE MUDGALOPANISAD
+</div>
+</div>
+</a>
+<a href="the-vajra-sucikopanisad.html" class="md-footer__link md-footer__link--next" aria-label="Next: 17. THE VAJRA-SUCIKOPANISAD">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+17. THE VAJRA-SUCIKOPANISAD
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

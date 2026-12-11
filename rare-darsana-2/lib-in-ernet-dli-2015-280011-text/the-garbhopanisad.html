@@ -1,0 +1,584 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-in-ernet-dli-2015-280011-text/the-garbhopanisad.html">
+<link rel="prev" href="the-kausitaki-brahmanopanisad.html">
+<link rel="next" href="the-nir-alambopanisad.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a672fd51ab"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. THE GARBHOPANISAD - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-the-garbhopanisad" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. THE GARBHOPANISAD
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">English Translation Of The Samanya Vedanta Upnanishads (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-samanya-vedanta-upanisad-s.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SAMANYA VEDANTA UPANISAD-S
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translators-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLATOR’S NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-aksy-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE AKSY-UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-adhyatmopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE ADHYATMOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-anna-purnopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE ANNA-PURNOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-atmopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE ATMOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-atma-bodhopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE ATMA-BODHOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ekaksaropanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE EKAKSAROPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-kausitaki-brahmanopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE KAUSITAKI-BRAHMANOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. THE GARBHOPANISAD
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-garbhopanisad.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. THE GARBHOPANISAD
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-the-garbhopanisad" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 THE GARBHOPANISAD
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-nir-alambopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE NIR-ALAMBOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-paingalopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE PAINGALOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-pranagni-hotropanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE PRANAGNI-HOTROPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mantrikopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE MANTRIKOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mahopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE MAHOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-muktikopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE MUKTIKOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mudgalopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE MUDGALOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-maitrayany-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE MAITRAYANY-UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vajra-sucikopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE VAJRA-SUCIKOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sarirakopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE SARIRAKOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-s-uka-rahasyopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE S'UKA-RAHASYOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sarva-saropanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE SARVA-SAROPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-savitry-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE SAVITRY-UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-subalopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE SUBALOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-suryopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE SURYOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-skandopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. THE SKANDOPANISAD
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-the-garbhopanisad" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 THE GARBHOPANISAD
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-the-garbhopanisad">Chapter 8: THE GARBHOPANISAD<a class="headerlink" href="#chapter-8-the-garbhopanisad" title="Permanent link">&para;</a></h1>
+<h2 id="81-the-garbhopanisad">8.1 THE GARBHOPANISAD<a class="headerlink" href="#81-the-garbhopanisad" title="Permanent link">&para;</a></h2>
+<p>APHORISM DESCRIPTIVE OF THE Bopy</p>
+<p>(What is) of the character of the five (elements), what is continuously engaged in the five (functions), what resorts to the six (kinds of savoury food, standing as it does in need of pabulum for its sustenance), what harbours the six qualities intimately connected with it (which are not conducive to its well-being), what contains the seven Dhatu-s (primary humours), what is provided with the three Yoni-s (excretory receptacles), and what is built of the four different<sup id="fnref:p208-1"><a class="footnote-ref" href="#fn:p208-1">1</a></sup> fire, air and ether (enter into its composition). In this body, of the character of the five, which is earth, which is water, which fire, which air and which the ether? In this body of the character of the five, whatever is hard is of earth, whatever is liquid is water, whatever is warm is fire, whatever (gaseous substance) moves about the body (being conveyed to and from the various cells) is air, and whatever is space enclosed in cavities is ether; so it is said. (2)</p>
+<p>THE REMAINING ENGAGED IN THE FIVE-FOLD</p>
+<p>(FUNCTIONINGS) OF THE Bopy</p>
+<p>Therein, (in these five-fold functions), the earth-element (plays its role) in propping up, water in converting into a mass (and thus helping mastication, deglutition, secretion, digestion, assimilation, excretion and other vital functions), fire in the seeing of forms, air in the movements (relating to respiration, circulation, alimentation, evacuation and other vital functions),. and ether in affording sufficient space (and full scope for all subtle vital functions). (3)</p>
+<p>THE SEPARATE APPLICATION OF THE GROUPS</p>
+<p>OF ORGANS (OF PERCEPTION AND ACTION)</p>
+<p>As for the separate application of the eyes and the ears, the eyes are employed in the perception of form; (the ears in the perception of sound) ; the tongue: (in the perception of taste); (the other two organs of ‘perception, viz., the integument and the nose, are to be understood, by implication, as being employed in the perception of touch and smell respectively). The genitals (are beside themselves) in the enjoyment (of ‘sexual pleasure). (The anus, the hands and the feet are to be understood, by implication, as having evacuation, grasping and locomotion as their respective functions). In the Apana (vital air), (the power of) evacuation (is vested). (In the Prana and other vital airs, should likewise be understood, by implication, their respective powers as being vested). (The Jiva, the controller of the inner senses) cognizes, through the intellect and wills through the mind. (Thought and individuality should likewise be understood, by implication, as discharging their respective functions of reasoning and misconception). Similarly, (the Jiva) gives articulate expression to thoughts through the organ of ‘speech. (4)</p>
+<p>THE RESORT TO THE SIX BY THE BoDY AND</p>
+<p>THE HARBOURING OF THE SIX QUALITIES</p>
+<p>INTIMATELY CONNECTED WITH IT</p>
+<p>On what account (is it said to) resort to the six ? (Because it experiences the six different kinds of tastes), ‘sweet, acid, saltish, pungent, bitter, and astringent, (through the various kinds of food of these savours for its sustenance), it is so known. [It is reputed to be harbouring the six qualities connected with it intimately, because it is liable to be affected by the group of six qualities not conducive to its well-being, vzz., lust,. anger, greed, infatuation, pride and spite, or the six states, vzz., existence, birth, growth, development, decay and destruction. (5):</p>
+<p>THE SEVEN DHATU-S OF THE Bopy</p>
+<p>Sadja, Rsabha, Gamdhara, Madhyama, Pancama,. Dhaivata, and Nisada: these are the seven designations of the countless agreeable (concordant) and disagreeable (discordant) s’arira-sounds, (that are distinctly produced by the tongue, the palate and other seats of sounds, and usually known as the Svara-s. (musical notes,) (Sa, Ri, Ga, Ma, Pa, Dha, and Ni), consisting of innumerable varieties and yet comprised in the seven kinds (designated above). White, Red, Black, Smoke-coloured, Yellow, Tawny and Pale-white,. these are (the colours of) the seven Dhatu-s (primary humours), (having their origin in the various Nadi-s. (ducts), such as of Vata (wind), Pitta (bile), Slesman (phlegm) and the like and having those Nadi-s as their resting places). Wherefore (is this so) ? (Bearing on these seven Dhatu-s, through the increased potency of these seven Dh&amp;atu-s, due to the conjunction of the sperm and the ova of the male and the female respectively, there takes place conception. How does this happen?) When various objects of sensual pleasure are within easy reach of Deva-datta, (any person), there spring up in his mind the desires for their enjoyment. The relish for these objects of pleasure is very much akin to the relish (for the various kinds of food), which is of six kinds, (sweet and others as aforesaid). From the (food with the six kinds of) tastes (partaken and well-digested by the Jatharagni, animal heat of the belly), (a percentage of that is transformed into) blood. From the blood (thus formed, a percentage contributes to the growth of) flesh. From the (essential part of the) flesh, (a percentage goes to increase the) fat. From the (essence of the) fat, (grown out of the digested food, tendons and ligaments, and from the tendons and ligaments) bones (have their growth). From (the essence produced by the cluster of) bones, marrow (is formed). From that marrow, (by further elaboration, is formed) the seminal fluid (of males and the menstrual fluid of females) and from the conjunction of the two fluids (in the womb of the female placed in the region of the belly), there is brought about pregnancy, (which) gets rooted in the interior (of the womb). Vital warmth (springs up) in the (interior of the cavity of the) womb and the belly. In the seat of the warmth (in the triangle of the Mtladhara, navel region) bile (is secreted). In the seat of the bile (in the Svadhisthana), the Prana (vital air) (flows). In the seat of the Prana vital air, (the interior of) the thorax (is established). (Thus by the conjunction of the warmth, the bile and the Prana vital air, the foetus gets a firm basis in the interior of the belly). (The foetus that is formed) by the conjunction (of the male and the female), at the proper season ordained by Praja-pati (the creator), (becomes well-established in its career). (The foetus formed by such conjunction at other times, does not become well-grounded). ~ (7) Tue CHANGE IN THE ASPECT OF THE EMBRYO—</p>
+<p>FROM Monty TO MONTH</p>
+<p>The embryo lying (in the womb of the female) for a (day and) night is a confused mass. Remaining for seven days it assumes the form of a bubble. After an interval of a fortnight, it becomes a mass and after a month from the day of conception, it hardens. In the course of two months it develops the region of the head. In the course of three months, the region of the feet is formed. Then, in the fourth month, the region of the belly and the hip is formed. In the fifth month the back-bone (vertebral column) is formed. In the sixth month, the ‘nose, the eyes and the ears are formed. In the seventh month the embryo quickens with life. In the eighth month it becomes fully equipped in all respects. * (8) Ture Factork THAT DETERMINES THE DIFFEREN-</p>
+<p>TIATION INTO THE MALE, FEMALE OR OTHER</p>
+<p>CHARACTER (OF THE OFFSPRING)</p>
+<p>Out of the preponderance of the father’s semen (the offspring) becomes a male. Out of the preponderance of the seed of the mother are generated females, Out of the equipoise of the seeds of the two, (the offspring) becomes a eunuch. If, at the time of the confluence of the seeds, the parents should be of agitated minds, the progeny would become either blind or crippled or hunch-backed or stunted in growth. Should the couple be afflicted with (Apana) vital-air-trouble at the time of copulation, the semen enters the womb of the female in two parts and in consequence, twins are conceived in the womb of the woman. (9) ° CAPACITY TO KNow PREVIOUS AFFAIRS IN THE</p>
+<p>EIGHTH MONTH OF THE Jiva’S PRE-NATAL</p>
+<p>EXISTENCE</p>
+<p>(The Jiva, in the eighth month of its stay in the womb of its mother) in conjunction with the Prana of the character of the five vital airs, (Prana, Ap&amp;ana, Samana, Udana and Vyana), which conditions its existence, acquires the capacity to know its past affairs, (experienced during its previous incarnations). Similarly with its essential features amplified by the spirit of the Prana of the five-fold character, it conceives of the imperishable Atman of the character of the Om-kara (in the attitude, “I am this Atman),” through perfect knowledge and meditation, (as if endowed with the powers of sentient action, knowledge and _ volition). Having thus identified the monosyllabic “ Om,” (with the Atman), (the Jiva) sees in the body the eight Prakrti-s derived thereform (viz., earth, water, fire, air, ether, the mind, the intellect and individuality) and the sixteen changes, (commencing from the “ Prana’s and ending with “ Naman”, detailed as the sixteen Kala-s in the Prasnopanisad). (10) THE REMEMBRANCE BY THE Jiva oF HIs PREVIOUS</p>
+<p>INCARNATION, IN THE NINTH MONTH oF His</p>
+<p>PRENATAL EXISTENCE</p>
+<p>(The body) of this embodied (Jiva) then becomes fully possessed of all its characteristics in the ninth month (of its prenatal existence). He (the Jiva) re-members the series of his previous incarnations. The series of Karma (actions) completed and not commenced (during previous incarnations) are clearly manifest (to such Jiva). He recognizes the auspicious and the inauspicious (nature of such) Karma (actions). THE WAILING OF THE JivA CONSEQUENT ON HIS</p>
+<p>ComMING TO KNow oF HIs PREVIOUS KARMA</p>
+<p>Alas! Several thousands of sources of birth having been seen by me, having been experienced by me during my stay there in my previous incarnations, several kinds of food appropriate to those incarnations have been consumed by me. Various pairs of breasts have suckled me. There is death again to one who is born. There is birth again to one who dies. Alas! (ever prone to the six forms of existence (viz.,) being, birth, growth, ripening, waning and perishing and, (what is worse), drowned in the ocean of misery, I do not at all see the expedient (to be employed by me for rescuing myself from this miserable plight). Should I ever manage to get out of this sorry situation of being born of a Yoni (source), over and over again, I will surely seek shelter in Kapila’s system of Samkhya-yoga, which brings about the destruction of misery and bestows the fruit of liberation [(or) in the Simkhya-yoga (of the perception of the peerless Brahman alone, wherein it is difficult to eradicate the doubt arising from ignorance relating to the existence of things apart from the Atman, which are really of the form of peerless non-existence, on the one hand, and of the Brahman, which is the result of the negation of everything apart from it and is of the form of peerless existence, on the other hand, as to whether there is, or there is not, the inter-relation between each other, of the manifestation and what it manifests, the all-pervading one and what it pervades, or the one support and what it supports)], which brings about the destruction of the misery (of ignorance) and bestows the fruit of liberation (on the seeker, who becomes the Brahman alone, simultaneously with the dawning of the knowledge, that there is nothing. apart from the Brahman). Should I ever manage to get out of this miserable situation of being born of a Yoni over and over again, I will surely seek shelter in Mahes’vara, as the great Guru of mine, who will bring about the destruction of my ignorance of the Atman and grant me the rare boon of that exquisite state of Videha-mukti, (liberation in a disembodied state of aloneness, through my remaining as the Brahman alone). Should I ever manage to get out of this miserable situation of being born of a Yoni over and over again, I will surely seek shelter under that Great Lord (possessed of the six qualities of over-lordship over the entire universe, valour, fame, wealth, knowledge and detachment), Narayana, the radiant dis-peller of the ignorance of the Atman, Janardana, who will bring about the destruction of my ignorance of the Atman and grant me the rare boon of that exquisite fruit of Videha-mukti, through my remaining as the Brahman alone. In consequence of whatever Karma of an auspicious or inauspicious nature that has been done by me, for the sake of my wife, children and other kith and kin, enjoying the fruits of such action for eons, in the Svarga (celestial) and the Naraka (infernal) regions, all alone, and, what is more unendurable than all that, in the seething cauldron of the hell of a mother’s womb, over and over again, I pine away with sorrow all alone, while those whom I nourished and protected, vzz., my wife, children and relations, have gone away, each seeking his or her own course, sharing only the fruits of my actions and not my sufferings.</p>
+<p>(12-17)</p>
+<p>REMEMBRANCE OF ONE’S PREVIOUS CAREER ON</p>
+<p>COMING INTO THIS WORLD</p>
+<p>The fully developed foetus, (which has bewailed in the aforesaid manner, while abiding) in hundreds of women’s wombs (and getting disgusted. on that account), on reaching the orifice of the genitals, with its head down and its feet projecting upwards, (in the manner of a sinner dropping from hell,) tormented on all sides by the pressure of the mechanism of the female organ of generation, at the time of parturition, is born into this world, with the greatest suffering and at that very moment, is touched by the all-pervading air. Then it does not remember the auspicious and inauspicious actions, which have been the cause of its frequent incarnations and deaths and the like. (18)</p>
+<p>ENUNCIATION OF THE TRI-MALA AND OTHER</p>
+<p>CHARACTERISTICS OF THE BoDy</p>
+<p>Wherefore is the Sarira so known? [The word ‘““S/rira”, literally means “‘ what is shattered” (by the several states, beginning from infancy and ending with old age). How is this shattered ? As it is possessed of the three Mala-s and the three Yoni-s, it is so. Whence are the three Mala-s, (filths)? They arise from the union of the filthy parts of the male and the female and the sperm and ovum generated therefrom respectively. The three Yoni-s are plants yielding nutrient food, (when ripe), the male and the female, that contribute to the generation of the body.] (Herein abide the three fires), the ]fanagni, (the inner senses, that are the channels of the fire of knowledge), the Dars/anagni, (the organs of preception, such as the eye), and the Kosthagni, (the abdominal fire), (that make the body as it were a fit place for the performance of a sacrifice, with its three fires, the Daksina, the Garha-patya, and the Ahavaniya, corresponding to the three fires of the body). Of these the Kosthagni, (the abdominal fire), (in conjunction with the Prana and the Apana vital airs), indeed causes the four kinds of food, As‘ita, Pita, Lehya, and Cosya, to be well digested (and thereby maintains the sound health of the body, so as to enable the organs of perception and action to perceive forms and discharge their other functions, and the inner senses to function properly and help in the acquisition of perfect knowledge relating to the real existence). [That which is well masticated and swallowed is Asta. That which is drunk at a gulp, after being thoroughly agitated by the tongue is Pita. That which is licked or sucked by the tongue pressed against the palate and absorbed is Lehya. That which is chewed by the teeth, after being cut into pieces and the sapient juice extracted therefrom is swallowed, while the refuse is spat out, that is the Cosya.] The Dars’anagni enables the body to perceive forms and the like. [The Jfianagni, (the inner senses, through which all knowledge is derived and the faggot of ignorance is completely consumed), enables the Jiva to find out, what is auspicious and what is inauspicious]. (19)</p>
+<p>Tue ACQUISITION BY THE Bopy OF THE</p>
+<p>ESSENTIAL CHARACTER OF A SACRIFICE</p>
+<p>Therein (in the body, wherein is harboured fire of the three kinds aforesaid), there are three seats. In the heart is the Daksinagni. In the belly is the Garha-patya. In the mouth is the Ahavaniya. Placing the intellect of the sacrificer in the position of his wife, — his contentment as his Diksa, (sacrificial vow), his organs of perception as the sacrificial vessels, (ladle and the like), his crest as the sacrificial jar, his hair as the Darbha-grass, his mouth as the interior of the sacrificial ground and the sixteen lateral teeth (of the sacrificer), the one hundred and eight seats of Marman-s (vital parts, such as the temples and the like), similarly “the one hundred and eighty joints (of the bones), the one hundred and nine tendons, (such as in the interior of the Ida, the Pingala and other Nadi-s), and the eight thousand crores of hair-follicles, (as the Rtvic-s, priests officiating at the sacrifice and the assemblage of guests gathered thereat) : (the Yogin, who conceives in the manner aforesaid, becomes liberated through perfect - knowledge acquired through his mind, rendered pure in. virtue of his devotion to the mental sacrifice). (20)</p>
+<p>ENQUIRY INTO THE MEASUREMENTS OF THE Bopy</p>
+<p>\~The heart measures eight Pala-s, and the bile in the body a Prastha, (thirty-two Pala-s). The measure of the phelgm is one Adhaka (of sixty-four Pala-s). The semen in the body measures one Kudupa, (four Pala-s). The adipose tissue measures two Prastha-s, (of thirty-two Pala-s), while the measure of the urine and faeces is only two Maha-prastha-s, (sixty-four Pala-s) and is in proportion to the water drunk. [The concatination of these, which is the product of the union of the male and the female, this body, described as of the character of the five elements and so on, should by no means be looked upon by the seeker after liberation as the Atman, or as relating to the Atman. “ This body,” says the Sruti, “is produced by copulation alone, devoid of the right perception and without happiness; has had its exit through the urinary passage of the female ; is built of bones; besmeared with flesh; sheathed in the integument; filled with urine, faeces, wind, bile, phlegm, marrow, fat, lymph and various other kinds of filth. Of what avail are the enjoyments of the objects of lust and desire, to one abiding in such a body?” “The conviction, “I am of the body,” after all assumes the position of the thread of Kala (time), (or of the God of death, which may at any time snap) and is after all a trap laid by the billows of the ocean, which may engulf one at any time”. He who knows thus, remains as the Brahman alone, simultaneously with the dawning of the knowledge, that what results from the negation of what is wrongly attributed to it, as a result of ignorance and its concomitants, is the peerless Brahman alone.] (21)</p>
+<p>SuMMING Up</p>
+<p>This lore relating to Liberation, revealed by the great Seer, Paippalada, (son of Pippaldda), as the eee supreme asylum, draws to aclose. This lore relating to Liberation, revealed by the great sage, Paippalada, as the supreme asylum, draws to a close—Thus the Upanisad. (22)</p>
+<p>[This Upanisad, which is the Thirty-fourth of the 108 Upanisad-s, and forms part of the Sukla-yajur-veda, deals with whatever has to be realized by persons. that are ignorant of the real nature of the peerless, non-determinate Brahman, after framing a set of all possible: questions relating to the exalted state of the Brahman and answering them seriaizm, in the form of an im-</p>
+<p><em>Scan pages 208–221 of the <a href="https://archive.org/details/in.ernet.dli.2015.280011">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p208-1">
+<p>kinds of food (assimilated by it), that, (they know) as the body. [Skt.] (1)</p>
+<p>THE Boby OF THE CHARACTER OF THE FIVE</p>
+<p>[Skt.]</p>
+<p>For what reason (is it said to be) of the character of the five? (Because the five elements), earth, water,&#160;<a class="footnote-backref" href="#fnref:p208-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-kausitaki-brahmanopanisad.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. THE KAUSITAKI-BRAHMANOPANISAD">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. THE KAUSITAKI-BRAHMANOPANISAD
+</div>
+</div>
+</a>
+<a href="the-nir-alambopanisad.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. THE NIR-ALAMBOPANISAD">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. THE NIR-ALAMBOPANISAD
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

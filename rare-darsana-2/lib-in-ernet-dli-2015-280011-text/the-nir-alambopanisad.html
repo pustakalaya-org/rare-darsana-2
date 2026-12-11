@@ -1,0 +1,578 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-in-ernet-dli-2015-280011-text/the-nir-alambopanisad.html">
+<link rel="prev" href="the-garbhopanisad.html">
+<link rel="next" href="the-paingalopanisad.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a672fd51ab"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. THE NIR-ALAMBOPANISAD - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91-the-nir-alambopanisad" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. THE NIR-ALAMBOPANISAD
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">English Translation Of The Samanya Vedanta Upnanishads (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-samanya-vedanta-upanisad-s.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SAMANYA VEDANTA UPANISAD-S
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translators-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLATOR’S NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-aksy-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE AKSY-UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-adhyatmopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE ADHYATMOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-anna-purnopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE ANNA-PURNOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-atmopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE ATMOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-atma-bodhopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE ATMA-BODHOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ekaksaropanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE EKAKSAROPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-kausitaki-brahmanopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE KAUSITAKI-BRAHMANOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-garbhopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE GARBHOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. THE NIR-ALAMBOPANISAD
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-nir-alambopanisad.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. THE NIR-ALAMBOPANISAD
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-the-nir-alambopanisad" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 THE NIR-ALAMBOPANISAD
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-paingalopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE PAINGALOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-pranagni-hotropanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE PRANAGNI-HOTROPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mantrikopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE MANTRIKOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mahopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE MAHOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-muktikopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE MUKTIKOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mudgalopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE MUDGALOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-maitrayany-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE MAITRAYANY-UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vajra-sucikopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE VAJRA-SUCIKOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sarirakopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE SARIRAKOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-s-uka-rahasyopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE S'UKA-RAHASYOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sarva-saropanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE SARVA-SAROPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-savitry-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE SAVITRY-UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-subalopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE SUBALOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-suryopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE SURYOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-skandopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. THE SKANDOPANISAD
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-the-nir-alambopanisad" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 THE NIR-ALAMBOPANISAD
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9-the-nir-alambopanisad">Chapter 9: THE NIR-ALAMBOPANISAD<a class="headerlink" href="#chapter-9-the-nir-alambopanisad" title="Permanent link">&para;</a></h1>
+<h2 id="91-the-nir-alambopanisad">9.1 THE NIR-ALAMBOPANISAD<a class="headerlink" href="#91-the-nir-alambopanisad" title="Permanent link">&para;</a></h2>
+<p>aginary dialogue between an uninstructed Chela and his Guru, for the regeneration of mankind in general.]</p>
+<p>THE FORTY-ONE QUERIES</p>
+<p>With a view to the complete eradication of all the evils that beset ignorant folk, after apprehending, in advance, what sort of instruction they (stand in need of and) should be given, I shall presently deal with all that, (by framing a set of possible questions covering the entire range of their requirements and answer them). What is the Brahman? Who is Isvara? Who is the Jiva? What is Prakrti, (primordial substance) ? Who is the Paramatman? Who is Brahman (the creator)? Who is Visnu? Who is Rudra? Who is Indra? Who is Samana (the final dispenser) ? Who is Sarya, (the Sun)? Who is Candra (the moon)? Who are the Sura-s (celestial beings) ? Who are the Asura-s (demoniacal beings) ? What are the Pis’aca-s (evil spirits)? What are men? What are women? What are animals and the lower orders of animate beings? What is (the lowest order of) inert creation? What are Brahmana-s and other classes? What is Jati, (division based on birth ?) What is Karma, (ceremonial observance of the right kind) ? What is A-karma {the opposite of the right kind of Karma)? What is knowledge ? What is ignorance? What is happiness ? What is misery? What is Svarga (heaven) ? What is Naraka (hell) ? What is bondage? What is liberation ? Who is the Guru, (worthy of being resorted to) ?. Who is the Slisya, (disciple of the right type)? Who is the knower (of the truth) ? Who is the fool (full of delusion) ? What is the Asura, (demoniacal proclivity) ? What is penance? What is the highest abode ? What is worthy of being grasped? What is unworthy of acceptance ? Who is the ascetic?—After raising these points for determination,-(the Upanisad) deals with them seriatim, (in the form of an imaginary dialogue between a Chela and his Guru).</p>
+<p>THE REAL FORM OF THE BRAHMAN</p>
+<p>(Query): “What is the Brahman?” (Answer): “That which manifests itself (in the eyes of ignorant. folk) as the egg-like spheroid of ignorance, (macrocosm), prodigious in size, embracing (the subtle A-vyakta), the Mahat, the Aham-kara and the like, and of the character of (the five elements), earth, water, fire, air and ether and the variants thereof, (evolved by quintuplication), and also as the Brahma-loka and other worlds, attain: able as the fruits of Karma, (observance of austerities), and Jana, (2.e., Upasana, resort through meditation), as well as the understanding aright of the highest end and aim of human existence; that which, (in the eyes of the knowers of the Brahman), is devoid of a second to match, which is released from all kinds of Upadhi-s (limitations), while yet invested with all the powers of such Upadhi-s (limitations), (in addition to its own), which has neither beginning nor end, (not being subject to either creation or dissolution), which is connoted by the terms, pure, auspicious, tranquil, devoid of attributes and the like, (for the reason that it is bereft of rhythm, mobility and inertia, which are the characteristics of all impure, inauspicious and changeful phenomenal existence) and at the same time incapable of being described in that manner, and which remains as exquisite sentience alone, that is the Brahman.” (3)</p>
+<p>THE Reat Form oF Is'vARA</p>
+<p>(Query): “Who is Isvara?’” (Answer): “The non-determinate Brahman alone, which, after assuming its own (Is'varatva), creative energy, that may be specially designated as the (Mila-)prakrti, creating, (apart from itself), the Loka-s, (the endless crores of Macrocosms), entering therein as the Antar-yamin (immanent in all) and controlling the intellect and other inner senses of all beings, from Brahman (down to the lowest order of animate creation), is the Is'vara.” (4):</p>
+<p>THE REAL FORM OF THE JiVA</p>
+<p>(Query): ‘‘ What is the Jiva?”’ (Answer): “ The Jiva, (that is indicated by the syllables), ‘‘So’ham,” (“He am 1”), is the one absolute (Brahman) alone, which, owing to false attribution, is regarded as (the Viraj), the sum-total of gross phenomenal existence, represented, through the world of names and forms, as Brahman (the creator), Visnu (the sustainer), Ivana (the destroyer), Indra (the enjoyer of celestial bliss and the leader of the gods) and others (of each one of the myriads of macrocosms), in the attitude, “I am the sum-total of all gross forms of phenomenal existence’’. That “ I,” the Jiva, though the one (Brahman alone), becomes split into myriads, through the differentiating. influence of (the subtle inner senses of the character of ignorance, operating from within) the body, (from the moment that the Jiva is conceived as commencing his so-called separate existence in an embodied state).” (5)</p>
+<p>THE REAL FORM OF THE PRAKRTI Peal</p>
+<p>(Query): ‘‘ What is the Prakrti ? (Answer): “ The creative energy (inherent in the Brahman alone), which is of the form of the intellect possessed of the special skill to create diverse wonderful worlds, from out of the Brahman alone, that is the Prakrti, (very much akin to the power of attraction inherent in a piece of magnet, in the immediate presence of a piece of iron).” (6)</p>
+<p>THE REAL FORM OF THE PARAMATMAN</p>
+<p>(Query) : “ Who is the Paramatman ?” (Answer) “The Paramatman is the Brahman alone, manifesting itself, (without a counterpart), as distinctly apart from the body and other (gross forms), (simultaneously with the dawning of the knowledge of which, all perceptions, from the individual body on to the (subtle) ) A- “vyalta, {indistinct chaos), meet with their negation.”</p>
+<p>THE BRAHMANHOOD ALONE OF BRAHMAN</p>
+<p>(THE CREATOR) AND OTHERS \: He, Brahman (the creator), He, Visnu (the sustainer), [He, Rudra, (the destroyer)], He, Indra (the leader of the celestials), He, Samana (the final dispenser), He, Sirya (the Sun), He, Candra (the Moon), they, the Sura-s (the celestials), they, the Asura-s (the demoniacals), they, the Pis’aca-s (evil spirits), they, the men, they, the women, they, the animals and others, that, the inert order of creation, they, the Brahmana-s and other classes, all this is verily the Brahman, (in the - eyes of the knower of the Brahman). In this (peerless state of pure sentience), there is no diversity of existence at all, (such as of those commencing from Brahman and ending with the Brahmana-s, as aforesaid). (8, 9) THE REAL Form OF JATI, (DIVISION BASED ON</p>
+<p>BIRTH)</p>
+<p>(Query): What is Jati, (division based on birth) ?” (Answer): ‘‘ Neither of the (colour of the) skin, nor of blood, nor of flesh, nor of bone, nor of the Atman (person) is the division based on birth. Division based on birth is a convention, having its origin from everyday transactions.” (10) THE REAL ForM OF CEREMONIAL OBSERVANCE</p>
+<p>OF THE RiGHT KIND AND THAT OF THE</p>
+<p>OPPOSITE KIND</p>
+<p>(Query): ‘“ What is Karma, (ceremonial observance of the right kind)?” (Answer): ‘“‘ Whatever Rei nnintnretrresenteneannt austerity is performed, with the firm conviction that it is all in the interest of the Atman and in the attitude, “I perform these austerities in a disinterested manner and indifferent to the fruits thereof, through the functioning of the organs of perception and action, (z.e., righteous action, wherein there is little scope for the play of the individual self-consciousness of the actor) ,— that alone is Karma.” (Query) “ What is A-karma, (observance, not of the right kind) ? (Answer) : “‘ Observance aiming at the fruit, whether performed daily or on special occasions, such as the performance of a sacrifice, the keeping of a religious vow, undergoing ‘severe penance, bestowing offerings and alms on ceremonial occasions, that which is of the form of bondage and is the fruitful source of reincarnations and the like, due to one’s individuality in relation to the performance of the observance and the enjoyment of the fruit thereof and the like, asserting itself,—that is known as A-karma. (11, 12) THe REAL ForRM OF KNOWLEDGE AND IGNORANCE.</p>
+<p>(Query) : ‘‘ What is Jfiana (knowledge)? (Answer) That which is of the form of perception and what is perceived, as a result of the control of the body and the senses, through devotion to the good and true Guru of one’s choice and the study of the Vedanta, followed by reflection and repeated meditation, that which is established in the innermost recesses of the heart of all, which is generic in all, which is not subject to changes, such as are undergone by things like a pot made of earth, a piece of cloth and the like, and which is realization, through direct perception, to the effect that without the aid of the innermost sentience nothing can result from mere mental transformations,— that is Knowledge.” (Query): ‘“ What is A-jfiana?” (Answer): “The perception of artificial differences of various kinds, due to the attribution of Upadhi-s (limitations), such as belong to the celestials, the lower orders (of the mid-etherial regions), human beings, inanimate objects, females, males, divisions based on birth, and on stages in life, bondage and liberation, unto the Brahman, which is non-differentiated and has no counterpart, which is inseparably interwoven with all, which fully pervades all, very much like the false attribution of the snake unto the rope,—that is A-jfiana (ignorance)”. [The attribution of “ That,” (Brahmanhood) unto what is “‘ Not-that” (the An-atman), the attribution of “ Not-that’”’ unto what is “That”, the not-knowing of the real nature of a thing is Ignorance.] (13, 14).</p>
+<p>THE REAL ForM OF HAPPINESS AND MISERY</p>
+<p>(Query): “What is Happiness?” (Answer): “That state, wherein, after realizing in the attitude, “Tam of the form of infinite existence, pure sentience, and unsurpassed bliss” one remains of the form of bliss alone, simultaneously with such realization there is the state that is known as exquisite happiness.” [The answer to the query, ‘ What is Misery ?” is the exact opposite of this state.] (15).</p>
+<p>THE REAL FORM OF SVARGA AND NARAKA—</p>
+<p>(HEAVEN AND HELL)</p>
+<p>(Query): “ What is Svarga (heaven) ?”” (Answer) ‘Companionship with the good is Svarga, (the celestial state)’ (Query): “ What is Naraka, (hell) ?” (Answer): “Companionship with people that are enamoured of the illusory pleasures of worldly existence is Naraka (hell), (as it contributes to the attainment of the torments of hell).” (16, 17). Tue REAL ForM OF BONDAGE AND LIBERATION</p>
+<p>(Query): “ What is Bondage ?’’ (Answer): ‘“‘ The fixed idea rooted in the mind as a result of the apprehension of the concept “I am born” and other like concepts, (which are at the root of all differentiation), and begotten of the (not-easily erasable) impressions, verily nurtured by ignorance prevailing from beginningless time, constitutes bondage. The fixed idea begotten of the false “ Mine-concept ”’, that one’s environment composed of objects of worldly existence, such as, father, mother, brother, wife, children, place of residence, pleasure-garden, corn-fields and the like, is all his own, and (the fixed idea) about the reality of the phenomenal world about him, constitutes bondage. The fixed idea born of conceit relating to one’s being the actual doer (and enjoyer of his own actions) and the like, constitutes bondage. The fixed idea resulting from one’s desire for the accomplishment of the eight kinds of psychic powers, such as attenuation and the like, constitutes bondage. The fixed idea relating to the fulfilment of one’s cherished desires, through the adoration of deities and high-placed human beings, constitutes bondage. The fixed idea relating to the practice of the eight sub-divisions of Yoga, constitutes bondage. The fixed idea relating to the observance of austerities and closely conforming to the rules of conduct prescribed for the several divisions based on birth and the several stages of life, constitutes bondage. The fixed idea relating to the character of (S'astraic and other) injunctions, the sense of security from fear (afforded by them) and the lingering doubt (as to how far they have been conformed to aright), constitutes bondage. The fixed idea relating to the knowledge of the rules relating to the performance of rituals, such as sacrifices, religious vows, penance, and offerings, constitutes bondage. The fixed idea of the form of the mere desire for liberation, constitutes bondage. The very occurrence of a mere fixed idea (in the mind) is a sign of bondage, (as it — would induce worldly-minded-ness). (Query): ‘‘ What is Liberation?” (Answer): “‘ The dissolution, through investigation into the eternal and transient character of things in general, of the bondage of the form of misconception, arising from considering all spheres of action giving rise to pleasure and pain, as one’s own, in this transient worldly existence, is what is known as Liberation. (18-29) THE REAL FORM OF THE GURU TO BE RESORTED</p>
+<p>TO AND THE DISCIPLE</p>
+<p>(Query): ‘Who is (the Guru) worthy of being resorted to?” (Answer): ‘‘ That Guru, who brings about the attainment (by the disciple) of the supreme sentience of the Brahman established in all bodies, is worthy of being resorted to.” (Query) : “ Who is the disciple (of the right type) ?” (Answer) : ‘‘ He, who, by being immersed completely in the sentience of the Brahman, remains as the Brahman alone, when, through his learning, the entire phenomenal world stands completely dissolved,—that is the disciple of the right type, (and not merely the one who is head and heels immersed in realizing the import of the Bible).</p>
+<p>\: (30, 31)</p>
+<p>THe REAL ForM OF THE KNOWER AND THE</p>
+<p>DELUDED FOOL</p>
+<p>(Query): ‘Who is the Vidvas (knower)?” (Answer): ‘“‘ He who realizes the real form of the sentience of the Atman established in the interior of all beings, that is the knower (of the Brahman), (and not the one who has attained mere proficiency in the six Darsfana-s)”. (Query): “ Who is the deluded fool?” (Answer): “ He, in whom is well established the egoistic mis-conception, that he is the performer of all observances and the enjoyer of the fruits thereof, -—that is the deluded fool.” (32, 33)</p>
+<p>Tue REAL Form oF THE Asura (DEMONIACAL</p>
+<p>PROCLIVITY).</p>
+<p>(Query) ‘‘ What is the Asura, (demoniacal proclivity )?” (Answer): “ The austere penance in propitiation of the celestials, Brahman, Visnu, Is’ana, Indra, Varuna and others, prompted by the desire for worldly affluence, wherein (the performer of the penance) causes great distress to the Atman within himself, through fasting, prayer, and offering of oblations to the sacrificial fire and through other austerities involving the outburst of violent passion, hatred, cruelty, pride and other vicious qualities,—that is the Asura, {demoniacal proclivity ”’). , (34)</p>
+<p>THE REAL Form OF TAPAS (PENANCE)</p>
+<p>(Query): ‘‘ What is Tapas (penance)? ” (Answer): ““The parching up of the feeling of uneasiness, which is the seed, out of which springs forth the volition for the gratification of one’s desires of the form of the affluence of Brahman and other gods, by the fire of the direct realization, that the Brahman alone is the real existence, while the phenomenal world is false,— that is known as Tapas (penance) ”’. (35)</p>
+<p>THE REAL ForM OF PARAMA-PADA—(THE</p>
+<p>SUPREME SEAT)</p>
+<p>(Query): ‘‘ What is the Parama-pada, (supreme seat)? ’’ (Answer): ‘‘ The state of (remaining alone as) the Brahman, the eternal and the ever-emancipated, which is infinite existence, pure sentience, and unsurpassed bliss, which by far transcends the chief Prana (vital principle), the organs of perception and action and the ‘inner senses (the mind. of volitions, thought, intellect and individuality), the three Guna-s, (rhythm, mobility and inertia) and the like, (as a result of the negation of the states of ignorance of the character of falsehood, non-sentience and misery),—that is known as the Parama-pada, (the supreme seat).”’ (36)</p>
+<p>THE REAL ForM OF WHAT IS FIT TO BE GRASPED AND WuHatT Is UNWORTHY OF ACCEPTANCE</p>
+<p>(Query): ‘ What is fit to be grasped ?”” (Answer) “The peerless, real form of pure sentience alone, which is devoid of the Upadhi-s (limitations) of space, time, and substance,—that is known as what is fit to be grasped.” (Query): “ What is unworthy of acceptance?” (Answer): “ The mis-conception about the reality of the existence of the phenomenal world, which is within the range of the intellect and the other organs of perception and action and is influenced by Maya (Illusion), which is apart from the real form of the Brahman,—that is what is unworthy of acceptance.” [That is to say, those that are desirous of grasping the Brahman, should give up the pursuit of whatever is apart from the Brahman and is subject to the influence of Maya.] (37-38)</p>
+<p>THe REAL ForM OF THE SAMNYASIN</p>
+<p>(Query): “Who is the Samnyasin, (Ascetic) ?” (Answer): ‘‘ The person, who, of his own choice, wanders freely from place to place, having given up the glamour for all Dharma-s, (courses of conduct, laid down for the various divisions based on birth, and the various stages in life), as being apart from the Atman and become devoid of “ mine-mindedness” (by looking upon all things as his) and “‘I-mindedness,” (by looking upon the body as the Atman) and having sought shelter in the Brahman, as the only desirable residuum left, (after the negation of everything apart from the Brahman) ; (becomes one who has thoroughly discharged all the duties devolving on him as a knower), having arrived at the firm conviction, “I am the Brahman,” as a result of the perfect knowledge dawning on him, out of the realization of the true import of the Maha-vakya-s, (great scriptural texts), “That thou art,” “ All this is verily the Brahman,” ““ There is no diversity herein, even to the least extent,”’ and others; (and becomes completely merged in the Brahman due to the great potency of the perfect knowledge attained by him), through the indivisible, changeless, ecstatic state of trance, known as Nir-vikalpa-samadhi; that person is known as the Samnyasin, (ascetic, who has renounced everything apart from the Brahman). He is the one that is liberated (from delusions of every kind that are apart from the Brahman). He is the one that is adorable (even by knowers of the Brahman). He is the Yogin of the knowledge of the Brahman. He is the Parama-hamsa (with his innermost Atman non-differentiated from the Brahman). He is the Avadhita, (on account of his imperishable nature, on account of his excelling over all others, on Soe —— account of his having broken through the conventional seis: bonds of worldly existence, and on account of his having reached the state implied by the scriptural text, “That thou art,” and others). He is the Brahmana, (the true devotee of the Brahman), thus. (39)</p>
+<p>Tue FRUIT oF THIS VipyYA (UPANISAD) ; He who studies the Nir-alambopanisad, through the grace of his Guru, he becomes (internally) hallowed like fire; he becomes (internally) hallowed like air ; he does not come into existence once again ; he does not come into existence once again; he will not be born again; he will not be born again.—Thus the Upanisad.</p>
+<p>[This Upanisad, which is the Fifty-ninth among the 108 Upanisad-s and forms part of the Sukla-yajur-veda, takes the form of a dialogue between the Sage Yajfia-valkya and his disciple, Paingala, relating to the great secret of Alone-ness. After dealing with super-impositions, their ‘negation and the residual substratum of the peerless Brahman, it ends with an exposition of the ex-</p>
+<p><em>Scan pages 222–236 of the <a href="https://archive.org/details/in.ernet.dli.2015.280011">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-garbhopanisad.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. THE GARBHOPANISAD">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. THE GARBHOPANISAD
+</div>
+</div>
+</a>
+<a href="the-paingalopanisad.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. THE PAINGALOPANISAD">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. THE PAINGALOPANISAD
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

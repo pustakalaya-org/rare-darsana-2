@@ -1,0 +1,645 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-in-ernet-dli-2015-280011-text/the-anna-purnopanisad.html">
+<link rel="prev" href="the-adhyatmopanisad.html">
+<link rel="next" href="the-atmopanisad.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a672fd51ab"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. THE ANNA-PURNOPANISAD - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-the-anna-purnopanisad" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. THE ANNA-PURNOPANISAD
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">English Translation Of The Samanya Vedanta Upnanishads (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-samanya-vedanta-upanisad-s.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SAMANYA VEDANTA UPANISAD-S
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translators-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLATOR’S NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-aksy-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE AKSY-UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-adhyatmopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE ADHYATMOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. THE ANNA-PURNOPANISAD
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-anna-purnopanisad.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. THE ANNA-PURNOPANISAD
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-the-anna-purnopanisad" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 THE ANNA-PURNOPANISAD
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-atmopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE ATMOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-atma-bodhopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE ATMA-BODHOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ekaksaropanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE EKAKSAROPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-kausitaki-brahmanopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE KAUSITAKI-BRAHMANOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-garbhopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE GARBHOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nir-alambopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE NIR-ALAMBOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-paingalopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE PAINGALOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-pranagni-hotropanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE PRANAGNI-HOTROPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mantrikopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE MANTRIKOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mahopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE MAHOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-muktikopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE MUKTIKOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mudgalopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE MUDGALOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-maitrayany-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE MAITRAYANY-UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vajra-sucikopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE VAJRA-SUCIKOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sarirakopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE SARIRAKOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-s-uka-rahasyopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE S'UKA-RAHASYOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sarva-saropanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE SARVA-SAROPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-savitry-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE SAVITRY-UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-subalopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE SUBALOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-suryopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE SURYOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-skandopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. THE SKANDOPANISAD
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-the-anna-purnopanisad" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 THE ANNA-PURNOPANISAD
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-the-anna-purnopanisad">Chapter 3: THE ANNA-PURNOPANISAD<a class="headerlink" href="#chapter-3-the-anna-purnopanisad" title="Permanent link">&para;</a></h1>
+<h2 id="31-the-anna-purnopanisad">3.1 THE ANNA-PURNOPANISAD<a class="headerlink" href="#31-the-anna-purnopanisad" title="Permanent link">&para;</a></h2>
+<p>BRAHMA-VIDYA AND THE MEANS OF</p>
+<p>ACQUIRING IT</p>
+<p>The great Yogin and Sage, Nidagha by name, after prostrating himself before Rbhu, the exalted knower of the Brahman, like a staff (laid) flat on the ground, and again rising up, asked him with eagerness thus: “Pray relate unto me the truth about the Atman. By adopting what mode of prayer, O Brahmana! hast thou attained (the stage) such as this? Pray relate-unto me that great lore, which is capable of bestowing the exalted state of Liberation.” es ee ces)</p>
+<p>THE DAWNING OF THE KNOWLEDGE OF THE</p>
+<p>BRAHMAN THROUGH THE PRACTICE OF THE</p>
+<p>ANNA-PURNA-MANTRA</p>
+<p>“Thou art blessed, O Nidagha! with a significant name, (having burnt away all sin in the diluvian fire of the quest of the Brahman). Listen unto that ancient Mantra, through the knowledge of which alone, thou wouldst become a Jivan-mukta. Standing in the middle of the Srngata, (the Pranava), depending on the Bindu, the Nada, and the Kala, (“ Ai” standing in the middle of the Srngata, conjoint with the Bindu (-), the Nada (~) and the Kala), yeilds the Vag-bhavabija, (“Aim”); the ever-blissful, the propless, (the Viyad-bija and the Agni-bija, “Hr”, with “I”, together with the Bindu (-) and the Nada (~), yield “Hrim”); the far-famed with bright locks of hair, (suggesting ““S” with “Au” and the Visarga, yielding ‘“Sauh’’), the goddess of the Universe (the power presiding over the Bhuvanes'vari-bija, indicated above); the great goddess of wealth, (indicating ‘“‘ S'rim,” the S'ri-bija); the god of Love (indicating “ Klim,” the Kama-bija) ; the Tara (indicating the Pranava, “Om ”); salutation (indicating the form ‘“‘ Namah) ”’; similarly (the words) “ Bhagavati and ‘‘ Anna-ptrna,” (in the vocative case); thereafter (the words) ‘“ my heart’s desire”? and (the words) “give food, Svaha,” (last of all). This is what is known as the essence of all Mantra-s, containing twenty-seven letters and served by hosts of Yogini-s: “ Aim, Hrim, Sauh, Stim, Klim, Om, name bhagavaty anna-ptrne mamabhilasitam annam dehi svaha.” Thus have I been instructed by my father. Following the austerities relating thereto and the line of conduct prescribed for my stage in life, I daily made the practice of the Mantra. When several days passed away, there appeared in front of me the goddess Anna-ptrna, with eyes stretching (as far as the ears) and her lotuslike face beaming with a smile. On seeing her, prostrating like a staff on the floor before her, (I) stood with my hands clasped in worship. On being spoken to by Visalaksi, thus: ‘“‘O child! thou art blessed. Choose thy boon without tarrying long,’ O best among sages! the following reply was made by me: ‘© Parvati! may the truth of the Atman dawn upon my mind!” Whereupon, saying unto me “So be it”, she vanished from view, at that very spot. Then, (through her grace), knowledge originated in me, from seeing the wonders of the world. (3-12) THE REMOVAL OF THE FIveE KinpnS OF DELUSION</p>
+<p>Delusion shows itself to be of five kinds. That alone is related here. The first kind of delusion is, that the Jiva and the Isvara are different (from each other) in form. The responsibility for Karma (action), attributed as really belonging to the Atman, is (delusion) of the second kind. The Jiva, sheathed in the three bodies (gross, subtle and causal), being considered as full of attachment, is (delusion) of the third kind. The liability to change, of the prime cause of the phenomenal world, is the fourth. The reality of the existence of the world, as differentiated from its prime cause, is the fifth (kind of) delusion. The removal of the five kinds of delusion also flashes on the mind, (when practising the Mantra). The delusion relating to the difference (between the Jiva and the Iyvara) is removed by looking at an object and its reflected image, (in a reflecting medium). The delusion relating to the responsibility for Karma (action) will be removed by looking at redness, refracted through a crystal. The delusion relating to (the Jiva’s being full of) attachment is removed by looking at the ether of the pot and the ether of the monastery. The delusion about the world being different from its prime cause, is removed by looking at a rope-snake. The delusion,relating to the liability to change, (of the prime cause of the pheno- .menal world), is removed by looking at an ornament made of gold. From that time onward, (when the goddess vanished from sight,) my mind, of its own accord, has assumed the aspect of the Brahman, O Nidagha! Do thou also attain the knowledge of the truth in this manner.” (Thus quoth Rbhu). (13-16) MEDITATION ON THe REAL ForM OF THE ATMAN - After prostrating himself, Nidagha asked Rbhu eagerly thus: ‘Pray relate unto me, O Lord! who am full of sincerity, the Brahma-vidya, which is excelled by no other (lore).” Pleased with him, Rbhu replied unto him thus: “So be it. I shall relate unto thee the Brahma-vidya. Do thou, O sinless one! become (the Brahman), the great doer (of the aspect of the four-faced Brahman, engaged in the work of creation), the great enjoyer (of the aspect of Visnu, the sovereign-lord engaged in holding sway over all the worlds), and the great renouncer (of the aspect of Rudra, engaged in the act of renouncing all things apart from himself), (but in reality remaining in the form of the Brahman alone, without a counterpart, devoid of doing, enjoying and renouncing). By means of meditating on the real form of the Atman, in this manner, do thou become blissful: ‘‘ Il am the Brahman, which is ever ascendant, which is flawless, the most ancient and the endless in form; verily there is not the comprehension of the slightest part of anything else therein.”—Remain in this attitude alone, having attained the state of non-attachment and with all thy mental functions, faultless and tranquillized, do thou attain Nirvana, (Liberation). Whatever of this (phenomenal world) is seen, know that it is Maya (nonexistent), (and that, which transcends that, is the Brahman). Even as (there is) the city of the Gan- - dharva-s (castle-in-the-air), even as (there is) water in a desert, verily what is not at all perceived by the senses, that alone stands as something (real). O Sage! do thou become full of what lies beyond the mind and the six senses, (the five senses taken individually and in their totality). The indestructible ether of consciousness, which (pervades and hence) characterizes all things, which is indivisible and which is devoid of imperfection, is, like the Universe, a complete whole. Do thou conceive of that, in the attitude—‘‘I am that.”</p>
+<p>(17-22)</p>
+<p>PERCEPTION OF EXISTENCE AS A GENERIC</p>
+<p>FUNCTION (OF THE ATMAN)</p>
+<p>When the mind is dissolved, through the intense conception of its non-existence, then is established its remaining in the generic state of existence alone, by the real form of the Atman, which likewise remains in the generic state of sentience. When (the inner) sentience, bereft of the intelligence-part of its composition, is dissolved in the Atman, then surely there remains the generic state of existence (of the Atman) alone, intensely non-differentiated and pellucid, and almost resembling non-existence. This exalted perception, known as the Turyatita-state, is a common feature of both Jivan-mukti and Videha-mukti. O ‘sinless one! as a result of this (exalted perception), only in the case of the practitioner possessed of the knowledge of the Brahman, both when he has risen out of his trance and when he continues to remain in that state, does a radiant facial expression, very attractive in its simplicity and indicative of bliss, which is yet not bliss, (which alone is the bliss of the Brahman), show itself. This does not, however, apply to the case of a man ignorant of the Brahman. The practitioner in a state of delusion, brought about by the complete cessation of long-past mental functioning {relating to things other than the Brahman), attains the virtuous state of existence in the same manner, only through the exquisitely supreme knowledge (of that Brahman and, simultaneously with the dawning of such knowledge, becomes the Brahman alone). (23-27) SAMADHI, THE MEANS TO ATTAIN THE KNOWLEDGE</p>
+<p>OF THE TRUE EXISTENCE</p>
+<p>(Before this virtuous state of existence is attained by him), there arises in the heart of the practitioner, who looks upon this aggregation of the (three) Guna-s (of Maya, viz., rhythm, mobility and inertia), in the light of the An-atman, (as having an illusory existence, such as of the horn of a hare), a perception of harmony, through the coolness of sentience (of the aspect of the Brahman), (which counteracts the warmth of the embrace, by his mind, of the belief in the existence of things apart from the Atman). This perception of harmony is what is known as Samadhi. That alone is what is known as the confirmed mental meditation of a type devoid of Vasan4, (previous impressions). That alone is the state of remaining as the Brahman alone. Again, that alone is ever the quiescence resulting from the final cessation of all worldly illusions and attachments. (The mind turned inwards), aiming at the highest state, (devoid of impressions), is what is said to be of attenuated impressions. The mind devoid of impressions is (the mind), which, through the absence of impressions (relating to the existence or non-existence of things apart from the Atman), attains the state of actionlessness. The conception of the mind as the active agent, is what is known as the state of palpable (mental) impressions. Hence, one should attenuate mental impressions, which give rise to misery of all kinds. Giving up the misconception resulting from looking upon everything (apart from the Atman) as the Atman, by remaining always with the face turned inwards, everything (other than the Atman) attains the state of ether, (becomes void). Even as folk gathered at a fair, even though they move about (from place to place), are as much as not present, to a knower of the Brahman, because of his non-attachment, even a village is like a wood. He, who has his face turned inwards, while sleeping and waking, looks upon a city, country-side or village, as a forest, during his wanderings and study. When coolness of the interior has been attained (by the knower of the Brahman), the world becomes cool (and is looked upon as the Brahman alone). In the case of those, whose interior is consumed by strong desire, the world is full of a raging forest-fire, (and) is looked upon as the real existence and not the Brahman), What stands in the interior of all living creatures, that alone stands outside (as well). He, who is intent on the Atman inside, performs actions through his organs of action and is not affected by joy and sorrow, he is said to be a man of intense devotion. He, who looks upon all beings as his own self, and other’s wealth as a-clod of earth, out of his inborn nature and not induced by fear, he alone sees. Such a one does not get tainted, whether death comes to him now alone, or at the end of several Kalpa-s (aeons), or not at all, even as gold buried in clay. (28-39)</p>
+<p>ACCOMPLISHMENT OF SAMADHI, THROUGH</p>
+<p>INVESTIGATION</p>
+<p>‘“Whoam I? Howisthis (phenomenal world brought into existence?) What is it? How (did) death and birth (come into being)?” In this manner, do thou make investigation, at least at intervals. By doing so, thou wilt derive the great fruit thereof. When, through investigation by thee, possessed of moral excellence, the real nature of the Atman has been thoroughly understood, (thy) mind, giving up its real form, (made up of volition and the like), attains quiescence, devoid of its feverish functioning. This mind of thine, when freed from its feverish activity, does not plunge into — the affairs of the phenomenal world, O Brahmana ! even as an elephant would not, into the hollow left by the hoofs of a cow; while the niggardly mind, (not broadened through investigation), O Brahmana ! will verily get drowned in such a hollow, just like a mosquito revelling in the stagnant water of the hollow of the hoofs of a cow, wherefrom it had its origin. To what extent, O best of Sages! everything (apart from the Brahman) is renounced (by the mind), of its own accord, to that extent, the transcendent percept (manifest as the supreme sentience), the Para- “matman alone remains. As long as everything (else) is not given up, so long, the Atman is not attained. In the renunciation of all things, (one after another), what yet remains (finally), is said to be the Atman. Hence, for the perception of the Atman, one should renounce all (else). After leaving off everything at a distance, do thou be composed of what remains thereafter. All visible things whatever, which appear to go into the composition of the world, are, after all, only of the nature of the throbbing of pure sentience. There is nothing whatever (other than that pure sentience), which is eternal. That transcendent pure sentience, which is intensely devoted (to the Atman), which is ever contented and which faithfully reflects the truth (of the Brahman), O Brahmana ! that is termed Samadhi, by the wise. That state (of the mind), devoid of agitation, devoid of individuality, which does not indulge in the pairs of opposites, and which is more constant than Mount Meru, is signified by the term Samadhi. That which is confirmed, which is devoid of boons to be sought, which has nothing to be given up and nothing to be grasped, that full tenour of the mind, O Brahmana ! is signified by the term Samadhi. That Turya-vision, which is merely the creation of the manifestation-part of pure sentience got confirmed, is attained by the high-souled, most exalted knowers of the Veda. That (tenour of the mind), not far removed from the Brahman, in point of resemblance, and remaining at the core of all mental functions, when the mind and its individuality have attained their dissolution, forms the distinctive mark of one who is asleep, (as, during sleep, there is complete cessation of all subjective and objective functions). That exquisitely blissful outward manifestation of the Parames’vara, which arises only through the mind, that condition is attained, of its own accord, (by the sage, who holds fast in his course, after cutting off the mind from its functions). Thereafter is accomplished the obliteration of impressions left by the enjoyment of worldly pleasures. Thereafter is the exquisitely clear manifestation of the auspicious (Brahman). Thereafter, in virtue of the similarity obtaining (between the seer and the seen), is the attainment, by the mind, of the consummation of the form of the Atman, which is incapable of being conceived even by the high-souled. When the mind has been confirmed in its consummation (in the Atman), and its functioning externally (in the phenomenal world) has completely abated, the Atman, presiding over the animate and inanimate orders of creation, the resplendent of the resplendent is realized, of its own accord, as the eternal and immutable truth of the Atman. The non-attached mind is non-dynamic. When it is absorbed in contemplation, its dynamic. character is hardly discernible. The mind, attached (to worldly objects of pleasure), finds itself in a state of bondage, even though it may be absorbed in long penance. When completely rid of internal attachment, the Jiva attains the harmonious state (of the Brahman). By merely making a show of doing or not doing a thing, no doer has ever enjoyed the fruit appropriate for such action. [A spurious sage making a pretence of meditation cannot reap the fruit of meditation of the genuine type. Nor would one reap the reward for worldy-mindedness by passing for a man of the world, if he should all the while be meditating on the truth of the Atman. Hence ostentation seldom pays]. (40-57)</p>
+<p>CHAPTER II</p>
+<p>DESCRIPTION OF ATTACHMENT WHICH IS THE</p>
+<p>CAUSE OF BONDAGE</p>
+<p>Nidagha: ‘‘As resembling what, has attachment been described ? What (contributes) to the bondage of embodied beings? What contributes verily to liberation? How is this then remedied ?”’ (Rbhu replied unto him thus:) ‘‘The idea that results from the abandonment entirely of the difference between the body and (the Atman) embodied therein, the faith in the body alone (as the Atman), (is what attachment has been described to resemble). Attachment is described as leading to bondage.” (1, 2)</p>
+<p>Non-ATTACHMENT THE MEANS TO LIBERATION</p>
+<p>(Wherein one assumes the attitude), ‘All this is the Atman; (of this), what shall I seek and what abandon ?”—know. that to be the state of non-attachment, established in the frame of the Jivan-mukta. (The attitude,) “I do not exist, nor aught else, nor this, nor (aught) other than this. I am always the Brahman alone,’—that is said to be non-attachment. That renouncer (of all things around him), who delights not in the actionlessness (of the Parama-hamsa), nor clings. to actions of any kind (prescribed for his stage in life), who is thoroughly equipoised, he is said to be of the non-attached state. That renouncer (of all things around him), who is proficient in the giving up of all daily austerities and their fruits, through his mind alone, and not through his deeds, he is said to be of the non-attached state. (3-6) Tue ATTAINMENT OF DEVOTION TO THE ATMAN THROUGH THE AVOIDANCE OF MENTAL RESOLVE</p>
+<p>The various kinds of actions blooming out of mental resolve, are remedied through abstinence from such resolve, and thereby earn final beatitude (as their fruit). Not attached to actions relating to this world, nor to cares and anxieties, nor to objects of sensual pleasure, nor to actions of the form of proceeding onwards and receding backwards, nor to the computation of time, should the mind seek final repose in sentience alone. Through partaking slightly of the nature of perception, yet devoid of all interest in things mun-_ dane, it establishes itself, steeped in the essence of the Atman. Whether the Jiva is devoted to worldly transactions or not, even while doing or not doing (his daily duties), he has his devotion turned towards his own Atman. (7-10)</p>
+<p>THE STATE OF SLEEPING-WHILE-YET-WAKING Or else, giving up even that element of consciousness, the Jiva stands tranquillized and, with his palpable sentience reduced to quiescence, shines like a gem in the Atman. That state of persons, with the mind obliterated, when the mind is devoid of cognitional powers, that abated comprehension, is what is known as sleeping-while-yet-waking, (as, during that state, the difference between the cognizer and the thing cognized does not flash on the mind). (11, 12)</p>
+<p>JivAN-MUKTI, THE TURIYA-STATE</p>
+<p>This state, O Nidagha, bordering on sleep, attained through the preliminary practice of Yoga, when it gets ripened, is said to be the Turiya, by wise men experienced in the truth. (13)</p>
+<p>VIDEHA-MUKTI, THE TURIYATITA-STATE</p>
+<p>(The Yogin) having established himself in the imperishable state of the Turiya, characterized by the exclusive enjoyment of bliss, (and experienced Jivan-. mukti, which may be described as the state, akin to sleep, of the Turya, through constant meditation on the Brahman, in the attitude, ‘(I am the Brahman”), attains the higher state of bliss, unaffected by desires, (resembling the delight of the four-faced Brahman engaged in the work of creation). In this manner, after attaining the bliss unaffected by desire, as aforesaid, and then the exquisite bliss (characterizing Visnu and Rudra, in their work of sustenance of the world and its destruction at the time of the great deluge, respectively) in stages, thereafter having attained the bliss of reposing on the all-witness, by having community of interest with the Kala, (the Cit, ze., sentience) and thereafter transcending even that, the Yogin, who attains the Turiyatita-state, is known as the (Videha)- mukta, (liberated after disembodiment). With all the bonds resulting from birth and worldly existence sundered (by the knowledge of the non-differentiated Atman, attained through the denial of all forms of non-sentient existence), with all mis-conceptions due to the darkness of ignorance completely eradicated, the high-souled (knower attains) the state of absolute existence, (known as) the Paramatman, which is full of that exquisite essence (of sentience and bliss), (and remains as the Brahman alone), even as a piece of rock-salt, when placed in water, (remains as water alone, being indistinguishably dissolved in it). (14-16) RULE REGARDING TO THE PERCEPTION OF THE [NNERmost ATMAN AS IDENTICAL WITH THE BRAHMAN</p>
+<p>That Truth, lying intermediate between (and hence betokening the identity of) the innermost sentience, (which manifests the presence or absence of the thousands of changes in the outer and inner senses, due to their functioning or non-functioning), on the one hand, and the transcendent Atman, (functioning as the Vis'va, the Viraj, the Otr and so on), which involves the realization of the Atman (as the highest type of existence) and is, therefore, the highest degree of excellence to be attained, on the other hand, that is known as the Brahman. Bondage consists in getting mixed up with (and lost in) the phenomenal world, (as a result of looking upon it as the highest quest to be sought after), while Liberation is said to consist in giving it (the phenomenal world) up, (with the knowledge that it is non-existent). That sound realization (of the form, ‘ I am the innermost Atman, non-differentiated from the Brahman,”) arises out of the harmonious union of the Dravya, (substances, such as a pot, a piece of cloth, etc., denoted by names and forms, and indicated by the term “ Thou”) with the Dars‘ana, (knowledge derived from the innermost sentiences manifesting itself in quest of the visualization of the Brahman and indicated by the term, “‘ That’). Shouldst thou take thy stand on such realization, thy mind shall attain that state of sleep (of the character of Nir-vikalpa-samadhi, changeless trance) characterized by the absence of flashing from within and without. That alone constitutes the attainment of the Turya-state. Do thou fix thy gaze firmly on that. The Atman is neither gross, nor infinitely small, nor directly seen, nor otherwise, neither sentient (like the Vis'va, the Viraj, the Otr, etc.), nor non-sentient (like Maya and her progeny), neither is it purely non-existent, nor is it of the character of existence, nor is it “I”, nor something else, nor is it one alone, nor many. It is peerless and imperishable. [The aforesaid qualities abide in the Non-Atman, which would vanish only through the perception of their falsity, established by the truth of the Atman. That Atman should be meditated upon as alone remaining]. For the reason that this (phenomenal world), which gives full scope to the mind and all the organs of perception and action (to function in myriads of ways) is the non-Atman brought within the range ee ree ee of perception, that should be discarded by thee. (17-21)</p>
+<p>DESCRIPTION OF LIBERATION</p>
+<p>(That transcendent Brahman), wherefrom emanates the exquisite bliss, (which lies within the range of that Brahman alone) and which by far excels the bliss (of the innermost Atman non-differentiated from the Brahman, brought about by the harmonious mingling of the percept (the Atman) and the perceiving (mind), that (transcendent Brahman) does not resemble anything at all, (is not possessed of any distinguishing feature and is therefore absolute). Liberation is not (to be had) behind the etherial firmament, nor in the nether world, nor on this earth. The dissolution of the mind, on the eradication of all desires, is known as liberation. Should the thought, “ May there be liberation for me,” spring up inwardly, the mind will be. roused. In the (roused) mind given to furious thinking, the bond relating to objects of worldly existence is fastened tightly. The non-eradication of that (furious thinking), verily attains the state of worldly-mindedness, while its complete eradication is what is known as liberation. (22-25)</p>
+<p>Matters RELATING TO A JiVAN-MUKTA</p>
+<p>Where is the scope for bondage or liberation in the Atman, which lies beyond all, which is of all forms, and which is spread over all? (Hence), do thou meditate on the rootless (Atman). He who is devoted to the Atman, who has reached the end of his desire, who is full, who is of pure mind, and has attained that repose (in the Brahman), whereto there is naught superior, (intermediate, inferior or ultra-inferior), does. not stand in need of anything in this world. He, who, devoid of all attachment (to things other than the Atman), lives in (the Brahman) that is absolute existence, holding dominion over all, devoid of misconceptions, and of the character of pure sentience, he is known as a Jivan-mukta. He does not stand in need of any future (Karma), nor depend on his present (Karma). for support, nor remember his past (Karma), but does all things (with a detached frame of mind). He has his mind always disengaged from the Jiva (absorbed. in and solely devoted to appanages, such as wives and children). He conducts himself, as very much devoted to his devotees and behaves very much like a wicked man in the company of the wicked; he is like a child amidst children, like an old man amidst old men, like a man of fortitude amidst men of courage, like a youth amidst those of youthful conduct, and with a mind full of excessive sorrow amidst those overcome with sorrow. (He is a Jivan-mukta), who is possessed of a firm intellect ; whose bliss is in the ascendant ; who is acceptable to all (adapting himself to the idiosyncracies of others) ; who is known for his righteousness ; who has superior wisdom; before whom the sweet (Brahman) has manifested itself; who, on account of his daily practice in the knowledge of the Brahman, has vacated his mind of every thing but the Atman. When, by the strength of practice, the throbbing of the vital airs has been attenuated to the point of extinction, and (the throbbing of) the mind (dependent thereon) meets with repose, there remains the state of Nirvana, (remaining in the state of the Brahman alone without a counterpart, in bodiless aloneness,—Videha-kaivalya, as a result of the dissolution of the vital air and the mind and ail the misconceptions generated by them), wherefrom recede words, which are capable of generating misconceptions alone. By the dissolution of the misconceptions of the Jiva, that state (of Videha-mukti) alone remains. (26-34)</p>
+<p>PERFECT PERCEPTION, THE DEFINITION OF</p>
+<p>KAIVALYA</p>
+<p>Wise men know that as perfect perception, wherein there is the abundance of the conviction, ‘‘ Here, then, is the Paramatman, the Atman that manifests itself without beginning and without end,” [unlike the phenomenal world, which begins with the creation and ends with the Pralaya, (the great deluge), and is therefore the very negation of the Atman]. When there arises the fullness of conviction, that all the phenomenal world is the Atman alone, of such a nature is the perception of the Atman, in its true state, in the three worlds. All is the Atman alone. What are the two seen (during waking and sleeping) ? These two, existence (of the phenomenal world) and non-existence (of the same), (seen respectively during waking and sleeping)—whither are they gone? Whither are the ideas underlying bondage and liberation, (suggested by such existence and non-existence), gone? This, the Brahman alone, blooms forth. All is one transcendent ether; [The Brahman of sentience assumes the same form as ether, both of them having no counterparts]. While so, what is liberation and whose is the bondage? All this is the Brahman, with an aspect increased beyond measure, resting as fully-grown on the vastest scale. Do thou, O Nidagha ! through thy Atman, become that Atman (the Brahman), at a long distance from whom dual existence has completely set. There is not even the slightest difference (in substance) between a piece of wood, stone or cloth, (except in name and form), if closely looked into. (While so), wherefore art thou prone to reflection ? [This delusion relating to existence of things apart from the Atman and their apparent divergence from it, is entirely due to non-reflection. On closer investigation such divergence ceases to exist]. That which is the tranquillized form of things (of the phenomenal world, such as a piece of wood, stone, cloth and the like), as also of the Atman, both at the beginning and at the end, that which is imperishable, do thou become full of that (Brahman), always. The Atman alone throbs through the various Atman-s, (from the Vis'va-vis'va and ending with the A-vikalpanujfiaikarasa), with minds filled with the delusions arising out of the difference between the dual and non-dual existence (of things apart from the Atman) and those relating to the existence or non-existence of dotage, death and the like, even as the ocean throbs with its billows. Which desire for the enjoyment of wordly pleasure is strong enough to affect adversely one, who stands ever embracing, with his inner sense, the pure Atman, which is the hatchet to cut through the sappy Karafija-tree of adversity and is the seat of exquisite bliss ? Enjoyment (of sensual pleasures) and other adversaries, do not cleave through the mind of anyone, even to the slightest extent, should he have made investigation on a large scale (into the truth of the Atman), even as gentle breezes blowing over a mountain cannot cleave through it. “There is diversity in things grasped (by the mind), in various ways ; yet, such diversity is not really — there, even as there is (no diversity) in the waters of various ponds.” —A person filled with this one conviction, who has comprehended aright its correct import, (through the study of the Veda and the grace of the Guru, that there is really no diversity), is said to be liberated (to attain Kaivalya simultaneously with such knowledge)—Thus. (35-44)</p>
+<p>CHAPTER III SEEKING AFTER THE KNOWLEDGE OF THE REAL</p>
+<p>FORM OF VIDEHA-MURKTI</p>
+<p>What is the form assumed by Videha-mukti? Which great sage is possessed of that? By having recourse to which Yoga, did he attain that transcendent state? (1) THE MANNER OF CONTROL TO BE EXERCISED BY</p>
+<p>A JiVAN-MUKTA OVER THE SENSES AND</p>
+<p>THE MIND</p>
+<p>The great sage of the name of Mandavya, abiding on the golden plateau of the auspicious Mount Meru, having received (initiation regarding) the truth from Sage Kaundinya, has become a Jivan-mukta. That most exalted knower of the Brahman, the great sage, having attained the stage of a Jivan-mukta, once upona time, thought of withdrawing his inner senses. Assuming the Padmasana posture, with his eyes half-open and gradually abandoning all contact, external as well as internal, with his uncontaminated mind, he set about thereafter to attain steadiness of mind, (by withdrawing it from its functions). ‘‘ Alas! this fickle mind of mine, though restrained, still makes itself distinctly manifest. From a piece of cloth it moves on to a pot and from a pot toa bounding cart. The mind freely moves among objects of sensual enjoyment, even as a monkey among trees. Along with the mind, there are the five doors, such as the eyes and the like, called the organs of perception. I have had enough to do with them. I helplessly look on what are known as the mind and the senses. Ah me! O ye groups of senses Do ye give up gradually this furore of yours. I am the mighty overlord, the Cid-dtman, (the Atman presiding over the sentient principle), standing as the - All-witness.” (2-8)</p>
+<p>REMAINING IN THE TURYA-STATE</p>
+<p>By that high-souled knower of many things, (Man-_ davya), were thoroughly understood (the secrets relating to) the eye and other (senses along with the mind). (Said he unto himself:) “I am very much depressed (by being engrossed in my relations with the phenomenal world around me). Iam at ease, (my delusion relating to the existence or non-existence of the world having already vanished). Iam luckily relieved of the fever (of anxiety caused by my ignorance). I stand in my Atman alone, in that stage, wherein it is of the form of the Turya, night and day.” The continuous tenour of his vital energy gradually grew calmer and \~ calmer in the interior (of his body), (as he came to. realize, that, apart from the Brahman, the cluster of his inner and outer senses, along with his vital energy, were non-existent), even as a blaze of fire, shooting forth a cluster of tongues of flame, gets becalmed in the burnt fuel (live coals). ‘‘ Very much like the setting (of - aheavenly body) that has had its rise, and the rising (of the same) that has set, balanced in my course and manifesting the essence of stability (by remaining functionless, though possessed of the body and the senses), I stand, having attained the transparency of the Atman. Remaining in a’state of sleep, though awakened, and, in a waking state, though asleep, I stand in the interior of the body, having assumed the Turya-state, in a state of stagnation.’—(So saying, Mandavya remained in that attitude). Having given ‘up all the states (induced in his body and the mind), external as well as internal, the gross and the subtler ones, occasioned by (contact with) the three worlds, and solely brought about by volitions, he, (Mandavya), left off identifying himself with the senses (and the mind), {along with the melodious strains of the harp) and the thread of the long-drawn resonance (Nada), characterizing the end of the Pranava (Om-kara), even as a fowl of the air would, his net (along with its strings). Thereafter, he gave up his body-consciousness, which was distinctly clear and had attained the form of a percept. Then, (Mandavya), the best among the sages, attained the knowledge of a just-born babe, and gave up remaining in the stage of a (mere) reflection of the supreme sentience (of the Brahman), even as air that has (given up) its quality of throbbing. Hence, attaining the state of absolute existence with sentience as a generic feature and assuming the sleeping state, he stood motionless as a mountain. (9-17)</p>
+<p>REMAINING AS THE TURYA-TURYA</p>
+<p>(The sage) in the sleeping state, having got confirmed therein, attained the form of the Turya (of the Turya state) and filled with ordinary bliss, though actually devoid of real bliss, he became turned into existence and non-existence. Then, he became (the Brahman), that lies beyond the range of speech (and thought), which is the Sinya (void) of S’inya-vadin-s (Nihilists), (those that hold that everything becomes ultimately reduced to nothing); which is the Brahman of the knowers of the Brahman ; which is the flawless. worldly wisdom (Vijfiana) alone of the expositors of the Vijfiana-doctrine, (the Bauddha-s) ; which is the Purusa (prime-energy) of those who hold the Samkhya-view; which is the Is'vara-tattva of those who argue in favour of Yoga; which is the Siva of those, who take their stand on the Saivagama-s; which is the Kalatman of those, whose one argument is that the Kalatman alone is the eternal one; that, which is the final conclusion arrived by all the Sastra-s; that which pervades all hearts; that, which is the all and the all-pervading entity ; that, which is the Truth, wherein this (Mandavya) stood; that, which has not been adequately described by word of mouth ; that, which is non-throbbing, (because of the majesticity of its calmness) ; that, which imparts luminosity to all radiant bodies, such as the Sun; that, which could be solely measured by self-realization; that truth, wherein this (Mandavya) stood; that, which is the indivisible one and the diverse many ;. that which is possessed of attachment and devoid of attachment ; that which is all and is not all; that is the truth, wherein this Mandavya stood. The originless,. the immortal, the beginning-less, the very first one, the single, the flawless, the digitful, and the digitless,. wherein the moment he stood, that very moment, (he became) the Is’vara, (attaining) the flawless state, even more than the state of the ethereal firmament—Thus.</p>
+<p>(18-24):</p>
+<p>CHAPTER IV</p>
+<p>THE, JiVAN-MUKTA’S INDIFFERENCE TOWARDS</p>
+<p>THE ACQUISITION OF PsycHIC POWERS</p>
+<p>“Ts traversing the ethereal regions and the like the: characteristic index of the Jivan-mukta?” “If that should be so, O best among sages! none of that type: has, so far, been among that class. By having recourse to the influence of wealth, mystic formulas, (appropriate) actions and (propitious) time, even an ignorant man, devoid of the knowledge of the Atman, though he is not a liberated (Jivan-mukta), verily attains, O: Brahmana! (psychic powers), such as traversing the: ethereal regions and the like. This is verily not the: goal sought to be attained by the knower of the Atman. A knower of the Atman has his aim fixed in the Atman alone. He, who is thoroughly satisfied with the Atman, in the Atman, does not run after A-vidya (ignorance). Wise men know, that whatever phenomena exist in the (phenomenal) world, they are made up of A-vidya. How, then, cana Yogin, who has abandoned (all) ignorance, immerse himself therein (again) ? That deluded fool or man of small intellect, who desires to acquire the clusters of psychic powers, gradually accomplishes his purpose, by having recourse to the kinds of Yoga, which are the means to be employed for the acquisition of such powers. Wealth, mystic formula, appropriate action, propitious time and stratagem, which are well adapted for the bestowal of psychic powers, do not by any means whatever serve as aids to the attainment of the Paramatman. In whom there is the requisite desire (for psychic powers), alas! he succeeds in accomplishing the psychic power (of his choice). No such desire, in whatever direction, is generated in the man devoid of desires, who is full (in the knowledge of the Atman). There will be the attainment of the Atman, O sage! with the cessation of the cluster of all desires. How will that person, whose mind stands dissolved, how will the develop the desire for the clusters of psychic ‘powers? Should the Sun be cool-beamed, should the disc of the Moon be hot-rayed, should the flame of fire project downwards, (even then), the Jivan-mukta is not filled with wonder. While the Supreme Truth is the abode of the Jivan-mukta, no curiosity is roused in him in the cluster of wonderful phenomena, as in the case of the rope-snake.” (1-10) THE DISSOLUTION OF THE MIND OF A JIVAN-MUKTA</p>
+<p>“Those that have known what ought to be known, (by realizing the Brahman), who have quelled their passions, who are possessed of a prodigious intellect, the knots of whose heart, (doubts), have been sundered, are, all of them, not bound by any conventions and remain in the embodied state (of a Jivan-mukta). The mind of him, (that Jivan-mukta), who preserves his fortitude in prosperity as well as adversity, and whom (external phenomena) cannot disturb out of his equanimity, even as puffs of breath cannot, a huge mountain, they (wise men) know that (mind) as practically dead. They (wise men) know that the mind of that (Jivan-mukta) is destroyed, whom neither adversity nor niggardliness, nor zeal, nor infatuation, nor dull-wittedness, nor the height of prosperity would drive out of - temper.” ; (11-13)</p>
+<p>DISSOLUTION OF THE MIND, oF Two KINDs:</p>
+<p>WITH AND WITHOUT FORM</p>
+<p>“Dissolution of the mind is of two kinds: that with form (seed), and that without form (the seedless variety). That with form occurs in Jivan-mukti and that without form embraces the state of Videha-mukti. The existence of the mind leads to misery, while the destruction of the mind contributes to happiness. Having caused the existence of the mind to reach the vanishing point through waning, one should bring it to the point of obliteration. Know that mindedness is folly. When this (mindedness) vanishes, O sinless one! that, it is said, is what is known as the dissolution of the mind with form. When conjoined with friendship and other virtuous qualities, that mind of the Jivan-mukta becomes possessed of the best impressions (tendencies), devoid of being born again. This dissolution of the mind of the Jivan-mukta is endowed with form, O Nidagha! while the formless dissolution of the mind occurs in Videha-mukti. [The former is the divisible and the latter the indivisible type of Videha-mukti.] ” ; (14-18)</p>
+<p>THE STATE OF A VIDEHA-MUKTA</p>
+<p>‘In whom, even the distinctive functions associated with the excellent qualities indicative (of a Jivan- — mukta), are found to have met with their dissolution, such a one, of a digitless (indivisible) character, becomes a Videha-mukta. In that flawless and exquisitely sacred state of Videha-mukti, in that form (of the mind) characterized by the cessation of all functioning, which falls within the range of Videha-mukti, and is known as the formless dissolution of the mind, there is nothing whatsoever therein, (of a distinctive or indis-. tinctive character). Neither attributes, nor the absence of attributes, are there therein ; neither worldly excellence, nor the opposite of such excellence, nor worldliness; nor exultation, nor dejection, nor the emotions of joy and jealousy ; neither radiance, nor darkness, to the slightest extent; neither the twilights and the like, nor the nights (long or short); neither existence, nor nonexistence, nor the state (intermediate) between the two. To those that have reached the other boundary, (the vanishing point), of the mind, as well as of the vanity of worldly existence, there is abundant scope for that (state), even as ethereal space (affords) for winds to blow. That (Brahman), wherein all the misery (of worldly existence) meets with its repose, which is of the character of sentience, which reposes in the one sleep, which is the treasure-house of bliss, and which is devoid of mobility and inertia, in that state, the great (Jivan-mukta-s), with their sheaths rendered subtle like ether, (and therefore devoid of functions generated by lust and other vices) and with even the slightest traces of their minds dropped, become the bodiless, (Wedehamukta-s). O Nidagha of mighty intellect! do thou become possessed of the impression-less mind, (by becoming a Jivan-mukta). (Thence), by forcibly absorbing the mind, do thou become possessed of a functionless mind, (leading to Videha-mukti).” (19-25)</p>
+<p>BRAHMA-VIDYA AND ITS FRUITS</p>
+<p>“That (the Brahman), which manifests itself as the innermost radiance, ever shining of its own accord and which renders the phenomenal world intelligible, that alone is the witness of the world, the Atman of all beings, the Hawless in aspect, the main stay of all creatures (animate and inanimate), having palpable knowledge as its characteristic mark, capable of being understood only through its own peculiar lore—(the Brahma-vidya), non-dual in its existence, knowledge and bliss, that Brahman I am.’—Remaining in that attitude, a sage should discharge his duties (and become blessed). That, which, (though itself non-abiding), is the abode of all, the non-dual, transcendent Brahman, the most ancient, which is of the form of existence, sentience and bliss and which is not within the the range of speech and the mind; not there do the bodies of the Sun and the Moon shine; not there do the winds waft; nor all the deities (exert their influence). That radiant God, that is brought into being (through meditation), manifests himself as the exquisitely pure (Atman), devoid of all emotions. When that all-embracing (Brahman) is seen, the knot of the heart, (doubt), is sundered, all doubts vanish and all Karma (past, present and prospective) of the seer perish. There are two Suparna-s (kings of birds) abiding together in this body (of ours) and they are known as the Jiva and the Isa. Of the two, the Jiva enjoys the fruits of all actions, but not so the great Isvara. The great Is'vara manifests itself purely in the form of a witness, not partaking in the enjoyment (of fruits). Any difference manifesting itself between the two is the work of Maya (Illusion) alone. The difference in sentience (between the Jiva and the Isvara) is only apparent, (being outwardly attributed to two different entities), but in reality they do not differ in essence, for the reason that otherwise, sentience will be shorn of its sentient principle. As the oneness of sentience is established, both out of analogical inference, (even as ether is one and indivisible, though differentiated apparently as the ether of the pot, the ether of the pan and so forth) and also out of scriptural testimony, (such as of the Maha-vakya-s, ‘That thou art,’ and others), (a sage) feels neither sorry, nor deluded in arriving at the concept of the oneness of sentience. “ The final resort of the entire universe, the palpable truth and sentience, (the Brahman) I am;”—with this conviction should the sage give up all sorrow. Verily those, from whom all contaminations have vanished, see in their own bodies, the self-luminous form of the Atman, the All-witness, and not those (others) that are enveloped in Maya. (26-36)</p>
+<p>THE MEANS TO BE EMPLOYED FOR THE</p>
+<p>ACQUISITION OF THE BRAHMA-VIDYA</p>
+<p>(Having attained purity of mind, by having recourse to austere action, detached from desire and unconcerned with the fruit) and having realized that (Brahman) alone, the Brahmana of fortitude should desire to attain wisdom (through meditation of the form—“I am the Brahman, the Brahman alone am I,”) and not merely ponder over many words (signifying things apart from the Brahman), as that will be mere logomachy and waste of vocal energy. Having acquired a thorough knowledge of the Brahman (through study, reflection and repeated meditation on the sublime truths of the Upanisad-s), he should cultivate the desire to stand by that, with the detachment of achild. By practising the lore of the Brahman and the detachment of a child, the sage should then become possessed of the Atman (z.e., become a Jivan-mukta ora Videha-mukta.) (37,38)</p>
+<p>TRANQUILLIZING THE MIND BY CONTROLLING</p>
+<p>THE BREATH</p>
+<p>Know that this body made up of the elements is the seed of the creeper of worldly existence, encasing the big sprout of (human) effort, productive of (the fruits of) happiness and misery. Of this body, the mind following in the wake of desire is the seed, having for its sheath, states which are actual or fancied and the actual types of misery, as its caskets. There are two seeds for the tree of the mind, overgrown with the creeper of changing (mental) attributes. One is the throbbing of the vital air. The second is the fixed attitude (of confirmed preconception). When the vital energy moves about, intent on passing through the Nadi-s, then the mind instantly becomes filled with awareness. That is the responsivity to environment roused by the flow of vital energy. The restraining of mental functioning is excellent. The flow of vital energy and the likeis good. F or the attainment of the tranquillity of the mind, Yogin-s have recourse to the control of breath along with Pranadyama-s (rarefaction of the breath), Dhyana-s (concentration) and other ways of procedure devised by their own ingenuity. Know that supreme cause, which bestows tranquillity of the mind as its effect. (Wise men) know that the restraining of the breath (brings about) the remaining at ease of the mind, which is conducive to bliss. (39-45) ‘CONQUEST OF THE MIND THROUGH THE RESTRAINT</p>
+<p>OF PREVIOUS MENTAL IMPRESSIONS</p>
+<p>The perception, through confirmed previous bias, of an object, without resort to any investigation into its antecedents and consequents, is what is known as Vasana (preconceived mental impression). When the conception of what has at all to be abandoned and what has at all to be grasped, is not present and there is the state of remaining unattended with conceptions, then is the mind not born. When the mind does not function owing to the absence of Vasana-s (mental impressions), then arises non-mindedness. When there is no conception conceived of any worldly object whatsoever, then how will the mind be born, when the ether of the heart is void? Assuming a thing to be nonexistent, the conception of its non-existence, (culminating in) the perception of the real existence, that is known as the state of absorption of the mind. That, which, having given up everything within (itself), abides in a cool heart (in a state of unconcern), that mind, even though functioning, is said to be of a non-existent form. They are verily known as Jivan-mukta-s, whose Vasana, resembling a baked seed, is incapable of re-production and is tongueless, (incapable of expressing what lies in the form of an impression). Those who have reached the other boundary of knowledge and whose minds have attained the rhythmic form (of the Brahman), are said to be mindless and to become etherial in form, when their bodies cease to exist (and become Videha-mukta-s). The throbbing of vital breath and Vasana (mental impression), on being given up, as soon as they come to be known, perish root and branch at once, even as a tree (dies), as soon as its roots are cut through. When what was previously seen or not seen of this perception, manifests itself again, that should be wiped out with effort by the knowing man. Its non-wiping off leads to the great cycle of wordly existence, while its complete wiping off alone is what is known as liberation. Do thou become non-frigid and one who has no interest in sensual pleasures, who has given up responsivity to environment. He in whose case there is, in this world, no dependence on the thing perceived and the state of perception, that person is said to be non-responsive and non-frigid, even though he may be engaged in actions of a hundred kinds. By what has yet to be known, the ether of the heart is not affected even to the slightest extent. He, whose responsivity is of this non-frigid character is said to be a Jivan-mukta. When nothing is conceived and in consequence of the absence of Vasana, what — resembles the superior knowledge of the child, the dumb man and the like, is firmly established, then is resorted to the continuous absence of perception, free from frigidity, in consequence of which the wise man is no longer contaminated. Having given up all Vasana-s, as a result of remaining in the state of Nir-vikalpa-samadhi, (misconception-less ecstatic trance), absorbed entirely in the Brahman, having neither beginning nor end, even that state (of absorption in the Brahman) gets dissolved internally. Whether standing, going, touching, or smelling, unsmeared by such actions, non-frigid, with the happiness (derived from such actions) altogether dropped and the responsivity to environment thoroughly given up, blissful, the sage, (by himself) a vast reservoir of virtuous qualities, should, by holding on to this aim, at all hazards, cross over to the other shore of the ocean of the misery (of worldly existence). (Wise men) know that, as the state of existence, wherein, all differences having been given up, there is existence alone, devoid of attachment, one alone in form and prodigious in size. Do thou become intently devoted to this one supreme existence, (the Brahman) alone, giving up-the idea of division, such as, ‘‘(This is) existence (of the form of) duration, (this is) existence (of the form of) parts, (this is) existence (of the form of) substance,” conceiving that (Brahman), which has the generic property of existence, which is one only, and all alone,'as the supreme ruler, that is full, that enjoys exquisite bliss, that fills the points of the compass with its formidable form in a standing posture, that which is at the other extremity of the generic property of existence and is beyond all conceptions [of space and time), the foremost, the beginningless state. There is no seed for that. Therein awareness seeks its repose, shorn of all misconceptions. A human being, that has attained his seat therein, does not remain miserable any more. That is the cause of all beings. There is no cause for that. That is the essence of all essences. Beyond that there is no essence. In that vast expanse of the mirror of sentience all these objects and views (of the phenomenal world) are reflected, even as the trees standing on the edge are reflected in the lake. That is flawless and passionless, that is the truth of the Atman. On the acquisition of the knowledge of that, the mind attains tranquillity. Simultaneously with the vanishing of the delusion relating to the reality of the phenomenal world, having attained its one real form, thou art completely reduced to the state of being relieved from the fear of worldly existence. By adopting the various expedients related by me, for these seeds of misery (to be rendered ineffective), is attained that state (the Brahman). If thou shouldst give up, with strong endeavour and manly effort, all the previously acquired Vasana-s and build for thyself, even for a moment, a resting place in the (Is'vara- or the Saksi-tattva) stage lying on the other extremity of the generic property of existence, which is'incapable of perishing, thou shalt, at that very moment, attain that virtuous state, which will be quite enough for thee. Shouldst thou seek ardently to remain in the form of generic existence, with a little more effort, thou shalt verily attain that state. Shouldst thou, O Nidagha! establish thyself in the eternal principle of sentience, deeply absorbed therein, with a little more effort, thou shalt verily attain the highest state (of the Brahman). Shouldst thou (at the same time) make further effort, O sage! at the complete eradication of Vasana-s, (that veil the innermost Brahman, thou shalt attain, by such practice, the state of the Brahman, devoid of all Vasana-s). (46-78) THE SIMULTANEOUS PRACTICE OF THE KNOWLEDGE OF THE TRUTH, DESTRUCTION OF THE MIND AND THE OBLITERATION OF VASANA-S, AS THE MEANS</p>
+<p>As long as the mind is not dissolved, so long there is no obliteration of Vasana-s. As long as Vasana-s are not obliterated, so long the mind does not get tranquillized. As long as the knowledge of the truth is not attained, so long, how can there be the tranquillity of the mind? As long as there is no tranquillity of the mind, so long there is no knowledge of the truth. As long as there is no obliteration of Vasana-s, so long, how can there be the attainment of the truth? As long as there is no attainment of knowledge, so long there is no obliteration of Vasana-s. Knowledge of the truth, dissolution of the mind and obliteration of Vasand-s, each of them becoming the cause (in its turn) is difficult of accomplishment. Hence, keeping aloof the desire for the enjoyment of pleasure, do thou have recourse to these three.—Obliteration of Vasana-s, aquisition of the knowledge of the Brahman, and dissolution of the mind, O thou of great intellect ! when practised for an equal length of time, over a long period, are, it is considered, bestowers of fruit. Through these three, when thoroughly practised, the knots of the heart, which are hard to break, completely give way, even as the fine threads of the lotus-stalk do, when the stalk is cut through. Knowers of the truth affirm, that restraining the flow of the vital air is similar to the eradication of Vasana-s. By the eradication of Vasana-s the mind attains the state of dissolution, (being deprived of its functioning); likewise by restraining the flow of vital air. Do thou adopt (either course) as thou desirest. The throbbing of the vital air is restrained by the confirmed practice of Pranayama, by adopting the method imparted by the Guru and by making use of the proper posture and diet. By carrying on one’s affairs with a detached frame of mind, by the avoidance of remaining interested in worldly existence, by actually seeing (with one’s own eyes) the decease of the body, Vasana does not grow active. The throbbing of the vital air is verily the throbbing of the mind alone. Great effort should be put forth by the man of intellect for mastery over the throbbing of the vital air. It is not possible to conquer the mind, without recourse to a stratagem by no means despicable. Placing implicit reliance on the pure perception (of the Atman) at first, devoid of passion, get thyself firmly established therein. O high-souled one! holding in thy heart alone (the Brahman), which is devoid of what has to be known, which has nothing superior to it, the foremost, the one, the final resort of perception, which is devoid of defects, do thou stand transported in the attitude, ‘I am that Brahman of the character described above,’”’—discharging thy duty and (thereby) ceasing to be an agent, in fine, possessed of the grace of tranquillity. By him is attained the fruit of his birth, by whomsoever is made the restraint of the mind, even to the slightest extent, through investigation (into the truth of the Atman). (78-92)</p>
+<p>CHAPTER V RuLE RELATING TO THE GIVING UP OF ATTACH-</p>
+<p>MENT FOR THE ATTAINMENT OF JIVAN-MUKTI</p>
+<p>He, whose mind is not intent on investigation (about the existence or non-existence of what is apart from the Atman), whether (he is engaged in) going about or standing still, whether waking or sleeping, (such a person) is said to be (as much as) dead. Whoever is endowed with a clear vision, resulting from sound knowledge, he should be known as well-balanced of himself. He is not afraid (of the consequences of his action) and does not show symptoms of his dependence on others or of his commiserative state at any time. A man of Gnosis, (as he looks upon food and the like, as aspects of the Brahman), digests all kinds of food, whether defiled or unwholesome or vitiated, on account of its being mixed with poison or decomposed (with moisture oozing out) or spoiled, as if it were savoury food, (as, in his eyes, all difference between the eater and the eaten food vanishes). (Wise men) know the giving up of all attachment as liberation. Through the giving up of attachment is attained immunity from re-birth. Hence, O sinless one! do thou give up attachment to conceptions, (such as of. food and the like, which are really unsubstantial) and become a Jivan-mukta. That is impure Vasana@ (noxious bias, latent in the form of an impression), which generates the emotions of joy and intolerance (respectively), according as the object sought becomes accomplished or frustrated ; it is this (bias) that is termed attachment. That (predisposition of the mind) which causes immunity from rebirth for the bodies of Jivan-mukta-s and secures emancipation from joy and sorrow, is Vasana of the wholesome kind. (By assuming the attitude of a Jivan-mukta), avoiding the meek submission to desires (of all kinds relating to things apart from the Brahman), O Nidagha! do thou get into the state of Non-attachment. (Thereby) thou wilt not get depressed at heart from adversity, nor overjoyed from prosperity. Avoiding the meek subjection to desires (of all kinds relating to things apart from the Brahman), O Nidagha! do thou get into the state of non-attachment, (by adopting the ways of a Jivan-mukta). “I am the Brahman, which is unconditioned by the limitations of space, time and the like, whose either extremeties (viz., the truth of whose existence and the falsity of the existence of things apart from the Atman) have not been seen by many, which is the pure, the imperishable, the tranquillized and the one absolute sentience. I am nothing else.” —With this conviction (borne out by superior wisdom), assuming silence, do thou become the enjoyer of the bliss of remaining as the Atman alone, in the attitude, “I am the Purusa, that is released and non-released from the delusion of the. body, that is really one in form and is the perfectly quiescent Atman. The mind (of volitions) does not exist, nor does ignorance, nor the Jiva. The one Brahman alone, the beginningless and the endless, very much like the ocean, fully blooms forth. (1-10) ‘RULE RELATING TO THE DIRECT VISION OF THE</p>
+<p>ATMAN FOR THE COMPLETE DISSOLUTION OF</p>
+<p>THE MIND AND THE LIKE</p>
+<p>So long as there is the misconception, ‘‘I am this (body), in this visible body, so long as there is (the misconception of its) being the Atman, so long as there chiang, one scam is the attitude, ‘‘ This is mine,” (relating to it), so long, will the delusion of the mind and the like persist. For him, who offers all the three worlds, as the straw of sacrificial offering, in the sacrificial fire of sentience, facing inwards, O sage! delusions, such as the mind and the like, recede inwards. “I am the Atman of consciousness. I am the impartible Brahman, devoid of the relation of the Para and the Apara (as generic and specific: properties) ’—(thinking of the Atman alone in this attitude), do thou remember thine own abundant form. Do not, by any means, be conditioned by thy memory. (11-13) OBLITERATION OF ALL VASANA-S, THROUGH THE KNOWLEDGE OF THE BRAHMAN AND THE ATMAN</p>
+<p>The dangerous demon of greed, which grasps the entire universe in its clutches, meets with destruction, through the muttering of the hymns of the Upanisad-s relating to the Brahman, (which enkindles the knowledge of the innermost Atman non-differentiated from the Brahman, eclipsing all states apart from itself), sanctified by internal meditation, even as clouds are caused to waste away during autumn. (Wise men) know that as the state of Kaivalya (aloneness), wherein there is the assumption (by the Jiva) of the form of generic existence, (as a consequence of the negation of things apart from the Atman), after coming to realize the excellence of giving up all Vdsana-s. Wherein Vdsana remains even in a potential form, that state of sleep does not contribute to success (in the attainment of the perfect knowledge of the Brahman and the Atman), Wherein Vasana becomes seedless (z. ¢., incapable of reproducing itself in a kinetic state), that sleeep of the Turya is said to bestow success, (in the aforesaid direction). Even the little that remains, (either in an active or a dorment state), of Vasana-s, proves troublesome, as is the case with fire, obligations, disease and enemies, as also with attachment. He, who has entirely burnt up the seeds of his Vasana-s and has assumed the state of generic existence, whether he is in the embodied or the disembodied state (of liberation), does not anymore experience sorrow. The conviction (of the form), ‘“‘ Not this the Brahman,” is coextensive with Avidya (Ignorance). The conviction (of the form), ‘‘ This is the Brahman,” this alone brings about the destruction of the other (ignorance). ‘‘ Sentience is the Brahman. The world is the Brahman. The several orders of (created) beings constitute the Brahman. I am the Brahman. The energy of sentience is the Brahman. The friend and relation of sentience is the Brahman. All is the Brahman’’—The Jiva verily becomes the Brahman, when there is only this (the aforesaid) conception, (deep-rooted in the Jiva). Sentience, when it rests (on the form of all beings) everywhere and is thoroughly quiescent, (that alone) is realized as the Brahman. When the mind, which is the seat of sentience of the organs (of perception and action), roaming about unbridled along diverse pathways, attracted by vulgar pleasures, takes its rest elsewhere (in the innermost Atman non-differentiated from the Brahman, contrariwise), the uncontaminated perception that arises, that all-pervading sentience, ‘“ the Brahman am [”—(that attitude is even now experienced by high-souled knowers of the Brahman). Do thou seek asylum with the Atman of sentience, wherein all volitions have attained their quietus, which is devoid of all curiosity, and which has given the go-by to all ardent desires, (with the knowledge that the Atman alone remains). In this manner (by seeking the Atman of consciousness, with the full conviction that the Atman alone remains), men of full intellect, who are possessed of fortitude, who are equipoised, and whose minds are devoid of passion, neither take delight in, nor censure anything. To them lifeand death are alike. (14-24) RuLE RELATING TO SAHAJA-PRANAYAMA, FOR THE ERADICATION OF THE DELUSION RELATING TO THE</p>
+<p>EXISTENCE OR OTHERWISE OF THE AN-ATMAN</p>
+<p>This Prana, O Brahmana! is vital air endowed with the power of moving about. In the body, including its interior and exterior, this Prana is established with the upward movement. The Apana also, O Brahmana! is air endowed with the power of moving always. In the body, including its interior and exterior, this Apana is established with the downward (movement). Pranayama of a superior type is taking place both during the waking and sleeping states. This feature is, to that extent, for the good of the wiseman. Do thou listen (to what I say). The contact with the organs of the body, of the Prana (vital air) occupying the exterior of the body to the extent of twelvedigit-lengths (from the nasal chamber), is what is known as the Puraka (in-filling breath), (from the exterior). [Remaining for a moment without the movement of the Apana (vital air), is what is known as the external Kumbhaka, (stabilization of breath). The movement of the Apana thereafter, is what is known as the Recaka (external expiration from the interior). In the same manner, the internal varieties of Piraka, Kumbhaka and Recaka are dealt with in the Upanisad-s bearing on the exposition of Yoga.] The Apana (vital air) is the Moon, O wise one! and fills the body (with nectar). The Prana vital air is the Sun or fire, which cooks from inside this body. Do thou seek asylum with the Atman of sentience, which is in close proximity to the dissolution of the Prana, which reaches the extremity, wherein the Apana has its origin and which is (the result of) the union of the Apana and the Prana. Wherein (in the interior of the heart) the Apana has set and wherefrom the Prana has not risen even for a moment, (the interval between which) is devoid of the blot made up of the sixteen parts, (commencing from the Prana and ending with Naman), do thou seek asylum with that eternal verity of sentience (and meditate on that verity). Wherein (at the tip of the nose) the Apana has not set and the Prana has set, that eternal verity of sentience, which has its seat at the turning point at the tip of the nose, (where the in-filling and the out-going breaths meet), do thou seek asylum therewith. [Should the Yogin meditate on the eternal verity of sentience at the meeting place of the in-filling and the out-going breaths, in the heart, at the tip of the nose and outside, he would, at no distance of time, lose all sense of difference between the interior and the exterior of the nose and remain as the supreme sentience alone, without a counterpart.] (25-32)</p>
+<p>THe ATTAINMENT OF THE KNOWLEDGE OF THE</p>
+<p>BRAHMAN, THROUGH THE GIVING UP OF ALL</p>
+<p>ForMS OF MENTAL RESPONSIVITY</p>
+<p>All the three worlds are but reflections. They are neither existent, nor non-existent. The giving up, on this basis, of responsivity to things apart from the Atman, wise men know as perfect knowledge. What is but a reflection, O Brahmana! is distorted by the mirror of the mind. Therefore, giving up even that (mind), O best among sages! do thou become completely rid of mis-conceptions. Having become what thou wilt become, by exorcising the mind-demon, which strikes terror (into our hearts), which is inauspicious and robs (us) entirely of the treasure of (our) courage, do thou get confirmed in that state. That sentience which does not occur anywhere else, (other than in the Atman), which is devoid of what is generic and what is specific and which surely exists at present, that ether of sentience alone will remain, even unto the end of creation. In the case of satisfaction arising simultaneously with the fulfilment of the desire (for a thing), the desire alone is the cause. Satisfaction verily lasts only till dissatisfaction is reached. Hence, do thou give up hankering after (a thing). Through thy living in a state of non-attachment, let coveting after mundane pleasures, which are apart from the Brahman, be turned to contentment. Let thy imagination cease to hold sway and thy mind attain the state of non-mindedness. (By doing so), thou wilt not get perturbed at all as before, even as ether (would remain unruffled), even through the operation of hundreds of disturbing factors, so long as thou performest thy actions with thy inner senses devoid of Vasana-s (latent desires). Through the closing and the opening of the eyes of the mind, are brought about the dissolution and the coming into existence of worldly existence. Do thou, therefore, cause thy mind to be deprived of its power of winking its eyes, by preventing (the recurrence of) Vasana-s and (the throbbing of) the Prana (vital air). Through the closing and the opening of the eyes of the Prana (vital air), are brought about the dissolution and the coming into existence of worldly existence. Do thou cause it (the Prana) to be deprived of its power of winking its eyes, through proper practice and procedure, (leading to its dissolution in the Susumna-nadi). Through the closing and opening of the eyes of passionate longing are brought about the dissolution and the coming into existence of all action. Do thou cause the dissolution of such longing, by having recourse to a conjoint application of the import of the Sfastra-s and the precepts of the Guru. With the cessation of responsivity to environment, the mind attains the state of abstinence from functioning. By restraining the flow of vital air (to the point of its ceasing to throb), (equally with the non-functioning mind, is reached) that exquisite state (of the Brahman). Cast thy eyes on that state of bliss of having attained the highest end of existence (the Brahman), which results from the union of the seen (the Brahman) and the seeing (the perception thereof), in the belief that the perception revealed is that solitary entity, (the Brahman), occupying the innermost extremity (of the self) and with the conviction that it is the Brahman alone. Wherein the mind is not activated, that is verily unalloyed bliss, incapable of decrease or increase, which does not rise up, nor is allayed. The mind of the knower of the Brahman is not the mind that is ordinarily called the mind. It is, on the other hand, the eternal verity of sentience. That alone thereafter becomes (what is known as) the Tury@tita, in the Turya-state. Having renounced completely all thy free volitions, thoroughly equipoised, with thy mind laid at rest and ever reflecting (on the Brahman), thyself liberated through the Yoga of renunciation, do though become possessed of the knowledge (of the Brahman and thereby become a Jivan-mukta or a Videha-mukta.) When all misconceptions are laid at rest, wise men know that state, wherein all palpable Vasana-s stand abated, which has the aspect of conceptionlessness, as the Transcendent Brahman. (33-48) ATTAINMENT OF THE SUPREME SEAT THROUGH</p>
+<p>SAMKHYA AND YOGA</p>
+<p>Those who have their awakening (in the Brahman) always through Samkhya, by bringing their correct knowledge to bear on it and by exclusive absorption therein, are the great Sdmkhya-yogin-s, (Jfiana-yogin-s). Those who attain the non-ailing state (of the Brahman), which has neither beginning nor end, through tranquillizing the (flow of) Prana’and other vital airs, by having recourse to artifices, (such as Yama and other subdivisions of Yoga, leading to their final dissolution in the Susumna-nadi and the dissolution of the mind, ever addicted to the eclipsing of things apart from the Atman, either with form or without form or through synthetical reasoning based on the negation of the vital airs and the mind, which are but transitory, leading to the accomplished fact of the Brahman alone persisting for ever), are known as the Yoga-yogin-s. That quiescent and unaffected state (of the Brahman) is capable of being attained (equally) by all, (whether they are Samkhya-s or Yogin-s). Control of the Prana (vital air) and the dissolution of the mind are to be practised constantly, as means to the same end. When either of the two is accomplished, both of them are (likewise) attained, they being related to each other. The mind and the vital airs are ever indispensable to all living beings. These two meet with their dissolution in unison, even as the container and what it contains would. By their dissolution they carry out the excellent purpose of what is known as Liberation. Shouldst thou take thy firm stand, after giving up all this with due discrimination, then, with the dissolusion of thy self-consciousness, thou shalt thyself become that exquisite state (of the Brahman). The supreme sentience, (though known by the names of the innermost and the transcendent), is one alone. That is also known as the supreme existence, spotless, equipoised, pure, devoid of the form of self-consciousness, manifest only once, (it being non-recurrent), flawless, ever ascendant, and well-balanced, and is being sung by the names of the Brahman and the Paramatman. . (49-56)</p>
+<p>EXPOSITION BY THE GuRU OF His Own</p>
+<p>REALIZATION</p>
+<p>O Nidagha! firmly convinced that I am the self-same (supreme sentience), (which would not brook any differentiation, such as the innermost or the transcendent, and is generic existence), I have achieved the highest end of existence. I do not at any time think of the past, nor of the future. Relying on the perception of what is taking place at the present time, in the world, I take my stand on the Atman, in the attitude, “This has been attained by me this day. This beautiful thing will be got by me, (in the near future)”. Ido not flatter nor censure (any one). I am nowhere other than the Atman. I do not rejoice at the attainment of prosperity, nor do I feel depressed at the onset of adversity. O Sage! my mind remains, with its fickleness abated, with its grief got rid of and with its desires extinguished and thoroughly tranquillized in consequence. Hence, do I remain immune from disease. O Brahmana! I do not recognize (any difference such as), “ This is my relation, This isa stranger. This is -mine. This is another’s.’”’ I give no scope for contact with others. . : (57-61) DISSOLUTION OF THE MIND, AS THE MEANS TO BE</p>
+<p>EMPLOYED FOR ATTAINING THE STATE OF</p>
+<p>THE BRAHMAN</p>
+<p>By the giving up of Vasana-s alone (is attained) the state devoid of dotage and death. The mind attains knowledge, when it is influenced by Vasana-s (impressions of the environment) ; with the obliteration of Vasana-s, it reaches the quest of all knowledge (the Brahman). When the mind (with all its virtuous and vicious Vasana-s) is given up, all sense of dualism perishes along with it. (With the dissolution of the differentiating mind), there remains (the non-dual Brahman without a counterpart), what is the exquisite quiescence, the one transparent and non-ailing entity, which is the endless, the originless, the indistinct, the dotageless, the tranquillized, the non-swerving, the peerless, which is devoid of beginning and end, the foremost direct perception, the singular entity without either beginning or end, the absolute sentience, which is flawless and fully expanded, which is intensely subtler than ether, that Brahman thou art, there is no doubt about it. Do thou become (that Brahman), which is unconditioned by space, time and the like, which is intensely transparent, which is ever ascendant and expanded, this highest end of existence, the one aim of existence, (the one import of all the S'astra-s bearing on the Brahma-vidya), the flawless sentience alone. Do thou become blissful in the attitude, that everything is the Brahman, which is the all, the one, this quiescence which is devoid of the beginning, the middle and the end, which is the being and the notbeing, and is originless. “I am not bound. I am not liberated. I am the non-ailing Brahman. I am devoid of dual existence, being of the character of absolute existence, sentience and bliss.”—Do thou assume this attitude with effort. Thou wilt then become a Jivan-mukta. Do thou give up the multitudes of phenomenal things by keeping them at a distance, in the belief that they are the body and the like (and not the Atman). Do thou ever become intent on attaining the Atman, with thy inner senses cooled all around. The conceptions, “‘ This is beautiful (enjoyable); this is not,” form the seed of the series of thy misery. When that (seed) is consumed by the fire of looking upon all things as identical, where then is the scope for misery?</p>
+<p>(62-70)</p>
+<p>THE ATTAINMENT OF THE NON-DUAL ATMAN,</p>
+<p>THROUGH KNOWLEDGE OF THE IMPORT OF</p>
+<p>THE SASTRA-S, MEDITATION AND THE LIKE</p>
+<p>One should cultivate his wisdom at first, by constantly holding contact with the Sastra-s and men of moral excellence. O austere one! One should meditate on the upright, truthful and transcendent Brahman, the antidote against worldly existence, the extremely faultless and the eternal, that is devoid of the beginning, the middle, or the end, the non-gross, the non-ethereal, the untouchable, the unseeable, which has neither taste, nor what is called smell, the immeasurable, the incomparable, the Atman that is existence, sentience, and bliss, (or) the endless Brahman that transcends embodiment, for liberation, in the attitude, “Tam that.” (From such meditation) there arises the knowledge leading to the perception of oneness in the Paramatman and the Jivatman and thence, Samadhi {the absorption of the Jivatman in the Paramatman) manifests itself. (The Paramatman) that is eternal, that embraces all, that is verily the Atman, the Kuatastha (that is immovable, unchangeable and perpetually the same), that is devoid of defects and is one only, is split (into parts) out of the delusion caused by Maya and not out of his real form. Hence, there prevails the non-dual existence alone and not the phenomenal world, nor the ever recurring course of worldly existence. Even as ether is known as the ether of the pot or the great expanse of ether, (according as it pervades a pot or the vast expanse of space), even so the Atman is spoken of as of two kinds; as of the character of the Jiva and of the Isvara. When, in the mind of the Yogin, supreme sentience, pervading all directions, at all times, manifests itself directly, then occurs spontaneously (the Brahman). When (the Yogin) sees all things in his Atman alone and his own Atman in all beings, then occurs (the Brahman). When the Yogin, remaining in the state of Samadhi, (ecstatic trance), does not see all beings, then having become one with the Paramatman, (the Yogin) remains all alone (in the state of aloneness). (71-80)</p>
+<p>ATTAINMENT OF LIBERATION THROUGH KNoOW-</p>
+<p>LEDGE OF THE SEVEN STAGES</p>
+<p>The first stage is of the form of putting into practice the injunctions of the Sdstra-s, association with men of moral excellence and detachment. This is said to bestow the tendency to seek after liberation. Investigation is the second (stage). The third is the conception of the whole, along with the auxilliary parts. The fourth is the stage of dissolution, characterized by the dissolution of the Vasana-s. The fifth is the stage of pure perception of the form of bliss, manifesting itself, as though half asleep and half awakened. The Jivan-mukta stands at this stage. The sixth stage is of the form of the absence of perception, with an aspect, replete with palpable bliss and remaining in a state very much akin tosleep. What is the quiescent Turya-state, which is pure liberation, equipoised, transparent and gentle, that will be the seventh stage. That transcendent state of the form of Nirvana, (total emancipation), the Turydtita, that is the exquisitely ripe seventh stage, which is not within the range of experience of Jivan-mukta-s. Of these, the first three stages are well established in the waking state alone. The fourth is said to be the dreaming state, wherein the phenomenal world manifests itself as a dream. The fifth which is of the aspect of palpable bliss is known as sleep. What is imperishable in form, the sixth, is known as the Turya-state. The foremost stage is the seventh, that of the Turyatita-state, which is ungraspable, either by the mind or speech, and is of the character of self-manifest existence. Should mental awareness be not evident on account of its having been withdrawn inwards, through that extremely equipoised state one is surely liberated. There is no q doubt about it. (81-90) H</p>
+<p>ABSENCE OF MISERY FOR THE JiVAN-MUKTA</p>
+<p>The man of fortitude, (the Jivan-mukta), does not grieve, having arrived at the conclusion, “I do not die, nor do I live. I am neither existence, nor am of the character of non-existence. I am not in the least sentience’’. He does not grieve, having assumed the attitude, “I am smearless. I am devoid of dotage, devoid of passion, with my Vasana-s abated. I am limbless. I am verily the ether of sentience”. He does not grieve, possessed of the firm conviction, ‘I am pure, enlightened, and devoid of dotage and death. I am tranquillized. I am the radiance of the tranquillized and equipoised state”. He does not grieve, holding as he does the opinion, “‘ I am that alone, which stands at the tip of a blade of grass, in the ethereal regions, in the Sun, among men, among the Naga-s (of the nether world) and the immortal celestial beings ”’. (91-94) RuLE RELATING TO THE CONCEPTION OF THE ATMAN</p>
+<p>ALONE, AS THE SEQUEL TO THE GIVING UP OF</p>
+<p>THE CONCEPTION OF THE ANATMAN</p>
+<p>Rising up after abandoning investigation into the diverse modes of existence, do thou assume the attitude, “T am the pure Para-brahman, which alone remains”. (He, who thus sees the Atman alone in himself), has his outlook extended beyond what can be portrayed in words and giving up indulgence in sensual pleasures, greed and other states of mind, he delights in the Atman, through his own Atman, unintoxicatéd by the exquisite bliss (enjoyed by him). He, who gives up all action, ever contented and having no (ostensible) support, is not smeared, either with religious merit, or sin, or anything else. Even as a crystal-like mirror does not become tainted from the image reflected i therein, even so, the knower of that (Brahman) does not derive any inward pleasure from the fruit of his. actions. He does not know of any pain or pleasure from the lopping off or the adoration of his body, or when frolicking among crowds of people, even as he would not, were they reflections (on the face of a mirror). He sieve does not indulge in praise, nor is subject to any change, being devoid of what has to be worshipped and the act of worshipping, as he adheres to and at the same time avoids rules relating to religious or moral conduct. Whether he shuffles off his mortal coil, in a place of pilgrimage or in the house of a Candala, (eater of dog’s flesh), at the time of his acquisition of the knowledge (of the Brahman), he becomes liberated with his sheath cast off. The act of making a resolve is verily the cause of bondage. Do thou give up that. From the absence of resolve, there will surely be liberation. Hence do thou have recourse to such practice with intelligence. Also, when confronted with the grasping of anything that is graspable, do thou always exercise due caution, avoiding, bit by bit, all occasion for making a resolve. Do thou not ever become subject to the grasping tendency, nor do thou be the grasper at any time. Giving up all mental processes, do thou become filled with what remains thereafter. Should there be anything to thy taste, thou art bound to it, as long as existence lasts. Should there be nothing for which thou hast cultivated a taste, thou art liberated from that, as long as existence lasts. Hence, out of the multitude of objects, animate and inanimate, beginning with grass and ending with the body, let nothing be to thy taste. (95-106)</p>
+<p>THE TuRiva-STATE</p>
+<p>Giving up the “I-conception” and the “ not-I-conception” in the body and the like and the visual perception of existence and non-existence likewise, that which remains non-attached, equipoised, and transparent, that is known as the Turya. That is known as the Turya-perception, which is transparent, equipoised, and tranquillized and is the state of the Jivan-mukta, which may be characterized as the state of the (on-looking) witness. This is neither the waking state, nor the dreaming state, as, (during that state), there are no resolves formed, nor is this the sleeping state, as, (during that state), all resolves are reduced to a frozen condition. In the case of those that are perfectly tranquillized and are yet wide awake, the world as it is (is the Brahman). Wise men say that the Turya is the state of dissolution, while, in the case of the ignorant, the world assumes the eternal state (of the Brahman). When that part known as the “ I-conception’’, (in the body and the like), is given up and the perception of the identity (of all things with the Brahman) is well established, when the mind is turned into the innermost Atman non-differentiated from the Brahman, (that which manifests itself in the state of Nir-vikalpa-samadhi), wherein the mind-arrow is dissolved and reduced to the state of non-mindedness, then: is attained the Turya-state (by the knower of the _ Brahman). (107-111)</p>
+<p>THE FINAL CONCLUSION ARRIVED AT BY THE</p>
+<p>S'XsTRA-S RELATING TO THE ATMAN</p>
+<p>The negation of everything (apart from the Brahman) is indeed the final conclusion arrived at by (a study of) the S'astra-s bearing on the Atman. There is no (such thing as) ignorance in the world of existence, nor May (lIllusion), its progenitor. This Brahman is quiescent and devoid of fatigue. O sinless one! do thou become the great, silent sage, after sacrificing all things: unto what is known as the Brahman, which is the tranquillized ether of sentience alone, which is transparent and is endowed with all the powers (of eclipsing everything apart from the Brahman). Do thou remain in the state of the Atman alone, with all things annihilated, devoid of mental functions, with thy mind dissolved, and thy mental functions entirely abated, with thy Atman tranquillized,. resembling a dumb, blind and deaf man, with thy face ever turned inwards, intensely pure, and full of the inward perception, through thine own Atman. O Brahmana! sleeping while yet wide awake, do thou perform the actions (prescribed by the Scriptures). Giving up all things inwardly, do thou conduct thyself outwardly in accordance with the situations, as they arise. The existence of the mind is the source of the greatest misery. The giving up of the mind will result. in the highest bliss. Hence, do thou lead the mind unto its dissolution in the ether of sentience, through the absence of perception and having seen whatever is agreeable or not agreeable, the firm posture, as of a. rock, should be assumed by thee. Through one’s own effort in this direction, worldly existence will stand vanquished. (112-118):</p>
+<p>RULE RELATING TO THE TRADITION</p>
+<p>OF THE VEDANTA</p>
+<p>The profound secret of the Vedanta, decreed in ancient times, should not be bestowed on any one, who. has not attained tranquillity, nor on one who has not his own son, nor on any one again, who has not a following (of disciples). He who studies the Anna-ptrnopanisad, with the grace of his Guru, will, after attaining the: state of a Jivan-mukta, himself become the Brahman alone.—Thus the Upanisad. (119, 120):</p>
+<p>[This Upanisad, which is the Seventy-sixth among the 108 Upanisad-s and forms part of the Atharva-veda, after dealing with the nature and extent of things apart from the Atman, ends with an exposition of the state of remaining as the Atman alone.]</p>
+<p>THe THREE-FOLD CHARACTER OF THE PURUSA</p>
+<p>Then, (the seeker, who has qualified himself in the</p>
+<p><em>Scan pages 64–123 of the <a href="https://archive.org/details/in.ernet.dli.2015.280011">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-adhyatmopanisad.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. THE ADHYATMOPANISAD">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. THE ADHYATMOPANISAD
+</div>
+</div>
+</a>
+<a href="the-atmopanisad.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. THE ATMOPANISAD">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. THE ATMOPANISAD
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
