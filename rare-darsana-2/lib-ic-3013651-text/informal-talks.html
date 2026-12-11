@@ -1,0 +1,686 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-3013651-text/informal-talks.html">
+<link rel="prev" href="replies-to-class-questions.html">
+<link rel="next" href="reincarnation-and-family-ties.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a672fd51ab"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. INFORMAL TALKS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71-informal-talks" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. INFORMAL TALKS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">An Woods of God-Realization (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-woods-of-god-realization.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE WOODS OF GOD-REALIZATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-third-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE THIRD EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-i-idealism-and-realism-reconciled.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE I. IDEALISM AND REALISM RECONCILED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="maya-or-the-when-and-the-why-of-the-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MAYA OR THE WHEN AND THE WHY OF THE WORLD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hypnotism-and-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. HYPNOTISM AND THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="man-the-master-of-his-own-destiny.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. MAN, THE MASTER OF HIS OWN DESTINY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="after-death-or-all-religions-reconciled.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. AFTER DEATH OR ALL RELIGIONS RECONCILED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="replies-to-class-questions.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. REPLIES TO CLASS QUESTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. INFORMAL TALKS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="informal-talks.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. INFORMAL TALKS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-informal-talks" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 INFORMAL TALKS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="reincarnation-and-family-ties.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. REINCARNATION AND FAMILY TIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-am-all-light.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. I AM ALL LIGHT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="be-not-centre-out.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. BE NOT CENTRE OUT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aids-to-realization-or-pranayama.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. AIDS TO REALIZATION OR PRANAYAMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="soham.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. SOHAM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedanta-and-socialism.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE VEDANTA AND SOCIALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hints-to-realization.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. HINTS TO REALIZATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hints-to-realization-no-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. HINTS TO REALIZATION NO. III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fragments.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. FRAGMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-problem-of-sin.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE PROBLEM OF SIN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-present-needs-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE PRESENT NEEDS OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="national-dharma.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. NATIONAL DHARMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-problem-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE PROBLEM OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-future-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE FUTURE OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ancient-spirituality-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE ANCIENT SPIRITUALITY OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-civilized-worlds-spiritual-debt-to-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE CIVILIZED WORLD’S SPIRITUAL DEBT TO INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-appeal-to-americans-on-behalf-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. AN APPEAL TO AMERICANS ON BEHALF OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="facts-and-figures-about-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+FACTS AND FIGURES ABOUT INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-womanhood.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIAN WOMANHOOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="about-wifehood.html" class="md-nav__link">
+<span class="md-ellipsis">
+ABOUT WIFEHOOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letters.html" class="md-nav__link">
+<span class="md-ellipsis">
+LETTERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedantic-directions.html" class="md-nav__link">
+<span class="md-ellipsis">
+VEDANTIC DIRECTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-sent-by-swami-rama.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES SENT BY SWAMI RAMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="national-anthem.html" class="md-nav__link">
+<span class="md-ellipsis">
+NATIONAL ANTHEM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-informal-talks" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 INFORMAL TALKS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7-informal-talks">Chapter 7: INFORMAL TALKS<a class="headerlink" href="#chapter-7-informal-talks" title="Permanent link">&para;</a></h1>
+<h2 id="71-informal-talks">7.1 INFORMAL TALKS<a class="headerlink" href="#71-informal-talks" title="Permanent link">&para;</a></h2>
+<p>().—Shall we ever have one religion to rule men alike ?</p>
+<p>A.—Yes and no, both. We cannot have in future religions ruling mankind. In future religion will not rule mankind, nor will mankind belong to religion, but religion will belong to man.</p>
+<p>Q.—Will any one religion rule all men alike ?</p>
+<p>A.—No, no religion will rule men.in the future,</p>
+<p>Religions, institutions, laws all belong to man.</p>
+<p>Laws are for me. I was not made for laws and institutions,</p>
+<p>There will be in the future a religion which will serve, not rule, mankind.</p>
+<p>As to that term, ‘once religion,’ Rama says, yes, there will be only ‘one religion’ to serve mankind. And what religion will that be ? Before telling what that religion will be, Rama says that that religion will have no name.</p>
+<p>And what will that be ? Rama says it will be the Vedanta, the religion of Science. The Vedanta is the Universal Religior.</p>
+<p>Again, if by the term Religion you mean dogma, something which is registered, something which is fixed and cannot be moved, if religion is taken in that sense, then wake up. Religion in this sense will not exist in the distant future. Lo, to-day there are people who are studying Science, and opening their eyes to what is going on in the higher spheres of knowledge, Free people of this kind are above all creeds and dogmas. True religion is to free us, not to bind us. The object of religion is to make us govern and rule, not to. make slaves of us.</p>
+<p>Names in religion are working great evilin this world. Take the names Buddhist and Christian ; between their views there is a world of difference.</p>
+<p>Buddhism split India into four sects. China, Buddhists are divided into seven sects,</p>
+<p>A man says he isa Hindu and he will fight with the Christian or Mohammedan, and why ? Simply because he wants to uphold the name Hindu. If you analyze their thoughts, you will find there are thousands of Hindus who in teaching are more Christian than the so-called Christians themselves, and on the other hand, from undue attachment to those who robe themselves with the same name as they have.</p>
+<p>Another word about religion in the future. There will be a religion in the future which will be for every body, when Science or the Literature of the Vedanta permeates and pervades every home and village. The time is not far distant when the Vedanta, the religion of Science, the religion of the Universe, will permeate the whole world. But man must rise above the name Vedanta. He must rise above the name Buddhist, in fact he must rise above any and all names.</p>
+<p>You hold certain views and there comes along another who thinks the only road to heaven is through his Church. Now it is a question between him and his God. What right have you to interfere ? You have no right.</p>
+<p>The recognition of the fact that everybody’s religion is a question between him and his God, is one of the essential teachings.of the Vedanta, vs</p>
+<p>Q.—What becomes of the. souls of men who, take their own life ?</p>
+<p>A.—Rama says every body. takes his own life, Everybedy who dies commits suicide, What becomes of those who die ? Nothing, nothing particular. Similarly nothing particular becomes of those who are known as suicides. You cannot die until your work in this life is done, Y</p>
+<p>().—How is death brought about ?</p>
+<p>A.—Through their desires and through their ignorance people gct themselves entangled in such a way that they wish this body could come to an end. In their heart of hearts, they desire death, and death comes to them, Thatis the law. By their desires they bring about diseases, and by their own previous desires which begin to bear fruit when on the sick-bed they are reduced to such a condition that they earnestly desire death, and death comes, All are suicides,</p>
+<p>().—Is it possible while in the physical body consciously to manifest on the mental plane ? Theosophical teachers have told me ‘no.’</p>
+<p>A.—This question contains many points, but there is no time at present to go into details,</p>
+<p>Well, Theosophists are rightin saying no. The mental and physical planes go hand in hand. Mental investigations should-be carried on through the mind, but on the other band we see that on the physical plane, work is done not only by the mind but also by the body. The mind does a great many things on the physica] plane. Cables, ships, ete, are all manifestations of your mental ideas, but all these material things are brought’ into physical manifestation through the instrumentality of the body. Tools have to be usec to construcl ships, to make cables, etc. Is the mind the. captain or the tools? ‘Lhe mind is also an instrument, not the agent.</p>
+<p>All great ships, great buildings, great works of art, etc., are conceived or planned by the mind and executed by the body.</p>
+<p>In order to realize your unity, you must make use of both. Realizing unity and manifesting on the mental plane are different things, To realize your unity, you must spurn the mental as well as the physical plane, both are worlds.</p>
+<p>Q.—If God is all-powerful, and we are God, why not hear throtigh the eyes, and see through the ears ?</p>
+<p>A.—You say my feet, my nose, my eyes, my arms, etc. If these are yours, then why do you not see through the ears, and hear through the eyes ? If God is one and all powerful, let [lim do as He pleases.</p>
+<p>(od manifests Himself on certain planes through the mind and on other planes through the body ; He is interspersed throughout the Universe. If He were dependent, He would answer the desires and whims of man.</p>
+<p>Because He is not bound by any laws, powers, or whims of men, He does as he pleases,</p>
+<p>-Rama tells you, you are not the thinking, desiring mind. If you were, then, of course you could do as you pleased. If vou were, you might have changed the plan of work of the mind to that of the body and vice versa, but desicing mind you are not, You are the same God as is doing everything in this world.</p>
+<p>Rise above the mind, The mind desires ; these desires, cravings you are nof,</p>
+<p>That which makes the trees grow, that which makes the birds fly, ete, that youare. God is you, you are God God is not an attribute of yours,</p>
+<p>() —It is necessary to study Rings and Rounds ? ©</p>
+<p>A.—So long as you have ignorance in your mind, you will always like to have all kinds of playthings, all kinds of amusements. When you grow up, you wilt give up your.toys, When you get real. knowledge, you will give up the playthings of the material world or of the'astral world. Solong as you have not acquired that. you cannot but amuse yourself with these things.</p>
+<p>Knowledge is the burning up of ignorance.</p>
+<p>Tgnorauce and knowledge are the ascent and descent upon the same ladder. Ignorance is coming down the ladder, wlile knowledge is the going up the ladder, the same thing viewed from different standpoints.</p>
+<p>Science proves that Light and Darkness are not different, but ave one and the same, differing in degree only,</p>
+<p>Sit ina dark room, After a time the pupil of the eye dilutes and you begin to see and what was darkness becomes Light,</p>
+<p>Knowledge and Ignorance are not a pair of opposites. The difference lies in degree, not in kind. So long as you are in ignorance, you are on the lower round of the ladder of knowledg:. While on the lower rounds, you can’t help amusing yourself with Rings and Rounds.and when yon ascend higher and higher, it will be given up.</p>
+<p>Q.—In the “ Voice of Silence,’ it is stated, “ The self of matter and the self of spirit can never meet. One of the twain must disappear. Thereis no place for both.”? Does the Vedanta hold the same view ?</p>
+<p>A.—Self of matter and self of spirit eannct meet, Rama thinks that the self of matter and the self of, spirit must have hud a different meaning from what ia understood. ..</p>
+<p>The Self of matter which ought to disappear before the Self of spirit is realized,is what Rama has been caling the false ego, the false or apparent self as shown in the image reflected in the water, :.</p>
+<p>That must disappear before you.can realize your unity with God, That is true in that sense, Thinking ignorantly must be dispelled. This ignoranée which identifies you with the body, this little “ Responsibie copy-righting Self ’’ is the self of matter and must be first destroyed or dispelled.</p>
+<p>If by the terms ‘Self of matter’ and ‘Self of spirit’ it is understood that matter is here and Spirit is somewhere else, that matter has one self, and spirit has another self, that they are distinct, separate, this is wrong. Matter and spirit have one and the same self.</p>
+<p>Spirit is much misunderstood. It by spirit is meant what philosophers call mind, even then mind and matter have not two distinct selves, one and the same they are, The difference is in degree, not in kind.</p>
+<p>Science has proved that matter and mind are one and the same. Philosophers show that matter and energy are one and the same.</p>
+<p>lt was first poirted out by Leibnitz in Europe, although it was known to India 10,000 years ago that “ Atoms are simply centres of force ’’ This theory has been taken up and proved by Science. Lord Kelvin has shownin one of his great papers by means of muthematical propositions that Matter and Force are the same, How thén can Matter and Spirit be different ? But even if;he meant Matter and Mind, they are one and the same,;</p>
+<p>Go to the mountains. In the Himalayas you see -magnfficent scenery. There is the fragrance of flowers, the singing of birds, the murmur of streams, the sweet sound of the breeze. What are these ? Are they not matter ? But this matter is being transformed into power, into thought and exhilaration, into. God-Consciousness, into music, creating lofty ideas in you. There we see the oatside matter transforming itself into thought. What about your great houses, your ships. your cities and towns, men and women? All these were atone time simply mental thought. The house was built in the mind first, and constructed afterwards.</p>
+<p>In the Ifimalayas, material objects are changed into Mental ‘Lhought,—just as water is turned or condensed into aqueous vapor aqueous vapour into water. What does it prove ? That both are the same. Similarly, if matter were different from mind, then mind would not affect matter and vice versa.</p>
+<p>There is a beautiful poem written in the Persian language, the meaning or substance of which is that “A drop of water in the shape of a tear fell from the clouds. The tear fell, and when asked why this weeping, it replied, “ O, Lam such a tiny, puny, insignificant thing. Iam so small, oh, too small, and the ocean is so big. I weep at my smallness.’’ It was told, “weep not, do not confine yourself to name and form only, but look within you; see what youare. Are you not water ; and what is the ocean ? Is it not water too ? Don’t look upon yourself as being confined in space and time. Look beyond this Space and Time, and see your reality.’’ You become miserable when you confine yourself within time. Lift yourself above all. Not only are matter and spirit the same, but all are the same, True self is beyond all time. The whole world is within you, just as your dreams, though you think yourself to be in the woods or forests, in the mountains, by the rivers, yet they are all within you. If they were outside, then the room would be weighed down, and the bed would be wet with the water yousaw.</p>
+<p>Similarly the Vedanta says, “ AJl the world is within you ; the astral and the psychic worlds are ali within you, and you think that you are inthem, Just as a Jady carrying a mirror op her thumb looks into the mirror and thinks she is in the glass, but itis just the reverse, so, as a matter of fact, the world is in you, and you are not in the world, There are two kinds of talk, talk from the head, and talk from the heart. “alk from the licad can be handled at any time we please. When talk proceeds from the heart, then it becomes different.</p>
+<p>There are many kinds of whistles Some imitate the peacock, others imitate the sound of a cock, others the sound of the pig, etc. Whenever you blow these whistles, you can get the sound of a pig or cock at will, but you cannot make the cock, the real peacock or the real pig do your binding whenever you want them, nor can you make the cock cease his crowing, the pig cease his squeaking when they are not disposed to do so. They cannot be bound by time or place. In the Himalayas, the song flows and is formed into thought and proceeds no one knows where. It is destroyed ? No, Trees will preserve it, rivers will keep it, the earth will hold it ; it will be carried through the atmosphere, will traverse the whole universe until it finds a man {it to receive it. -</p>
+<p>All thought comes direct from God. It does not come from this separate, apparent, responsible, copy-righting Ego, It comes when Lhat Ego is dispelled.:</p>
+<p>According to Rama, every book is an inspired book, God’s book, not only the Bible but Emerson’s books, Darwiu’s books, Shakespeare, all are inspired just as much as the Vedas, because they cannot come out until man's little self is put aside..</p>
+<p>Q.—Can a married man aspire to realization, can he realize his true self ? a</p>
+<p>A,——It can be shown that the .Vcdanta is meant more for married men than for the hermits and Sannyasing, lis meant more for the former than for those who live in the Himalayas.</p>
+<p>Inevery family the husband wants to advance the happiness of the wife, and the wife wants to advance the happiness of the husband, but with their best intentions, what is the result ? They both cause the fall of each other. Who is to blame? Is their interest to blame ? No. Itis their ignorance that is to blame. They know not in what lies the good of each other. This is the cause of troubles and miseries.</p>
+<p>People think that by catering to or pampering the lower sensual propensities of one another, they are advancing the happiness of each other, When they pamper the vanity of one another, they think that is for good. All this idea of good is based upon ignorance. Such ignorance ought to be removed and then every house will be happy one.</p>
+<p>Remember, we cannot change Cod, we cannot alter nature, The Law of Nature, the Law of Providence is that we shall rise to self-consciousness, All the follies of the world, all the worldly wisdom of men in this world, is tending to advance every one on the right road to his Divinity, to realize his unity and oneness with God. At the bayonet’s point every one will have to learn to be a Vedantist,</p>
+<p>The Vedanta need not bring sword and flames to convince you. All laws of nature are, as it were, the soldiers and the Great Army of God, that are pushing you on the onward march tv .-self-realization, You must come then, you cannot do otherwise.</p>
+<p>If you know wherin ‘¢ansists the good of your neighbour, you will be working in accord with the laws of nature. Every houseltdold, every dingy dungeon will be converted to Him (or into Heaven).</p>
+<p>In accordance with the laws of Nature, real good consists in practically realizing your oneness with God. Your one good lies in your becoming free, and you are free only when you realize yourself to be God alone, the Almighty, the All-powerful, the Infinite. The goal of realization is to feel your oneness with God, Your feeling that “I am the son of so and so,’* you must regard that as a dream, a thing of the past, and then Godhead will become clear to you.</p>
+<p>As to how your miseries and anxieties tend in the same direction, suffice it to say that with mathematical certainty it can be brought home to your perception that the plan of nature is that you should lift yourself to that plane of God-consciousness. Suffering consists in your not coming up to that ideal. Come up, rise up to that ideal and there is no sin for you, you are above everything. You are the Perfect, Divine, yourself. Realization cannot be obtained at one jump. Time is necessary. It took millions of years to build this body up to its present stage of evolution,</p>
+<p>In past existence, you were at one time existing as a plant,at another time you were a slave in Africa, at another you belonged to another race and to another country, and so on up to the present time.</p>
+<p>_ To destroy a house takes time, but it does not take so long to destroy a house as to build it. If you have sufficient gunpowder or dynamite or sufficient force, you can destroy ik, But many have not sufficient gunpowder so to speak to blow it up.</p>
+<p>The Vedanta says that if living with your wife and children, you thoroughly master this philosophy, throygh the Intellect, you are converted, you are free, you will no more suffer transmigration. You will not have.to go by the three paths in order to realize the Godhead in this life. In order to have all the pleasures which are promised to those people. after death, those who have an intellectual conviction of the Vedanta must throw it into the language of thought and action. They must live it and feel it.</p>
+<p>They say salvation by acts is prescribed in the Old Testament and ‘salvation by faith in the New Testament, But Ileaven, the true state of bliss, is reached by knowledge.</p>
+<p>Acts alone cannot bring salvation. Faith in Jesus the Christ cannot bring salvation. Salvation is through your own effort, and you have to understand your own sell ; that very moment you are free,</p>
+<p>Knowing is of two kinds, through the Intellect and through the feeling.</p>
+<p>Knowing the true self through feeling is knowledge; salvation is by living faith or living knowledge. This you must have. Run away from it and you are full of despair, You must have it.</p>
+<p>What happens in our ordinary households ? IIusband and wife have to help each other in workuig out his or her salvation, in aequiring the perfect, the real knowledge of self. If they keep doing that, if the wife help the husband in aequiring living faith, living knowledge of self, she is the Christ or saviour of the husband, and vice versa. As it is, the wife becomes the Judas Iscariot of the husband and vice versa,</p>
+<p>It is your own ignorance that is dragging you down, nothing in the family system drags you down. It is the wrong use of those velations that disturbs you. In the home the wife is playing the part of Judas Iscario!. She wishes to make her husband sell his true self for 50 pieces of silver, she sells her true self, her Atma for, a few trinkets, a few objects of vanity to adorn hee drawing room or herself, So dacs. the husband. The wife is to make the husband independent of her and the husband makes the wife independent of him. The husband wants the wife to believe that she belongs to him, and the wife wants the husband to believe that he belongs to her, atid there domes the trouble. She wants to enslave him: and he wants to enslave ner.</p>
+<p>It has been said before that if you tie an ox by'a rope and try to hold it by the rope, you not only hold the ox but the ox also holds you.</p>
+<p>All property, all possessions are bondage,</p>
+<p>According to the Vedantu, every house can be made a paradise, if instead of this property-rating spirit, there is the spirit of giving and not receiving.</p>
+<p>Wife and husband alike should do all in their power to add to the benefit of each other. Demand nothing and expect nothing, then every thing will come to you. You will be filled with Heaven.</p>
+<p>You say “ Give me this article, bring me such and such a thing.’’ It is brought to you. Let it be taken away from you and you suffer from the desire to have that thing. Desire is a disease ; it keeps you in a state of suspense.</p>
+<p>Perhaps happiness came to you afterwards, when the object of your desire had been obtained ; but you had to go through a trying experience of suspense, which after all was brief.</p>
+<p>If you give. without expecting anything, you will find happiness in giving. It lies in the object in which it-is represented. Do not represent your happiness in receiving, but in giving ; giving always brings happiness.’</p>
+<p>. When you ‘give &#36; 350 to your Chureh, that. briegs rolace to your heart. o</p>
+<p>Take the position of giver and you are the personification of happiness.</p>
+<p>The secret of happiness in the household is that both husband and wife should occupy the position of giver and not of the expecter. Then both are happy. Now what should be given ? Knowledge, as far as lies inhis or her power. You are a true husband or wife only when you are doing something which makes the other purer for it. That is the law.</p>
+<p>There was in India a mighty king called He wanted to realize his God-consciousness ; and in order todo that, he thought that he ought to give up his family life. His wife wanted to teach him, but he would not listen to her, for he thought nothing of her,</p>
+<p>He renounced everything, including his kingdom, and his wife became the ruler. He went to the Himalayas, and lived there about a year or so.</p>
+<p>In the meantime the Empress thought of a plan to bring him real happiness. So one day she put on the garb of a Sannyasin, and walked up to the cottage where her husband then was. She found him lost in a state of meditation ; she remained standing beside him and when he came to his senses, he was filled with joy. Thinking her a great Sannyasin, he showered flowers on her,</p>
+<p>She was in a blissful mood. He exclaimed, “I think God has become incarnate in you in order to uplift me.’’ She replied, “ Yes, yes.’”’ He wanted her to teach him and she did so. Shesaid, “O kingif you want to enjoy perfect bliss, you will have to renounce everything.’’ He was surprised, and replied, “I have renounced my empire, my wife my children.’’ She said, “ ‘You have reneunced nothing,’’</p>
+<p>He could not understand, and asked, “Am TI not a man of renunciation, have I not given up my empire, my family ?’’ She answered, “No, no, do you not possess something still?’’? “ Yes,’’ he replied, I “ possess this cottage, this staff and this water vessel.’’ “Then you are not aman of renunciation.’’ she replied, “So long as you possess any thing, you are possessed by that thing. Action and reaction being opposites, you cannot possess anything without its possessing you, “Phe then burnt cottage, threw his staff into the river burnt his” water- vessel, and exclaimed, “ Now am I nota manof renunciation?’ She replied, “ Renunciation cannot come from renouncing these objects.”’? She said, “O king, you have burni the ‘cottage, butdo you not still possess three cubits and a half of clay? It was wrong for you to destroy those things, for you have gained nothing by it. ‘What you possessed then you still possess, namely, that three cubits and‘ a half of clay.”? He began. to think and determined to burn the body. He piled up wood and made a great fire, and was about to jump into‘it but the wife prevented him and exclaimed, “ O king, when your body is burnt, what will be left ?” He replied, “Asheg will be left.’’ ‘ Whose ashes?’’ she asked. He replied, “My ashes.’’ Then she replied. “ You’ must still possess ashes, By burning the body you have not attained. renunciation.’’ He began to think and exclaimed, -*‘ How can I renounce,: what shall I renounce?"’</p>
+<p>She asked, “ Whose body is this?’’ He answered, ‘“ My body.’’ “ Well, renounce it.’”’? “ Whose mind is this?’’? He answered, “My mind.’”’ “ Then renounce ‘it.’ Theking was then made to ask questions. He said, “Who am I then? If I am not the mind, I'am something else, and if I am not the body, I must be something different.’’ He reflected and the conclusion was that the king realized, “I am the God of gods, the Lord of lords, the Infinite Being, the Supreme Excellence.’’ He realized that, and said that this Supreme Excellence cannot be renounced, though other things may ba, They say that charity begins at home. Renunciation ought to begin with things nearest and dearest. It is*that false ego which I must give up; the idea that “ [am doing this,’? “I am the agent,”’ and “Iam the enjoyer,’’ the idea which engenders in me this false personality. Take in these thoughts, even though they are not proved, These thoughts must be done away with, “My wife,’ “ my body,’’ “ my mind.’’ “my children.’’ Unless these ideas are renounced, realization is nol attained.</p>
+<p>Retire into the jungle and still you are not a man of renunciation, because the thought of making this or that belong to you is in your mind. Hermits do not always get rid of this thought ; while kings living in rayal state do get rid of it sometimes.</p>
+<p>The man of renunciation is one who gets rid of this little “ Appropriating Self,’’ this little apparent Self. Can a man who is ever conscious of “ I am doing this,’’ “Tam doing that,”’ “this is mine’’ &amp;., ever be called aman of renunciation? No. When lie once realizes, and practically feels and knows the Truth that “I am the one Infinite, the Verity,’’ that is, the governing power, ruler and owner of the whole world, when he realizes that, then he is the same as the slars, the Sun and the Moon, the air and the water, for-all these are his exponents.</p>
+<p>The story goes that the wife of this king lived o on for sometime, and one time threw off her yogic garb or powers and made the king believe that she was playing false with a former lover of hers and to his knowledge remained in that state for sometime.</p>
+<p>She afterwards came to the king and apologised, and said, “ O king, you will please pardon me, I am wicked, and have been false to you. Forgive me, I pray you.” The king looked at her and said, “O girl, what is the meaning of these excuses and apologies? Your misconduct would have caused me pain, had I believed in this body, had I been prompted by ignorance, had I believed that I am the owner of this body, and that you belong to me, If I were a victim of that desire,a victim of that idea of the copy-righting spirit, if I had been subject to that malady, I would have been annoyed and deeply grieved, but as it is, I see no husband in my body; I do not hold in my hands any rope ; I possess nothing and am possessed by nothing, I find miyself the Infinite. Think, reflect, O girl, you may become pure, but there are other girls in this world who are impure; they are mine also. As the Light of the Universe, I, am the owner of the whole world ; for what shall I chafe, and for what shall I be pleased ?’’</p>
+<p>If a crime is committed by your neighbour, there is no grief, but ifa crime is committed by your wife, oh then you are deeply grieved. This is the result of this self-appropriating copy-righting spirit.</p>
+<p>The queen went back to the kingdom and soon returned to the king and exclaimed, “ O king, you are a veritable God. What difference does it make where you live? Are the' Himalayas more yours than those palaces?’’ The king replied that he was present every where. “ All bodies are mine ’’ said he, “ this body ig not any more mine than other bodies. This body is not present in the eyes of the Jnani ; it is present only in those who do not know the whole truth.’’</p>
+<p>All this world is created by your own thought. This can be proved by mathematical demonstration. It is a bold statement, but it is literally true.</p>
+<p>They took the king to the throne again. Ile was living in the midst of ail the luxury, in the midst of all these uncertainties, pure no dupe of the senses, not led by his senses, He ruled for 25 years. What was he? Ile was neither a king nor monarch but God Himself. This was Renunciation.</p>
+<p>To him the pebbles and stones, tie thorny roses and velvet cushions, and those silk quilts, those princely, royal magnificent houses are the same.</p>
+<p>People say, “Don’t touch this, don’t touch that and in India they say, have no attachment, but at the same time have no hatred or jealousy.”’</p>
+<p>Asceticism in India is simply a ladder which leads to the realization of Truth. True Realization comes when you feel Godhead. Artificial Renunciation will not do. You have seen that through his noble queen, the mighty monarch realized.Godhead within him. That is the way that married people can and should live together and bring about each other’s Realization, and make a Heaven of their home,</p>
+<p><em>Scan pages 170–186 of the <a href="https://www.indianculture.gov.in/rare-books/title=An_Woods_of_God-Realization:_The_Complete_Works.../nid=3013651">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="replies-to-class-questions.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. REPLIES TO CLASS QUESTIONS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. REPLIES TO CLASS QUESTIONS
+</div>
+</div>
+</a>
+<a href="reincarnation-and-family-ties.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. REINCARNATION AND FAMILY TIES">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. REINCARNATION AND FAMILY TIES
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

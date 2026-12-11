@@ -1,0 +1,836 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-3012750-text/additions-and-corrections.html">
+<link rel="prev" href="index-2.html">
+<link rel="next" href="../lib-ic-3013651-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a672fd51ab"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>ADDITIONS AND CORRECTIONS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#additions-and-corrections_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+ADDITIONS AND CORRECTIONS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Indian Wisdom (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-wisdom-or-indian-wisdom.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIAN WISDOM OR INDIAN WISDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. LECTURE IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. LECTURE X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. LECTURE XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. LECTURE XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. LECTURE XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. LECTURE XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. LECTURE XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+ADDITIONS AND CORRECTIONS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="additions-and-corrections.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+ADDITIONS AND CORRECTIONS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#additions-and-corrections_1" class="md-nav__link">
+<span class="md-ellipsis">
+ADDITIONS AND CORRECTIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#additions-and-corrections_1" class="md-nav__link">
+<span class="md-ellipsis">
+ADDITIONS AND CORRECTIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="additions-and-corrections">ADDITIONS AND CORRECTIONS<a class="headerlink" href="#additions-and-corrections" title="Permanent link">&para;</a></h1>
+<h2 id="additions-and-corrections_1">ADDITIONS AND CORRECTIONS<a class="headerlink" href="#additions-and-corrections_1" title="Permanent link">&para;</a></h2>
+<p>ADDITIONS AND CORRECTIONS. Page 4, line 7 infra, in some copies for old child read aged master P. 31, note 1. The Agni-hotra, ‘oblations in fire,’ were performed every morning and evening (see p. 251). Oblations of Soma-juice were especially offered to Indra. P. 144, note 5. Tamasah parastat may be more literally translated</p>
+<p>‘beyond the darkness,’ P. 169, 1. 18, for Aupamanyana read Aupamanyava P. 178. According to Rajendralala Mitra (Notices of MSS. VI. 224)</p>
+<p>there are three abridgments of Panini: 1. the Siddhanta-kaumudi,</p>
+<p>2. the Madhyama-k°, 3. the Laghu-k° P 179, 1. 3 infra, for samahara read samahara P. 184, 1. 4. The intercalary month is sometimes called Purushottama, and is sacred. A work in its praise is Purushottama-mahaimya. P. 185. According to some scholars, Arya-bhatta and Aryabhatiiya should be written with one ¢. Professor H. Kern has just brought out an edition of the Aryabhatiya. There were two writers named</p>
+<p>Arya-bhata. The oldest is placed in the third century.</p>
+<p>194. A work on Hindt medicine, called Bhava-prukasa, has just been published at Calcutta. rd td bg . 244, 1, 11 infra, Hence a Brahman is called tri-karman. . 249, 1. 4, for reputation read life . 276, 1. 3 wnfra. The Tulasi or holy basil is said to be sacred to Vishnu.</p>
+<p>277. The meaning of the passage quoted from Manu VIII. 72 will be clearer by inserting (into the competence of) after examine ace mao as) . 297, l. 10, for later read earlier . 299, |. 10 infra, for Kula read Kula . 313, 1. 13, for Hoty read Kota . 327, 1.1. In some parts of India a saint Dattaitreya is revered as combining the Hindt Triad in himself. A new sect has lately sprung up in Bombay who call themselves Svami-Nardyanas. P. 337, 1. 3. This is an amplification of the story in the Bhagavata-purina, the original of which is given at p. 496. P. 337, 1.1 infra, for Kust read Kust P. 347, note 1. Compare p. 367, note 1. P. 369, I. 14. Campi is a kind of highly artificial composition in alternations of prose and verse (gyadya and padya). P. 376, 1.14, for Sura read Sura</p>
+<p>MONIER WILLIAMS, M.A.,</p>
+<p>Bopen Proressor oF SANSKRIT IN THE UNIVERSITY OF OxFOoRD 1. AN ENGLISH-SANSKRIT DICTIONARY, in one vol. 4to.</p>
+<p>Published under the patronage of the Court of Directors of the East India Company. W.H. Allen &amp; Co., Waterloo Place,</p>
+<p>London. 1851. Price £3 39. 2. A SANSKRIT-ENGLISH DICTIONARY, in one vol. 4to.</p>
+<p>Pubhshed for the University of Oxford by Macmillan &amp; Co.,</p>
+<p>Bedford Street, Covent Garden, London; also W. I. Allen</p>
+<p>&amp; Co., London. 1872. Price £4 144. 6d.</p>
+<p>‘This is a most laboriously and carefully constructed and excellent work, which no student of Sanskrit can do without.’—</p>
+<p>W. D. Whitney, Professor of Sanskrit and Comparative Philology in Yale College (from the Zlarvard College Courant). 3. A PRACTICAL GRAMMAR OF THE SANSKRIT</p>
+<p>LANGUAGE, arranged with reference to the Classical Languages of Europe, for the use of English Students. Third</p>
+<p>Edition. Published for the University of Oxford by Macmillan &amp; Co.; also W. H. Allen &amp; Co,, London. 1864.</p>
+<p>Price 15.</p>
+<p>‘I am accustomed to recommend Williams’s Grammar to any one who takes up the study (of Sanskrit) by himself, without a teacher, because it is more intelligible and easily managed.’—</p>
+<p>W. D. Whitney (from the Harvard College Courant). 4. A SANSKRIT MANUAL, containing the Accidence of Grammar, and Progressive Exercises for Composition, and a</p>
+<p>Vocabulary by A. E. Gough. Second Edition, W. H.</p>
+<p>Allen &amp; Co., London. 1868. Price 7s. 6d. s. SAKUNTALA; a Sanskrit Drama. The Devaniguri Recension of the Text, with Critical Notes and Literal Translations,</p>
+<p>W.H. Allen &amp; Co., London. 1853. Price 218. 2 Wn H. Atrten &amp; Co., Works issued from the India Office, and Sold by</p>
+<p>Wm. H. ALLEN &amp; Oo. Super-royal 4to., 100 Plates and 31 Wood Engravings, pp. 270, price £5 5s.</p>
+<p>TREE AND SERPENT WORSHIP; ILLUSERATIONS OF MYTHOLOGY AND ART IN INDIA</p>
+<p>IN THE FIRST AND FOURTH CENTURIES AFTER CHRIST</p>
+<p>PROM THE SCULPIURES OF THE BUDDHIST TOPES AT SANCHI AND AMRAVATI. Prepared at the India Museum, under the Authority of the Secretary of</p>
+<p>State for India in Council</p>
+<p>Second Edition, Revised, Corrected, and in great part Re-wiitten, by</p>
+<p>JAMES FERGUSSON, Hse, FRS, FRAS</p>
+<p>In One Vol ; Half-bound, Quarto, Fifty-eight Plates. £3 10s.</p>
+<p>ILLUSTRATIONS ANCIENT BULLDINGS IN KASHMIR,</p>
+<p>PREPARRD AT THE INDIA MUSEUM,</p>
+<p>UNDER</p>
+<p>The Authority of the Secretary of State for Indin in Countil. From Photographs, Plans, and Drawings taken by Order of the</p>
+<p>Government of India.</p>
+<p>TIENRY HARDY COLE, Lirur. R.E,</p>
+<p>Superintendent Archeological Survey af India, North-West Provmces The Illustrations in this work have been produced in Carbon from the original negatives, and are therefore permanont.</p>
+<p>PHARMACOP IA OF IN DI A. Wrepared unver the Authority of the Secretary of State for Envia.</p>
+<p>EDWARD JOUN WARING, M.D.</p>
+<p>ASSISTED BY A COMMITTEE APPOINTED FOR THE PURPOSE</p>
+<p>&amp;vo. 6s.</p>
+<p>18, WatERLoo Puace, Patt Mat. 8 Adam W. (late of Calcutta) Theories of History. 8vo. 16s. (See page 26), Advice to Officers in India. By Jorn McCosu, M.D. Post 8vo. 8s. Allen’s Series, 2s. each. 1.—World We Live In. (See page 29). 2.—LHarth’s History. (See page 6). 3.- tie tapl, of India, (See page 8). 4—. sium 1, animation Questions m Physical Geography. 5.—Hall’s Trigonometry. Analytical History of India. From the earlicst times to the Abolition of the East India</p>
+<p>Jompany 1 1858 By Ropers Sewer, Madras Civil Service. Post 8vo. pp 28 &amp; 334. 8s. *,* The olyect of this work 1s to supply the want which has been felt by students for a condensed outline of Indian Tstory which would serve at once to recall the memory and guide the eye, while at the same time it has been attempted to render it interesting to the general reader by preserving a medium between a bure analysis and a complete history. Ancient and Medieval India. 2 vols, Svo 30s (See page 16). Anderson’s (P.) English in Western India. 8vo. Ids. Ansted’s (D. T.) Physical Geography. 5th Edition. With Maps. Crown 8vo 7s. (Sce page 22), Ansted’s (D. T.) World We Live In. Feap 2s. 25th Thousand, with Ulustrations, (See page 20). Ansted’s (D. T.) Earth’s History. Feap 2s. (See page 6) Ansted’s (D. T.) Two Thousand Haamuination Questions in Physical Geography pp 180. Price 2s. Ansted’s (D. T.) Ionian Islands. 8vo. 3, (See page 14.) Ansted’s (D T.) and R. G. Latham’s Channel Islands. 8vo 168 (See page 14). At Home in Paris. By Buaxonarp JERRoLp. 2 Vols Post 8vo. 16s 6 Wn H. Aucen &amp; Co., Doran (Dr. J.) Annals of the English Stage. 2 Vols &amp;vo. 188. Also Cheap Fdition, post 8vo 68 (See p.25.) Drain of Silver to the East, And the Currency of India. By W Nassau Legs. Post 8vo. 83 Drury.—The Useful Plants of India, With Notices of their chief value in Commerce, Medicine, and the Arts By Cotonny Heber Drury. Second Edition, with Additions and Corrections. Royal 8vo. 16s. Earth’s History, Or, First Lessons in Geology For the use of Schools and Students By D T Ansrep 'Thnrd'Thousand. Feap vo. Xs. East India Calculator, By T, Luorston 8vo — London, 1828. Reduced to 10s Edgar’s (J. G.) Modern History. I2mo. 6s. 6d. Edinburgh (The Duke of) Cruise of the “Galatea.” With Illustrations svo 16s (See page 5) Edwards’ (H. 8.) Russians at Home. With Illustrations. Vost 8vo. 6s. (See page 24). Edwards’ (H. 8 ) History of the Opera. 2 Vols, 8vo. 1s. 6d. (See page 10). Elementary Mathematics, A Course of Elementary Mathematics for the use of candidates for admission into eithe: of the Military Colleges, of applicants for appointments in the Home or Indian Civil Services, and of mathematical students generally By Professo. J BR Youre. In one closely-printed volume 8vo, pp. 648, 128,</p>
+<p>“In the work before us he has digested a complete Elementary Course, by aid of his long experience as a teacher and writer, and he hav produced a very useful book. Mr Young has not allowed his own taste to rule the distribution, but has adjusted his parts with the skill of a veteran ?—Athen@um. English Cardinals. Lhe Lives of the Enghsh Cardinals, from Nicholas Breakspeare (Popo Adrien LV.) to Thomas Wolsey, Cardinal Legato, With Hostorical Notices of the Papal Court By FouKestroxe<sup id="fnref:p595-1"><a class="footnote-ref" href="#fn:p595-1">1</a></sup></p>
+<p>18, Warertoo Prace, Patu Mari 7 English Homes in India. By Mrs Keatner, Patt 1.—The Three Loves Part II — The Wrong Turnmg ‘Two vols, Post 8vo 16s. These volumes were written by a lady well known in Indian Society, and form a truthful picture of Indian hie as 1t now 18</p>
+<p>“Two most charming volumes, containing stories of no common attractiveness ”— Homeward Maul.</p>
+<p>“The stones are written with much spirit and force, and abundance of incident sustains the interest throughout ”—Hxamoner. Essays Military and Political, Written in India by the late Sir Henry Montgomery Lawrence, KC B., Clief Commissioner of Oude and Provisional Governor-General m India &amp;vo Ls.</p>
+<p>Contents —Military Defence of our Indian Mmpiro Written in 1844 —The Kmedom of Oude Written im 1845 —Mahrattah History and Empire Written in 1845 —Lord Hardinge’s Indien Administration Woaitten m 147 —The Indian Army. Written m 1855-6 —Army Reforin. Written m 1856. First Age of Christianity and the Church. By John Ignatius Dollinger, D D., Professor of Ecclesiastical Fistory in the University of Mumeh, &amp;c., &amp;e Translated from the German by Henry Nutcombe Oxenham, M A, late Scholar of Bahol College, Oxford. Second edition 8vo. pp 440 Les 6d.</p>
+<p>Coxiuyts.— Book I —Christand the Apostles —Mmustry and Teaching of Chnst.—St Peter and St Paul; St James, St. Jude, St John, and the remaining Apostles</p>
+<p>Book Tf —Doetrinc of the postles — Scripture and Tradition The Timuity, Incarnation, and Redemption.—The Church and the Sacraments. —The last things, and the future, of the Church and the World.</p>
+<p>Book IIT —Constitution, Worship, and Tafe of the Apostolic Church, — Orders and Offices of Ministry and Spiritual Gifts —Ordmances of Discipline and Worship, and Religious Tdeas —Kicclesiastical Institutions and Customs.—Social and Political Relations</p>
+<p>“We are very glad to see the Work of so temperate and largenunded, and patient a theologian in an English dress. Mr Oxenham has performed his part as translator with much skill — Guardian. Forbes (Dr. Duncan) History of Chess. Rvo 7s, 6d (See page 10). 8 Wm. H. Auten anp Co, Franz Schubert. A Musical Biography, from the German of Dr. Henrich Iieisle von Iellborn, By Epwarp WiLbERFoRcE, Esq., Author of “Socal Life m Munich.” Post 8vo 6s. Gazetteers of India. Thornton, 4 vols, 8vo. £2 16s.</p>
+<p>” 8vo. 21s.</p>
+<p>” (N.W P., &amp;c.) 2 vols., 8vo. 25s. Pharach's S India 8vo. With 4to. Atlas. £3 38s. Gazetteer of Southern India. With the Tenassenm Provinces and Smgapore. Compiled from original and authentic sources. Accompanied by an Atlas, including plans of all the prmerpal towns und cantonments. Royal 8vo. with 1to Atlas £3 3s. Gazetteer of the Punjaub, Affghanistan, &amp;c. Gazetteer of the Counties adjacent to India, on the north-west, including Seinde, Affghamstan, Beloochistan, the Puyjaub, and the neighbouring States. By Epwarp THorsron, Lisq. 2 vols. 8vo = £1 5s. Geography of India. Compiising an account of British India, and the various states enclosed and adjoining =F eap. pp 250. 2s. Geological Papers on Western India. Including Cutch, Scinde, and the south-east. coast of Arabia To which 1s added a Summary of the Geology of India generally Edited for the Government by Henry J. Carrer, Assistant Surgeon, Bombay Aimy Royal 8vo. with folio Atlas of maps and plates, half-bound. £2 Xs. German Life and Manners As pcen in Saxony With an account of Town Life—Village Lite—Fashionable Life— Married Life—School and University Life, &amp; — Mlustrated with Songs and Pictures of the Student Customs at the University of Jena By Henry Maynew, 2 vols. Svo, with mumerous illustrations 18s. A Popular Edition of the above. Withallustrations Cr. Syo. 7s. “Full of omginal thought and observation, and may be studied with profit by both German and English—especially by the German.” Atheneum. Glyn’s (A. C.) Civilization in the 5th Century. 2 vols. post 8vo. £1 1s (See page 19) Grady’s (S G.) Mohamedan Law of Inheritance &amp; Contract. 8vo. Il4s.</p>
+<p>18, Watertoo Prace, Panr Mat. 9 Grady’s (S. G.) Institutes of Menu. 8vo 128 (See page 12). Griffith’s Ralph (T. H.) Birth of the War God. 8vo. 5s. (See page 4). Hall's Trigonometry. The Elements of Plane and Spherical Trigonometry With an Appendix, containing the solution of the Problems m Nantical Astronomy. For the use of Schools By the Riv. T G Tart, M.A., Professor of Mathematics in King’s College, London 12mo 2s. Hamilton’s Hedaya. A new edition, with the obsolete passages omitted, and a copious Index added by S.G. Grady vo £1 15s. Handbook of Reference to the Maps of India. Giving the Lat. and Long of places of note 18mo 3s 6d *,* This will be found a valuable Companion to Messrs, Allen &amp; Co.’s</p>
+<p>Maps of India. Harcourt’s (Capt. A. F. P.) Himalayan Districts. Kooloo, Lahoul, and Spita. Post 8vo. 10s. 64d. Hedaya. Translated from the Arabic by Watrer Hamivron A New Edition, with Index by 8. G Gravy 8vo. £1 15s. Henry VIII. Au Historical Sketch as affecting the Reformation in England By Caarves Hastines CotLetre Post 8vo. 68. Hindu Law. By Sir Thomas Strange 2 vols Royal 8vo, 1880. 15s Historical Results Deducible from Recent Discoveries in Affghamistan. By H. T Prinser 8yo Lond 1844 165s. Histories of India. Thornton, 6 vols., 8vo £2 88. (See page 26) Thornton, 1 vol., 8vo. 12s. Trotter, 2 vols., 8vo. 328. (See page 27). Sewell (Analytical) Crown 8vo. 8s. (See page 38). Owen, India on the Eve of the British Conquest. 83. History of Civilization in the Fifth Century. Translated by permission from the French of A. Frederic Ozanam, late Professor of Foreign Literature to the Faculty of Letters at Pans By Asupy C. Gryn, B.A., of the Inner Temple, Barnster-at-Law. 2 vols., post 8vo £1 Is. 10 Wa Il. Armen &amp; Co., History of Chess, From the time of the Early Invention of the Game in India, till the period of its establishment in Western and Central Europe. By Duncan Forpus, LL D. 8vo. 7s. Gd. History of China, From the Earliest Records to a p. 420. By Tuomas Trornron, Hisq., Member of the Royal Asiatic Socicty. 8vo., cloth. 8s. History of the Opera, From Monteverde to Domzctti. By H. Surnertanp Enwarps Second edition. 2 vols, Post 8vo. 10s 6d. History of the Punjaub, And of the Rise, Progress, and Present Condition of the Sikhs, By T. Tuornvon, 2 Vols. Post 8vo. Xs Horses of the Sahara, and the Manners of the Desert. By E. Daumas, General of the Division Commanding at Bordeaux, Senator, &amp;c, &amp;e. With Commentaues by the Minn Abd-el-Kadir (Authorized Edition). vo. 6s.</p>
+<p>“Wo have rarely read a work giving a more picturesque and, at the same time, practical account of the manners and customs of a people, than this book on the Arabs and their horses ”—Hdinburgh Courant. Hough (Lieut.-Col. W.) Precedents in Military Law. 8vo. cloth 25s. Illustrated Horse Doctor. Bemg an Accurato and Detaled Account, accompanied by more than 400 Pictorial Representations, characteristic of the various Diseases to which the Equine Race are subjected, together with the latest Mode of Treatment, and all the re-qusite Presciptions witten m Plan Thel DBy Epwarp Mayuew, M.R.C.V.S. Author of “The UWlusthatiad Horse Management.” 8vo. 18s. 6d.</p>
+<p>Contents.—The Brain and Nervous System.—The Eyes — The Mouth.—The Nostrils —The Throat —The Chest and its contents.—The Stomach, Javer, &amp;c.—Tho Abdomen.—The Urinary Organs —The Skim —Spcecific ])iseases.—Limbs.— The Feet.—Inyuries.— Operations.<sup id="fnref:p599-1"><a class="footnote-ref" href="#fn:p599-1">2</a></sup></p>
+<p>18, Watrrtoo Piacr, Pann Mati, 1 IllustratedJHorse Management. Containing descriptive remarks upon Anatomy, Medicine, Shocing, Teeth," Food, Vices, Stables, likewise a plain account of the situation, nature, and value of the various points; together with comments on grooms, dealers, breeders, breakers, and trainers; also on carnages and harness, Embellished with more than 400 cn;avings from original designs made expressly for ths work. By Mayunw. Svo 18s 6d</p>
+<p>Contents —The body of the horse anatomically considered Puysic.—The mode of administering it, and minor operations Snorine —Its origin, its uses, and its varieties, THe Terri. —Their natural growth, and the abuses to which they are liable.</p>
+<p>Foop —The fittest time for fecding, and the kind of food which the horse naturally consumes. The evils which are occasioned by modern stables The faults inseparable from most present erections which are used as stables. The so-culled “ neapacitatmg vices,” which are the results of injury or of disease. Stables as they should be. Grooms.—Their piejudiccs, thou mjunes, and their duties. Horse Draters — Who they are their mode of dealing: then profits: their morality, and then sccrets Points —Their relative importance, and where to look for their development —Breeping.— Its inconsistencies and its disappointments Brrakina AND Trainine —Their errors and their resulty Carriages —Theiw cost. their make their excellences and their management SappceryY, Harness, AND Sianix Sunprirs —Of what these consist, their application and their preservation.</p>
+<p>“Mr, Mayhew thoroughly comprehends the matter, and all the masters of studs—we may say every owner of a single pony or ass— will derive much profit and an equal amount of pleasure by perusing this volume, for the book 1s not only distingushed by common sense but by 1s power of amusing.” —Acheneum.</p>
+<p>No horseman who can afford to buy it will regret the purchuso of Mr. Mayhew’s Horso Management.” —Spectator. India Directory (The). For the Guidance of Commanders of Steamers and Sailing Vessels. Founded upon the Work of the late Caprain James Horssuren, F.RS.</p>
+<p>Part I.—The East Indies, and Interjacent Ports of Afiica and South America. Revised, Extended, and Illustrated with Charts of Winds, Currents, Passages, Variation, and Tides By Commanper AtrreD Duxpas Tavion, F.R.G.S. £1 18s, 12 Wm 4H. Atren &amp; Co., Indian Administration. By H G Keene Post 8vo. 5s. Indian Army and Civil Service List. Issued m January and July of each year, by permission of the Secretary of State for India m Council. 12mo. 6s. bd. 7s. 6d Indian Code of Civil Procedure. In the Form of Questions and Answers With Explanatory and Iflustrative Nutes By Angxto J. Lewis 12. 64d. Indian Criminal Law and Procedure, By M. Uf. Srariine, Esq, LL.B. 1870 £1 10s (See page 13) Indian Penal Code. In the Form of Questions and Answers. With Explanatory and Illustrative Notes By Anario J Lewis. is. 6d Indian and Military Law. Mahommedan Law of Inhertance, &amp;. A Manual of the</p>
+<p>Mahommedan Law of Inheritance and Contract , comprising the</p>
+<p>Doctrine of the Soonee and Sheca Schools, and based upon the text of Sir H W Macwacuren’s Principles and Precedents, together with the Decisions of the Privy Council and High Courts of the</p>
+<p>Presidencics in India. For the use of Schools and Students By</p>
+<p>Stanpish Grove Grapy, Barnster-at-Law, Reador of Ilindoo,</p>
+<p>Mahommedan, and Indian Law to the Inns of Court. 8vo. 14s. Hedaya, or Guide, a Commentary on the Mussulman Laws, translated by order of the Governor-General and Council of Bengal.</p>
+<p>By Cuarres Hamitton Second Edition, with Preface and Index by Stanpish Grove Grapy. 8vo. £1 15s, Institutes of Menu m English. The Institutes of Hindu</p>
+<p>Law or the Ordinances of Menu, according to Gloss of Collucca</p>
+<p>Comprising the Indian System of Duties, Religious and Civil, verbally translated from the Origmal, with a Preface by Srz WILLIAM</p>
+<p>Jones, and collated with the Sanscrit Text by Gravis CHAMNEY</p>
+<p>Haveuton, M.A, F.RS, Professor of Hindu Literature in the</p>
+<p>East India College New edition, with Preface and Index by</p>
+<p>StanpisH G. Gravy, Barnister-at-Law, and Reader of Hindu,</p>
+<p>Mahommedan, and Indian Law to the Inns of Court 8vo., cloth. 12s,</p>
+<p>18, Warerioo Piracy, Paty Mau. 18 Indian Criminal Law and Procedure (including the Procedure in the High Courts, and that in the Courts not established by Royal</p>
+<p>Charter) , with Forms of Charges, and notes on Evidence, illustrated by a large number of Enghsh cases and cases decided by the High</p>
+<p>Courts in India and an Appendix of selected Acts passed by the</p>
+<p>Legislative Council relating to Crimmal Matters. By M. H. Sran-</p>
+<p>LinG, Hsq, LLB., of the Inner Temple, Barrister-at-Law. Second edition, comprising the Crimmal Procedure Amendment Act ot</p>
+<p>1869. Royal 8vo. 1870. £1 10s.</p>
+<p>In this work the sections of the Penal Code have been arranged in groups, and to each group has been appended a short paragraph contaenng enformation collected from the schedule to the Criminal Procedure Code, as amended by the subsequent Acts, respecting the Courts competent to try offenders, the mode of arrest, and the power to take bail. Forms of charges, and the evidence necessary to support them, will also be found on the proper places. The sectrons of both Codes, relating to punishments, have been collected together, so that the whole law on that subject will be found arranged consecutively in one chapter The book on Procedure contains the Criminal Procedure Code and the High Court Procedure Acts, as well as portions of English statutes m force in India, ulustrated and elucidated by notes com taining the decestons of the High Courts on those sections which have been the subject of yudrcral notice This work 1s thus a complete handbook of lav and procedure, which ws not the case with any of the works published tn either of the Presidencies. Indian Code of Crimmal Procedure Being Act X. of 1872,</p>
+<p>Passed by the Governor-General of India m Council on the 25th of</p>
+<p>April, 1872 8vo. Price 128. Jndian Code of Civil Procedure. In the form of Questions and Answers, with Explanatory and Illustrative Notes. By</p>
+<p>ANGELO J. Lewis, Barrister-at-law. 12mo. 12s 6d. Indian Penal Code. In the Form of Questions and Answers.</p>
+<p>With Explanatory and Illustrative Notes. By Anaxrto J. Lrwss,</p>
+<p>Barrister-at-Law. Post 8vo. 7s. 6d. Hindu Law Pnineipally with reference to such portions of it as concern the Admmustration of Justice m the Courts m India,</p>
+<p>By Six Tuowas STRANGE, late Chief Justice of Madras. 2 vols.</p>
+<p>Royal 8vo , 1830. 15s. Himdu Law Defence of the Daya Bhaga. Notice of the</p>
+<p>Case on Prosoono Coomar Tajore’s Will. Judgment of the Judicial</p>
+<p>Comnuttee of the Privy Conncil Examination of such Judgment</p>
+<p>By Joan Cocuxans, Barrister-at-Law Royal 8vo. 208. Law and Customs of Hindu Castes, within the Dekhan Provinces subject to the Presidency of Bombay, cluefly affecting Civil</p>
+<p>Suits. By Artaur Srezuz. Royal 8vo £1 1s. 14 Wm. HH. Auten &amp; Co.,, Law relating to India, and the East India Company, with</p>
+<p>Notesand Appendix. Fifth Edition, 4to, London, 1855, £3 88. Manual of Mihtary Law. For all ranks of the Army, Militia and Voluuteer Services. By Colonel J K. Prron, Assiat. Adjutant</p>
+<p>General at Head Quarters, &amp; J. F. Conner, Eaq., of the Inner</p>
+<p>Tomple, Barrister-at-Law. Third and Revised Edition. Pocket size. 5s. Precedents in Military Law; including the Practice of Courts-</p>
+<p>Martial ; the Mode of Conducting Trials; the Duties of Officers at</p>
+<p>Miltary Courts of Inquests, Courts of Inquiry, Courts of Requests,</p>
+<p>&amp;e, &amp;e The following are a portion of the Contents -—</p>
+<p>1, Mihtary Law, 2 Martial Law 8 Courts-Martial. 4.</p>
+<p>Courts of Inqury. 5, Courts of Inquest 6. Courts of Request.</p>
+<p>7 Forms of Courts-Martial 8, Precedents of Mihtary Law. 9</p>
+<p>Trials of Arson to Rape (Alphabetically arranged.) 10 Rebellions.</p>
+<p>Jl. Riots 12 Miscellaneous By Taeut -Col W. Hotan, late</p>
+<p>Deputy Veet Ve cat Avner Bengal Army, and Author of several Wothesn teat Martint One thick 8vo. vol, 25s. The Practice of Courts Martial, By Hoven &amp; Lone. Thick 8vo.</p>
+<p>London, 1825. 26s. Indian Infanticide. Its Origin, Progress, and Suppression. By Jonn Cave-Brown, MA. 8vo. 5s. Tonian Islands in 1863. By Prorussor ). T. Axstep, M.A., F.ILS., &amp;e 8vo., with Maps und Cuts &amp;s</p>
+<p>“ What Mr, Ansted saw in the Jonian Islands he saw well and under good auspices, and has noted down carefully "—Saturday Review. Japan, the Amoor and the Pacific. With notices of other Places, comprised in a Voyage of Circumnavigation in the Imperial Russian Corvette Nynda, in 1858— 1860. By Henry A. Tinuny. Hight Ulustrations. 8vo. 16s. Jersey, Guernsey, Alderney, Sark, &amp;c. Tar Cuannen Isianvs. Contamng: Part I,—Physical Geography. Parr l1].—Natural Ihstory Parr II —Civil His tory. Parr IV.—Lconomies and Trade. By Davi Tuomas Ansrep, M A., F RS., and Ronert Gorvon Lariam, M.A,, M.D., F.RS. New and Cheaper Edition in one handsome 8vo. Volume, with 72 Wustrations on Wood by Vizetelly,<sup id="fnref:p603-1"><a class="footnote-ref" href="#fn:p603-1">3</a></sup></p>
+<p>13, Watrrtoo Prack, Panty Manu. 15 Jerrold’s (Blanchard) at Home in Paris. 2 Vols Post §vo 16s. Kaye (Sir J. W.) The Sepoy War in India. Vol. lL. 188. (See page 21). Vol.2. £1. Vol 8. (Iu Preparation ) Kaye (Sir J. W.) History of the War in Affghanistan. 3 Vols. Crown 8vo £1 5s Kaye (Sir J. W.) Christianity in India. Bo 16s Kaye (Sir J. W.) H. St. G. Tucker’s Life and Correspondence. &amp;vo LOs. Kaye's (Sir J. W.) Memorials of Indian Governments. By IL Sr. Grorcs Pucker &#36;vo. 10s. Keene's (H. G.) Mogul Empire. sv 9, Keene’s (H. G.) Administration in India, Post yo Os Ladakh, Physical, Statistical and Tlistonieal, with Notices of the surrounding Countries by Ane xanprr Cunninuuam, Bengal ngimeris. 8vo., without the plates, £1 Is, Lady Morgan’s Memoirs. Autobiography, Diaries and Correspondence. 2 Vols. 8vo., with Portraits, PR» Latham’s (Dr. R. G.) Nationalities of Europe. 2 Vols. Xvo. 128 (See page 21). Law and Customs of Hindu Castes, By Arraur Sreeie Royal 8vo. £1 1s, Law Relating to India, Kitth Mdition 4to London, 1855, £3 38. (Sce page 16) Lawrence’s (Sir Henry) Essays on Indian Subjects. svo 14s (See page 7) Lees’ (Dr. W. N.) Drain of Silver to the East. Post Ryo &amp;s. Lewin’s Wild Races of the South Eastern Frontier of India. Including an Account of the Loshat Country, Post 8vo 10s. 6d. Lewis’s (A. J.) Indian Penal Code.</p>
+<p>Post 8vo 7s. 6d. (See page 12) 18 Wu. H. ALLEN &amp; Co., Lewis's Indian Code of Civil Procedure. Post 8vo. 128 6d. (See page 12). Leyden and Erskine’s Baber. Memorrs of ZeuiR-Ep-Din Musammep Baser, EmPrror or Hinpustan, written by himself in the Jaghatai Turki, and translated partly by the late Joun Lrypen, Esq , M.D., and partly by Wituiam Erskine, Esq, with Notes and a Geographical and Historical Introduction, together with a Map of the Countnes between the Oxus and Jaxartes, and a Memoir reeardiug its construction By Cuaries Wanpineron, of the Iwuxt Lintia Company’s Engineers. 4to. Lond. 1826. £1 5s. Mahommedan Law of Inheritance and Contract. By SranpisH Grove Grapy, Barrister at-Law. 8vo. 14s, Manning (Mrs.) Ancient and Medieval India. Being the History, Religion, Laws, Caste, Manners and Customs Tamia Literature, Poetry, Philosophy, Astronomy, Algebra, Medicime, Architecture, Manufactures, Commerce, &amp;c., of the Hindus, taken from their writings, Amongst the works consulted and gleaned from may be named the Rig Veda, Sama Veda, Vajur Veda, Sathapatha Brahmana, Baghavat Gita, The Puranas, Code of Menu, Code of Yajna-valkva, Mitakshara, Daya Bagha, Mahabharata, Atnya, Charaka, Susruta, Ramayana, Raghu Vansa, Bhattikavia, Sakuntala Vikramorvasi, Malalr and Madhava, Mudra Rakshasa, Retnavali, Kumara Sambhava, Prabodah, Chandrodaya, Megha Duta, Gita Govinda, Panchatantra, Hitopadesa, Katha Sant, Sagara, Ketala, Panchavinsati, Dasa Kumara Charita, &amp;. By Mrs Mannina, with Illustrations. 2 vols., Svo. 380s.</p>
+<p>“ Mrs. Manming’s book will probably long and deservedly remain a standard handbook on the Literature, Arts, and Sciences of Ancient India ”—Saturday Review. Manual of Military Law. By Colonel J. K. Prpon, and J. F. Coxurer, Esq., of the Inner Temple, Barrister-at-Law 5s. Mayhew’s (Edward) Illustrated Horse Doctor. 8vo. 18s. 6d (See page 10). Mayhew’s (Edward) Illustrated Horse Management. svo 188 6d. (See page 11) Mayhew’s (Henry) German Life and Manners,<sup id="fnref:p605-1"><a class="footnote-ref" href="#fn:p605-1">4</a></sup></p>
+<p>18, Waterioo Pace, Parr Maui, 17 Meadow’s (T.) Notes on China. 8vo. 9s. Memorable Events of Modern History. By J. G. Epaar, Author of the Boyhood of Great Men, &amp;c. Post 8vo, With Illustrations. 6s 6d. Mexico. Travels in Mexico, South America, &amp;e, &amp;e By G T. Vicxs, Esq., Author of Travels in Cashmere, &amp;c., &amp;e. 2 vols., Post 8vo. With Illustrations. 21s. Military Works—chiefly issued by the Government. Field Exercises and Evolutions of Infantry. 8vo. 4s.</p>
+<p>Pocket edition, 1s. Queen's Regulations and Orders for the Army. 8vo. 3s. 6d.;</p>
+<p>Pocket Edition, 1s. New Edation, corrected to 1874, (In the press.) Rifle Exercise and Musketry Instruction, Is. Musketry Regulations, as used at Hythe. 1s. Regulations for Dress of General, Staff, &amp; Regimental Officers. Infantry Sword Exercise. 6d. Infantry Bugle Sounds. 6d. Handbook of Battalion Dnll, By Lieut. H. C. Stack. 28, or with Company Drill, 2s. 6d. Handbook of Brigade Dnll. By Lieut. H.C. Stack. 3s. Elementary and Battalion Drill, Condensod and Illustrated, together with duties of Company Officors, Markers, &amp;., in Battalion. By Captain Mattar. 2s. 6d. Handbook of Company Drill; also of Skirmishing, Battalion, and Shelter Trench Drill, By Liout. Coantzs Siack. 1s. Regulations for the Movements and Formation of a Division of Cavalry. 12mo. 3s. Cavalry Sword, Carbine, Pistol and Lance Exercises, together with Field Gun Dnill, Pocket Edition. 1s. 18 Wn. H. Aten &amp; Co., Cavalry Regulations. For the Instruction, Formations, and</p>
+<p>Movements of Cavalry. 12mo,, cloth. 3s. Trumpet and Bugle Sounds for Mounted Service and Artillery.</p>
+<p>1s. 6d. The Training of Cavalry Remount Horses, By the late</p>
+<p>Capt. L. E. Nonan, of the 15th Ifussars A now edition. 8vo.</p>
+<p>10s, Manual of Artillery Exercises, 1873. 8vo. 5s. Standing Orders and Dress Regulations for Royal Artillery.</p>
+<p>8vo, 5s. Principles and Practice of Modern Artillery. By Lt -Col. C.</p>
+<p>H. Owen, R.A. 8vo. Illustrated. 15s. Artilerist’s Manual and British Soldiers’ Compendium. By</p>
+<p>Major F, A. Grirritus. 11th Edition. 5s. Compendium of Artillery Exercises—Smooth Bore, Field, and</p>
+<p>Garrison Artillery for Reserve Forces. By Captain J. M. McKenzic.</p>
+<p>8s. 6d. Principles of Gunnery. By Joun T. Hypr, M.A, late Professor of Fortification and Artillery, Royal Indian Military College,</p>
+<p>Addiscombe. Second edition, revised and onlarged. With many</p>
+<p>Plates and Cuts, and Photograph of Armstrong Gun. Royal 8vo</p>
+<p>14s, Notes on Gunnery. By Captain Goodeve. Revised Edition Text Book of the Construction and Manufacture of Rifled</p>
+<p>Ordnance in the British Service. By Stonzy &amp; Jones. Second</p>
+<p>Edition. Paper, 3s. 6d., Cloth, 4s. 6d. Handbooks of the 9, 16, and 64-Pounder R. M. L.</p>
+<p>Converted Guns. 6d. each. Treatise on Fortification and Artillery. By Major Hrcror</p>
+<p>Srraimn. Revised and re-arranged by THomas Coox, R.N., and</p>
+<p>Joun T. Hypu, M.A. 7th Edition. Royal 8vo. Illustrated by</p>
+<p>Four Hundred Plans, Cuts, &amp;c. £2 2s, Miltary Surveying and Field Sketching. The Various</p>
+<p>Methods of Contouring, Jwvelling, Sketching without Instruments,</p>
+<p>Scale of Shade, Examples m Military Drawing, &amp;c., &amp;., &amp;. As at present taught in the Military Colleges. By Major W. H. Ricuanps,</p>
+<p>65th Regiment. Late Instructor m Miltary Surveying, Royal</p>
+<p>Mihtary College, Sandhurst. 14s. Treatise on Military Surveying; including Sketching in the</p>
+<p>Field, Plan-Drawing, Levelling, Mihtary Reconnaissance, &amp;c. By</p>
+<p>Lieut.-Col. Basiz Jackson, late of the Royal Staff Corps. The</p>
+<p>Fifth Edition. S8vo. Illustrated by Plans, be. 14s,</p>
+<p>13, WarErtoo Prace, Paty Maun. 19 Manual of Field Fortification, Military Sketching, and Reconnaissance, 1871. Price 8s. Tlustrated. Elementary Principles of Fortification. A Teat-Book for</p>
+<p>Military Exammations. By J.T. Hypz, M.A, Royal 8vo. With numerous Plans and Illustrations, 10s. 6d. Instructions in Military Engineering, 8vo. 16s, Military Tram Manual. 1s. The Sappers’ Manual. Compiled for the use of Engineer</p>
+<p>Voluntecr Corps. By Col. W. A. Franxznanp, RE, With numerous Illustrations. 2s. Ammunition. A descriptive treatise on the different Projectiles</p>
+<p>Charges, Fuzcs, Rockcts, &amp;c., at present in use for Land and Sea</p>
+<p>Service, and on other war stores manufactured in the Royal</p>
+<p>Laboratory.</p>
+<p>Parr 2—Ammunition for Rifled Ordnance. Prico 2s. 6d.</p>
+<p>Pax 2 (contenued.)—Ammunition for Rified Ordnance. Prico 2s 6d. Hand-book on the Manufacture and Proof of Gunpowder, as carried on at the Royal Gunpowder Factory, Waltham Abbey.</p>
+<p>Price 5s. Regulations for the Training of Troops for service in the Wield and for the conduct of Peace Manoeuvres. 28, Hand-book Dictionary for the Militia and Voluntecr Services,</p>
+<p>Contaming a vanity of useful formation, Alphabetically arranged.</p>
+<p>Pocket size, 8s 6d ; by post, 3s, 8d. Royal Warrant 1 pulating First Appointments, Regimental</p>
+<p>Promotion, &amp;c., m the Army, with Appendices. 2s. A Military System of Gymnastic Exercises, for the use of</p>
+<p>Instructors. By AncnipalyD Mactargy. Crown 8vo. 1s. 6d. A System of Fencing, for the use of Instructors. By A. Mac-</p>
+<p>LAREN. Is. Gymnastic Exercises, System of Fencing, and Excreises for the Regulation Clubs. Inone volume. Crown 8vo. 28. Army Equpment Prepared at the Topographical and</p>
+<p>Statistical Department, War Offlee. By Col. Sir Uienry James,</p>
+<p>RE., FRS., &amp; , Director.</p>
+<p>Part. 1.—Cavalry. Compiled by Liout. H. M, Hozrmx, 2nd Life</p>
+<p>Guards. Royal 8vo. 4s.</p>
+<p>Part 4.—Military Tram. Compiled by Lieut. H. M. Hozirn,</p>
+<p>2nd Ife Guards. Royal 8vo. 2s. 6d.</p>
+<p>Pant 6.—ZInfantry. Compiled by Capt. F. Mantin Pzreiz.</p>
+<p>Boyal8vo. With Plates. 5s.</p>
+<p>Pant 6.—Commoessariat. Compiled by Lieut. H. M. Hozten, 2nd</p>
+<p>Life Guards. Royal 8vo. 1s. 6d.</p>
+<p>Part 7.—Hospital Service. Compiled by Capt. Mantin Perris.</p>
+<p>Royal 8vo. With Plates. 5s. 20 Wa. H. Atuen &amp; Co., Text-Book on the Theory and Motion of Projectiles; the History, Manufacture, and Explosive Force of Gunpowder, the History of Small Arms. For the use of Officers sent to the School of Musketry. Price 2s. Revised Army Regulations. Vol. 1. Royal Warrant for the</p>
+<p>Pay, Promotion, Non-effective Pay and Allowances of Her Majesty's</p>
+<p>British Forces serving elsewhere than in India, Parts 1 and 2</p>
+<p>Pay and Non-effective Pay. 4s. Notes on Ammunition. 2nd Edition. Corrected up to July,</p>
+<p>1873, Paper, 2s., Cloth, 3s. Regulations and Instructions for Encampments, 1872. Price 6d. Rules for the Conduct of the War Game. 2s. Medical Regulations for the Army, Instructions for the Army,</p>
+<p>Comprising duties of Officora, Attendants, and Nurses, &amp;c. 1s. 8d. Purveyors’ Regulations and Instructions, for Guidance of</p>
+<p>Officers of Purveyors’ Department of the Army, 33s. Transport of Sick and Wounded Troops. By Dr. Lonemons. Precedents in Military Law, By Lr-Cox. W. Hovan. @vo. 25s. The Practice of Courts-Martial, by Hovuau &amp; Lona. Thick 8vo</p>
+<p>26s. Manual of Military Law. For all ranks of the Army, Militia, and Volunteer Services. By Colonel J. K. Preon, and J. F. Cot-</p>
+<p>LIER, Esq. Third and Revised Edition. Poeket size. 6s, Regulations applicable to the European Officer in India. Contauung Staff Corps Rules, Staff Salaries, Commands, Furlough and</p>
+<p>Retirement Regulations, &amp;c. By Groraz E. Cocurans, late</p>
+<p>Assistant Miltary Secretary, India Office. 1 vol., post 8vo. 7s. 6d. Reserve Force; Guide to Examinations, for the use of Captains and Subalterns of Infantry, Militia, and Rifle Volunteers, and for Serjeants of Volunteers. By Captam G. UW. Greaves. 2nd edition.</p>
+<p>8v0. 2s. The Miltary Encyclopedia; referring exclusively to the</p>
+<p>Mihtary Sciences, Memoirs of distingmshed Soldiers, and the Narratives of Remarkable Battles. By J. H. Stooquznzr. 1853. 8yo.</p>
+<p>12s. The Operations of War Explained and Illustrated. By Col.</p>
+<p>Hamuzy. New Edition Revised, with Plates. Royal 8vo. 30s. Lessons of War. As taught by the Great Masters and Others;</p>
+<p>Selected and Arranged from the various operations in War. By</p>
+<p>France James Soapy, Lieut.-Col., R.A. Royal 8vo. 21s.</p>
+<p>13, Watertoo Priacr, Paty Maui. 21 The Soldiers’ Pocket Book for Field Service. By Col. Sia</p>
+<p>Garnet J. WorskLEY. 2nd Edition. Revised and Enlarged. 4s. 6d. A Precis of Modern Tactics, compiled from the Works of recent Continental Writers. By Caprarn Home. 8vo. 83. 6d. Armed Strength of Austria. By Captain Cooxe. Part L</p>
+<p>10s. 6d. Armed Strength of Russia, Translated from the German. 7a The Franco-German War of 1871. By Carr. C. H. Crarxa</p>
+<p>Part I. Section I. 38.; Section II. 48; Section III. 58. The Campaign of 1866 in Germany. 1 Vol Royal 8vo. With</p>
+<p>Atlas, folio, 21s. Celebrated Naval and Mihtary Trials. By Prren Burrs.</p>
+<p>Post 8vo., cloth. 10s. 6d. Military Sketches. By Sir Lascerres Wraxaxt, Bart. Post</p>
+<p>8vo., cloth. 6s, Military Lafe of the Duke of Wellington. By Jackson and</p>
+<p>Scorr. 2 Vols. 8vo. Maps, Plans, &amp;o. 12s. Mogul Empire. From the death of Aurungzeb to the overthrow of the Mahratta Power, by Henry Groras Krenz, B.C 8. 8vo Ys. This Work plls up a blank between the endiny of Elphinstone’s and the commencement of Thornton's Histories. Mysteries of the Vatican; Or Crimes of the Papacy. From the German of Dr. TrEoporE GREISENGER. 2 Vols. post 8vo 218. Nationalities of Europe. By Rosert Gorpon Latnam, M.D. 2 Vols 8vo. 12s.</p>
+<p>“ The mass of facts gathered from all quarters, and crowded together ito the pages of these volumes 1s something wonderful.” Nirgis and Bismillah, Nirats; a Tale of the Indian Mutiny, from the Diary of a Slave Girl: and Bismittau; or, Happy Days in Cashmere. By Hariz ALLARD Post 8vo. 10s. 6d. Notes on China. Desultory Notes on the Government and People of China and ou the Chinese Language. By T. T. Mzapows, 8vo. Lond., 1847. 9s. Q2 Wu. Hl. Atren &amp; Co, Notes on the North Western Provinces of India. By a District Officer. 2nd Edition. Post 8vo, cloth. 68</p>
+<p>Contents —Area and Population.—Souls —Crops.—Irngation.—Rent.—Rates.—Land Tenures.</p>
+<p>“We have never read a book on India that hos interested us more, or which to our thinking contains compressed into 80 small a space more valuable information or so many suggestive remarks. We recommend the book most strongly to all thoughtful readers.” —Athenaum. Owen (Sidney) India on the Eve of the British Conqnest. A Historical Sketch. By Sipney Owrn, M.A leader in Indian Law and History in the University of Oaford Formerly Professor of History in the Elphinstone College, Bombay. Post 8vo 8s. Oxenham’s (Rev. H. N.) Atonement. 8vo 10s Gd. (See page 5) Oxenham’s (Rev. H. N.) First Age of Christianity, &amp;c. 8vo 128 td (See page 7). Ozanam’s (A. F.) Civilisation in the Fifth Century. From the French By The Lion A C, Guiry. 2 Vols post 8vo 21s Pathologia Indica, Based upon Morbid Specimens from all parts of the Indian Empre By Arian Wen, B.M.S. Second Edition. Royal 8vo. Ids, Pharmacopeia of India.</p>
+<p>3y Epwarp Joun Wartna, M.D, &amp;e 8v0 68 (See page 2). Physical Geography. By Prorrsson D T Ansten, M.A, FRS., &amp;e. Fifth Edition. Post 8vo , with Illustrative Maps. 7s. Contunts ‘—Parr I.—Inrropuction.—The Earth asa Planet. —Physical Forces —The Suecession of Rocks Parr J1.— Fanta —Land.—Mountams.—Hills and Valleys.—Platcaux and Low Plains. Parr IJ] —Watrer —The Ocean —Iivers. —Lakes and Waterfalls —The Phenomena of Ice,—Springs Part 1V.—Atr—The Atmosphere. Winds and Storms.— Dew, Clouds, and Ram.—Chmate and Weather. Parr V.— Fine.—Volcanoes and Volcame Phenomena —Earthquakes. Parr VI —Lirs —The Distnbution of Plants im the different Countries of the Marth —The Distribution of Animals on the Faith.—The Distmbution of Plants and Animals in 'Time.— effects of Human Agency on Inanimate Nature.<sup id="fnref:p611-1"><a class="footnote-ref" href="#fn:p611-1">5</a></sup></p>
+<p>138, Warerioo Prace, Partin Mauri 23 Pilgrimage to Mecca (A.) }By the Nawab Sikandar Begum of Bhopal. Translated from the Original Urdu. By Mrs. WrrLovcnay Osporng. Fok lowed by a Sketch of the History of Bhopal. By Con. Wir- LovenBy-Osporneg, C.B, With Photographs, and dedicated, by permission, to Her Masnsry, (Juzun Victoria. Post 8vo. £1 Is. This 18 a highly important book, not only for ite literary merit, and the information it contains, but also from the fact of its being the first work written by an Indian lady, end that lady a Queen., Pebody (Charles) Authors at Work. Francis Jefliey—Sir Walter Scott—Robert Burns—Charles Lamb—R. B. Sherdan—Sydney Sunth—Macaulay—Byron Wordsworth—Tom Mvoore—Sir James Machimtosh. Post 8vo 10s. Gd Pollock (Field Marshal Sir George) Life &amp; Correspondence. By C2 R, Low kvo Pp 8h and 560, with portrait. 18s, Prinsep’s Political and Military Transactions in India, 2Vels Rvo London, 1825 Es Practice of Courts Martial. By Hoven &amp; Lena In one thick Svo, Volume. London, 1525. 26s, Precedents in Military Law; By Lintr-Con W, Llougu One thick 8vo. Vol 258 Prichard’s Chronicles of Budgepore, &amp;c. Or Sketches of Lalein Upper India. 2 Vols., Fuolseap Svo. 128, Prinsep’s (H. T.) Historical Results. vo. 158 Prinsep’s (H. T.) Thibet. Post 8vo. 5s. Races and Tribes of Hindostan. The People of Indin. A senes of Photacriphie Tiustrations of the Races and ‘Tribes of Dimdustan Prepared under the Authority of the Government of India, by J Forues Watson, and Jonn Wiutiam Kayr. The Work will contain about 450 Photographs on mounts, in Hight Volumes, super royal 4to. £2 5s per volume.</p>
+<p>Talumes 1 to 6 are now ready £13 10s 24 Wu. H. Aruten &amp; Co., Republic of Fools (The). Being the History of the People of Abdera in Thrace, from the German of C. M. Von Wieland. By Rev, Henry Curist mas, M.A. 2 Vols crown 8vo. 128. Richards (Major W. H.) Military Surveying, &amp;c. lds. (See page 18), Royle’s (Dr. J. F.) Botany of the Himalaya Mountains, 2 Vols royal 4to, £7 7s, (See page 4). Bussians at Home. Unpolitical Sketches, showing what Newspapers they read, what Theatres they frequent, and how they eat, drink and enjoy themselves ; with other matter relating chiefly to Literature, Music, and Places of Historical and Religious Interest in and about Moscow. By H. SuraerianD Epwarps. Second Edition, post 8vo., with Illustrations. 6s.</p>
+<p>“This 1s not only one of the most amusing books that wo have read for a long time, but also the best and most reliable account of Russian Life and Manners which has hitherto been given tothe public.”— Spectator. Sepoy War in India. A Listory of the Sepoy War in India, 1857—-1858 By Sir Jonny Wittiam Karz, Author of “The History of the War in Affghanistan,” Vol. I., 8vo. 188, Vol Hl. £1. Vol. III. 1n preparation.</p>
+<p>Contents oF Vou. I :—Boox I.—Intropvctory —The Conquest of the Punjab and Pegu —The ‘“‘ Right of Lapse.” —The Annexation of Oude.—Progress of Enghshism Boox II —The Sepoy Axmy: 11s Risz, Progress, anp Dectint —Early History of the Native Army —Detenorating Influences —The Sindh Mutimes.—The Punjaub Mutimes. Discipline of the Bengal Army. Boox LII.—Tue Ovursreak of tHE Mutiny — Lord Canning and his Council.—The Oude Administration and the Persian War.—The Rising of the Storm.—The First Mutiny —Progress of Mutiny.—Excitement in Upper India — Bursting of the Storm.—APrenpix.</p>
+<p>Contents or Vou II.:—Boox IV.—Tue Risino In Tar Norru-west. - The Delhi History.—The Outbreak at Meerut. —The Seizure of Delhi.—Calcutta in May.—Last Days of General Anson.—The March upon Delhi, Boox V—Pnro- Gress oF REBELLION IN Upper Innis —Benares and Alla-</p>
+<p>18, Watsrtoo Prace, Part Mate. 25 Sepoy War in India—continued.</p>
+<p>habad.—Cawnpore —The March to Cawnpore,—Re-occupation of Cawnpore Boox VI.—Tur Poxrsas ann Devui—First</p>
+<p>Conflicts in the Punjab —Peshawur and Rawul Pinder.—Progress of Events in the Punjab.—Delhi —First Weeks of the</p>
+<p>Siege.—Progress of the Siege.—The Last Succours from the</p>
+<p>Punjab Sewell’s (Robert) Analytical History of India.</p>
+<p>Crown 8vo 8s. (See page 8). Social Life in Munich.</p>
+<p>By Epwarp Witzerrorce, Esq., Second Fdition. Dedicated, by permission, to the Bishop of Oxford. Post 8vo. 6s.</p>
+<p>“ A very able volume. Mr. Wilberforce 1s a very pleasant and agree. able writer whose opinion 18 worth hearing on the subject of modern art which enters largely into the matter of his discourse.” —Saturday Review. Sin: Its Causes and Consequences. An attempt to Investigate the Ongm, Nature, Extent and Results of Moral Evil. A Senes of Lent Lectures. By the Rev Henry Curisruas, M.A., F.R.S. Post 8vo. 5s. Starling (M. H.) Indian Criminal Law and Procedure. Second Edition. Royal 8vo. 1870. 30s. (Sce page 18). Strange’s (Sir T.) Hindu Law. 2 Vols. Royal 8vo. 1830. 158, (See page 13). Student's Chemistry. Being the Seventh Edition of Household Chemistry, or the Science of Home Life. By Atperr J. Burnays, Pu. Dr. F.C.S., Professor of Chemistry and Practical Chemistry at St. Thomas’ Hospital, Medical, and Surgical College. Dost 8vo. 5s. 6d. “Their Majesties Servants” Annals of the Enghsh Stage. Actors, Authors, and Audiences. From Thomas Betterton to Edmund Kean. By Dr Doran, F.S A., Author of “Table Traits,” “ Lives of the Queens of England of the House of Hanover.” &amp;c Post 8vo. 8s.<sup id="fnref:p614-1"><a class="footnote-ref" href="#fn:p614-1">6</a></sup> 26 Wm H. Auten &amp; Co, Textile Manufactures and Costumes of the People of India, As originally prepared under the Authority of the Secretary of State for India in Council. By J. Forpzs Watson, M.A, M.D., F R.A.8., Reporter on the Products of India. Folio, half-morocco. With numerous Coloured Photographs. £3 5s.</p>
+<p>This work—by affarding a hey to the Fashions of the People, and to the Cotton, Silk, and Woul [rts in actual use n India—rs of special interest to Manufacturers, Merchants, and Agents; as also to the Student and lover of ornamental art.</p>
+<p>“We congratulate Dr Forbes Watson on having produced so useful and so practical a work, and on havin diffiewd knowledge upon all material oints connected with the Clothing of the people of India, which heretofore fad been unatteimable. His book 1s written in a clear and thoroughly intelligible style throughout ; 1t 1s handsomely got up, and embellished by numerous coloured photographs, from which the various styles of costume and portion of clothing, male and female, will be more readily understood than from mere description. The colours, too, of the various fabrics are given from the articles themselves, and we would in particular invite attention to the plates at page 118, all or most being figures of respectable Mohammedans m Upper India mm rich dresses, as conveying excellent impressions of colour and effect in natave Indian costume,”—TZrnes. Theories of History. An Inquiry into the Theories of IListory,—Chance,—Law,— Will. With Special Reference to the Principle of Vositive Philosophy. By Witt1am Apam vo Lbs.</p>
+<p>The whole book bears the evident mark of maturity of thought Tho third chapter 1s full of thoughtful and able argument, m which the positions of Comté, and even of Mill, are powerfully and successfully assailed ”— Spectator</p>
+<p>“It 1s well thought and weightily written We have not come across a book of the present day for a considerable while so far removed fromthe common run of writing and of thinking as this ono 1s.”’—Athenaum. Thomson’s Lunar and Horary Tables. For New and Concise Methods of Performing the Calculations necessary for ascertaining the Longitude by Lunar Observations, or Chronometérs; with directions for acquiring a knowledge of the Principal Fixed Stars and finding the Latitude of them. By Davip Tromson Sivty-first edit. Royal 8vo. 10s. Thornton’s History of India. The History of the British Impire in India, by Edward Thornton, Esq Contaimmg a Copious Glossary of Tndian Terms, and a Complete Chronological Index of Events, to aid the Aspirant for Public Examinations. Third edition, 1 vol. 8vo. With Map. 12s</p>
+<p>*,* The Inbrary Edition of the above wn 6 volwmes, 8vo., may be had, price £2 8s.</p>
+<p>13, Watertoo Pracz, Patt Mau. Q7 Thornton's Gazetteer of India.</p>
+<p>‘ompiled chiefly from the records at the India Office By Epwarp Trornton. 1 vol., 8vo., pp 1015. With Map. 2ls.</p>
+<p>*,* The chief objects wn view in compiling this Gazetteer are :— 1st. To fix the relative position of the various erties, towns, and vllages, with as much precision as possible, and to eshilit with the greatest practicable brevity all that is known respecting them, and 2udly. To note the various countries, provinces, or territorial divisions, and to describe the physical characteristics of each, together with ther statrstival, social, and politwal circumstances.</p>
+<p>To these are added minute descriptions of the principal rivers and chains of mountains, thus presenting to the reader, within a brief compass, a mass of information which cannot otherwise be obtarned, cacept from @ multiplicity of volumes and manuscript records. The Library Edition 4 vols, 8vo, Notes, Margmal References, and Map. £2 16s. Thugs and Dacoits of India. A Popular Account of the Thugs and Dacorts, the Hereditary Garotters and Gang Robbers of India By Jammus Lurron. Post 8vo. 58 Tibet, Tartary, and Mongolia. By Henry T Prinser, Esq Second edition. Post Svo. 5s, Tilley’s (H. A.) Japan, &amp;e. 8vo. 16s, (See page 11). Tod’s (Col. Jas.) Travels in Western India. Embracing a visit to the Sacred Mounts of the Jains, and the most Cclebrated Shnnes of Lmdu Faith between Rajpootana and the Indus, with an account of the Ancient City of Nehrwalla. By the late Lieut-Col. Jamus Too, Illustrations. Royal 4to. £2 28</p>
+<p>*,% Thisis a companion volume to Colonel Tod's Rajasthan. Trotter’s History of India. The History of the Liitish Empire m India, from the Appointment of Lord Hardinge to the Death of Lod Canning (1844 to 1862) By Lionun James Troirer, late Bengul Fusiliers. 2 vols. 8vo. 16s. each.<sup id="fnref:p616-1"><a class="footnote-ref" href="#fn:p616-1">7</a></sup> 28 Wu. H. Atuen &amp; Co., Turkish Cookery Book (The). A Collection of Receipts from the best Turkish Authorities Containg—Soups, Krbabs or Roast Meats, Boiled Meats, &amp;c., Fricasseed or Stewed Meats, Balls of Minced Meats, &amp;c., Fried Dishes, Pastry with Meat, &amp;c., Meat, Vegetables, &amp;., Stuffed Dishes, Rice cooked with Meat, &amp;c., Hot Sweet Pastry, Cold Sweet Dishes, Omelets, Salads, Pickles, Stewed Fruits, Various Kinds of Sherbets with Fruit in them, Syrups, Jams, or Preserves. Done into English by Farasr Erenpi. 12mo Cloth. 8s. 6d Vambery's Sketches of Central Asia. Additional Chapters on My Travels and Adventures, and of the Ethnology of Central Asia. By Armenius Vambery. 8vo Ibs.</p>
+<p>A valuable guide on almost untrodden ground.” —Athenaum. View of China, For Philological Purposes. Containing a Sketch of Clinese Chronology, Geography, Government, Nehgion, and Customs Designed for the uso of Persons who study the Chmese Language. By the Rev. Roserr Morrison. 4to. Macuo, 1817, 63. Waring’s Pharmacopeia of India. 8vo. 6s. (See page 22). Watson's (Dr. J. Forbes) Textile Manufactures of India. Folio, £3 58. (See page 26). Watson's (Dr. J. F.) and J. W. Kaye, The People of India. A Series of Photographs. Vols, 1 to 6, £13 10. (See page 3) Webb's (Dr. A.) Pathologia Indica. 8vo lds. (See page 22). Wellesley's Despatches. The Despatches, Minutes, and Correspondence of the Marquis Wellesley, K G., during his Administration in India. 6 vols, 8vo. With Portrait, Map, &amp;e £6 10s,</p>
+<p>Ths work should be perused by all who proceed to India m the Civil Services. Wellington in India. The Military History of the Duke of Wellington in India. 12mo. Is.. Wilberforce’s (Edward) Social Life in Munich. Post 8vo. 68. (See page 25).</p>
+<p>13, Warertoo Pract, Panu Mat. 20 Wilberforce’s (E.) Life of Schubert. Post Bvo 6g Wilk’s South of India. é vols. dto. £5 5s, Williams’ (F,) Lives of the English Cardinals. 2 vols, 8vo 145 (See page b). Williams’ (F.) Life, &amp;c., of Bishop Atterbury. 2 vols, 8vo 14s (See page 4). Woolrych’s (Serjeant W. H.) Lives of Fimuent Serjeants at-Law of the English Bar,</p>
+<p>By Uumenry Witiam Woorrycn, Serjcant-at-Law.</p>
+<p>2 vols 8vo. 30s, World we Live In. Or First Lessons in Physical Geography. For the use of Schools and Students By D.'T Ansren, MA., F.RS, &amp;o. 25th Thousand Feap &amp;vo 28, Wraxall’s Caroline Matilda. Queen of Denmarh, Sister of George 8rd, From Family and State Papers im the possession of Sur Lascelles Wraxall, Bart. 3 vols, 8vo 18s. Wraxall’s Military Sketches. By Sm Lascentes Wraxarr, Batt Post 8vo Os. (See p. 21),</p>
+<p>“The book 1s clever and entertaining from first tu last.”"——Athenaum. Wraxall’s Scraps and Sketches. By Sin Lasckntes Wraxart, Bart. 2 vols, Post 8va 18, Yesterday and To-Day in India. By Stpnny Laman Buancuarp. Post 8vo. 6s.</p>
+<p>ContEents.—Outward Bound.—The Old Timesand the New.— Domestic Life —Houses and Bungalows.—Indian Servants,— The Great Shoe Question —The Garrison Hack —The Long 3ow an India,x—Mrs. Dulermer’s Shipwreck.—A_ Traveller’s Tale, told m a Dark Bungalow.—Punch in India —Anglo- Indian Literature —Chiistmas m India.—The Seasons in Caleutta —Farmers m Mushu—Homeward Bound —India<sup id="fnref:p618-1"><a class="footnote-ref" href="#fn:p618-1">8</a></sup> 80 Wau H. Atren &amp; Co.,</p>
+<p>A SELECTION FROM</p>
+<p>MESSRS. ALLEN’S CATALOGUE OF BOOKS IN THE EASTERN LANGUAGES, &amp;c.</p>
+<p>HINDUSTANI, HINDI, &amp;c. (Dr. Fortes’s Works are used as Class Books in the Colleges and Schools wn India. ] Forbes's Hindustam-Mnghsh Dictionary in the Persian Character, with the Ilmdi words m Nagar: also; and an Enghsh Windustani</p>
+<p>Tictionary m the Mnghsh Character, both in one volume. By Duncan Forbes, LL D. Royal 8vo. 428 Foibes’s Hindustan: Grammar, with Specimens of Writing in the</p>
+<p>Persian and Nagar: Characters, Reading Lessons, and Vocabulary.</p>
+<p>8vo. 10s. 6d. Foibes’s Tiindustani Manual, containing a Compendious Grammar, Exereises for Translation, Dialogues, and Vocabulary, m the</p>
+<p>Roman Character. New Edition, entirely revised, By J. T Poarrs,</p>
+<p>18ino. 3s. 6d Foibes’s Bagh o Bahar, in the Persian Character, with a complete</p>
+<p>Vocabulary. Royal 8vo. 12s 6d Porbes’s Bagh o Bahar in Fnghsh, with Faplanatory Notes, ilustrative of Eastern Character 8vo 83 Forbes’s Tota Kahani, or, ‘Tales of a Parrot,” in the Persian</p>
+<p>Character, with a complete Vocabulary Royal 8vo 8s Foibes’s Baital Pachisi, or, ‘ Twenty-five Tales of a Demon,”</p>
+<p>in the Nagar Character, with a complete Vocabulary. Royal 8vo. Ys Platt’s J 'T., Baital Pachisi; translated into Enghsh &amp;vo &amp;s. Forbes’s Tkhwanu s Safa, or, ‘“ Brothers of Purity,” in the</p>
+<p>Persian Character Royal 8vo. 12s. 6d.</p>
+<p>(for the higher standard for military officers’ examanations ] Ikhwanu § Safa, or. “ Brothers of Purity,” Translated from the</p>
+<p>IIindustam of Maulavi Ikram Ali By Joun Puarrs, Esq , Inspector of Pabhe Instruction m the North Circle, Central Provinces Carned through the Press by E. B. Eastwick, Esq, C B., M.P, F RS., &amp;o.,</p>
+<p>8vo §=10s 6d.</p>
+<p>13, Warrrtoo Puace, Patt Mari. 81 Platts’ Hindustan: Grammar. Forbes's Oriental Penmanship; a Guide to Writing Hindustani in the Persian Character. 410. 83. TForbes’s Hindustani Dictionary, the Two Volumes in One, in the</p>
+<p>English Character. Royal 8vo 36s. Forbes's Smaller Dictionary, Hindustam and English, mm the</p>
+<p>English Character 12s. Forbes’s Bagh o Bahar, with Vocaby., Enghsh Character. 59 Smughasan Battisti. Translated into Hindi from the Sanserit.</p>
+<p>A New Edition. Revised, Corrected, and Accompanied with Copious</p>
+<p>Notes By Syep Aupootan Royal 8vo. 128 6d. Robertson's Hindustam Vocabulary. 85, 6d. Eastwick’s (H. B) Prem Sagur. 4to 80s. Mastwick’s (1. B.) English Version of the Prem. Sagur. 4to 128 Akhlaki Tlindi, translated into Urdu, with an Introduction and</p>
+<p>Notes. By SyzEp Anpootsn. Royul 8vo 12s. 6d.</p>
+<p>SANSCRIT. Haughton’s Sanscrit and Bengali Dictionary, in the Bengali</p>
+<p>Character, with Index, serving as a reversed dictionary. 4to 380s. Wilhams’s English and Sanscrit Dictionary. 4dto, cloth £3 3s Williams's (Momer) Sanserit Grammar, S8vo, 15s. Willams’s (Monier) Sanserit Manual, to which is added, a</p>
+<p>Vocabulary, by A FE Govan 18mo. 7s. 6d Gough's (A K) Wey to the Exercises m Wailhams’s Sanscrit</p>
+<p>Manual. 18mo 4s Wilkin’s (Sir Charles) Sanscrit Grammar 4to. 15s. Hanghton’s Menu, with English Translation. 2 vols 4to. 21s Johnson’s Hitopadesa, with Vocabulary. 15s Hitopadesa, Sanserit, with Bengah and English Trans 19s 6d Johnson’s Hitopadesa, English Translation of the. 4to. 5s Wilson’s Megha Duta, with Translation into English Verso,</p>
+<p>Notes, Ilustrations, and a Vocabulary. Royal 8vo 6s. Wihams’s (Momer) Sahuntala, with Literal Enghsh Translation of all the Metrical Passages, Schemes of the Metres, and copious</p>
+<p>Critical and Explanatory Notes Royal 8vo 21s Wilhams’s (Momer) Sacantala Translated into English Prose and Verse. Fourth Edition 88 32 Wm. H. Auten &amp; Co, Williams’s English Translation of the Sakuntala. 4th Edit. 8va. Wilhams’s (Monier) Vikramorvasi The Text. 8vo. 5s. Cowell's (EZ. B ) Trauslation of the Vikramorvasi. 8vo. 3s. 6d. Thompsou’s (J. C.) Bhagavat Gita. Sanserit ‘Text. 58.</p>
+<p>PERSIAN. Richardson's Persian, Arabic, and English Dictionary. Edition of 1852 By F. Jounson, 4to. £4. Torbes’s Persian Grammar, Reading Lessons, and Vocabulary.</p>
+<p>Royal 8vo. 12s. 6d. Lraheern’s Persian Grammar, Dialogues, &amp;c. Royal 8vo. 12s 6d. Gulstan (The). Carefully collated with the original MS., with a full Vocabulary. By Joun Prarrs, late Inspector of Schools,</p>
+<p>Central Provinces, India oyal 8vo. 12s. 6d. Gulistan. Translated from a revised Text, with Copious Notes.</p>
+<p>By Joun Puarts 8vo. 128 6d Quscley’s Anwan Soheili, with Vocabulary. 4to 30s, Iastwick’s Translation of the Anwar: Soheil. Royal 8vo. 21s. Weene's (Rev. H. G.) First Book of The Anwar: Soheih. Persian</p>
+<p>Text 8vo. 5s. Ouseley'’s (Col.) Akhlaki Mushini, Persian Text. 8vo. 5s. Kxeone’s (Rev. H. G.) Akhlaki Mushini. Translated into English.</p>
+<p>Svo. 33s 6d</p>
+<p>BENGALI. IIaughton’s Bengali, Sanscrit, and Enghsh Dictionary, adapted for Students in either language ; to which 1s added an Index, serving as aroversed dictionary. 4to. 30s. Foibes’s Bengali Grammar, with Phrases and Dialogues. Royal</p>
+<p>8vo 128 6d Forbes’s Bengah Reader, with a Translation and Vocabulary.</p>
+<p>Royal 8vo 128. 6d. Batris Singhasan. S8vo. 5s. Tota Ithas. §Svo 5s. Nabo Nari. 12mo. 7s. Sykes’s Knghsh Bengah Dictionary. 6s. Bakyabah, or Idiomatical Sentences. English and Bengal. 6s. 6d.</p>
+<p>18, Warertoo Fracr, Part Mau. 83</p>
+<p>ARABIC. Richardson’s Arabic, Persian and English Dictionary. Edition of 1852. By F. Jonnson. 4to, cloth. £4, Forbes’s Arabic Grammar, intended more especially for the use of young men propanng for the Hast India Civil Service, and also for the use of self instructing students im general. Royal 8vo. 18s. Palmer’s Arabic Grammar. (Nearly ready.) Forbes’s Arabic Readmg Lessons, consisting of Fasy Extracts from the best Authors, with Vocabulary. Royal 8vo., cloth. 15s, Beresford’s Arabic Syntax. Royal 8vo. 6s,</p>
+<p>TELOOGOO. Brown’s Dietionary, Reversed, with a Dictionary of the Miacd</p>
+<p>Dialects used in Teloogoo 3 vols, m 2, royal 8ro £5 Campbell's Dicuonary, Royal Svo 30s, Brown’s Grammar &amp;vo — 16s, Brown’s Neader. Svo 3 vols 27s. Brown's Dialogues, ‘Teloogoo and English. &amp;vo. 5s Gd. Selections, or Test Book. 8vo. 14s. Pancha Tantra. 8s, Percival’s English-Teloogoo Dictionary. 10s 6d,</p>
+<p>TAMIL. Rottler's Dictionary, Tamil and Kinglish 4to. 42s. Babington’s Grammar (Iligh Dialect), 4to. 12s Beschi’s Grammar (Common Dialect.) 8vo. 7s. Rhenius’s Giammar, 8vo. 14s, Pope’s Tamil Handbook. Svo. 18s. 6d. Pope's Tamil Prose Reading Book. Part TIT. 8vo. 10s, Pope’s First Lessons m Tamil. 12mo. 12s, Babington’s Gooroo Paramartan, with Translation and Vocabulary. &amp;s. Pancha Tantra Katha, Qs. 6d. Katha Manyiri. 8vo. 6s. Percival’s Tamil Dictionary, 2 vols. 10s, 6d. 84 Wm. H. Auten &amp; Co.,</p>
+<p>GUZRATTEE. Mavor’s Spelling, Guzrattee and English. 7s. 6d. Bal Mitra. Vol. 1. 8vo. 6s. 6d. Shapurji Edalji’s Dictionary, Guzrattce and English. 21s.</p>
+<p>MAHRATTA. Molesworth’s Dictionary, Mahratta and English. 4to. 42s Molesworth’s Dictionary, English and Mahratta, 4to. 42s. Stevenson's Grammar, 8&amp;vo., cloth. 17s. 6d. Esop’s Fables. 12mo. 28. 6d. Fifth Reading Book. 7s.</p>
+<p>MALAY. Marsden’s Dictionary. to. 25s. Marsden’s Grammar, 4to. 12s. Od.</p>
+<p>CHINESE.; Morrison's Dictionary. 6 vols. royal 4to. £10. Marshman’s—Clavis Sinica, a Chinese Grammar. to. £2 Qs. Summer's Grammar Royal 8vo. 2ks. Morrison’s View of China, for Plulological purposes , contaminga</p>
+<p>Sketch of Chinese Chronology, Geography, Government, Religion and</p>
+<p>Customs, designed for those who study the Chinese language. 4to. 63.</p>
+<p>MISCELLANEOUS. Reeve’s Enghish-Carnatica and Carnatica-Iinglish Dictionary.</p>
+<p>2 vols. (Very slightly damaged). £8. Collett’s Malayalam Reader. Svo. 12s. 6d. Esop’s Fables in Carnatica. 8vo. bound, 12s. 6d David’s Turkish Grammar. 15s. Wilson’s Glossary of Judicial and Revenue Terms, and of useful<sup id="fnref:p623-1"><a class="footnote-ref" href="#fn:p623-1">9</a></sup></p>
+<p>MAPS OF INDIA, etc. Messrs. Allen § Co.'s Maps of India were revised and much umproved during 1873, woth especial reference to the existing Admumstrative</p>
+<p>Divisions, Railways, de District Map of India; corrected to 1878,</p>
+<p>Divided into Collectorates with the Telographs and Railways from Government surveys. On six sheets—size, 5ft, 6in. Ligh; 5ft. 8in. wide;</p>
+<p>in 4 case, £2 12s. Gd , or, rollers, varn., £3 3s. A General Map of India, corrected to 1873,</p>
+<p>Compiled chiefly from surveys executed by order of the Government of India, On six sheets—size, 6 ft. 3in, wide; 5 ft. 4 in. Ingh, £2;</p>
+<p>or, on cloth, in case, £2 12s 6d ; or, rollers, varn., £3 3s. Map of India, corrected to 1478,</p>
+<p>From the most recent Authorities. On two sheets-—size, 2 ft, 10in, wide; 3 ft 81m. hgh, 16s , or, on cloth, in a case, £1 Is Map of the Routes in India, corected to 1873;</p>
+<p>With Tables of Distances between the prmerpal Towns and Military</p>
+<p>Stations On one shect—size, 2 ft. 3 in. wide; 2 ft. 9 im. high, 9s;</p>
+<p>or, on cloth, in a case, 12s, Map of the Western Provinces of Hindoostan,</p>
+<p>The Punjab, Cabool, Scindo, Bhawulpore, &amp; , meluding all the States between Candahar and Allahabad On four sheets—suwe, 4 ft 4in wide, 4 ft. 2 in. high, 80s. , or, in case, £2, rollers, varnished, £2 10s. Map of India and Clina, Burmah, Siam, the Malay Peninsula, and the Empire of Anam. On two sheets—size, 4 {t 3m. wide;<sup id="fnref:p624-1"><a class="footnote-ref" href="#fn:p624-1">10</a></sup><sup id="fnref:p624-2"><a class="footnote-ref" href="#fn:p624-2">11</a></sup> Published on the arrival of every Mail from India. Subscription 26s. per annum, specimen copy, 6d ALLEN’S INDIAN MAIL,</p>
+<p>Oficial * Gusete</p>
+<p>FROM INDIA, CHINA, AND ALL PARTS OF THE EAST.</p>
+<p>MSR Ost ALLEN’s INDIAN Malt contains the fullest and most authentic Reports of all important Occurrences in the Countries to which it 1s devoted, compiled chefly from private and exclusive sources. It has been pronounced by the Press in general to be indespensable to all who have Friends or Relatives in the East, as affording the only correct information regarding the Services, Movements of Troops, Shipping, and all events of Domestic and individual interest. The subjoimed list of the usual Contents will show the importance and variety of the information concentrated in ALLEN’s INDIAN MaIL</p>
+<p>SS SOS TU</p>
+<p>Summary and Review of Hastern News. Precis of Public Intelligence Shipping—Arrival of Ships Selections from the Indian Press ” ” Passengers Movements of Troops ” Departure of Ships ‘The Government Gazette ” Passengers Courts Martial Commercial — State of the Markets Domestic Intelligence—Births ” Indian Securities</p>
+<p>” ” Marriages ” Preights</p>
+<p>” ” Deaths &amp;c. &amp;c. &amp;0.</p>
+<p>Home Intelligence relating to India, &amp;c. Original Articles ‘Arrival reported in England Miscellaneous Information Departures __,, ” Appointments, Extensions, of (Shipping—Arrival of Ships</p>
+<p>Furloughs, é&amp;c. ” ” Passengers<sup id="fnref:p625-1"><a class="footnote-ref" href="#fn:p625-1">12</a></sup><sup id="fnref:p625-2"><a class="footnote-ref" href="#fn:p625-2">13</a></sup><sup id="fnref:p625-3"><a class="footnote-ref" href="#fn:p625-3">14</a></sup><sup id="fnref:p625-4"><a class="footnote-ref" href="#fn:p625-4">15</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0626.jpg" alt="Page 626 of the scan: a picture, a plate or a page with little text." loading="lazy" width="578" height="874">
+<figcaption><strong>Scan page 626.</strong> Page 626 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 591–626 of the <a href="https://www.indianculture.gov.in/rare-books/title=Indian_Wisdom:_Or_Examples_of_the_Religious,_Ph.../nid=3012750">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p595-1">
+<p>Wutiams In2vols lds</p>
+<p>“It1s not only a meritorious addition to our biographical literature, but a useful work in ad of the Jater history of the Mother Church of England It 1s a Work evinemg much erudition, and the Author has spared no pains in the researches necessary to authenticate and illustrate In» materials.”—Aorning Post.&#160;<a class="footnote-backref" href="#fnref:p595-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p599-1">
+<p>“The book contains nearly 600 pages of valuable matter, which reflects great credit on its author, and, owmg to its practical details, the result of deep scientific research, deserves a place in the library of medical, Yotorinary, and non-professional readers ”—Freld.</p>
+<p>“The book furnishes at once the bane and the antidote, as the drawings show the horse not only suffering from every hind of disease, bul in the different stages of it, while the aljdialctieal sunimuary at the end gives the cause, symptoms and treatment ofewli” U/lustiutid London News.&#160;<a class="footnote-backref" href="#fnref:p599-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p603-1">
+<p>Loudon, Nicholls, and Hart, with Map. 16s,</p>
+<p>“This 1s a really valuable work. A book which will long remain the standard authority on the subject. No one who has been to the Channal Islands, or who purposes going there wall be insensible of its value.”— Saturday Review.</p>
+<p>“It 18 the produce of many hands and every hand a good one.”&#160;<a class="footnote-backref" href="#fnref:p603-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p605-1">
+<p>vols. 8vo. 18s.. Also a cheaper edition, Post 8vo. 7s. (See page 8).&#160;<a class="footnote-backref" href="#fnref:p605-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p611-1">
+<p>“The Book is both valuable and comprehensive, and deserves a wide circulation.” —Observer.&#160;<a class="footnote-backref" href="#fnref:p611-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p614-1">
+<p>“Every page of the work is barbed with wit, and will make its way point foremost...... provides entertaimment for the most diverse tastes.”—Daily News.&#160;<a class="footnote-backref" href="#fnref:p614-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p616-1">
+<p>“The work is full of mterestmg matter, comprising every evont of importance during the exciting portod of the Rebellion, told in a concise, straightforward, and impartial manner ”—Obser i er</p>
+<p>“The arrangement of the matter, the style, and, above all, the spirit which pervades Captain Trotter's pages, are worthy of great commendation.”—Caleutta Tu dist ia</p>
+<p>“It appears to us that Mr ‘l'rotti: bas been eminently successful in his treatment of a very exciting and interesting period of recent history,”— London Review.&#160;<a class="footnote-backref" href="#fnref:p616-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p618-1">
+<p>as it Is Young's (J. R.) Course of Mathematics. 8vo. 128. (See page 8),&#160;<a class="footnote-backref" href="#fnref:p618-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p623-1">
+<p>Words occurring im Official Documents relating to the Admuustration of the Government of British India From the Arabic, Persian, Findustam, Sanskrit, Hindi, Bengah, Uriya, Marathi, Guzaratiu, Telugu, Karnata, Tamil, Malayalam, and other Languages. Compiled and published under the authority of the Hon the Court of Directors of the HE. I. Company. 4to., cloth. £1 10s. Messrs. Wm. H. Allen &amp; Co’s Catalogues of Printed and Lathographed Books wn the Eastern Languages, to which ts added alist of Orsental Manusoripts, may be had gratts on applieatson.&#160;<a class="footnote-backref" href="#fnref:p623-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p624-1">
+<p>ft 4in ligh, 16s., or, on cloth, in a case, £1 5s Map of the Steam Communiwation and Overland Routes between England, India, China, and Austraha. In 6 case, 148 ; on rollers, and varnished, 188. Map of Affghamstan and the adjacent Countries. On one sheet—size, 2 ft 3in wide, 2 ft Qin. ligh, 9s., in case, 12s, Map of China, From the most Authentic Sources of Information, One largo shectsize, 2 ft. 7m wide, 2 ft 21n, high, 63 , or, on cloth, in case, 8s. Map of the World, On Mercator’s Projection, showing the Tracta of the Harly Navigators, the Currents of the Ocean, the Princrpal Limes of great Cirele Sailing, and the most recent discoveries, On four sheets—size, 6ft. 2 1n wide;&#160;<a class="footnote-backref" href="#fnref:p624-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p624-2">
+<p>ft 31n. high, £2, on cloth, im a case, £2 10s ; or, with rollers, and varnished, £3. Handbook of Reference to the Map» of India. Giving the Latitude and Longitude of places of note. 18mo. 3s. 6d.&#160;<a class="footnote-backref" href="#fnref:p624-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p625-1">
+<p>Civil ” Departure of Ships&#160;<a class="footnote-backref" href="#fnref:p625-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p625-2">
+<p>Military ” » Passengers&#160;<a class="footnote-backref" href="#fnref:p625-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p625-3">
+<p>Ecclesiastical and ” Vessel spoken with&#160;<a class="footnote-backref" href="#fnref:p625-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p625-4">
+<p>Marine &amp;c. &amp;ce. &amp;c. Review of Works on the East.—And Notices of all affairs</p>
+<p>connected with India and the Services. Throughout the Paper one uniform system of arrangement prevails, and at the conclusion</p>
+<p>of each year an INpex 18 furnished, to enable Subscribers to</p>
+<p>bind up the Volume, which forms a complete</p>
+<p>[Skt.] ANNUAL REGISTER AND LIBRARY OF REFERENCE. Lonpon .Wu. H. ALLEN &amp; Co , 18, WATERLOO PLACE,S W</p>
+<p>[Skt.] TO THE INDIA OFFICE), To whom Communications for the Editor, and Advertisements</p>
+<p>are requested to be addressed.&#160;<a class="footnote-backref" href="#fnref:p625-4" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="index-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INDEX">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INDEX
+</div>
+</div>
+</a>
+<a href="../lib-ic-3013651-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

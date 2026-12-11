@@ -1,0 +1,732 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-3013651-text/lecture-i-idealism-and-realism-reconciled.html">
+<link rel="prev" href="preface.html">
+<link rel="next" href="maya-or-the-when-and-the-why-of-the-world.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a672fd51ab"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. LECTURE I. IDEALISM AND REALISM RECONCILED - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-lecture-i-idealism-and-realism-reconciled" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. LECTURE I. IDEALISM AND REALISM RECONCILED
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">An Woods of God-Realization (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-woods-of-god-realization.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE WOODS OF GOD-REALIZATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-third-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE THIRD EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. LECTURE I. IDEALISM AND REALISM RECONCILED
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-i-idealism-and-realism-reconciled.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. LECTURE I. IDEALISM AND REALISM RECONCILED
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-lecture-i-idealism-and-realism-reconciled" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 LECTURE I. IDEALISM AND REALISM RECONCILED
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="maya-or-the-when-and-the-why-of-the-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MAYA OR THE WHEN AND THE WHY OF THE WORLD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hypnotism-and-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. HYPNOTISM AND THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="man-the-master-of-his-own-destiny.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. MAN, THE MASTER OF HIS OWN DESTINY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="after-death-or-all-religions-reconciled.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. AFTER DEATH OR ALL RELIGIONS RECONCILED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="replies-to-class-questions.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. REPLIES TO CLASS QUESTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="informal-talks.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. INFORMAL TALKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="reincarnation-and-family-ties.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. REINCARNATION AND FAMILY TIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-am-all-light.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. I AM ALL LIGHT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="be-not-centre-out.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. BE NOT CENTRE OUT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aids-to-realization-or-pranayama.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. AIDS TO REALIZATION OR PRANAYAMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="soham.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. SOHAM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedanta-and-socialism.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE VEDANTA AND SOCIALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hints-to-realization.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. HINTS TO REALIZATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hints-to-realization-no-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. HINTS TO REALIZATION NO. III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fragments.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. FRAGMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-problem-of-sin.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE PROBLEM OF SIN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-present-needs-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE PRESENT NEEDS OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="national-dharma.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. NATIONAL DHARMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-problem-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE PROBLEM OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-future-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE FUTURE OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ancient-spirituality-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE ANCIENT SPIRITUALITY OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-civilized-worlds-spiritual-debt-to-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE CIVILIZED WORLD’S SPIRITUAL DEBT TO INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-appeal-to-americans-on-behalf-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. AN APPEAL TO AMERICANS ON BEHALF OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="facts-and-figures-about-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+FACTS AND FIGURES ABOUT INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-womanhood.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIAN WOMANHOOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="about-wifehood.html" class="md-nav__link">
+<span class="md-ellipsis">
+ABOUT WIFEHOOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letters.html" class="md-nav__link">
+<span class="md-ellipsis">
+LETTERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedantic-directions.html" class="md-nav__link">
+<span class="md-ellipsis">
+VEDANTIC DIRECTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-sent-by-swami-rama.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES SENT BY SWAMI RAMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="national-anthem.html" class="md-nav__link">
+<span class="md-ellipsis">
+NATIONAL ANTHEM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-lecture-i-idealism-and-realism-reconciled" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 LECTURE I. IDEALISM AND REALISM RECONCILED
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-lecture-i-idealism-and-realism-reconciled">Chapter 1: LECTURE I. IDEALISM AND REALISM RECONCILED<a class="headerlink" href="#chapter-1-lecture-i-idealism-and-realism-reconciled" title="Permanent link">&para;</a></h1>
+<h2 id="11-lecture-i-idealism-and-realism-reconciled">1.1 LECTURE I. IDEALISM AND REALISM RECONCILED<a class="headerlink" href="#11-lecture-i-idealism-and-realism-reconciled" title="Permanent link">&para;</a></h2>
+<p>A Lecture delivered at Golden Gale Hall, January 13,</p>
+<p>1903, Tue Onty Rear any Ipean One In tHE ForM oF</p>
+<p>Laptes AND GENTLEMEN,— - 4</p>
+<p>The subject of to-night’s discourse is very abstruse, very difficult, Only those will be able to follow it thoroughly who are already somewhat acquainted with Philosophy. To Rama it makes no difference whether all of you go away fatigued and disgusted, or the whole world comes to listen. Truth stands above all desire for popularity. Scientific laws were governing the world, and are governing the world, and will continue governing the whole Universe, whether people know them or not, whether they become popular or not. .The Law of Gravitation was the same. law of gravitation even before it was discoyered by Sir Isaac Newton. There are laws which people may not have discovered and yet they are governing the world. A magnificent diamond may be lying in a mine and nobody may go and take it.up,; the diamond shines in its, own glory all the same. Let people pick it up and place it on their foreheads, or let people ignore it entirely, ‘to the diamond il makes no difference. ees ‘i The subject is difficult; but’ if you follow it very closely, attentively, you will understandit. You need not say what is the use of speaking upon such abstruse, speculative, philosophical subjects ; we requiré them not; we want hard cash; we want something practical. Rama las been speaking on practical subjects, but theoretical and speculative subjects are also necessary, No fact can be explained without a sound theory to back it; and you know all your practice is simply your energy transformed into activity, nothing else. When yon have to write anything, before your pen begins to move, the whole subject must come into your mind in theory ; theory always precedes activity. When you have to go to any place, your walking is a matter of practice, but no step could be taken without there being thought to govern your muscles and movements. No student goes to a College without having an idea of the University beforehand in his mind, without being -possessed of the knowledge of what kind of training he is to receive there. &lt;A thief when he hears constantly about the wealth and riches of a particular neighbour, that continuous information which he receives, that continuous thought that he has, transforms itself into activity, and the thief plucks courage to break into the house of the rich neighbour, No action ean be performed without there being some kind of mental ‘activity, some kind of knowledge concerning the act to “be performed befor ehand.</p>
+<p>So Rama is trying to drum into your ears and instil into the hearts of all the audience the divinity of yourselves, Let it-sink deep into your hearts day by day; let it penetrate your minds hour after hour, and you ‘will see according to the laws of science this mental energy, this which -appears to be vain speculation, this you will see transforming itself into the’ most noble activity‘on your part, and this knowledge yor: will see transforining itself into happiness and bliss for. you.</p>
+<p>The subject is “Idealism and Realism Reconciled in the light ‘of the Vedanta.’? In other words, thé subject is—-The Vedantic Theory of Perception,—a most important subject for philosophers,</p>
+<p>You ought to he told a little about what Idealism and Realism are. We have no time to enter into details upon these topics. In brief, Realism means a belief or theary which looks upan this world as it seems to us to be, a mere phenomenon; and according to Idealism the world is not as it appears to us;.the world is, but it is not what.it appears to us; and according to Realism the things are just as they seem to us, real in themselves, Idealism has several branches. We have Subjective Idealism, the idealism of Berkeley and Fichte; we have Objective Idealism, the idealism of Plato and Kant; we have Absolute Idealism, the idealism of Hagel and Shelley, and many others of the same sort, Realism has many philosophers like Bain and Mill to support it. We shall not describe these several branches of Idealism or Realism. We shall not criticise in to-night’s discourse the Subjective Idealism of Berkeley or the Qbjective Idealism of Plato and Kant, or the Absolute Idealism of Hagel or Shelley. We shall just allude to these to such an extent that the Vedantic theory about this matter may be easily comprehended by. each and all,</p>
+<p>« Before beginning with the subject two words ought to be: explained, the words ‘subject’ ‘and ‘ object.’ You know these words—‘subject’ and ‘ object, 7—Aare taken in different senses. In Grammar they are used ju one sense, in ordinary language they arc used ina different sense, and in philysophical language ‘they have a meaning of their own, The word ‘subject’ in the language of Philosophy means the knowing one, and the ‘object’. means the thing known. When you see this pencil, the pencilis the object, and you that perceive the pencil are the subject; the perceiving one is called the subject, and the thing perceived the object. Thus in ordinary language, the word subject means the understanding or the intellect; but, according to the Vedanta, this subject, this un-ierstandirg, intellect or reason, this also should not be called subject; this also is an object. You know anything that can be perceived becomes an object, and you can perceive the intellect, you can think and reason about the intellect and lay down the laws of the intellect; in so far as you can reason about the intellect and conceive the intellect, in so far is the intellect an ‘object’ and not a ‘subject.’ 'The real subject cannot be conceived; the real subject cannot be perceived. How can the knower be known? You know the real subject should either: be the knower or the known; the very moment it becomes the known, it becomes an object, il no longer -remains the subject. But in ordinary language the word subject implies the understanding,’ intellect or reason. The real subject or the real knower is, according to the Vedanta, the true Atman, the only Infinity, one and the same in all the bodies. It would be very kind of you to remembér a Sanskrit: word ‘also in connection with this, The word subject, is called in Sanskrit Drashta, the word ‘object’ is called in Sanskrit Drishya, and the ‘real subject in Sanskrit is the Brahma or Atman, The word .itman.might be translated in English either to be the Will of Schopenhauer or to be the hard Intelleet or Absolute Intellect of Hagel. You know Hagel and Schopenhauer are antagonistic to each other, they are always at daggers drawn with each other, but Vedanta reconciles them. Vedanta tells them that the absolute Will of Schopenhauer is in reality the same which Hagel calls the Absolute Intellect, and so for this Absolute Self we have the word Brahma which means Absolute Will, Absolute Intellect, Absolute Existence and Absolute Bliss,</p>
+<p>So the real subject is the true .éman, byt the practical subject is the ¢man as shining in the intellect or in the understanding, so the real Afman with the intellect as an agent is called the subject.</p>
+<p>What are the arguments the Realists advance on their side and what are the chief arguments advanced by the Idealists? That is along subject, but we shall go over it very briefly. We have no time to criticize your Berkeley. Berkeley is one of the principal idealists. How briskly he starts in his philosophy, and how he sours high so long as he is exactly hand in hand with the Vedanta philosophy, and how he loses his way and falls into a meandering zig zag the very moment he departs from the Vedanta philosophy. That is a very interesting subject, a subject which ought to be taken up if Rama gets any opportunity to lecture before the University students. or University Professors. What a contrast the latter part of his philosophy forms with the original part of his philosophy, and how he is obliged to believe in so many spirits and how he is obliged to bring in a personal God to control this universe, and how, according ‘to his philosophy no object may be present in this world without a spirit present beside it, and what: absurdities he brings in, Well, that is a subject which we shall not take up to-night. Amongst the many arguments advanced by the idealists, the following two or three are important. The first is: you cannot see anything or perceive anything without your own activity. It is the subject’s activily alone which makes you perceive anything or sense any object in this world. You are writing something, your mind is with the pen, and there passes before you a snake; you perceive not the snake, for you the snake is nota snake, the snake is not there. Now the idealists say if your activity, if the activity of your mind or the subject activity is wanting, there is no object there, When you are asleep, the subject is not active, and all the sounds that may be made around are not heard. Sometimes people when they are asleep do not close their eyes, there are some people whose eyes do not close when they are asleep. Now before their eyes all the objects are present, all the objects are being reflected on their retina, but they see not the objects. The idealists say your mind is inactive, the subject is not asserting its activity and you do not see the objects. Can you see anything in this world without mental activity? No. Just try to see this table or that wall; try to hear Rama’s words, try to perceive anything without the mind being active. Can you do that? Can you see anything without thinking, without your mind’s thought? You cannot. Thus the idealists say all this world is nothing else but thought, all this world is simply a projection of your thought. How do you know that the world exists? ‘Through your senses. But the senses by themselves cannot perceive, It is only when the mind is connected with the senses that the senses perceive, in other words the senses do not perceive, the mind perceives through the senses. Now the mind or understanding is the subject, remember. You cannot hear anything. without mental activity you cannot see anything, you cannot do anything, you cannot sense anything without mental activity. So the idealists say, “O people of this world who call this world real and look upon these objects as true by themselves, forget not yourselves, be not mistaken. All these objects are created by you, or projected by your thought, you make these objects.’’ This is what the idealists say, and it appears that idealists are something like Vedantins.* But Rama tells you that all these idealists, Berkeley, Plato, Hagel, Kant, Fichte, Shelley, Schopenhauer, have the piinciples of Vedanta, but the Vedantie theory of perception far transcends all this. These people have fights with each other, they have quibbles and quarrels, but Vedanta philosophy reconciles each and all of them. These people glorify and aggrandize and make much of the self, but the Vedanta does not deify and lionize the subjective self, which most of these philosophers lionize and deify. We have to take the truth for its own sake.</p>
+<p>Another argument advanced by these idealists is that this world, which people ordinarily take to be real, should not be regarded as such, because the world appears to be as it is through the senses only, and we depend upon the senses in calling the world true in reality as it seems to us. Now the senses are not reliable evidences, the senses are not trustworthy witnesses, ‘Take the case of the eye, for instance. The eyes of the ant see different from the eyes of man; to the eyes of the elephant things appear to be much bigger than what they appear to the eyes of man; to the eyes of the frog things are clear when seen in the water, and in air things are all hazy, dim, covered with a kind of mist. Now whose eyes</p>
+<p>*The believers in Vedanta, a ee are to be relied upon, the eyes of man or the eyes of ants? If things are to be decided by majority, ants do not stand ina small minority; they have the majority on their side, If your eyes be formed upon the microscopic principle, if the lens in the eyes be fixed in a different way to the retina, to you the world will be entirely different. If the retina of the eyes be adjusted on the telescopic principle, all the world is entirely altered. You may have seen a toy called “ Look and Laugh,’’ or the ludicrous glass, which consists of two convex pieces of glass. If we look through it, all the objects in this world become ludicrous, ridiculous. A most beautiful face when seen through “T.ook and Laugh ’’ becomes elongated, so that the chin touches the ground and the head touches the star Saturn. If youJook at it in a different way, then the length of the face remains the same, but one ear moves up to Fast India and the other moves up to China. Well, if the eyes be adjusted upon that principle, the world is entirely changed, entirely altered. So is the case with the ears ond other organs of sense. If the nerves and muscles be differently adjusted, the whole world is different, the whole world is changed, and you will say that if the nerves and muscles and sense organs are adjusted in this way, they must remain in this way. It is not so; the law of Evolution tells you that they are undergoing a change. Thus the idealists say that the world is not what it seems, the world, as it appears to us, is false, the world as it seems to us is unreal, illusory, a delusion.</p>
+<p>‘hey have many otber arguments on their side, but - if we enter into details, many nights would be taken up by Idealism alone.</p>
+<p>We shall now pass on to Realism. The Realists say, “You are wrong, O Idealists! you are altogether wrong. If your statement that everything we see is the creation of our own imagination, be true, then, 0 Idealists, please create a horse where the wall is. Let that wall appear to bea horse. © Tdealists, if the whole world is simply the result of this small subject’s understanding or mind’s creation, then turn this handkerchief into a lion or make this pencil a big house.’’ The Realists say, “O Idealists, you cannot be right; the world is real. The wall isa wall, and for that reason it always impresses itself upon your senses as a wall, it does not appear to you a horse to-morrow.”’</p>
+<p>These objections of the Realists’ are met by the Idealists; they have answers {to these objections, but we shall not take up all the questions on both sides, The Idealists say that it isa question of time; you can. create anything you like by your imagination. When you begin to think of spirits, spirits appear to us, when we begin to imagine anything, it comes to us, ‘l'hey say, in dreams do we not create things? Our imagination realises these things. They have answers and these answers have rejoinders from the Realists. Weare not going to enter into detail upon these questions and answers.</p>
+<p>The Vedanta also looks upon the world as my idea, as my creation, but even when it looks upon the world as my idea or my creation, you cannot call it Idealism. That seems to be something very strange from the lips of Rama. It will be repeated again. The people in Europe and America think that the Vedanta is a kind of ‘Idealism, and almost all the books written by Europeans that have passed through Rama’s hands, represent the Vedanta as Idealism, but Rama tells you that these people have not understood it, The Vedanta is not Idealism in the same sense as the Idealism of Berkeley or Plato, Itis far higher, far superior.</p>
+<p>The Idealists make the world depend upon the little subject, the little understanding, the little mind, but when the Vedanta says that the world is wy Idea, that does not mean that the world is the idea of the little subject, the little understanding, the little mind. This is something variable ; this is something in itself a creation, and Berkeley made a terrible blunder when he said that dreams are the creations of the subject. The mistake made by him was that he looked upon the subject of the dreamland object to be identical with the subject of the wakeful state, and you know, as it was shown last night, the subject in dreamland is different from the subject in the wakeful state; the subject in the dreamland is a thing of the same sort as the objects in the dreamland are. When you wake up, the subject of the wakeful state is of the same sort as the objects of that state and so Berkeley took the subject of the wakeful state to he the same as the subject of dreamland. ‘I'he world is not a creation of the subject of the wakeful state or the subject of dreamland; the world is a creation of My Self, the Real Giod, the Real Atman.</p>
+<p>We come now to the subject, the Vedantic Theory of Perception.</p>
+<p>The Vedanta says to the Idealists, “O Idealists, you are right in saying that all the names and forms of this world, all the attributes and - qualities of objects could not come about without the action of the subject.’’ It will be repeated again. ‘he subject is very abstruse, and you ought to follow it closely. ‘The Vedanta says to the Idealists, “You are right in saying that all the names and forms of this world could not come about without the action of the subject; all the qualities, attributes and properties of things depend upon the activity and action of the understanding or mtind, or the subject. You are right in so far; but you are not right in saying that there i. nothing outside this small subject, this small mind of yours.’’ The Vedanta says to the Realists, “You are right in saying ‘that this phenomenal world could not appear with the sole action of any outside reality.’’ You know the Realists say that this phenomenal world is due to some action upon our senses from outside. The objects act upon the senses, and thus we perceive things. The Vedanta says, “Yes, without sone sort of action from without we could not perceive things.’’? So far is Realism right, but, according to the Vedanta, Realism is wrong when it says that all our perception is dne solely and wholely to outside action and to the subject’s activity. Let us make this clearer. in this world, take up any subject, take up any object, this pencil for example. To what is the colour of this pencil due? It is due only to the action of the subject together with a reaction from outside, you might say. If your eyes are colourblind, you will not see this colour in the pencil. The colour of the pencil is a quality or attribute. Again take the weight of the pencil; it is changeable, and so is its colour. If our eyes are jaundiced, we might see the pencil to be of a different colour, and if we do not weigh it here, but at a great height, or in the moon, or ina ‘deep mine, its weight will be different, and you know the weight of every object when weighed in London is ‘different from what it is when weighed in India, the weight will become different. The weight is changeable, thé colour is changeable. ‘You know the same water, when you touch it'in winter appears to be warm, and when you touch it in the summer, it appears to be cold, Why ? Because the observer or the perceiver is at different temperatures when he touches the water, and the water retains about the same temperature; the difference in its apparent temperature is due to the difference in the temperature of our hands. So according to the differences in the subject, there will be differences in the qualities of the object.</p>
+<p>And of what is this pencil made? According to Berkeley and some others, it is nothing else but a bundle of attributes and qualities. ‘lake away these qualities and there is nothing left, but according to Kant there is the thing itself behind it, and according to Plato there is the thing in itself behind it, the idea, as he calls it. So here there are qualities. All these qualities are due to the action of the subject, but we say that before these qualities were produced in the pencil by this reaction, some reality was there. ‘This will be made clearer, and it will be repeated again if you ask Rama to do so, It is true that the Vedanta says that ail these qualities in the pencil are due to the action of the subject but why was the action of the subject excited ? This is the question. There must be something outside which acted upon the subject and excited a reaction in the subject, and then these qualities were produced or deposited. We cannot say that before this subject acted, these qualities themselves acted upon the mind and excited an action or reaction of the mind; we cannot say that, because these qualities make their appearance after the action or reaction of the mind, so there must be something outside, there must be some reality in the pencil which acted upon your eyes, which acted upon your ears when the sound was heard, which acted upon your taste when you touched it with the tongue, which acted upon your hand when you touched it. There must be something outside which acts upon the eyes, the cars, and the nose. Kat this pencil and it will tell upon your health, How can you say that there is no reality outside? here is some reality outside too, and when it acts upon the senses of a man, they report it to his mind and the mind reacts; then are the attributes or qualities of the object projected on the scene, It is just like that. Ilere is one hand; there is another; one hand alone could not make any sound. Hlere is the sound produced (clapping the hands together). Here was action on one side and reaction on the other, and the result was sound. Here is a violin string; you strike it with your finger, and then the sound is produced. There was action from your finger and reaction from the string, or you may say action from the string and reaction from your fingers, and then the sound was produced. Inthe same way, one wave came from this side and another from the other side, the two collided, and foam was produced, Action and reaction from both sides produced foam, Here is a match and here isa piece of sand-paper. Strike the match on the sand-paper and then a flame is produced, Action and reaction from ‘both sides. Here is one positive pole of electricity and there is a negative pole, lf they approach each other, we see the electric spark or hear the report; this action and reaction from both sides bring about this phenomenon.;</p>
+<p>So according to the Vedanta, in your intellect the thing in itself is present, what we call the Atman, The Real Self is living in your intellect, there is the thing in itself or the reality in every object in this world. Jn this pencil there is the reality or you might say the thing in itself which cannot be known, something which is beyond all attributes or properties. The reality outside, the divinity or the absolute in the pencil and tlic absolute in the intellect are like the two hands, as it were. The moment they collide, the attributes of the pencil are posited, they make their appearance like foam, one wave from one side, the other from the other side, and foam is produced, that is, these qualities. You might say the positive pole being in the intellect, the negative pole being in the pencil, the two poles approach each other and we see the attributes, qualities, or the phenomena of this universe. In the language of the Vedanta, the very moment the Drashia and the Drishya unite, we see the objects. Drashta and Drishya are the true Self or Atman in the pencil and the True Self or Atmman in the intellect, and action and reaction between the two produces the phenomena.</p>
+<p>Thus the Idealists are right in asserting that nothing can be seen without the action of the subject, but they are wrong in saying that this action of the subject by itself produces this phenomenon, because in so saying they violate one of the most inexorable laws of Science which runs thus: there can be no action without an equal and opposite reaction. When the Idealists say that all this world is created by the action of the subject, they ignore the fact that this action could not take place without there being a reaction somewhere. And so the Realists are right when they say that this world has a reality in itself, and does not simply hinge upon the subject. In so far they are right, but when they say that the phenomena of this, world are real by themselves and stand by themselves, they are wrong, because the phenomena of this world, the differences of this world, the qualities of the objects of this world, depend. just as much upon the action of the subjectas upon the reaction of the reality in the object.</p>
+<p>Here arises a great objection. You talk of action and reaction. Ifow can there be action and reaction in Infinity? We merely spoke of action and reaction to use the same language as other people use. We talk of action and reaction when we refer to the Absolute Will or Absolute Knergy as conjoined to the intellect, or to the object. The Absolute Entity is conjoined to this object which acts or reacts against it and is also conjoined to this adjunct, the head, brain or intellect. Take this illustration, There is space in this vessel and space in that vessel. In reality space is one and the same thing, but) you might speak of it as appearing in different vessels. Space is not something which you could treat in the same way as you do this handkerchief. Space is one and the same, indivisible; in space there is no idea of division at all, and according to Kant space is subjective and objective, and cannot be divided or cut. Similarly the True Self or Reality, the Absolute Infinity cannot be divided or cut, but when we are referring it to the objects of this world, we are justified in talking of it as conjoined to the intellect or to any object, and now the same reality is conjoined to this or that object, as action and reaction. For instance, the space in this hand approaches the space in this vessel and the two unite. Now the space inthe hand becomes the same as the space in the vessel; even originally it was the same, but. now to your eyes the space in the hand becomes the ‘same as the space in the vessel.</p>
+<p>Thus the Vedanta says that the Absolute Reality is underlying the subject and when it. becomes identical with the Absolute Reality underlying the object, the subject and the object unite, =</p>
+<p>Action and reaction take place not in reality in the Atman, but in the Atman as defined by the limited. For example, here is one wave of water coming from one side, another from the other side. One wave is water just as much as the other, and even when the waves collide, both will remain water, they do not undergo a change, and yet action and reaction take place between the waves. I[ere is water as limited by the wave coming in collision with water as limited by another wave, and this collision brings about the phenomenon of foam. Similarly Absolute Reality as limited by the intellect when it comes into collision with the Absolute Reality as limited by the object, produces the phenomena of attributes, properties and qualities of this world. Just as when this hand collides with the other, it has the same power in it as the other hand, noise is produced, this hand has the same power in it as the other and yet the two hands collide.</p>
+<p>The Absolute Reality is the same in the intellect as in the object, but when the intellect or the subject. comes into contact with the object, there is the Atman, the same reality, behind them. It is not made quite clear that all the objects in this world have the same reality behind them. Flere isa pen. This pen consists of some qualities or attributes and also the underlying reality. You know we have a good reason to assume the existence of this underlying reality, because these qualities could not come about by themselves, without there being an action upon the intellect to which the intellect reacted so that the qualities were produced, Here isa pen. It consists of some qualities which we will call Q and of the underlying reality which we will call X. The pen is equal to the qualities which make it a pen. There we have a table, The table has the same qualities which make it a table, QT plus X, the Absolute Reality. Here you may ask why you assume this X:to be the same as the previous X. It may be suggested that this pen has some other reality underlying its qualities than the reality which underlies the qualities of the table. Again it may be suggested that before the qualities of the pen were projected, some reality may have acted upon our senses, and the qualities which make this a table were projected by our subject, 7. e., some other reality, we might cal] it X, may have acted upon our senses. We have however no right to look upon this X as the same as the other X. Here is a piano; we will call it X’, in order to distinguish it from the previous X’s. This may be something different from what ‘was underlying the table or the pen. Here we have man, X”.</p>
+<p>Here mark the mistake made by Plato. He looks upon these underlying realities as different which they are and you have also taken them to be different. But there is a fallacy in this argument. We can show that this assumption is wrong. The qualities and attributes of the pen, its colour, weight, softness, and other qualities were the result of the reaction of your intellect or mind, so all the attributes here are the result of the reaction of your intellect. All these attributes or qualities follow the reaction and we have assumed that the Absolute Reality in this pencil precedes the projection of these attributes or qualities. Thus the Absolute Reality transcends all qualities, all properties, all attributes. X’ and X” also transcend all qualities or attributes. ) To what then are differences due? Reflect a little. All differences in this world are due only to qualities Jould you distinguish between this piece of chalk and that pencil without referring to their qualities? low do you know thal. this piece of chalk is different from that pencil? Through qualities alone. This chalk is white, that is a quality; it is brittle, that also is a quality. All differences are due to qualilies, If you make this X different from that X, you bring about differentiation, you project differences, in other words, you make this Absolute Reality subject to qualities again. You see being subject to differentiations, being distinguished from each other, they are all subject to qualities, and this was the mistake. You began by taking them to be beyond qualities, and you end by taking them to be with qualities. If you look upon them as different and distinguished from each other, you make a blunder. You began by taking them to he beyond qualities, to transcend attributes and you end by contradicting yourself, bringing them within the meridian of qualitiesand attributes, That is the mistake,</p>
+<p>You have no right to say that the underlying reality in this pencil is different from the reality that underlies this piece of chalk. You have no right to say that the reality which underlies the mind, subject, or intellect, is different from the reality which underlies a cow or bull; you have no right to say that the Atman which underlies this table is different from that, It is One, and the same Infinity, the same Absolute, unchangeable reality.</p>
+<p>It might be made more clear by an illustration. Here is a beautiful, white wall, All of you are sitting here; one of you is tracing upon that wall beautiful diagrams, geometrical triangles, circles, ellipses, ete; another is tracing upon the same wall a picture concerning a great war;another is tracing upon the same wall a picture of his wife, friends, and relatives; another is tracing something else. All of these pictures have the same reality behind them. Similarly all the things that you see in this world have the same reality behind them, Here suppose you see a horse, there you observe a cow, here a dog, there an elephant, and there a man. All of these pictures are traced upon one and the same absolute X, the X of that illustration, the same white wall. Thus the same Atman, the one Infinite Rama underlies each and all. In your dreams you see an ox, then a dog, then a man, then a woman, but you know that in your dreams the ox, the dog, the man, and everything, are all pictures upon one and_ the same Absolute Reality, the true Atman. When you wake, you know thet the horse, the mountain, or the river that you saw in your dream is nowhere.,</p>
+<p>What about these qualities which make up the world? The phenomenal world consists of these qualities and they depend upon the Absolute Reality. Here is a very subtle point which you will not be abie to understand just now, but you may understand it thoroughly in some of the sueceeding lectures. All these qualities depend upon the Absolute Reality, &lt;According to these qualities, the Absolute Reality has a quality too, namely, the quality of supporting them. The Absolute Reality supports all these qualities. If so, the Absolute Reality is not absolute, because the Absolute Reality has at least the one quality of supporting all these qualities. How then can we say that the Absolnte Reality is absolute? Wesay this from practical experience. Just as you say that this world is real on the authority of your personal experience, so, on the authority of the higher personal experience, we say that when the Absolute. Reality is realized, all these qualities, all this time and space vanish, Thus from the stand-point of the Absolute Reality these qualities never existed, but from the standpoint of the qualities, these depend upon the Adhishthan, the Absolute. Here is a great problem to be solved, It is called the problem of Maya. In reality the Absolute, Reality is absolute, beyond all qualities, but these qualities depend upon the Absolute Reality from their own stand-point, This problem being solved, all the difficulties in this world would be solved.</p>
+<p>These are not mere subjects of speculation, Kuropean philosophers make these subjects simply matters of speculation, but il isnot so with the indian philosophers. With them any subject which is proved theoretically is half proved only if it is not verified through experience, if it is not realized and experimented upon, This is a subject which is so sweet when we hear it intellectually, but it is the quintessence of sweetness and all joy when we once realize it. [t is worth while to realize it. If you live this idea, namely, that you are that One Infinite X which underlies all the bodies in this Universe, that you are that Absolute Reality, then you are above the body, above the mid, This body is not the subject, it is a mere object brought into existence by one wave coming into collision with another from another side. You are not merely this foam of a body. You are the Absolute Reality in which all this world, all the phenomena of the universe are mere waves or eddies. Realize that and become absolutely free. Is it not the wonder of wonders that you, the true Reality, the Real Absolute, do not realize it? What good tidings! what a blessed Gospel! that you are that Absolute Reality, the real X; realize that and become free,</p>
+<p>Let that be your state,</p>
+<p>The body dissolved is cast to the winds,</p>
+<p>While Death, Infinity me enshrine;</p>
+<p>All ears my ears, all eyes my eyes,</p>
+<p>Allhands my hands, all minds my minds,</p>
+<p>I swallowed up death, all difference I drank up,</p>
+<p>How sweet and strong and good I find.</p>
+<p>REALISM AND IDEALISM.</p>
+<p>Delivered on Monday, April 4, 1904,</p>
+<p>“oe. . . . + « People who believe that thoughts are real say that idealism is a reality and they have much proof on their side. For instance, how could the wall be perceived without the perceiver? They say there is no reality in the wall, but that the thought created the wall, that if a person were hypnotized in another direction, he would see it as something else, or if he were hypnotized in another direction, he would see it as still something else. If I should say to a person whom I had hypnotized that this floor was a Jake, he would immediately begin to fish in it. But here comes the realist and says that the wall is quite real, independent of your thought. You see it, you feel it, you can hear it, and if your sense of smell were acute you could smell it, and if you should eat it, your stomach would tell you that it was a reality sure enough. So you see he too has plenty of argument on his side, But I want to say to you that it takes both the object and the thouyht to make the thing. Granted that it is something different to the hypnotized person from a wall, still I must have some object there to suggest to him, even if I call it a horse or lake or what not. It takes the two, subject and object,</p>
+<p>Once two men in India were quarrelling, They were called dervishes. One went by the name of Mr. Wood and the other by the name of Mr, Axe. Mr. Axe was enraged and said to Mr. Wood, ‘I will slash you to pieces.’ Mr. Wood replied, ‘But, my dear sir, you must have me behind you, otherwise you can do nothing.’ You see the handle of the axe is made of wood, and so it is that idealism and realism go hand in hand, they are interdependent,</p>
+<p>I strike a match on sand-paper and a flame is produced. Now the flame was not in the match, nor was it in the sand-paper, but the coming together of the two produced the flame, I strike my hands together and a sound is produced. The sound is not in the right hand nor the left, but is the result of the two coming together. The SELF is the same in both hands. Hfere I want to tell you about the crow. It is said that the crow has two eye-sockets but only one eye ball and that when he looks to the right, he turns the eye to that socket, and when he looks to the left, he turns the eye to that socket. Now it is the identical eye, but it is turned in different places. T'wo great waves come together and we have a white crest, the water is the same in the wave on the right and the wave on the left, and when they come together, we have what is called the white crest. ‘A child is not horn of one parent, but of the mother and father.</p>
+<p>Now let us call the subjective the perceiver and the objective the perceived, and we sec all through that it is these two which are interdependent and which, thus brought together, produce the phenomena which we witness. Neither of itself produces it, and thus it is clear that the idealist and realist must come together to account for the phenomena, for neither can possibly do it alone.</p>
+<p>Tn India some houses have many mirrors, in fact the walls and ceilings are covered with mirrors. Once a dog entered such a house and on all sides of himself he saw hundreds of dogs. When he looked up, he saw them on the top of him and thus being very much frightened he began to jump, and immediately all the hundreds of dogs began to jump also; then he barked and scampered about and they too seampered and opened their mouths. He behaved in this way until he became so tired that he lay down and gave up the chase, gave up the body, and the owner of the house came in and removed the remains of the one dog. Now a handsome young prince entered this room and admired himself very much in all the mirrors, first he admired his hair, then his mouth and other features, then his dress, and so on. Ile was very happy with all these pictures and knew that these many hundred people were himself. It is only when we know that there is only one self and that all the shapes and forms we see under the various names are really our self that there is rest; otherwise it is like the case of the dog. We are afraid this one is going to deceive us; that one is going to harm us; the other one is going to take something from us, and there is a continual struggle against the forms which we imagine te be different, but ONCE WE REALIZE THE TRUTLU and sit quietly as did the prince, we know that nothing can deceive THE SELF, FOR IT IS IMMUTABLE AND FREE. While we jump about as the dog did, we merely live on ‘the surface, but when WE REALIZE THE SELF, we dive below the surface into the realms of ABSOLUTE TRUTH.</p>
+<p>Suppose the subject in a dream were to climb mountains and meet a lion which tore him to pieces, or he were to fall into bogs which he could hardly escape from, or the Ganges were te overtake him. Now if the subject was true and real, he would realize that the things of the dream were nothing and he would feel no pain. He would not weep and cry out with pain when being torn to pieces by the lion, nor would he fear the depths of the bog, but we see it is only a thought and is not truth. Now suppose the objects of this dream to be the truth. If that were the case, the water would flood the bed in which the subject was sleeping, the lion world actually destroy the subject, and soon. But we see this is not so, the object is not real either. The two combined make up the dream, but neither is a reality.</p>
+<p>Table = Q; + XN</p>
+<p>Board = Q, + X</p>
+<p>Rose = Q, + X</p>
+<p>The qualities of the table plus the unknown = the table.</p>
+<p>The qualities of the board plus the unknown = the board.</p>
+<p>The qualities of the rose plus the unknown == the rose,</p>
+<p>. The rose is red, has petals ete, and plus the unknown = the rose, The unknown is the same in all, and it is the Self which is the reality of them.</p>
+<p>Here we have two isosceles triangles,</p>
+<p>Are</p>
+<p>ITere we have a rectangle.</p>
+<p>Now by putting these figures together we have a hexagon, which is like neither of the figures we put together. In the isosceles triangles and in the rectangle all the sides were not equal, but all the sides of the hexagon are equal.</p>
+<p>Here we have put together figures which produce an entirely new figure in every respect.</p>
+<p>Similarly we have 11: O. Now itis easy to breathe oxygen and hydrogen, but put together, they produce water, H» VU, which is entirely different. Hydrogen and oxygen are combustible, but this is not true of water.</p>
+<p>This explains the phenomenon which is apparent and also shows that neither the subject nor the object is real.</p>
+<p>The Vedanta says all this is a mere play on words. What is the use of fighting over words? There is in reality ONLY THE ONE SELF WHICH WE ARE, NOTHING BESIDES IT, and since there is nothing besides the SELF, YOU CANNOT CONSISTENTLY SAY THAT YOU ARE APART, BUT IT MUST FOLLOW THAT YOU ARE THE SELF ENTIRE. THERE IS NO DIVISION IN TRUTH. YOU ARK THE TRUTH NOW,</p>
+<p>OM! OM!</p>
+<p>REPLIES TO SOME QUESTIONS</p>
+<p>ON TITE VEDANTA.</p>
+<p>A Lecture delivered on December 28, 1902, at the Academy of Sciences,</p>
+<p>To-night there will be no regular Lecture on any particular subject. Many people have been coming to Rama with all sorts of questions. Sometimes they are queer questions. Some of these questions will be taken up and a brief reply given to them. If any one of you, or any one in any part of America, has any questions to ask on this subject, he may write his question on a bit of paper and send it to Rama. His question will be brought into this hall or some other place where Rama, may have occasion to speak, and will be dealt with in detail.</p>
+<p>Before beginning these questions, it is necessary to make a general announcement with respect to all sorts of questions that people may have in their minds. You know the way with Indian philosophers is quite different ‘from what it is with Europeans or Americans. When Indian philosophers take up a subject, they first give an exposition of it, and then all sorts of questions are asked and taken up by them, Rama himself had to pass through all these stages; Rama had all the questions before him which anybody could have before him; there is a sea of such questions and quibbles. Some of them are Rama’s questions when he was five years old; some of them are questions which puzzled him when he was fifteen years of age. Others are the questions which engaged his attention when he was twenty-five years old.</p>
+<p>Another thing is to be stated in reference to these questions, Some of them pertain to the most elementary stages of the development of the philosophical spirit; others pertain to the secondary stage of religious development; others pertain to some other stage. Here comes to youa man who wants you to explain to him the 47th Proposition of the First Book of Euclid. If you take up the Proposition at once and begin to explain it to him, and the man to whom you are explaining does not know the 46th, 45th or even the first Proposition, and is unacquainted with the axioms or postulates of Kuclid, how is it possible for you to explain to his satisfaction the 47th Proposition? If you take up the task and begin to explain, then in the very beginning, you will have to apply the 46th, then to describe a square, and then you will have to apply the 32nd Proposition and so on. In order to prove them, you fall back upon the 16th, the 22nd, and so forth; this will lead back to the first Proposition, and thus you are led back to the axioms and postulates. Kiverything is in a state of confusion; nothing is proved.</p>
+<p>A Science should not be attacked in a state of confusion; it ought to be attacked systematically, with method, with order. This Vedanta Philosophy, this Religion, is a Religion as well as a Science. In Hurope you-have conflict between Science and Religion, but this teaching which Rama brings to you reconciles them; in fact it reconciles Philosophy, Science, and Religion,</p>
+<p>This being the Science of Sciences, it ought to be approached systematically, with method and order. The few speeches that you have heard did not enter into this Philosophy at all, Not a single lecture has been delivered on the Vedanta Philosophy as such; only the side issues have been considered; preliminary or introductory speeches have been made. If Rama gets time to give you aclear explanation of this wonderful Science and Religion, all your doubts, all your questions will subside of themselves.</p>
+<p>Some people are very impatient, and want to have an answer to their questions, Alright. We will take up a few of them. They are queer questions.</p>
+<p>Last night, or the night before last, a man came with this question. “What do you teach, sir?’’ ‘“Ilave you gota soul? Do you teach the existence of a soul? Do you believe in a soul? *? Rama said, “No; I havn’t got a soul.’?’ He was astonished.</p>
+<p>“Qh, this is a diabolical Religion; he has not got a soul.’’ What does Rama’s answer mean, “I have no soul’’? In America and in Jiurope, what is Religion? It is something to furnish and decorate the drawing rooms with. Here are my wife, my children, a'grand, superb mansion; here is my property and so many millions of dollars in the Bank; all this I have, but I want something more. Being actuated by this spirit of accumulation, being driven by this idea of grasping, accumulating, and gathering they want to accumulate, gather, and grasp one thing more; as a room could not be well furnished without the portraits of relatives, so I cannot be satisfied to be a man who has a fortune, without having a little of religion, Let me have religion also along with the other things, but the other things must come first and tlfis last of all.</p>
+<p>You will excuse Rama if from his lips such words escape as will not be relished by some. Rama respects Truth more than persons, and in respecting Truth he pays you real respect, because according to him you are the truth, and not this false self or body. The Truth compels Rama to make such statements. In the ordinary prayers offered in this country, what use is made of Giod ? HLlow do people approach God? When the child falls sick, when the property is going to be damaged, when the body is going to suffer, then they come to (iod, roll their eyes, lift their hands: “O God Who art in Ileaven, O God Who art in the skies,’’ not even pitying God lest if He is in the clouds, He will catch cold, “Q God Who art there, have mercy on me and Ict my property be saved, let my body be restored, let my child be brought to health’? Is that Religion? Here is God believed in simply with the object that whenever there is anything wrong in the house, when the house becomes a little dirty, when the house is out of repairs, then this poor fellow comes down and sweeps your house. Is not that the use made of God? Is not Religion kept only for low objects here? Is that Religion? Here the primary thing is the body, the liltle self, the wife and the children ; God is simply meant to be brought down to rnb and scrub the rooms, Is this not really so?</p>
+<p>Not in the whole of India but with the really religious man at least, [ will say in the light of these teachings, this Vedanta, it is different. Here in India that teaching of Christ which is faintly heard by the people, “Seek the kingdom of heaven and everything else will be added unto you,’’ is most forcibly, with unmistakable emphasis, inculeated. It means the body, the uind, the connections, the property, the world, all these are renounced at the feet of the beloved One, The wide world becomes the home, and to do good is the religion. Here the one thing needful, is made all in all, and all other things are looked upon as accessories or the things of a foreign land, There God is realized in the home. These outside homes are simply like inns or hotels, These people also have to attend to the needs of their wives and children, but they take them at their worth. See the answer to the question, “Have you got a soul?” Iltisan irrelevant question. I have got a body. Then he says, “Fave you gola soul?’? Rama says, “I am the soul. Tam that.’’ What nonsensical stuff it is to say ‘Have you got a soul,’ as if I were the body and the soul was my property. I AM the soul; I have a body, and lL have the whole world.</p>
+<p>Another man put this question to Rama, “Do you believe in God?’’ Rama says, “I know God.’’ We believe in a thing we do not know, and which is simply foreed on us. To believe in God, what does that mean? What do you know of Him? “I know God. I am Ife, I am He.’’ Then he says, “God is within you.’ Rama says the body and the world are within Him. IAM the God; that makes the whole difference. When a man dies here, people say he gave up the ghost; Indians say he gave up the body. That illustrates the difference in the two different points of view. He gave up the ghost; as if his real self was the body and the ghost or the spirit was something tacked on; as if his self was the body and the spirit or the ghost was something foreign. The Indians say I am that, and I give up the body, Just as I change the clothes, I give up the body.</p>
+<p>Here is another question; “If God is all in all, why is there so much misery and affliction in this world’’? You know the Vedanta says that God is everything, God is all in all; you are God, I am Uod. People ask are you a part of God? No, no; God cannot be divided, God cannot be rent asunder. You are no part of God; if God is infinite, then you must be the whole God, not a part of God.</p>
+<p>Now the question is, if God is all in all, why should He put Himself in a state of affliction in one body, ina state of poverty in another body? Why should He bring plague and poverty to India and political freedom to America? Why should God make one man the possessor of millions of Rupees and another poor and famishing? Why should He do that? How unreasonable is He! Attempts are made even in this country, and in India, to satisfy the questioner, and most people resort to the doctrine of IXarma, the doctrine of cause and effect, the doctrine that everybody is the master of his own destiny; that everybody creates his surroundings and environment of his own accord, and thus God is just; people make their own destiny, create their own fortune. Rama need not enter into the doctrine of Karma, This doctrine of cause and effect comes from India, and it is countenanced by the Vedanta, but it concerns only the empirical universe; it concerns only the phenomenon. It does not go to the root of the question, According to the doctrine of Karma, which explains transmigration the circumstances of your present condition are the outcome of your past desires and past actions. Thus whatever circumstances, whatever environment, whatever fate or destiny you have, that is made by your past desires and past actions. If you examine it, you will see that this doctrine simply shifts the difficulty. It does not answer the question thoroughly. Rama is not going to repudiate or demolish this doctrine. Rama approves of it and supports it, but he wants to bring out the other side of the question, the other phase, which is altogether ignored by people in America, or perhaps not altogether ignored, but kept in the background.</p>
+<p>According to this doctrine of Karma, past actions have created the differences in your present circumstances. Then from this it follows that even in your past births, in your past lives there was a difference in your actions, desires, and whims. There were some who were sick, some who were poor, and some who were rich. To what cause were the differences in your past life due? The answer is that the differences in the circumstances in your past life were due to similar differences in the life before that. And to what cause were due the differences in the third life from this? They were due to the corresponding differences in the life preceding that. This doctrine makes the difficulty a doctrine, we see that all your past lives, all your past births, even back to eternity, even up to the beginning if there be a beginning, differences are even there; there is variety and conflict all along. Now the question is not answered, it is simply made more complex. Now the question comes with even stronger force, and il stands like this: How is it that God from eternity should have kept up this difference? How is it that God from eternity should have made Himself rich at one place and poor at another? Why should Ile have made Himself diseased at one place and in perfect health at another? How unreasonable it is! How is this difference justified? The Vedanta says this was a question which it had to put to you, not you to the Vedanta. This is a question which you have to answer, The burden does not lie on the Vedanta. It believes ‘in unity, oneness, and at the same time explains this ‘apparent variety.</p>
+<p>For example if there was a tyrant, and he had before him five different persons, different from himself, that man being in the place of God, and those persons being his creatures, servants, slaves, and if this man put one of these slaves, into a dungeon, and another into a beautiful garden, and another into a magnificient palace, and another into the toilet room, and the last one all the time under a very heavy burden, and placed on his breast the mighty Himalayas, and kept them on his bosom all the time, what would you think of such a master? Cruel, unjust master! If God be different from his creatures, and makes one nation very happy and another very wretched, and if He makes one man very wealthy and another very poor, what will you think of sucha Master? Cruel, ernel, unjust, unjust! This is now the question which ° those people have to answer who believe God is different from Mankind. The Vedanta does not believe ‘God to be far away; one has only to close his eyes and see Him within.</p>
+<p>Suppose there is a master who goes into the garden at one time, into the mansion at another time, into the dingy dungeon at one time, and into the toilet room some other time, goes into the kitchen himself, and also under a burden himself. What will you call him? Is he unjust ? No, no. [fe would be unjust if the people whom he kept in the dungeon in the garden, in the mansion, or in the toilet room had been different from him ; but if it is he himself who resorts to the toilet room and he himself who goes into the other places, then he is not unjust. All the blame is ‘taken off him.</p>
+<p>Thus the Vedanta says this apparent variety, this apparent conilict, will be a blot on the face of Cod if (God were different from the people who suffer and from the people who are rich and poor. [t is God Himself ; itis Rama himsel!; it is I myself that am rich at one place and it is I myself that am in the dungeon, itis myself that am fair and I myself that am ugly, in the garden I am, and in the deserted palace I am.. Whom will you blame ? Even the blamer I am. There is another thing to be said in relation to it.</p>
+<p>It is very hard to preach the Vedanta in this country where the word ‘1’ is used to denote the body or mind ; the people in this country are accustomed to say “T havea soul,’ and they understand by ‘T’ the body, the mind, the intellect, the incarnate soul, or the reincarnated self. Never, never does the man who has realized the Vedanta understand by the word ‘I’ the body, the mind, or the reincarnated body.—This Tam not ; if 1 am anything, I am God,</p>
+<p>Here is a statement, [am aking, I ama master of horse, [am a Swami, 1 aman American, I ama Hindu. These statements are of a different nature from the statements “I am God.’’ You mark the difference, In the statement ‘Iam a king’ the word ‘king’ is like a title ; ‘fam amaster of horse,’ the title ‘master of horse ’ is like a robe put on. When we say ‘I am poor’ poverty is something and I am something else ; poverty is like a robe put on, Well, the Hindus say I am God; but beware, the word God is not a title, it is not an, attribute, it is not a robe that you put on keeping yourself the same little false ego, and putting godliness on yourself like a robe. The Indian does not mean that when he says “I am (iod.’’ His statement is like this This snake is a rope. Here is aman who in the dark mistook the rope for a snake. There was a coiled rope lying on the ground and he took it to be a snake, got frightened and fell down, Somebody comes and says, “ Brother, brother, your snake is a rope.’’? What is the meaning of that ? The meaning is that what you inistook to baa snake is nota snake, it is a rope. This is not a statemint of th? sam; sortas I ama king. Here the word ‘snake’ is not an attribute; the word ‘ rope’ is not an attribute ; if you had made the statement ‘this snake is black,’ the word ‘ black ’ would have been an attribute of the word ‘ snake.’ But when you say that the snake is a rope, the rope is not an attribute. Mark it please. It seems to be a little difficult to grasp, but understand it once and then you have no right to bring in objections ; understand it aright. ‘The snake is black’ is one kind of statement, and ‘the snake is arope’ is quite another kind of statement.</p>
+<p>Similarly ‘L am godly,’ ‘lam an angel,’ is one kind of statement, and when the Hindu says, ‘1 am God,’ that js another kind of statement. When he says ‘Iam God,’ it means that [I am not the body, what you are taking me to be, thatl am not. You mistake me to be flesh and blood, bones and muscles, but it is not so. I am _ not the bones, not the muscles, not this little three and-a-half-cubity (quarantine), 1 am not the mind, nor the intellect. I am the fountainhead ; I am the real force, the real thing in itself, the real God, the real power, That alone Iam ; I ani nothing else,</p>
+<p>Again the people wish to bring God before their tribunal, to say, God do that, as if Ile were an ordinary person like themselves and could be brought before them and taken to task just like an ordinary person.</p>
+<p>The cause of all these doubts and objections may be illustrated by a story,</p>
+<p>There was au oil-vendor in India, He kept in his house a very beautiful parrot. One day this oilvender Ieft his shop and went out to some place. ILis servant also went out on some other errand. Tlic parrot was there in the shop. In the absence of the oil-vendor, there came up a big cat. At the sight of tle cat, the parrot got frightened, It was in the cage, but it got frightened and jumped up; the parrot tinttered his wings, and jumped this way and that way until the cage, which was hanging on the wail, slipped down and fell upon a jar fullof very precious oi!, ‘The jar was broken and all the oil was spilt. After a while up came the oil-vendor, and being very angry, he lost his temper, seeing that his precious oil was spilt. Ile got annoyed with the parrot; he thought that it had done some smischicf, he was beyond hinself with rage and could not keep his temper because the parrot had thrown down the cage upon the jar and had caused him a joss of alsout &#36;50. He opened the door of the cage and just snatched all the plumes from the head of the parrot. The parrot was made bald; no crest was left on its head. The parrot did not speak and entertain the master for two weeks. The master was very sorry for what he had done, After two weeks there came a customer to the oil-vendor’s shop. This customer was bare-headed at that time, and he was also bald-headed. The parrot laughed a hearty laugh; it was very happy to see another companion. Then the master asked the parrot what was the cause of his hilarity, what made him full of joy, and it said, “Oh, I thank God I am not the only servant of an oil-vendor. ‘This man also must have been the servant of an oil-vendor, otherwise how could he lose the hair on his head, and how could he become bald if he had not been the servant of an oil-vendor? ”’</p>
+<p>Exactly the same kind of reasoning some people employ. They think that all the works they perform, all the duties they discharge, everything they do 1s with some kind of motive or other. They do with some kind of selfish desire or premeditation. They say that God created the world; He also must have done that with some kind of motive or other, some kind of desire or other, some kind of premeditation or other, This is a mistaken way of arguing. This is making God limited. Why, you call Him Infinity and yet you want to drag Him to the level of an ordinary human being. It won’t do.</p>
+<p>This same question ‘Why did God cause this difference’ was put to Rama in different language by another man, “If I am everything, why should 1 suffer? ’? Rama simply asks you this. “In your dreams are you not everything around youyy” You are everything. In your dreams, the mountains, the rivers, the forests, and the sandy deserts, are all your own working, your own handiwork, your own workmanship, and yet in your dreams a lion comes up and begins to devour you, there comes up a snake and bites you, and that frightens you. Is it not so? And yet you are the tion, you are the tiger, and you are the snake,</p>
+<p>You know that Rama preaches that you are (od. Now somebody asks, “If I am God, why do I not know everything? ’’ Rama asks, “Brother, if you are not God, what are you? Let us know.’’ He said, “fam this body.’’ Alright. If you are simply the false personality, if you are this body, let us know the uunber of hairs on your head. Is not the head yours? He said, “Yes.’’ If the head is yours, please do tell us the number of hairs you have on your head. Do tell us how many bones you have. (This man knows nothing about Anatomy). How many muscles? Did you not take food this morning? Then let us know where is the food that you took this morning. Is it in the bowels? Is it in the kidneys, stomach, lungs? Where is it?) He could make no answer. Then Rama says, you cannot tell the number of hairs on your head, and yet the hair are yours. Whether you can tell the number of bones and muscles you have or not, the bones and muscles are yours. Whether vou can tell where the food is that you took this morning, whether you can tell that or not, the body is yours. You have taken it, nobody else has taken it. Similarly whether your intellect be able to tell the number of stars in the skies or not, all the stars are yours. Whether or not your intellect be able to tell what is passing in England at this moment, still England is yours. Whether you be able to tell or not what is going on in the planet Mercury, the planet Mereury is yours. If you cannot tell these things, it does not follow that they are not yours. Who is to tell these things? To tell these things is the work of that which is finite. You can tell what that picture is (pointing to a picture on the wall, because you are aware the picture is here. You are not the picture; the subject and the object are different. You tell what is that picture because it is different from you. the word ‘you’ being taken in its false sense. But if you are that, if you are everything, if there is nothing else besides you, if you are Jufinite, if there is nothing else which can limit you, who will tell about you? Thus telling and seeing stops there. It cannot reach there. No words can reach there.</p>
+<p>Another man put this question, “What denomination do you belong to? Are you aHindu, a Brahmin? ”’ Rama said, “No.’’ “Are you a Christian, a Jew, what are you? To what denomination, to what religion, to what creed do you belong?’’ If a thing belongs to somebody, it is his property; an inanimate thing or an animal ’.belongs to somebody, and these things are the property of somebody, or belong to somebody. Oh, Rama is not an inanimate something; Rama is not like property that he should belong to anything; he is no animal. Why should he belong to anybody? The world belongs to him, America belongs to Rama, Rama is your own self. .lL of you belong to me, and India also belongs to me, Christianity, Mohammedanism, Judaism, Hinduism, the Vedanta all belong to me.</p>
+<p>Small souls may sell their liberty but never shall you.</p>
+<p>People say that in this country they are free; political freedom perhaps they might have, but Ah! the religious slavery, the social slavery of America!! Rama brings to you independence, freedom, freedom of thought, freedom of action. The religion that Rama brings some people nickname the Vedanta; but no nickname ought to be applied to it. The true Vedanta is not confined to the Vedas only. It is in your hearts, so once for all Rama wants to let you know that Rama is not an Indian only; Ramais also an American; take not Rama as a Hindu alone, Rama is also a Christian; take not Rama asa slave of this creed or that dogma. Rama is your own self, independence itself.</p>
+<p>Another man said, “ Well, if you are God, if you are like Christ, Christ worked this miracle; please do this miracle for us, then we will believe in you.’’ Rama says, “ Brother, Christ worked miracles and was not believed in; He was persecuted, nailed to the cross. Can miracles make you believe? Not at all.’”’</p>
+<p>Again, what is miracle working?) What is all that? If this body worked all the miracles in the world, that would not add one iota to my Godhead. I am not this body; I am your own self. What if this body works miracles? That body is not working miracles, but I am that also. If this body works miracles, you will make a god of this body, which is the worst part of it;’ you should not do this. Rama wants you to make a God of your own self, Do not make a god of this body. Rama does not wish to take away your freedom by working miracles and imposing this particular personality on you. Rama should not enslave you and take away your independence, as was done by the previous prophets.</p>
+<p>You want this body to work miracles, but this body Tam not; I am the same God that has already brought. out this whole miracle of the world; the same am I. This wide world is my miracle, the same am 1 whose workmanship this whole universe is.</p>
+<p>There was a boy who used to serve in the house in which this body used to live in India. That boy remaining all the while in contact with Rama, was one day walking on the top of the high mansion, and was shouting aloud, “Iam God, I am God, Iam God.’’ There were some people inthe other houses next door to the house on the top of which he was shouting. They spoke to him, “What are you raving, what are you saying? Do you say youare God? If you are God, do jump down from the roof and let us see whether you are hurt, If you are not hurt, then we shall believe in you as God; if you are hurt, we shall kill you; we shall persecute you. Why are you speaking that way? This profane language you have no right to employ.’’</p>
+<p>The boy, full of Divine madness, spoke out, “ O my own self, [am ready to jump down;I am ready to take a leap into any abyss that you may point out; [am ready to jump into any ocean that you may indicate, but kindly Ict me know the place where I am not present already, because in order to jump down, we ought to have some spot where we can jump down and where we are not present already. Let me know the place* where there isa void of me, where I am not present already. Iam the God of gods. Do point out to me the place where [ am not present already and I will jump. Flow can he jump who already permeates the whole? He alone can jump who is limited, who is present here and not there.’’</p>
+<p>Then the gentleman who had asked him to jump down said, “Oh, are you that God? You are the body.’’ The boy said, “ This body is made by your own imagination; this body I am not. Your questions and objections cannot reach me; they reach only your imagination. Similaty how can he jump, or how can he do such things whois already all-permeating? There is not a single spot where he is not present already. The same am I, If I be present only in this body and not in that, then of course I ought to work worldly miracles through this body in order to make good my claim to Godhead. All the bodies are mine; ready made they are mine, I have simply to.take possession; [ have to make nothing, everything is made by me.</p>
+<p>Another man came with this question. ‘What is your atlitude towards the Vedas? What.do you think of them?’’? Rama says, “ We approach the Vedag.,in the same way that we approach Chemistry.’’ ‘Do you believe in the Vedas?’’ Rama says, “ T know the Vedas. I recommend them to you.’’ “Shall we regard the Vedas in the same way as we do the Bible?’’ Rama says, “ You are making a wreck of the Bible. Do not approach the Vedasin the same way; approach the Vedas as you approach a work on Astronomy or Chemistry. Do not believe in everything implicitly, with a blind faith, as some Hindus do.’’ Rama says, “As you take up a book on Chemistry, you do not believe in the results of Chemistry because they are laid down by Lavoiser or by Liebig; do not take these things on authority; a ‘faith ' that is founded on authority is no faith. Try the experiments yourself; verify them yourself and approach them in a true scientific way, not selling your independence, keeping your own freedom; read them in this way, and then alone will you be able to enter into the spirit of the Vedas, otherwise you will always miss the point. The teaching in the Vedas is not afraid of any criticism, of any questions or doubts. Let all your Western Science examine them; let your Western light (light always comes from the Hast you remember, but suppose thisis Western light), come with its startling rays and let a flood of this light bathe the fairy face of the Shruti* ; there is not a single dark spot, there is not a single black mole to be found on the fairy face of the Shruti, The Vedas are not in conflict with Science, your present day discoveries and inventions are simply washing the feet of the queen of Shrutis. They are serving the cause of the Vedanta more and more,</p>
+<p>All the people who have studied the Vedas with an unprejudic.d mind have paid their tribute unto them. Schopenhauer, a philosopher who was never prone to praise any other philosophy, who poured forth all sorts of abusive language on all the philosophies but his own, when speaking of the Vedas says, “In the whole world there is no study so beneficial and so elevating as that of the Upanishads (Vedas), It has been the solace of my life, it will be the solace of my death.”’ *That part of theHindu Scriptures which is believed to be revenled byGod</p>
+<p>Max Muller, while commenting upon this assertion of Schopenhauer’s, “If the words of such an independent philosopher require any endorsement, with my life-long study of all the religions in this world, and all the systems of philosophy of Europe, I am ready to humbly endorse this experience of Schopenhauer’s.”’</p>
+<p>“If Philosophy is meant to be preparation for a happy death, I know of no better preparation for it than the Vedanta Philosophy (viz. the Philosophy of the Vedas).</p>
+<p>Another man came with this question. “Look here, Your Vedanta is confined only within the narrow limits of India.’’ These questions that are now to be discussed are very important and very interesting, He says Christianity has spread over the whole world while the Vedanta is confined within the narrow limits of India, and is only the religion of the educated classes, not of the masses. Rama says that it would have been a great deal better if Christianity had really ruled the nations, if Christianity were really prevalent in burope; it would have been a matter of great delight to Rama; but it is not Christianity that is prevalent in Kurope or America; it is Churchianity, It is Churchianity and not Christianity.</p>
+<p>And again, if you think that real Christianity has spread over the masses, and that- is a great argument in its favour, then brother, be not misled. Satan’s religion has more adherents to it than Christianity, Vice, evil desires, enmity, hatred, passion, sensuality, this is Satan’s religion you know, and Satan’s religion is more prevalent than Christianity is.</p>
+<p>A man in the House of Parliament in London, who was a great orator, was hooted. Do you know what he said afterwards? He said, “ What, if you have the majority on your side.’’ He spoke to the opposite party. “Opinions ought to be weighed, they ought not to be counted.’’ Majority is no proof of truth.</p>
+<p>There was a time when Galileo upheld the doctrine of Copernicus; he said that the Karth revolves, not the Sun. He was in a complete minority, he was alone in fact. The whole wide world was against him, all the majority were against him. But what is the truth now? Is the truth with the minority, or with the majority? Majority and minority are nothing. ‘here was a time when Roman Catholi¢ism had all the majority on its side; there came a time when the majority was on the other side. There was a time when Christianity was confined to a small minority of eleven disciples. There came a time when this Christianity or Churchianity had the apparent majority on its side. Majoiity and ‘minority are nothing. We stand on the rock, we sland on the truth, and the truth must out.</p>
+<p>Another man said, “Look here, why are the Christian nations making all the progress in the world? The Christian nations are the only nations that have progress and civilization.” Rama says, “Brother, if Europe and America are ahead of India and China and Japan in political and social matters, that is not due to Christianity. Use no false logic. If all the civilization and all the scientific progress were to be attributed to Christianity, then please let us know when Galileo made that little discovery, how he was dealt with by Christians? Bruno was burnt. Who burnt him? Christianity, Christianity. Huxley, Spencer, and Darwin were opposed by Christianity, Their discoveries and progress and independence of spirit were not engendered<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">1</a></sup> the fate of Schopenhauer? Do you know how he had to live? Schopenhauer had to make just as great a sacrifice as Christ. Christ died for his convictions and Schopenhauer lived for his, and you know to die for your convictions is easier than to live for them. Do you know what it was that checked the independent spirit of Schopenhauer? In his later books he lost that force and vigour which characterized him in his earlier writings. The feebleness and weakness in the philosophies of Iegel and Kant were due to the influence of Christianity. Do you know how Fichte had to give up his Professorship and was driven out of his country? flow was it? That was Christianity. From the very beginning all progress has been made in spite of Christianity and not by Christianity, Do not misjudge things.</p>
+<p>An Anglo-Indian who had lived in India for some time, on coming back to HKngland, was boasting to his wife about his valour and strength. They were living at their country house, and a bear appeared on the scene, This Anglo-Indian jumped up to the top of an adjoining tree, His wife took up a weapon and killed the bear, and then he came down. Some other people came to where they were and asked, ‘Who killed the bear?’ He said, “I and my wife have killed the bear.’’ But it was not so. Similarly, when the thing is done, to say it is done by me, it is done through Christianity, is nol true,</p>
+<p>All progress in Science, all progress in Philosophy in Kurope and America, all these discoveries and inventions are due to the spirit of the Vedanta being put into practice. The Vedanta means liberty, freedom. They are due to the spirit .of freedom, the spirit of liberty, the spirit of independency, the spirit of standing above bodily needs and wants, All this progress is due to that, and thet is the Vedanta unconsciously put into practice. You might call it true Christianity also. True Christianity is not different from the Vedanta, if you properly understand it. ‘They say we have wiped slavery from the face of the Earth, and we have made many reforms. Rama says, ‘Brothers, slavery was removed; oh, how much does Rama wish that slavery had been removed.’ If we accept the statement that slavery is done away with, the removal of it is not due to Christianity. If there were something in Christianity which would remove slavery, why did not Christianity remove slavery during the previous 1700 years? There was something else. People had come to America; Kuropean nations were going from place to place; they were coming in contact with other nations, and they were being educated, they were being made broader-minded. This is practical Vedanta. That was the cause of removing slavery, and not Christianity. The political and social circumstances stirred the hearts and souls of men, If you ascribe good things to Christianity, then Inquisitions, the burning of witches, guillotine,—and you know what Inquisition is, it reigned supreme even in San Francisco at one time, oh horrible! horrible ! ! taking out the blood from the breast, Rama need not enter upon all that—to what are these to be ascribed?</p>
+<p>Rama is going to skip over many questions and many answers. We will take them up at some other time.</p>
+<p>One more question, “Why is India politically so low?’’ They say the cause of India’s fall is the Vedanta. Var from it, The cause of India’s fall is lack of the Vedanta. You know Rama has told you that he belongs to every country. Rama does not come as an Indian, as a Hindu, asa Vedantist. Rama comes as Rama, which means all-pervading. Rama does not want to flatter you or to flatter Indians, Rama does not stand for India or America or anything; Rama stands for “the truth, the whole truth and nothing but the truth,” and on that ground, from that stand-point, Rama says whatever he says. Rama does not want to flatter India or to flatter America. The truth is that so long as the Vedanta was prevalent among the masses of India, she was at the highest point of her glory; she reigned supreme, and was prosperous, There came a time when this Vedanta fell into the hands of a particular class, and then it was not allowed lo reach the masses of India, and then began India’s fall. The Vedanta was not allowed to reach the masses; the Indian masses began to believe in a religion-—I am a slave, I ama slave, I am Thy slave, O God. This religion was imported into India from Europe, Here is a statement which will astonish the so-called historians and philosophers, which will astonish Europeans, but this is a statement which Rama does not make without thought. That is a statement which can be proved, demonstrated with mathamatical certainty. The religion which wants us to look down upon the self and to condemn the self and call ourselves worms, wretches, slaves, sinners, was imported into India, and when it became the religion of the masses, then began the fall of India. And what about the Europeans and Americans? The Europeans believe also in their slavery,—O God, we are Thy slaves! Why did they not suffer the same degradation as the Indians suffered from the political and social points of view ?<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">2</a></sup> direction, and some of the locusts lost their wings and fell and the remaining locusts that were healthy went on, but when they reached a hill, the hill was on fire, and all the locusts perished. Here the weak survived and the fittest perished.</p>
+<p>When the Indians say a thing, they mean it ; they are sincere, and they made religion everything, They were the same inside and outside when they prayed, “O God, O God, lam Thy slave, O God, [am Thy wretched slave, O God, [am a sinner.’? When the masses in India began to pray that way, they were sincere, and according to the Law of Karma, the inexorable, unrelenting law of Karma, they had to see their own desires and wishes fulfilled ; and their desires and wishes were fulfilled, They were made slaves. By whom? They were made slaves by God, you say. Has God any shape. las God any figure ? This God in His shapeless form could not come and rule them, God came. What God? The Light of lights, the White One The White One came in the fair skin of Englishmen and made them slaves; thus it was. It was misunderstood Christianity, or misunderstood Churchianity that wrought the downfall of India.</p>
+<p>Go and see the state of affairs in India, and you will be convinced of what Rama tells you If you believe only what other Swamis or what other Sadhus of India tell you, you will be msled, The cause of India’s fall is simply want of the Vedanta, And why did not the same slavish feeling bring about the slavery of Europeans? The Europeans care more for riches than for religion. In their prayers, in their religious matters, as was shown to you before, God is meant simply as an extra. He has to sweep and cleanse their rooms ; religion was meant only to serve as a picture. or portrait to decorate the drawing rooms. The prayers that came from the heart and from the real sou! were not the prayers for slavery but for wealth, prosperity and worldly gain. So they rose. This is according to the law of Karma, History tells us that so long as the Vedanta was prevalent among the masses of India, she was prosperous.</p>
+<p>The Phoenicians were very powerful at one time, but did not march against India and conquer it ; the Egyptians were very high, but they could not bring India under their sway. Persia reigned supreme at one time, but did not dare to cast one inimical glance at India ; the Roman Emperurs whose eagle flew over almost all the world, who had the whole of the known Earth under their sway, did not dare bring India under their sway. The Greeks, when they rose to power, for centuries and centuries could not cast ongevil eye upon India, There came a king called Alexander, miscalled Alexander the Great, In those days the spirit of the Vedanta was yet prevalent among the masses, it was not taken away from them. He had conquered before going to India the whole of the world that was known to him. The mighty Alexander who had all the Persian forces to reinforce him, all the Rgyplian forces at his command, goes to India and is encountered and frightened by a small Indian prince called Porus. This Indian prince brought this Alexander the Great low, and made all hisarmies goaway. All the forces were worsted and Alexander the Great was compelled to retreat. How was it? Those were the days when the Vedanta was prevalent among the masses of India Do you want to have proof of that? As proof of that, read the accounts of India left by the Greeks of that day, read in History what the Greeks of that time, the companions of Alexander, wrote about India. You will see that practical Vedanta was prevalent among the masses and the people were strong. Alexander the Great bad to turn back,</p>
+<p>There came a time when an ordinary invader, called Mahmud Gaznavi, seventeen times plundered India; seventeen times he took off all the wealth that he could lay his hands on from India. Read the accounts of the masses in those days, and you will see that the religion of the masses was exactly at the opposite pole to the Vedanta. The Vedanta was prevalent, but only amongst the chosen few. The masses had given it up, and thus was India brought low.</p>
+<p>They say that you preach Renunciation, and Renunciation must make us poor. Oh, far from it. It is true that in order to learn the Vedanta, you have to retire into the forests, you have to go into the deep recesses of the Himalayan woods But never does the Vedanta inculeate that you should lead the life of an ascetic, Never never, There retiring into the woods is just like the going of students to a College, It is not true that in order to learn any Science or Philosophy, you should isolate yourself, you should live at a place without any harassing circumstances about you? You ought to live ina place where quictly and silently you may prosecute your studies. Thus if the Indian retires into the forest, and if he goes into the woods,that is simply to keep himself in places where he may thoroughly master the Science of Sciences, where he may thoroughly yealize the true spirit of the Vedanta. You know the Vedanta is an Kixperimental Science like Chemistry. In Chemistry you cannot make any progress unless you make corresponding experiments. Similarly what can a man know of the Vedanta who does not perform spiritual experiments alongside the intellectual training that he gets. Thus in order to try these spiritual experiments and gain the intellectual knowledge, people have to retire into the forests. The forests are like the Universities and Colleges. Having acquired this knowledge, they come down into the world and preach il, and apply it in everyday life, and let people know how they can work this system of Philosophy into practice. You know during the five years every Brahmin or [findu had to pass in the forest, he acquired this knowledge, and having acquired it, he had to come down into the world and work there, and some of them had to take up the ordinary worldly duties. Not everybody has to take up the order of monks after acquiring full knowledge of the Vedanta It is just like many a student who passes the Master of Arts Examination or who takes the Doctor of Science Degree, but all of whom are not expected to become Professors. Some become Magistrates. some great merchants, some of them become Professors also.</p>
+<p>Similarly, to acquire the Vedanta, to acquire and thoroughly realize it, puts youin a state where the whole world may become to you a heaven, a garden, where the whole universe may become to you a paradise, that life may become worth living for you. They misrepresent the Vedanta who say that it wants everybody to become an ascetic. No, no. The outward order of monkhood is like taking up the Professor’s profession after passing the Doctor of Science Examination.</p>
+<p>We see again that this Vedanta was preached by men who were aclively engaged in worldly life. The Vedanta is not pessimistic. They misrepresent: it who say that this religion is pessimism ; far fromit. It is rather the highest pinnacle of optimism.</p>
+<p>The Vedanta tells you that if you launch your body into the ocean of the world without a rudder, without a compass, without oars or without sails, without steam or electricity, you will necessarily make a shipwreck of your life. You throw yourself at the mercy of all sorts of winds and storms. The Vedanta says that the world is full of misery and wretchedness because of Ignorance. Ignorance only is sin ; Ignorance is the cause of all your wretchedness. So long as you are ignorant, you are miserable ; and the Vedanta says if you remove this Ignorance, if you acquire the perfect knowledge, if you know the true Atma, all dungeons become paradise for you. Life becomes worth living, never worrying, never bothering about anything never thrown off the balance, never losing your presence of mind, never crest-fallen or sad or wearing a long face. Is not that desirable ? Is not that the very Truth ? The Vedanta is not pessimism. It says, “O people of the world, you are making a veritable hell of this world Acquire knowledge, acquire knowlege.’’ That is the position of the Vedauta. No pessimism at all.</p>
+<p>And you see this Vedanta has been preached by people who lived in the world, people who were far from being ascetics, but who were still men of Renunciation.</p>
+<p>Once a great [ndian prince was going to give up his worldly duties and was about to retire into the forest, His preceptor, an ancestor of this body, preached this Vedanta unto him, and having acquired the seerct of Renunciation, after becoming a true man of renunciation, lived in the world as a mighty Emperor.</p>
+<p>A great warrior, Arjuna, who was the hero of the battle of ICurukshetra, was about to give up his worldly action; his duty required him to fight, and he was going to give that up, he was going to retire, he was going to become an ascelic, he was about to do that, and Krishna appeared to him, Ie preached the Vedanta to Arjuna, and if is this Vedanta properly understood, which braced up the courage of Arjuna, which infused energy and power into him, which breathed a spirit of life and activity into him, and he rose up like a mighty lion, and there he was the mighty hero.</p>
+<p>The Vedanta fills you with energy and strength, and not weakness, In the Vedas there is a passage which says that this Atma, this Truth, can never, never be achieved by a man who is weak, It is not for the weak; the weak-hearted, the weak of body, the weak in spirit can never acquire il.</p>
+<p>A great king gave up his kingdom and retired into the forest where he acquired true knowledge and after acyuiring perfect knowledge, he went back and took possession of the throne. The throne was decorated by his presence only after he had acquired this perfect knowledge, and not before.</p>
+<p>If by renunciation is not meant asceticism, what is renunciation then? Thatis a sublime subject. It will be taken up at some other time.</p>
+<p>Here is a passage from the Hindu Scriptures, Some people say that the Llindus do not eat meat because they think that God is everywhere. The Hindus do not cat meat, the Vedantists do not eat meat, it is. true, but this is not the reason. The reason is something else. here is no time left now to enter into that.</p>
+<p>In the Upanishad (Katha: there is a passage. It is translated into English thus :—</p>
+<p>“Tf he that slayeth thinks ‘I slay ; ’ if he</p>
+<p>Whom he doth slay, thinks ‘I am slain ’, then both</p>
+<p>Know not aright ! That which was life in each</p>
+<p>Cannot be slain, nor slay !”’</p>
+<p><em>Scan pages 13–65 of the <a href="https://www.indianculture.gov.in/rare-books/title=An_Woods_of_God-Realization:_The_Complete_Works.../nid=3013651">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p56-1">
+<p>and encouraged by Christianity ; they. are living in spite of all the crushing influences of Christianity, What was&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>This will be illustrated by a story which is often referred to by Naturalists and writers on Evolution. They say that sometimes weakness becomes the cause of survival; it is not always the fittest that survive. OM.</p>
+<p>A large number of locusts were flying in a certain&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="preface.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PREFACE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PREFACE
+</div>
+</div>
+</a>
+<a href="maya-or-the-when-and-the-why-of-the-world.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. MAYA OR THE WHEN AND THE WHY OF THE WORLD">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. MAYA OR THE WHEN AND THE WHY OF THE WORLD
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

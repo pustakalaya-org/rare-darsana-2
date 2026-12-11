@@ -1,0 +1,867 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-3039120-text/introduction.html">
+<link rel="prev" href="preface.html">
+<link rel="next" href="chapter-i.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a672fd51ab"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Symbolic Logic (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="symbolic-logic.html" class="md-nav__link">
+<span class="md-ellipsis">
+SYMBOLIC LOGIC.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XVI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XVII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER XVIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER XIX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER XX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-bibliographical-references.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF BIBLIOGRAPHICAL REFERENCES.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION.<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION.<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>THERE is so certain to be some prejudice on the part of those logicians who may without offence be designated as anti-mathematical, against any work professing to be a work on Logic, in which free use is made of the symbols + and -, x and +, (I might almost say, in which and y occur in place of the customary X and Y,) that some words of preliminary explanation and justification seem fairly called for. Such persons will without much hesitation pronounce a work hich makes large use of symbols of this description to be mathematical and not logical. Though such an objection ‘betrays, as I shall hope to show, some ignorance as to the nature and functions of mathematics'—confounding the accident of expression with the substance of meaning and application,—yet there is certainly a fragment of truth suggested by it.</p>
+<p>This truth consists in what may be described as being the present accidental dependence of the Symbolic Logic upon Mathematics. Those generalizations to which Boole<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">1</a></sup> was the first to direct attention, and which (as will be fully explained in due place) are purely and entirely logical in their origin and nature, are yet of a character which it is very difficult for any one to grasp who has not acquired some familiarity with mathematical formule. It should not be so, and I hope it will not always continue to be so, but at present it can hardly be otherwise. This state of things arises from the fact that we have to realise a certain generalized use of symbols; that is, to take account of an extension of their use to cases distinct from, but analogous to, that with reference to which they first had their meanings assigned. In such extension, it must be understood, we have to anticipate not only a merely wider range of application, but also a considerable transfer of actual signification. This deliberate and intentional transfer of signification to analogous cases, as it happens, is perfectly familiar to the mathematician, but very little recognized or understood in other departments of thought. Hence it comes about that when people meet with such an expression as x+y in a work which is professedly logical, they are apt to say to themselves, ‘This is a mathematical symbol: the author is diverging into mathematics, or at least borrowing something from that science.” If they were to explain themselves they would probably maintain that the sign (+) stands for addition in mathematics, and therefore should not be resorted to when we have no idea of adding things together’.<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">2</a></sup></p>
+<p>What such objectors must be understood to mean, or rather what they ought to mean, is of course that (+) is the sign of addition in Arithmetic, and of nothing else there ; but they should not confound Arithmetic with the whole of mathematics, Even to go no further than Algebra, we find that (+) has already extended its signification, having come to include ordinary subtraction, in case the quantity to which it is prefixed has itself a negative value. Go a little further and we find that the same sign is uscd to indicate direction in space instead of merely ordinary addition. For instance, let any one take up some work imbued with the spirit of modern analysis (Clerk Maxwell’s Elementary treatise on Matter and Motion will answer the purpose), and he will perceive that A+B has come to indicate a certain change both of magnitude and direction. Similarly with other successive transfers of signification. The full application of this principle to Logic must be reserved for discussion in future chapters. At present it will be enough to remark that before any one assumes what he considers to be a mathematical signification on the part of these symbols (+, —, x, +) he should endeavour to ascertain with some degree of adequacy what range of interpretation they already possess within that science.</p>
+<p>But it is here that the difficulty already alluded to makes itself felt, owing to which some acquaintance with mathematics becomes what I have called an accidental or practical necessity. We propose to carry out, in Symbolic Logic, a precisely similar extension of signification of symbols to that just mentioned in mathematics. Such an extension as this might conceivably, no doubt, be thoroughly attained within the province of Logic alone, for none but logical conceptions and processes will need to be appealed to. And when these developments of the subject are more generally known, and more fully worked out, they probably will be so attained. There is indeed no reason, in the nature of things, why the logical calculus should not have been developed to its present extent before that of mathematics had made any start at all. The Greeks, for instance, had almost nothing which we should term symbolic language in use for their arithmetic or geometry, but there was no actual obstacle to their inventing for their own logical purposes all those symbols which Boole and others before him borrowed from the sister science. Had this been so there might in time have been corresponding protests, on the part of the mathematicians, against the extension of these symbols to do duty in the new department, on the ground that they were an introduction of ‘relations which are not of number or quantity.’</p>
+<p>At the present time discussions of this particular kind,— that is, having reference to symbolic language in general, or to that of Logic and not Mathematics,—are hardly to be found anywhere. Boole’s work of course implies much thought in this direction, but there is very little in the way of direct explanation offered by him; as is evidenced by the mere fact that he attempts no explanation whatever of his use of the sign of division in Logic. In fact the student must consult the works of some of the more philosophical mathematicians’ in order to find what he wants; though naturally their discussions are so much confined to their own wants and aims, and often presuppose such an acquaintance with their own subject, that much of the value of what they say is lost to ordinary lay-readers.</p>
+<p>This explanation of the principles of the logical calculus, in entire independence of those of the mathematical calculus, is one of the main objects which I have had before me in writing this book. Every criticism and explanation offered here is to be regarded as standing on a purely logical basis,<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">3</a></sup><sup id="fnref:p17-2"><a class="footnote-ref" href="#fn:p17-2">4</a></sup> and therefore as being on all essential grounds well within the judgment and appreciation of any ordinary logician. I say ‘essential grounds’ in consequence of the accidental impediments above mentioned. It is at the present time almost impossible to find any good discussion of the nature of symbolic language in general except in the works of a few mathematicians, therefore there can be no disguising the fact that those who come here without some acquaintance with that science will stand at a certain disadvantage.</p>
+<p>There can surely be no doubt as to the desirability of thus opening out a second means of acquiring an intelligent command of the principles of a really general symbolic language. ‘Taking the most earnest anti-mathematician’s own view as to the probable origin of the existent symbols cannot they sympathise with Wesley’s resolve that the good tunes should not all remain in bad hands’? There is no vested right in the use of + and —, and it is therefore as open to them as to any one else to express themselves by aid of these symbols. So far as one can judge by the present course of the more abstract sciences, whether physical or mathematical, the value of symbolic language, in respect of the possibility of eliciting new and unexpected meanings out of old and familiar forms, is likely to be continually more appreciated. It will bea real gain to the cause of philosophy if some alternative branch of knowledge can be found which will afford a field for acquiring and realising such conceptions as this.</p>
+<p>The relation of these languages of Logic and of Mathematics to one another as mere languages, signification apart; the extent to which they can be considered to be one and the<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">5</a></sup> same tongue; and the respects in which they differ from one another, may be familiarly illustrated as follows.</p>
+<p>Suppose that any one came into a lecture room and saw the expression 4+ B written on the buard: Could he infer the subject of the lecture, or the meaning of the signs? Certainly not: but of one thing he may feel confident, viz. that, whichever of the various admissible meanings it may have borne, he will not do any mischief by transposing A and B, because the commutative law is tolerably certain to be accepted by any person who wrote down such an expression. Now let him be told that the lecture was one on Logic, and the language therefore in which the symbols were written was logical, He may goa step further, by putting some significance into the signs. He knows that A and B stand respectively for classes, and that + aggregates those classes. But here again he comes to a stop. Though he knows the language of the lecturer he does not know his dialect,so to say. Was it the exclusive or the non-exclusive dialect for alternatives’? Ifthe former, he can infer that A and B have nothing in common; as otherwise A +B would have been bad grammar for ‘A or B’; it ought then to have stood 4+ AB. The dialect settled, he is of course still in entire darkness as to what A and B may mean. He cannot even know that they are classes strictly so called, for they may equally stand for single events, For such detailed information, he must apply to the lecturer himself, or to one of his class; for nothing but specific information can possibly enable him to infer such facts as these.</p>
+<p>But suppose on the other hand, that he were told that the lecture had been on mathematics, would his uncertainty be more completely or immediately removed? Certainly not. It is true that there are not here what I have just<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">6</a></sup> called dialectic varieties, because almost all who use the language of mathematics upon the same subject use it according to precisely the same laws; that is, the differences of usage depend here not upon the speaker but upon his subject. But the nature of that subject would make all the difference in the interpretation of the symbols. Had the lecture been on Arithmetic, he would know that A and B had stood generally for numbers, or specially for some number, and that + had stood for simple addition. Had it been on Statics, he would reasonably infer that A and B had stood for forces, and had indicated both their magnitude and their direction, and that +- had stood for the composition of these forces, so that the whole expression represented the resultant force. But then again he would come to a stop. He could no more draw lines representing those forces, in the absence of information as to the scale and direction adopted by the lecturer, than he could say, without corresponding information from the logical lecturer, what sort of things he had in view with his A and his B,</p>
+<p>We may therefore regard Symbolic Logic and Mathematics as being branches of one language of symbols, which possess some, though very few, laws of combination in common. This community of legislation or usage, so far as it exists, is our main justification for adopting one uniform system of symbols for both alike. The older branch,—that of mathematics,—may be divided, in reference to its mere form, into several different languages. The distinction between these depends almost entirely upon the nature of the subject matter. There is a language, for instance, of Algebra, and one of Quaternions, besides others which have been proposed or adopted. These differences are what may be called scientific, rather than dialectic. Of the latter there is not much trace in mathematics; in other words, there are few, if any, differences of symbolic usage depending not upon subject matter but upon the custom of individual writers, of schools, or of nations. The language of Logic on the other hand has hardly yet begun to show any subdivision according to the subject matter treated of, the present diversity of usage being one between different schools treating of one and the same subject. Where it shows signs of such differentiation is in respect of the Logic of Relatives. So far as this is cultivated we certainly demand some relaxation, if not entire rejection of, the law that xx =a, viz. that repetition of class attribution does not alter the result. Such a change as this, as will be pointed out in due place, is of a far more serious character, on any formal or systematic grounds, than the most extensive transfer of mere application of the rules of operation.</p>
+<p>It ought to be pointed out here that some of those who maintain that this system of Logic is to be called ‘mathematical’ labour under no confusion whatever as to the real nature of each of these subjects. With them it is mainly a question of definition, since they understand by mathematics any such language of pure symbols as I have above described, and which I prefer to regard as a genus which includes mathematics as one of its species. There can be little doubt that this was Boole’s own view, for I think that Mr Harley is right (Report of British Association, 1866; see also the Report for 1870) in thinking that the term mathematical was used by him “in an enlarged sense, as denoting the science of the laws and combinations of symbols, and in this view there is nothing unphilosophical in regarding Logic as a branch of Mathematics instead of regarding Mathematics as a branch of Logic”.<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">7</a></sup> The extract from Leibnitz which I have placed on the title page is couched in a similar spirit. There is nothing erroneous in this interpretation, provided we clearly understand that the principles and procedure of the logical calculus must be justified in entire independence of any other science. When however we have, as here, two cognate branches of abstract science of almost equal antiquity, it seems to me to be likely to lead to misconception if we thus stretch the name of one of them so as to cover the other also. It is better to use some vaguer general name to include them both.</p>
+<p>As regards the utility of the Symbolic Logic, the defence is sometimes rested almost entirely upon the great increase of power which it affords in the solution of complicated problems. I should be perfectly prepared to support its claims on this ground alone, even were there nothing else to be said in its favour. It is scarcely conceivable that any one who has been in the habit of using these symbolic methods should doubt that they enable us easily to thread our way through intricacies which would seriously tax, if they did not completely baffle, the resources of the syllogism. As well might one endeavour to discard the help of Algebra and persist in trying to work out our equations by the aid of Arithmetic only. But then it must be admitted that these really intricate problems are seldom forced upon us in any practical way. Regarded as means to an end, rather than as studies on their own account, Logic and Mathematics stand on a very different footing in this respect. We acquire skill with the weapons of the former rather with a view to our general culture, whereas in learning to use the latter we are also training ourselves for perfectly serious intellectual warfare. Without consummate mathematical skill, on the part of some investigators at any rate, all the higher physical problems would be sealed to us; and without competent skill on the part of the ordinary student no idea can be formed of the nature and cogency of the evidence on which they rest. Mathematics are here not merely a gate through which we may approach if we please, but they are the only mode of approach to large and important districts of thought.</p>
+<p>In Logic it is quite otherwise. It may almost be doubted whether any human being, provided he had received a good general education, was ever seriously baffled in any problem, either of conduct or of thought (examinations and the like of course excluded) by what could strictly be called a merely logical difficulty. It is not implied in saying this, that there are not myriads of fallacies abroad which the rules of Logic can detect and disperse, as well as abundance of fallacious principles and methods resorted to, which logical training can gradually counteract. The question is rather this :—Do we ever fail to get at a conclusion, when we have the data perfectly clearly before us, not from prejudice or oversight but from sheer inability to see our way through a train of merely logical reasoning? The mathematician is only too well acquainted with the state of things in which he has got all the requisite data clearly before him, (the problem being fully stated by means of equations), and yet he has to admit that the present resources of his science are quite inadequate to effect a solution. It is almost needless to say that there is nothing resembling this in Logic; the difficulties which persistently baffle us here, when we really take pains to understand the point in dispute, being philosophical rather than logical. The collection of our data may be tedious, but the steps of inference from them are mostly very simple.</p>
+<p>When it is said that the main advantages to be derived from the study of these extensions of Logic are speculative rather than practical, it may be well to spend a few pages in illustrating and expanding this statement. The general intellectual advantages of any serious mental exercise may, it is to be hoped, be taken for granted here. I will therefore start with the assumption that the ordinary Logic has some use in it, and will only direct attention to such special advantages as the logical student may derive from our subject, since these are more likely to be overlooked.</p>
+<p>To begin with: the mere habit and capacity of generalization is surely worth a great deal. As one entire chapter is devoted to pvinting out the various directions in which Symbolic Logic is to be regarded as generalizing the processes of the ordinary Logic, a few indications must suffice here. The common Syllogism may be described as being a solution of the following problem :— Given the relations in respect of extension of each of two classes to a third, as conveyed by means of two propositions, find the relation of the two former to one another’. Of course it is not maintained that this is the only account to be given of the syllogistic process, or even the most natural and fundamental one, but it is certainly one account. Well, the general problem of which this is a very special case, may be stated thus :— ‘Given any number of propositions, of any kind, categorical disjunctive or otherwise, and involving any number of terms, find the mutual relation to one another, in respect of their extension, of any selection from amongst all these terms to any other such selection’, Again, the syllogism isa case of Elimination as well as of inference; that is, we know that we thus get rid, in our conclusion, of one term out of the three involved in our premises, Here the corresponding general problem would be to ascertain whether there is any limit to the number of terms which can be thus eliminated from one propecition, or from any assigned group of propositions; and to give general rules for such a process of elimination.</p>
+<p>A thorough generalization assumes sometimes an entirely unfamiliar aspect to those who were previously acquainted only with some very specialized form of the generalized process :—thus we all know what a step it is to most beginners to extend ‘weight’ intd ‘universal gravitation.’ In such cases the realization of the generalization may amount almost to the acquisition of a new conception, rather than to the mere extension of one with which we were already intimate. For instance, there is an inverse process, as distinguished from a direct, of which we may get a rudimentary notion in what is called Accidental Conversion. Given that ‘ All X is Y’, what is known about Y in relation to X? Logic, as we know, answers at once that ‘Some Y is X’, by which it may be seen to mean, interpreting the statement in terms of extension, that the class Y certainly includes all X and for aught we know may include anything besides. Now differently worded, this process may be generalized as follows :—Given the relation of one class to another, find the relation of the second to the first. The relation here is of course to be confined to those of which our Logic takes cognisance, but<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">8</a></sup> the classes themselves, it must be remembered, need not be of the simple X or Y type. On thé contrary they may be composed of any number of terms, and these any how combined by aggregation, exception, restriction and so forth. When the process of Conversion is thus regarded, it is seen to be a restricted case of a much more general problem.</p>
+<p>The generalizations here referred to are but one or two out of a number with which we shall have to occupy ourselves, What reason can be urged why those who are able to understand Logic thoroughly in its common form, should not also go on to study it in this extended form? Whatever objections we may feel to doing so let us not rest them on the ground that these discussions are no part of Logic. Say, if we like, that such questions are so simple that the traditional methods can readily grapple with them; say, if we like, that they are logically insoluble; say, if we like, that they are frivolous or absurd, (we are all supposed to agree that the syllogism is useful), but do not let us maintain that they are not logical. They belong to that science by a double right, both positively and negatively. Positively they belong to Logic because they are simply generalizations of processes of which Logic is universally admitted to take cognisance. Negatively they belong to it because they certainly do not belong to Mathematics, which is presumably the only other abstract science to which they are likely to be relegated. There is no more of enumeration or valuation of any kind of unit in them, than there is in the syllogism. They can be so stated as to involve nothing whatever but the mutual relations of various classes or class terms to each other in the way of inclusion and exclusion, of existence and of non-existence. So far from being fairly open to the charge of being too numerical, we are really more open to that of being almost prudishly averse to being seen or thougl:t to enumerate, as will be found when we discuss the treatment of ‘particular’ propositions.</p>
+<p>One great advantage of this kind of study is to be sought even within the sphere of ordinary Logic, in the increased clearness of view and philosophic comprehension which results from carrying our speculations well outside that sphere. As De Morgan has said, “Every study of a generalization or extension gives additional power over the particular form by which the generalization is suggested. Nobody who has ever returned to quadratic equations after the study of equations of all degrees, or who has done the like, will deny my assertion that od PBrérret BXérrwyv may be predicated of every one who studies a branch or a case, without afterwards making it part of a larger whole.” (Syllabus p. 34.) So I should say here that the student will understand the nature of the simple logical processes in a better way when he has investigated the general processes of which they are particular cases. For instance, as I shall hope to show, one of the most essential characteristics of logical Elimination is loss of precision and determination; but this is a characteristic which is by no means obvious in the ordinary treatment.</p>
+<p>To this should be added another important consideration. There are several rather perplexing questions in Logic in regard to which it does not seem possible to appreciate fully the grounds of decision, if we confine ourselves to the narrow field afforded by the ordinary treatment. I may offer, as an instance in point, the explanation of the Import of Propositions proposed in Chap. vi. The view there propounded :— viz, that, for purely logical purposes, the only unconditional implication of even an Affirmative is to be found in what it denies ; what it asserts being only accepted on the hypothesis that there are things existent corresponding to the subject and predicate :—will probably, on the first enunciation, sound very far-fetched and needless, In this systematic form the interpretation is, I believe, novel; but a partial form of it, viz. the hypothetic interpretation of categoricals, has been frequently proposed and debated. Now I cannot but think that the very inadequate discussion of the subject, indeed its almost entire rejection from all English manuals, has arisen from the fact that the reasons for such a proposal cannot possibly be estimated within the boundaries of the common treatment. Within those boundaries the traditional explanation, or absence of one, will answer in a somewhat lame way; but when we seek for some account which shall be really general, adapted to any propositions or groups of propositions however complicated, we seem to be forced towards the explanation in question. The reader will find another analogous instance to this in our treatment of the word ‘some’, where the utter inadequacy of the Quantification of the Predicate will come out in the course of the discussion.</p>
+<p>The solution of difficulties of the kind in question is often greatly aided by the careful examination of extreme or limiting values of our terms and operations. Popular feeling and popular thought, as a rule, object strongly to the recognition of cases of this description, and not without reason on the whole. Far the larger part of the meaning of our statements is made up of implications, sometimes remote and subtle, and these rest upon various tacit restrictions as to the range of application of the terms in question. Hence our meaning would often be seriously disturbed by pushing on to an extreme case’, But in any abstract science we are<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">9</a></sup> bound not to neglect the examination of such cases, since many valuable hints may be gained by their discussion ; and under any circumstances every scientific statement is bound to be explicit and precise as to its limits. Hence I have made a point of going tolerably fully into enquiries of this nature wherever they have happened to lie near our path. I have been the more prompted to do so owing to the fact that most logicians have been far too ready to acquiesce in the popular prejudices on this point, instead of insisting that their own scientific language should be adapted to every scientific use.</p>
+<p>Some of the remarks hitherto made will suggest the question whether it is proposed that the study of the Symbolic Logic should supersede that of the traditional Logic as a branch of education? By no means. No one can feel more strongly than I do the merits of the latter as an educational study. And this conviction is even enhanced by the fact that some of the most instructive portions of the common system are just those which Symbolic Logic finds it necessary to pass by almost without notice. Amongst these may be placed the distinction between Denotation and Connotation, the doctrine of Definition, and the rules for the Conversion and Opposition of propositions from the common point of view. Perfect clearness of apprehension on all these points seems essential to accuracy of thought, and it is difficult to find any better means of acquiring this clearness than the study of some of the ordinary logical manuals. Indeed one merit of the common system seems to me to lie in the comis this which enhances its educational value by keeping its rules and forms of expression in tolerably close harmony with the language of ordinary life’. It is often, as we know, difficult to say what is a grarmmatical and what a logical question, owing to the fact that the forms of proposition in the ordinary logic are just those of common life with the least degree of modification consistent with securing accuracy of meaning. Common Logic should in fact be no more regarded as superseded by the generalizations of the Symbolic System than is Euclid by those of Analytical Geometry. And the grounds for retaining in each case the more elementary study seem to be identical. The narrower system has its peculiar advantage, owing to the fact that, being by comparison more concrete, it<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">10</a></sup> danger of its failing to exercise the thinking faculty and merely leading to dexterity in the use of a formula; and that it is much more closely connected with the practical experiences and needs of ordinary life. The more general system, on the other hand, has vastly extended capacity, practises much more thoroughly the faculty of abstraction, and corrects and enlarges the scientific bases of the narrower system.</p>
+<p>T think then that the Common Logic is best studied on the old lines, and that the Symbolic Logic should be regarded as a Development or Generalization of it. It is for this reason that I cannot regard the attempts made, in such very different directions, by Hamilton and Prof. Jevons, with any great satisfaction. The petty reforms represented by the Quantification of the Predicate and so forth, seem to me to secure the advantages of neither system. We cut ourselves loose from the familiar forms of speech, and yet we do not secure in return any of the advantages of wide generalization. Prof. Jevons’ individual reforms seem to me to consist mainly in excising from Boole’s procedure everything which he finds an “obscure form”, “anomalous”, “mysterious”, or “dark and symbolic”, (Pure Logic, pp. 74,75, 86). This he has certainly done most effectually, the result being to my thinking that nearly everything which is most characteristic and attractive in the system is thrown away. Thus every fractional form disappears, so does the important indeterminate factor §, and all the general functional expressions such as f(x) and its derivatives. That these are symbolic I freely admit, but that they are dark, mysterious, and obscure, in any other sense than can be predicated of all which is worth a serious effort in abstract speculation, or that they are anomalous in any sense whatever, I wholly deny. In particular, as will be presently pointed out, to reject fractional forms is not merely to maim our system by omitting the necessary inverse process to that of multiplication, but actually to fall back behind the stage reached by more than one logician in the last century.</p>
+<p>As the references to Boole in this volume are frequently those of criticism on subordinate points, something ought to be said here as to the position which I conceive him to occupy as an exponent of this subject. His actual originality, as will presently be shown, was by no means so complete as is commonly supposed and asserted. But none the less I hold him to be the indisputable and sole originator of all the higher generalizations of the subject. Other writers have spoken of their “systems”, and contrasted them with that of Boole’; but at present there is, I think, only one thing be-<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">11</a></sup> fore the world which can without abuse of language be called a system, (unless the single methodical alteration of marking alternatives on the non-exclusive plan be allowed to rank as ‘such), and this is exclusively due to Boole. Apart from this exception (discussed in Chap. x1x.) I have seen scarcely anything which deserves to be called an enlargement of Boole’s system, scarcely anything indeed but reconstructions of portions of that system with some modifications of notation.</p>
+<p>But though the system, as a system,—that is, in its purely formal shape,—seems to me for the present complete and almost perfect, it still lies open to a good deal of explanation and justification. There is very little indeed in Boole’s work which is erroneous, but there are many and serious omissions, Thus for instance there is little or no interpretation offered by him for the inverse forms and functional expressions. There is no attempt to develop what may be called the genius of the system ; to compare it with the traditional system ; to examine where it is strong and where it is weak ; to revise the schedule of propositions, their import and so forth, it accordance with this new theory. To supply these deficiencies has been one of my main objects, so that in point of fact the following pages are hardly ever occupied with going over exactly the same ground as he or others have traversed.</p>
+<p>To those who already know something of the subject the following brief indication will convey a sufficient account of what may be supposed to be characteristic and original here :—The thorough examination of the Symbolic Logic as a whole, that is, its relation to ordinary Logic and ordinary thought and language : the establishment and explanation of every general symbolic expression and rule on purely logical principles, instead of looking mainly to its formal justification; and the invention and employment of a new’ scheme of diagrammatic notation which shall be in true harmony with our generalizations. As this work is intended to be an independent study of the subject from its foundations, and in no sense a commentary or criticism upon Boole, I have never discussed his particular opinions except where this seemed likely to throw light upon my own treatment of the subject.</p>
+<p>Such anticipations of Boole’s principles and results as I have succeeded in discovering have, as a rule, been mentioned in notes at the appropriate places. I have been the more careful to do this owing to the remarkable absence of any such references in almost every recent treatise on Symbolic Logic ; on which subject indeed one may say, as Hamilton did on another branch of science, that “it seems to have been fated that every writer should either be ignorant of or should ignore his predecessors” (Discussions, p. 183). It would certainly seem that Boole had no suspicion that any one before himself had ever applied algebraic notation to Logic : (I am far from urging this as a reproach, for few men have had slighter opportunities for research than were open to him during the greater part of his life: moreover any anticipations which he could have found of his grander generalizations are indeed scanty and remote). Professor Jevons has roundly asserted, (Principles of Science, Ed. 1.<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">12</a></sup><sup id="fnref:p34-2"><a class="footnote-ref" href="#fn:p34-2">13</a></sup> who has drawn attention to” the logical law’ that A = AA. Frege (Begriffsschrift, 1877), has no reference to any symbolic predecessor except a vague mention of Leibnitz. R. Grassmann’s Begriffslehre, (1872), has, I think, no reference whatever to any predecessor in this line. Delboeuf wrote the original of his Logique Algorithmique (in the Revue Philosophique, 1876), without having heard of Boole, as Mr Maccoll tells us he wrote his papers without having read that work.</p>
+<p>It is true that since Leslie Ellis and Mr Harley called attention to some of the pregnant hints given by Leibnitz’) he at least has been occasionally referred to. But I hope that this volume will convince the reader that there are some more<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">14</a></sup> serious and successful attempts at Symbolic Logic, which deserve notice at the hands of those who undertake to treat the subject. At least it would be well to consult some of these before laying’down what has not been said or done by’ any who have gone before us. Of the labours of one of these writers, Lambert,—‘“der unvergleichliche Mann”, as Kant himself termed him,—it will be best to give a very succinct account here, since the references afforded by occasional notes will not yield any adequate impression of the remarkable progress he had made. To my thinking, he and Boole stand quite supreme in this subject, in the way of originality; and if the latter had knowingly built upon the foundation laid by his predecessor, instead of beginning anew for himself, it would be hard to say which of the two had actually done the most.</p>
+<p>Summarily stated, then, Lambert had got as far as this. He fully recognized that the four algebraic operations of addition, subtraction, multiplication, and division, have each an analogue in Logic; that they may there be respectively termed aggregation, separation, determination, and abstraction, and be symbolized’ by +,—,x,+. He also perceived the essays were first published by Frdstance: Homo — rationalis brutum, mann in 1840. All the principal where the subtraction is plainly inlogical extracts are also very contensive not extensive). ‘Addition’ of veniently brought together in a little attributes, as explained below (p. 300), volume by Kvét (Leibnitzen’s Logik, is almost equivalent to ‘multiplica-</p>
+<p>1857), tion’ of classes. Accordingly the<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">15</a></sup> inverse nature of the second and fourth as compared with the first and third’; and no one could state more clearly that we must not confound the mathematical with the logical signification’, He enunciates with perfect clearness the principal logical laws, such as the commutative, the distributive, and the associative *, and (under restrictions to be presently noticed) the special lavw* AA=A. He develops simple logical expressions precisely as Boole does’, though without assigning any generalized formule for the purpose. He fully understood that the distinctive merit of such a system was to be found in its capacity of grappling with highly complicated terms and propositions; and he accordingly applies it to examples which however simple they may seem to a modern symbolist represent a very great advance<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">16</a></sup><sup id="fnref:p37-2"><a class="footnote-ref" href="#fn:p37-2">17</a></sup><sup id="fnref:p37-3"><a class="footnote-ref" href="#fn:p37-3">18</a></sup><sup id="fnref:p37-4"><a class="footnote-ref" href="#fn:p37-4">19</a></sup><sup id="fnref:p37-5"><a class="footnote-ref" href="#fn:p37-5">20</a></sup><sup id="fnref:p37-6"><a class="footnote-ref" href="#fn:p37-6">21</a></sup><sup id="fnref:p37-7"><a class="footnote-ref" href="#fn:p37-7">22</a></sup><sup id="fnref:p37-8"><a class="footnote-ref" href="#fn:p37-8">23</a></sup> beyond the syllogism *. Moreover, in this spirit of generalization, he proposed an ingenious system of notation, of a 1 and 0 description, for the 2” combinations which may be yielded by the introduction of n class terms or attributes’. Hypothetical propositions he interpreted and represented precisely as we should *®. Still more noteworthy is the fact that in one passage at least he recognized that theanverse process, marked by division, is an indeterminate one’.</p>
+<p>These are the main truths of this kind which Lambert had seized. Whatever the defects and limitations in their expression they represent a very remarkable advance on any</p>
+<p>Where he thing known to have been done before him. mainly went astray was, I think, in the following respects.<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">24</a></sup><sup id="fnref:p38-2"><a class="footnote-ref" href="#fn:p38-2">25</a></sup><sup id="fnref:p38-3"><a class="footnote-ref" href="#fn:p38-3">26</a></sup><sup id="fnref:p38-4"><a class="footnote-ref" href="#fn:p38-4">27</a></sup> Though he realized very clearly that logical division is the inverse of multiplication, he failed to observe the indefinite character commonly assumed by inverse operations :—that is, he failed to observe it except in certain special cases, as just pointed out. He regarded the inverse as being merely the putting back a thing, so to say, where it was before’, and accordingly omitted altogether that surplus indefinite term yielded by logical division, and which is so characteristic of Boole’s treatment. Probably no logician before Boole (with the very doubtful exception of H. Grassmann, as mentioned in the note on p. 204) ever conceived a hint of this, as not many after him seem to have understood or appreciated it. As a consequence of this, Lambert too freely uses mathematical rules which are not justifiable in Logic. For instance, from AB=CD he assumes that we may conclude A:C=D:B.</p>
+<p>Another point that misled Lambert was the belief that his rules and definitions would cover the case of relative terms*, This will explain what might otherwise seem a complete misapprehension of the very first principles of the Symbols of Logic, viz. his admission of powers, e.g. of the difference between mA and mA. I think it a mistake to endeavour thus to introduce relative terms, but, if we do so, we must clearly reject the law that a*=., in the case of such terms.</p>
+<p>In thus realizing what Lambert had achieved (I have purposely brought a number of extracts together as the only</p>
+<p>Kalkul+ und —, x und+” (ib. 11. 150).<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">28</a></sup><sup id="fnref:p39-2"><a class="footnote-ref" href="#fn:p39-2">29</a></sup> way of conveying a just idea of their combined effect, though several of them have been quoted elsewhere in this volume) the reader must remember that he by no means stood alone. Two of his friends or correspondents,— Ploucquet and Holland,—are worthy coadjutors; and such logical writings as they have left behind are full of interesting suggestions of a similar kind, as the reader will see by referring to their names under the references in the bibliographical index at the end. These men all took their impulse from Leibnitz and Wolf. During the 80 or 90 years which elapsed from their day to that of Boole there was almost a blank in the history of the subject, for we cannot put the efforts of Maimon and Darjes into the same category, ingenious as these were. One cannot but speculate upon the causes of this total disregard of these remarkable speculations’; a disregard which had already astonished J. Bernoulli, the editor of Lambert’s posthumous works and<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">30</a></sup><sup id="fnref:p40-2"><a class="footnote-ref" href="#fn:p40-2">31</a></sup> letters, and which has been so complete since then that I have never ever seen these speculations of his referred to by any modern symbolic logician. For myself I confess to an uneasy suspicion that, great as may have been the influence for good of Kant in philosophy, he had a disastrous effect on logical speculation. In any case it is instructive to notice the vigour and originality with which the science was being treated whilst the great philosopher was still to be spoken of as “Herr Immanuel Kant, Professor der Philosophie zu Kénigsberg in Preussen” (Lambert’s Briefwechsel), with the monotonous flood of logical treatises which spread over Germany for so long afterwards, and the wash of which reached us in the works of Hamilton and Mansel. I deeply admire the learning and acuteness of many of these works produced during the days of strictest preservation from mathematical encroachment, but confess that they seem to me rather narrow in comparison with what was produced when the spirit and the procedure of the sister science were more freely welcomed by the logician.</p>
+<p>For the convenience of the reader a few brief. bibliographical notes are added in conclusion. Boole’s logical publications, so far as I know, are the following :—</p>
+<p>The Mathematical Analysis of Logic (1847).</p>
+<p>The Calculus of Logic. (Camb. Math. Journal, 1848.)</p>
+<p>Lecture delivered at Cork (1851—touches slightly on the subject).</p>
+<p>The Laws of Thought (1854).</p>
+<p>On Propositions numerically definite. (Camb. Phil. Tr. x1.) There does not seem to me to be anything much of value in the first three beyond what is given more fully in his mature work, There are also a variety of papers of a more mathematical kind, mostly on Probability, in the Philosophical Magazine, and elsewhere.</p>
+<p>As regards the incidents of his life, there is a good account in an article by Mr Harley in the British Quarterly Review for July 1866, The reader will also be interested by three papers of a more domestic character (by his widow) in the University Magazine for Jan. Feb. and March, 1878. They are entitled “The Home side of a scientific mind.”</p>
+<p>Though Boole’s productions did not encounter the neglect which befell those of Lambert’, his admirers will mostly agree that they have not yet been appreciated and utilized as they deserve. I do not propose (as already remarked) that they should be incorporated into the common system, still less that they should supersede it; but one might well have expected some more serious attempts at criticism and exposition of their general spirit, purport, and place in the science of inference. There have been, it need not be said, many minor criticisms and references in Journals and independent works, especially of recent years. All of these which I have seen, and which appeared deserving of notice, will be found referred to in the Index. Three notices of a more distinctly expository kind have been given respectively by Mr Harley, Prof. Bain, and Prof. Liard of Bordeaux,<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">32</a></sup> The two former (Brit. Quarterly, July, 1866; Deductive Logie, pp. 190—207) are very brief, but trustworthy. The latter is of a more ambitious kind, being an attempt to givea general account of the “Modern English Loyic,” ie. of the works of Mr G. Bentham, Hamilton, De Morgan, Boole, and Prof. Jevons. He has evidently taken pains to study these authors, and the volume possesses the national merit of lively and transparently clear exposition of all that is understood, but its critical value seems to me of a humble order. The portions treating respectively of the works of Boole and Prof. Jevons had already appeared in substance in the Revue Philosophique tor March and Sep., 1877.</p>
+<p>I take this opportunity of referring to two works which have only come under my notice since this volume was already under the printer’s hands. The first of these is H. Scheffler’s Vaturgesetze, which, (having only quite recently seen it,) I have not had time to do more than glance at. As indicated in a note some pages back the author’s scheme of diagrammatic notation seems nearly the same as mine. Of the general treatment of Logic adopted by him it would be presumptuous to form an opinion, secing that the third volume (the one mostly dealing with this subject) contains 742 closely printed pages. ‘The other work is Prof. Jevons’ Studies in Deductive Logic. This seems to me decidedly the best collection of logical examples to be found,—indeed the only good éne I have ever seen. Had it appeared earlier it might have saved me some trouble in the composition of my own work, As it was, not being able to find any good examples which were sufficiently complicated to illustrat, the symbolic methods, except one or two well-worn ones firs; proposed by Boole, I had to work them all out for mysel Except therefore where otherwise stated the examples are n’ own composition.</p>
+<p>CORRIGENDA ET ADDENDA. p. 9. Note. The statement that Hamilton maintains that the scheme of eight propositions “is not connected with the quantification doctrine” is perhaps rather too strong; but I find much difficulty in understanding his remark that his ‘‘doctrine has, and could have, no novelty from a mere recognition, as possible, of the eight propositional forms.” (Discussions, p. 162). p. 78. Note 1. The last reference should be to Giinther (not Giihring) in the Vierteljahrsschrift fiir wissenschaftliche Philosophie for 1879. p.144. For A. T. Ellis read A. J. Ellis. p. 158. For 1877 read 1876, p.174. Note2. This note must be supplemented and corrected by that on p. 324.</p>
+<p><em>Scan pages 13–44 of the <a href="https://www.indianculture.gov.in/rare-books/title=Symbolic_Logic/nid=3039120">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p13-1">
+<p>IT may remark that by ‘mathe- higher branches would not admit the matics’ here I refer, broadly speaking, exhaustiveness of this description, to questions of number, magnitude, but it will well include all that can shape and position. T am quite be meant by those with whom I am aware that some exponents of the arguing.</p>
+<p>[Skt.] b&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-1">
+<p>Presumably this is Prof. Spal-</p>
+<p>needed, and none is sufficient, for ding’s feeling when he says: ‘All</p>
+<p>the actual guidance of thought when</p>
+<p>its objects are not mathematical,” attempts to incorporate into the universal theory of Thought a special</p>
+<p>(Logic, 1857, p. 50.) He might have</p>
+<p>set his mind quite at rest as regards and systematic development of rela-</p>
+<p>the relations of number and quantity. tions of number and quantity must be protested against....No cumbrous</p>
+<p>We have no more intention than scheme of exponential notation is</p>
+<p>himself of introducing these relations into our treatment of propositions :— will see by the extract which I have in fact decidedly less so, inasmuch as given from Rudiger on the title page. we do not quantify predicates, ‘Ex- Any modern protester against Boole ponential notation’ is, I suppose, here might quote his very words. But employed as a vague epithet of diswho these mathematical logicians like, but it is ill chosen ; for whilst are I have not yet succeeded in deterthe rejection of all exponential notamining. The two editions of the tion is the formal differentia of the work published in the author’s lifetrue logical calculus as compared time appeared in 1709 und 1723. with the mathematical, Mr Spald- I know of nothing answering to such ing’s own work happens to be the a description, so early as this, except only one I have ever seen which does a few letters and other short papers introduce exponents into Formal by Leibnitz (most of which cannot Tiogic. He writes 4? and J? for ‘ All be said to have been published), and X is all Y’, and ‘Some X issome Y’, one by James Bernoulli. The only giving as the merit of this notation authors whom he mentions in this tnat it ‘‘intimates a relation of the context are, I think, Descartes, Spitwo forms to the received A and I; noza and Tschirnhausen. The refeand the character of this relation is rence to the two former suggests faintly hinted at when the added that what he had in view was the formsare symbolized as higher powers employment of the so-called ‘ matheof the old ones”! matical method,’ e.g. starting with It is curious at what an early date definitions and so on, rather than an the pure logicians began to get into actual employment of mathematical this scare at the threatened inroad of notation. Prof. Adamson confirms mathematical notation, as the reader me in this opinion.&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>Arithmetik und Algebra, Hankel’s&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-2">
+<p>There is probably no better</p>
+<p>Vorlesungen uber die Complexen Zahbook in English, for this purpose,</p>
+<p>len, and Lipschitz’s Grundlagen der than De Morgan’s Trigonometry and Double Algebra, which is however</p>
+<p>Analysis.</p>
+<p>The first of these discusses very unfortunately out of print. Useful suggestions will also be found in the</p>
+<p>fully the nature of the elementary easier introductory parts of such a</p>
+<p>direct and inverse operations of work on Quaternions as that of Kel-</p>
+<p>Arithmetic, the others (I speak from</p>
+<p>a very slight acquaintance) are of too land and Tait, Of course both of</p>
+<p>advanced a character to be readily inthese demand some familiarity with</p>
+<p>telligible to those who do not bring more than merely elementary mathe-</p>
+<p>some corresponding knowledge with matics. There are several valuable works in German: e.g, Schréder’s</p>
+<p>them,&#160;<a class="footnote-backref" href="#fnref:p17-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>There are reasons for supposing, by them from the practice of the according to De Morgan, that these counting house (Camb. Phil. Tr. signs + and — were not invented by No. x1. ‘On the early history of the the mathematicians, but borrowed signs + and - in mathematics”).&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>For explanation of this point, see Chap. x1x,&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>Boole himself has said the same: Jaws of Logic,—those alone upon “It is simply a fact that the ultimate which it is possible to construct a science of Logic,—are mathematical quantity.” (Lecture delivered at in their form and expression, though Cork, 1851.) not belonging to the mathematics of&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>That is, Given s=/f(y), we ex-</p>
+<p>cludes any general solution there. press the inverse in the form</p>
+<p>But, as will be found, there are such</p>
+<p>restrictions and simplifications upon This is, so far, a mere expression or</p>
+<p>all logical functions as to render a definition of what we want, and not</p>
+<p>general solution perfectly feasible. at all a solution nor even a declara-</p>
+<p>It may be remarked, that the answer tion that there is a solution, What</p>
+<p>is an indefinite one, as is mostly the is necessary is to rationalize the</p>
+<p>case with inverse solutions; that is, latter expression. The wide range</p>
+<p>there is not one single answer, and which f assumes in mathematics pre-</p>
+<p>only one, to the problem.&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>The mathematician of course is to be nothing but rather feeble atperfectly familiar with all this; but tempts at a joke. Thus the stateto the popular mind even extreme ment that St Helena contains a large cases (i.e, such as fall distinctly with- salt lake or sea, studded with islands, in the given limits) would often seem might call for some explanation as to parative empiricism and restriction of its point of view; for it what was meant. And yet, unless definition could be Jaid down for we insist upon some limit as to the _ either lake or island, on a closed surrelative extent of the land or water face like a sphere, which should not assignable to compose an island, what make such a statement strictly true? [Skt.] , - e is casier for a beginner to understand ; that there is thus less&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>Some philologists have recently</p>
+<p>accidents of speech is much closer directed an attack against the whole</p>
+<p>than logicians have generally admitscience of Formal, viz. Aristotelian or</p>
+<p>ted. This would be a serious consi- Scholastic Logic, on the ground that</p>
+<p>deration if we maintained that the it is so largely made up of merely</p>
+<p>common schedule of propositions re-grammatical necessities or conven-</p>
+<p>presents the way in which men necestions ; nearly all its rules being more</p>
+<p>sarily assert and reason, instead of or less determined by characteristics</p>
+<p>(as I have urged in the following peculiar to the Aryan languages,</p>
+<p>chapter) merely one of several ways Thus Mr Sweet (Trans. of the Philo-</p>
+<p>in which they may do so. For mylogical Society, 1876: quoted and</p>
+<p>self, I regard this close dependence upendorsed by Mr Sayce), says that</p>
+<p>on popular speech as being rather a as a consequence of philological an-</p>
+<p>merit than otherwise for educational alysis‘ the conversion of propositions,</p>
+<p>purposes. The Symbolic Logic is as the figures, and with them the whole</p>
+<p>nearly free from all such accidents of fabric of Formal Logic fall to the</p>
+<p>speech as anything dealing with huground’, It is no business of mine</p>
+<p>man thought well can be. The fact here to defind the old-fashioned</p>
+<p>that this is so, constitutes one great Logic, which Las plenty of champions</p>
+<p>reason why I should be very sorry still, so I merely remark that I can-</p>
+<p>(as above remarked) to see the comnot think its ease so desperate as</p>
+<p>mon Logic superseded by a more this. It is quite true (so far as I can</p>
+<p>scientific rival. judge) that its dependence upon the&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>Prof. Jevons’ logical works are</p>
+<p>(Pure Logic, p, 8), ‘The forms of my so well known, and in several respects</p>
+<p>system may in fact be reached by diso deservedly popular, that I have</p>
+<p>vesting his system of a mathematical done my best to make out in what</p>
+<p>dress which, to say the least, is not relation he himself considers that his</p>
+<p>essential to it”, So too (Pr. of exposition of the subject stands to</p>
+<p>Science, p. 71), “ Boole...produced a that of Boole; but so far without</p>
+<p>system which, though wonderful in success. He says indeed (Pure Logic,</p>
+<p>its results, was not a system of Logic p- 87), ‘‘The work I have attempted</p>
+<p>at all”; but (ib. p. 113), ‘In spite of has been little more than to translate</p>
+<p>several serious errors into which he his forms into processes of self-evi-</p>
+<p>fell, it will probably be allowed that dent meaning and force’, Just so,</p>
+<p>Boole discovered the true and general but then (ib. p. 83), *‘My third objec-</p>
+<p>form of Logic, and put the science tion to Prof. Boole’s system is that it</p>
+<p>substantially into the form which it is inconsistent with the self-evident</p>
+<p>must hold for evermore”’. law of thought, the Law of Unity”’.</p>
+<p>The above criticisms are intel- (Is not the process of converting into</p>
+<p>ligible when kept well apart, but the self-evident truths that which is in-</p>
+<p>following puzzle me even separateconsistent with self-evident laws,</p>
+<p>ly:—‘‘Logie resembles Algebra as the more in the way of ‘paraphrase’ than</p>
+<p>mould resembles that which is cast of ‘translation’?) Again (Pr. of</p>
+<p>in it. Boole mistook the cast for the Science, p. 113), ‘‘It is wonderful</p>
+<p>mould” (Pr. of Science, p. 156). evidence of his [Boole’s] mental</p>
+<p>‘“‘Boole’s system is like the shadow, power that by methods fundamen-</p>
+<p>the ghost, the reflected image of tally false, he should have succeeded</p>
+<p>Logic, seen among the derivatives of in reaching true conclusions”; but</p>
+<p>Logic” (Pure Logic, p. 86).&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>1874, p. 39), that “ Boole is the only logician in modern times</p>
+<p>tions are carried out on the old&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-2">
+<p>TI have only during the last few</p>
+<p>Eulerian plan, but he also adopts a weeks seen H. Scheffler’s Vaturgesetze,</p>
+<p>plan of shading his diagrams, which Vol. mx. The work is far too large</p>
+<p>seems in all essential points the same for me to have had time to do more</p>
+<p>as mine. Which scheme was actually than glance at it, but I see that he</p>
+<p>published first I do not know; his has adopted a plan of diagrammatic</p>
+<p>work is dated 1880, and my paper in notation which makes it doubtful whether the word ‘new’ ought to be</p>
+<p>the Phil. Magazine appeared in the</p>
+<p>July number of the same year. left standing. Some of his illustra-&#160;<a class="footnote-backref" href="#fnref:p34-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>Three perfectly explicit antici-</p>
+<p>Leibnitz, in this connection, in a note pations may be mentioned here, be-</p>
+<p>to Vol. 1. (p. 281) of the edition of sides that of Leibnitz referred to in</p>
+<p>Bacon’s works by him and Mr Spedthe next note. First, Lambert, as</p>
+<p>ding (1858); but the reference there quoted below. Secondly, Ploucquet,</p>
+<p>given to p. 130 of Erdmann’s edition who in discussing an example for-</p>
+<p>is clearly wrong. Mr Harley sugmally stated as ‘N is gy, N'is r, N</p>
+<p>gested (Rep. of Brit. Ass., 1866) that is f’, goes on to say, ‘‘Nun wire</p>
+<p>Ellis probably meant to refer to p.</p>
+<p>103, where Leibnitz represents the ungereimt zu setzen......NNNgrf, sondern es muss nur so ausgedrickt</p>
+<p>proposition ‘All A is B’ in a form werden, Ngrf”. (Sammlung, dc. p.</p>
+<p>equivalent to A=AB, for when A =B 254 :—Some account of the notation</p>
+<p>we have d=AdA. A more appropriate will be found in Chap. xx.) Thirdly,</p>
+<p>passage, I think, is to be found in the</p>
+<p>Non inelegans"specimen demonstrandi Segner ; ‘‘Subjecti enim idea cum se ipsa composita novam ideam produ-</p>
+<p>in abstractis, (Erdmann, p. 95), where cere nequit; pariterque; Linca est</p>
+<p>Leibnitz says “si idem secum ipso extensa, curvum est extensum, ergo</p>
+<p>sumatur nihil constituitur novum, linea curva est extensa, ubi predica-</p>
+<p>seu 4+ A@A’’, where is a sign of tum cum se ipso compositum non</p>
+<p>identity. At first sight this looks mutatur”’ (Specimen Logica, p. 148).</p>
+<p>like a statement of Prof. Jevons’ I have little doubt that any one</p>
+<p>‘Law of Simplicity’, viz. A+A=4A. better acquainted than myself with</p>
+<p>But we must remember that Leibnitz the Leibnitzian and Wolfian logicians</p>
+<p>represented by his symbols attributes could add many more such notices,</p>
+<p>rather than classes, (this becomes evi-</p>
+<p>? Ellis first called attention to</p>
+<p>dent when he gives a concrete in&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>One of the clearest statements formula in question becomes really</p>
+<p>to this effect is in the Logische Abequivalent to Boole’s Ad=A. Prof.</p>
+<p>handlungen, 1. 150: but it is too long Jevons has also pointed out (Pr. of</p>
+<p>to quote. (My readers will find seve- Sc. Ed, 11. 1876, Pref. p. 13), @ pas-</p>
+<p>ral extracts of similar purport in sage at p, 98, which is in closer literal</p>
+<p>various notes in Chh. um, and m1.) accord: “ut d est aa, vel bb est a,...</p>
+<p>The logical equivalents he actually sufficit enim dici a est b”.</p>
+<p>uses are Zusammensetzung, Abson-</p>
+<p>Students of Leibnitz are well</p>
+<p>derung, Bestimmung, Abstraction. aware that several of his short logical&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>“Man kann zu einem Begriffe&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-2">
+<p>“Die Operationen + und — sind</p>
+<p>nicht Merkmale hinzusetzen die er cinander entgegengesetzt und sie leiden einorlei Verwechselungen wie in</p>
+<p>schon hat... well man sonst sagen</p>
+<p>konnte ein eisernes Hisen”, (ib. 11.133). der Algeber’’ (ib. 1. 62).&#160;<a class="footnote-backref" href="#fnref:p37-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-3">
+<p>Wir haben die Beweise der</p>
+<p>The reason why he did not admit</p>
+<p>this law universally was (as presently Zeichnungsart kurz angezeigt, dic</p>
+<p>noticed) that he endeavoured to make Zeichen selbst aus der Algeber ge-</p>
+<p>his formule cover relations as well as nommen, und nur ibre Bedeutung</p>
+<p>common logical predications. This allgemeiner gemacht” (Log. Ab. 1.</p>
+<p>comes out clearly in the following 137).</p>
+<p>passage: “Wenn der Begriff=a ist,&#160;<a class="footnote-backref" href="#fnref:p37-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-4">
+<p>“Da man in vielen Sprachen</p>
+<p>ay das Geschlecht, ay” ein hiéheres das Adjectivum vor- und nach-setzen</p>
+<p>Geschlecht, a5 der Unterschied, a5” kann, so ist es auch einerlei ob man ak oder Rn setzt” (ib. 1. p. 150).</p>
+<p>ein héherer Unterschied, ay+ad=a</p>
+<p>die Erklirung, (ay + a8)" oder a (y+)"&#160;<a class="footnote-backref" href="#fnref:p37-4" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-5">
+<p>Da es in der Zeichenkunst einer-</p>
+<p>eine héhere Erkliruny” i.e. a being lei ist ob man a + b oder b+a setzt”</p>
+<p>a true logical class term a"=a; but (ib. 1. p. 38).</p>
+<p>y, being a relative term, 7" docs “Will man aber setzen (m+n) 4,&#160;<a class="footnote-backref" href="#fnref:p37-5" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-6">
+<p>ist dieses=mA+nd. Es sei</p>
+<p>not=y, (ib. p. 133).&#160;<a class="footnote-backref" href="#fnref:p37-6" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-7">
+<p>His formula is a= az + alx (where</p>
+<p>m=n+p+q und A=B+C+D+E,</p>
+<p>ex means a not-z, viz, our az). He&#160;<a class="footnote-backref" href="#fnref:p37-7" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-8">
+<p>hat man</p>
+<p>also has [Skt.] just</p>
+<p>as Boole develops the expression.&#160;<a class="footnote-backref" href="#fnref:p37-8" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>Take, for instance, the follow-</p>
+<p>course there are great imperfections ing :—</p>
+<p>in such a scheme.&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-2">
+<p>“Die allgemeinste Formel der as expressive of ‘‘Die Gluckseligkeit</p>
+<p>hypothetischen Satze ist diese, Wenn des Menschen besteht in der Empfin-</p>
+<p>Aecin B ist, so ist es C. Diese Fordung des Besitzes und Genusses der</p>
+<p>mel kann allezeit mit der folgenden Volikommenheiten des innerlichen</p>
+<p>verwechselt werden; Alles A so B ist, und iiusserlichen Zustandes”. The</p>
+<p>ist C. Nun ist, Alles Aso B ist=AB. sign :: here denotes a relation (ib. 1.</p>
+<p>Folglich, Alles 4B ist C. Daher die</p>
+<p>Zeichnung AB&gt;C oder AB=mC”&#160;<a class="footnote-backref" href="#fnref:p38-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-3">
+<p>His scheme is this. Let 1 re-</p>
+<p>(ib. 1, 128). present the presence, and 0 the ab-&#160;<a class="footnote-backref" href="#fnref:p38-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-4">
+<p>Wenn ry =ay, so ist sence of any attribute. Then, if we</p>
+<p>—gyy-lea t</p>
+<p>v=ayy =as. keep the order in which the terms stand in our expression unaltered,</p>
+<p>Aber deswegen nicht allezeit r=a;</p>
+<p>sondern nur in einem einzigen Falle, 10101 and 10111 will take the place of what we might indicate by ryzitv</p>
+<p>well 2 und a zwei verschiedene Arten and xyzwv. He then compares the</p>
+<p>von dem Geschlecht zy oder ay sein extent to which various complex</p>
+<p>kénnen. Wenn aber wy=ay nicht terms thus agree with each other or</p>
+<p>weiter bestimmt wird, so kann man differ. He also employs the slightly</p>
+<p>unter andern auch «=a setzen” (id. more convenient notation of letters</p>
+<p>1, 9), (as this expressly refers to rela-</p>
+<p>five terms only it is not at variance and their negation, thus: ABC, ABO, A00, and so on, to stand for our</p>
+<p>with the note below, at p, £0). ABC, ABC, ABO, (ib. 11, 184), Of&#160;<a class="footnote-backref" href="#fnref:p38-4" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>“Auch ist klar dass man sich dabei Operationen muss gedenken&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-2">
+<p>«Unter den Begriffen M=A :B k6nnen, wodurch die veriinderte Sache</p>
+<p>kommen einige vor, die sehr allgemein in den vorigen Stand kénnte herge-</p>
+<p>sind. Dahin rechnen wir die Begriffe; stellt werden. Diese Wiederherstellyng</p>
+<p>Ursache, Wirkung, Mittel, Absicht, giebt demnach den Begriff der reci-</p>
+<p>Grund, Art und Gattung ” (Architecproken Operationen, dergleichen im</p>
+<p>tonic, 1. 82). several reviews of these, and some&#160;<a class="footnote-backref" href="#fnref:p39-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>Lambert’s Neues Organon is fre-</p>
+<p>interesting letters by Lambert and quently referred to, in connexion with</p>
+<p>Holland. I know of no independent his doctrine of the different principles</p>
+<p>logical treatises by Holland except a which govern the four Syllogistic</p>
+<p>very small volume entitled ‘‘ Abhand- Figures ; but none of his best Symbolic</p>
+<p>lung iiber die Mathematik, die allgespeculations are to be found there.</p>
+<p>meine Zeichenkunst und die Verschie- These are given most fully in the</p>
+<p>denheit der Rechnungsarten, (1764). Logische Abhandlungen; but several</p>
+<p>For procuring meaccess to Ploucquet’s of the important principles are also</p>
+<p>works and Lambert’s Log. Abhandto be found in the Architectonic; in</p>
+<p>lungen, and others, I have to thank his Briefwechsel (Vol. 1.); in his cor-</p>
+<p>Prof. Croom Robertson of University respondence with Ploucquet, in the</p>
+<p>College, London. (The library of this collected logical works of the latter;</p>
+<p>College deserves to be better known. and in a paper in the Nova Acta</p>
+<p>Several of the works of most import- Eruditorum for 1765. The only work by Ploucquet which I have seen is</p>
+<p>ance for my purpose were not, so far</p>
+<p>as I could ascertain, to be found in the one just mentioned, and referred to throughout this volume as the</p>
+<p>any other likely library in the king-&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-2">
+<p>Sammlung’. It contains, I believe</p>
+<p>dom.) nearly all his logical treatises; also&#160;<a class="footnote-backref" href="#fnref:p40-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>There is a curious correspond-</p>
+<p>Lambert was born at Miilhausen ence in the circumstances of the two</p>
+<p>in Elsass,—the town was at that</p>
+<p>time connected with the Swiss Conmen, Each was born in very humble circumstances; was almost entirely</p>
+<p>federation,—in 1728, He lived for self-educated,—that is, was trained</p>
+<p>some years as tutor to the family of at no University or superior school ;—</p>
+<p>Count de Salis in Chiir. He moved</p>
+<p>to Augsburg in the year 1759, where and had to do much of the work of his earlier life against the disadvan-</p>
+<p>he was “‘agrégé &amp; Académie électotages of a pressure of routine and</p>
+<p>rale de Baviére, avec le titre de proelementary educational work, and</p>
+<p>fesseur honoruire et un traitement”, comparative absence of intercourse</p>
+<p>(Biographie générale, Didot), and to with scientific society. They were</p>
+<p>Berlin in 1763, where he was ‘‘acaboth first-rate mathematicians. They</p>
+<p>démicien pensionnaire.’ He died died at the same age, viz. forty-nine.</p>
+<p>there in 1777,&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="preface.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PREFACE.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PREFACE.
+</div>
+</div>
+</a>
+<a href="chapter-i.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. CHAPTER I.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. CHAPTER I.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

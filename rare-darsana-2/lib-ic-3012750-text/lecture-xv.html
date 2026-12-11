@@ -1,0 +1,937 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-3012750-text/lecture-xv.html">
+<link rel="prev" href="lecture-xiv.html">
+<link rel="next" href="index-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a672fd51ab"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>15. LECTURE XV - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#151-lecture-xv" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+15. LECTURE XV
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Indian Wisdom (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-wisdom-or-indian-wisdom.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIAN WISDOM OR INDIAN WISDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. LECTURE IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. LECTURE X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. LECTURE XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. LECTURE XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. LECTURE XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. LECTURE XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+15. LECTURE XV
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-xv.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+15. LECTURE XV
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-lecture-xv" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 LECTURE XV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="additions-and-corrections.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDITIONS AND CORRECTIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-lecture-xv" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 LECTURE XV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-15-lecture-xv">Chapter 15: LECTURE XV<a class="headerlink" href="#chapter-15-lecture-xv" title="Permanent link">&para;</a></h1>
+<h2 id="151-lecture-xv">15.1 LECTURE XV<a class="headerlink" href="#151-lecture-xv" title="Permanent link">&para;</a></h2>
+<p>The Artificial Poems. Dramas. Purdnas. Tantras.</p>
+<p>Niti-Sdstras. iI CAN only notice very briefly the remaining classes of Indian writings which follow on the Ramayana and Maha-bharata. In their religious bearing, as constituting part of Smriti, and as chiefly drawn from the two great Epics, the eighteen Puranas possess the next claim on our attention. It will be convenient, however, to introduce here an enumeration of some of the more celebrated artificial poems and dramas, which ere connected with the Epics, adding a few explanations and examples, but reserving the fuller consideration of these and other departments of Sanskrit literature to a future opportunity.</p>
+<p>The Artificial Poems. Some of the best known of the artificial poems are:<sup id="fnref:p498-1"><a class="footnote-ref" href="#fn:p498-1">1</a></sup> a poem in twenty cantos, by Magha, on a subject taken from the seventh chapter of the Sabha-parvan of the Muha-bharata, viz. the slaying of the impious Sisu-pala by Krishna at a Rajasiiya sacrifice performed by Yudhishthira (see p. 392); 6. the Nueskadha or Natshadhiya, by Sri-harsha}, on a subject drawn from an episode in the sixth chapter of the Vana-parvan of the Muhi-bhirata, viz. the history and adventures of Nala, king of Nishadha.</p>
+<p>The above six are sometimes called Maha-kavyas, ‘great poems,’ not with reference to their length (for they are generally short), but with reference to the subjects of which they treat. To these may be added: 4. The Ritu-samhara or ‘collection of the seasons,’ a short but celebrated poem by Kalidasa, on the six seasons of the year (viz Grishma, the hot season ; Vurshd, the rains, Sai ad, autumn , Hemanta, the cold season 5 Siswra, the dewy season , Vaoanta, the sping), 8. the Valoudaye or ‘rise of Nala,’ an artificial poem, also ascribed to one Kalidasa, but probably not the composition of the celebrated poet of that name, on much the same subject as the Naishadha, and desenbing especially the restoration of the fallen Nala to prosperity and power, 9. the Bha/tikévya, ‘poem of Bhatti, according to some the work of Bhartn-hari or his son, on the same subject as the Ramayana, written at Valubhi (Ballabhi) in the reign of Sridhara-sena (probably the king who reigned in Gujarat from about a.p 530-544), its aim being to ulustrate the rules of Sanskrit grammar, as well as the figures of poetry and rhetoric, by introducing examples of all possible forms and constructions, as well as of the Alankaras (see p. 454), 1t 1s divided into two great divisions, viz Sabda-lahshana, “ilustiation of grammar,’ and AGeya-lodshana, ‘ Wustration of poetry,’ together Comprising twenty-two chapters , 10. the Raghavapanduviya, un artificial poem by Kavi-raja, giving a narrative of the acts of both the descendants of Raghu and Pandu, in such language that it may be interpreted as a history of either one or the other family; 11. the Amaru-satahe or Amaz d-sataka, “hundred verses of Amaru,’ on erotic subjects, to which a mystical interpretation is given, especially as they</p>
+<p>? He is supposed to have lived about the year 1000 (ef. note, p. 486). This Sri-harsha was the greatest of all sceptical philosophers, and wrote a book called Ahandana-khanda-hhadya for the refutation of all other systems. It is alluded to in Naishadha VI. 113 (Premaéandra’s commentary) The commentator Narayana does not seem to have understood this. There are some philosophical chapters in the Naishadha. are supposed to have been composed by the great philosopher Sankara- Grya, when, according to a popular legend, he animated the dead body of king Amaru, his object being to become the husband of his widow, that he might argue on amatory subjects with the wife of a Brahman, named Mandana; 12. the Gita-govinda or ‘Krishna m his character of Govinda (the Cow-finder or Herdsman) eclebrated in song,’ by Jaya-deva, a lyrical or erotic poem, thought to have been composed about the twelfth or thirteenth century of our era; it was written nominally to celebrate the loves of Krishna and the Gopis, especially of Kiishna and Radha; but as the latter is supposed to typify the human soul, the whole poem is regarded as susceptible of a mystical interpretation</p>
+<p>Some of these poems, especially the Ragu vand:, Kamara-sambhava, Megha-dita, and Ritu-samhara of Kalidasa (who, according to native authorities, lived a little before the commencement of the Christian cra, but is now placed in the third century’), abound in truly poetical ideas, and display great fertility of imagination and power of description ; but it cannot be denied that even in these works of the greatest of Indian poets there are occasional fanciful conceits, combined with a too studied and artificial elaboration of diction, and a constant tendency to what a European would consider an almost pucrile love for alliteration and playing upon words (wort-spiel). Some of the other poems, such as the Kinataijuntya, Sigupalabadha, Nalodaya, Naishadha, and Bhatti-kivya, are not wanting in occasional passages containing poetical feeling, striking imagery, and noble sentiment ; but they are artificial to a degree quite opposed to European canons of taste; the chief aim of the composers being to exhibit their artistic skill in bringing out the capabilities of the Sanskrit language, its ductility, its adaptation to every kind of style from the most diffuse to the most concise, its power of compounding words, its intricate grammatical structure, its complex system of metres, and the fertility of its resources in the employment of rhyme, rhythm, and alliteration.<sup id="fnref:p500-1"><a class="footnote-ref" href="#fn:p500-1">2</a></sup> In fact, there is nothing in the whole range of Greek or Latin or any other literature that can be compared with these poems. Nearly every verse in them presents a separate puzzle—so that when one riddle is solved, little is gained towards the solution of the next—or exhibits rare words, unusual grammatical forms, and intricate compounds, as it were twisted together into complicated verbal knots, the unravelment of which can only be effected by the aid of a native commentary.</p>
+<p>Of course, in such cases the sense, and even the strict grammatical construction are sometimes sacrificed to the display of ingenuity in the bending and straining of words to suit a difficult metre or rhyme; and this art is studied as an end in itself, the ideas to be conveyed by the language employed being quite a secondary matter. To such an extreme is this carried, that whole verses are sometimes composed with the repetition of a single consonant ?, while in other cases a string of epithets is employed, each of which will apply to two quite distinct words in a sentence, and thus be capable of yielding different senses, suited to either word, according to the will of the solver of the verbal puzzle.</p>
+<p>Again, stanzas are sometimes composed so as to form fanciful shapes or figures, such as that of a lotus (padma- ? English, I fear, would be quite unequal to such a task as the production of a verse like the following from the Kiratarjuniya (XV. 14)—</p>
+<p>Na nonaninno nunnono rand nananand nanu</p>
+<p>Nunno nunnonanunneno nénena nunnanunnanut || Or the following from Magha (XIX. 114)—</p>
+<p>Dédadoduddaduddadi dadadodidadidadoh</p>
+<p>Duddddam dadade dudde dadaidadadadodadah || bandha); or so that the lines or parts of the lines composing the verses, whether read horizontally, diagonally, or perpendicularly, or in opposite directions, will yield significant and grammatical sentences of some kind, the sense being a matter of subordinate consideration. This is called the Fanciful-shape (écéra) ornament. The formation of the octopetalous Lotus-stanza is described in Sahitya-darpana X. p. 268 One of the commonest of these artificial stanzas, called Sarvato-bhadra, 1s a verse so contrived that the same syllables occur in each Pada of the verse, whether read backwards o1 forwards, or from the centre to each extremity, while all the Padas together read the same either downwards or upwards, whether the reader commence at the centre or each extiomity. An example of this verse occurs in Kiratarjuniya XV. 25. Still more complicated forms are occasionally found, as described by Dr. Yates in his edition of the Nalodaya. Thus we have the muraja-bandha, a stanza shaped hke a drum, the khadga-bundha, hke «a sword, the dhanwu-bandha, hke a bow, the sraghandha, lke a garland’, the vriksha-bandha, like a tree; and the gomitrika, like a stream of cow’s urine, in uneven or undulating lines The art, too, of inventing and employing an almost endless variety of rhetorical figmes called Alankaras, ‘ornaments of speech, for the sake of illustrating the various sentiments, feelings, and emotions depicted in dramatic and erotic poetry, is studied to a degree quite unknown in other languages, the most refined subtlety being shown in marking off minute gradations of simile, comparison, metaphor, &amp;c. There are numerous works on this subject which may be called a kind of Ars poetica or rhetorica—some of the best known of which are: 1. The Sahatya-darpana, ‘mirror of composition,’ by Visvanaitha-kaviraja (said to have lived in Dacca about the fifteenth century), giving 1ules and canons for literary composition from simple sentences to epic poems and dramas, illustrated by examples from standard authors, especially dramatic (see p. 466, note). 2 The Aavyddarsa, ‘mirror of poetry,’ by Dandin. 3. The Kavya-prakasa, ‘illumination of poetry, by Mammata Ripakas,’ by Dhanatjaya (p. 465, note). 5 The Kavydlankara-vritti, ‘explanation of the ornaments of poetry, by Vamana. 6. The Sarasvati-kanthabharana, ‘uccklace of the goddess of speech,’ by Bhoja-deva 7. The Sringdra-telaka, ‘ mark of love, a work by Rudra-bhatta, describing and Mustratings by examples the various emotions, feelings, and affections of lovers, male and female (nd@yaka and nayikd), as exhibited in dramas, &amp;e. 8. The Rasa-manjar?, ‘cluster of affections,’ a work on the Rasas’*, by Bhanu-datta, of much the same character as the last. I add here a brief description of some of the commonest Alankaras. They are divided into two classes: A. Sabddlankara, those produced by the mere sound of words; B. Arthdlunkdra, those arising from the meaning. The tenth Books of the Sahitya-darpana and Bhatti-kavya are devoted to the illustration of this subject. Examples of A. are, 1 Aneprasa, a kind of alliteration or repetition of the same consonants, although the vowels may be dissimilar, e g¢ Samdlingan angan. 2. Yamaha, more perfect alliteration or repetition of vowels and consonants, ¢ g Sakalah sakalath Various kinds of Yamaka will be found in Bhatti-kavya X 2-21, and im Kirataryuniya XV 52 there is a Maha-yamaha. Examples of B are, 1 Upaméa, comparison or simile (the subject of comparison is called wepameyam, sometimes prastuta, prakrita, prakranta, vastu, vishaya, while the object to wluch it is compared is called upamdnam, sometimes a-prastuta, a-prakrita, &amp;e) It is essential to an Upaméa. that the upumeya, the upamana, and common attribute (amanya-dharma) should be all expressed, and the complete subordination of the upamana to the upameya preserved , thus ‘her face is like the moon in charmingness,’ where ‘her face’ 1s the wpameya, ‘moon,’ the wpamdna; and ‘charmingness, the common quality If the latter is omitted it is a luptopama (see Bhatti-kivya X 30-35). 2 Utprekshé@, a comparison m which the upamana is beginning to encroach on the upameya and to assume equal prominence. {t is thirty-two-fold, under two classes, one called vadéya when a word like wa is expressed, as ‘her face shines as if it were x» moon;’ the other pratiyamana when iva is understood (ef. ? There are ten Rasas or ‘feelings,’ enumerated as exemplified in dramatic composition: 1. Sringa@ra, love; 2. Vira, heroism; 3. Bibhatsa, disgust; 4 Raudra, anger; 5 Hésya, mirth; 6. Bhayanaka, terror; 7. Karuna, pity; 8. Adbhuta, wonder; 9. Santa, calmness; 10. Vaesa/ya, parental fondness. Some authors only allow 1-8. Bhatti-k, X. 44). 3. Ri@paka, ‘superimposition,’ consisting in the superimposition (Gropa) of a fancied form over the original subject, the upameya and upaméana being connected as if possessing equal prominence, and their resemblance implied rather than expressed , thus ‘ moon-face,’ ‘her face is the moon’ (Bhatti-k X.28). 4. Atesayokte, hyperbole, exaggeration, pleonasm (Bhatti-k. X. 42), in which the upameya is swallowed up in the upamdana, as when ‘her moon’ is used for ‘her face,’ or ‘her slender stem’ for ‘her figure” 5. Tu/ya-yogrtd, in which the wpamana or wpameya is connected with the common quality, as ‘a snow-white flower’ (Bhatti-k. X.61; Kumira-s I 2). 6. Dresh‘dnta, exemplification by comparing or contrasting similar attributes (Magha IT. 23) 7. Dipaka, ‘illuminator,’ i.e. using an illustrative expression, placed either in the beginning (dd), middle (madhya), or end (anta) of a verse to throw light on a description (Bhatti-k. X. 22-24; Kumira-s TI 60). 8. Vydaja-stutz, artful or indirect: eulogy in which praise 1s rather implied than directly expressed (Bhatti-k. X 59) 9 Slesha (ht coalescence), paronomasia, using distinct words which have identity of sound, the meaning being different; thus awdhaw may mean ‘1n fate’ if it comes from aida, or in the moon’ if from vidhu 10 Vebhavand, description of an elect produced without a cause (Kumara-sambhava I to). rr Vaseshoht, description of a cause without its natural effect 12 Arthantara-nydsa, transition to another matter, 1 e. the turning aside to state a general truth as an illustration of a particular case (Bhatti-k. X. 36, Kiratarjuniya VIT 15). 13 Arthapattc, inference of one fact from another. 14. Sara, imax. 15. Karana-mala, series of causes. 16. Vyatireha, contrast or dissimilitude 17. Akshepa, Innt. 18 Sahohti, a hyperbolical description of simultancous action connected by the word saha 19 Parkara, employment of a number of significant epithets. 20 Samsrishtr, conjunction, 1 ¢ the employment of more than one figure in the same verse independently of each other (Bhatti-k. X.70) When there is a commixture or combination of more than one figure, 1t 1s called Saxkhara; especially when they are combined as principal and subordinates (avgdmg-bhdva).</p>
+<p>To give examples from all the artificial poems enumerated (pp. 449, 450) would be wearisome. It will be sufficient to select a passage from Kalidisa’s Raghu-vansa, and a few of the moral sentiments scattered through the Kinitirjuniya and the Sisupala-badha. I first translate Raghu-vanéa X. 16-33. The inferior gods are supposed to be addressing Vishnu as the Supreme Being (cf. a similar address in Kumara-sambhava IJ): Hail to thee, mighty lord, the world’s creator, Supporter and destroyer, three in one— One in thy essence, tripaitite in action’! Fen as heaven’s water—one in savour—gains From different receptacles on earth Diversity of flavours, so dost thou, Unchangeable in essence, manifest Changes of state in diverse qualities”. Unmeasured and immeasurable, yet Thou measurest the world; desireless, yet Fulfilling all desire, unconquered and A conqueror, unmanifested, yet A manifester, untformly one, Yet ever multiform from various motives Thy manifold conditions are compared To those of clearest crystal, which reflects Varicties of hue from diverse objects. Though ever present in the heart, thou art Held to be infinitely distant , free From passion, yet austere in self-restraimt, Full of all pity, yet thyself untouched By misery , the ever ancient one, Yet never growing ancient, knowing all, Yet never known; unborn, yet giving birth To all; all-ruling, yet thyself unruled, One in thyself, yet many in thy aspects Men hymn thy praises in seven songs; and say Thou hest sleeping on the earth’s seven seas*, Thy face 1s seven-flamed fire, and thou thyself The sole asylum of the world’s seven spheres *. From the four mouths of thee, pourtiayed as four-faced, Proceeds the knowledge of life’s fourfold objects, Time’s quadruple divisions through four ages 5, Man’s fourfold distribution into castes On thee abiding in man’s heart, the source Of light, with minds and senses all subdued, The pious meditate in hope of bliss. Of thee the mystic nature who can fathom ? Unborn, yet taking birth; from action free, ' See p. 324 ? See p. 324, note 1 3 See p. 419. * See p. 430. * See p 333, note r.</p>
+<p>Yet active to destroy thy demon-foes;</p>
+<p>Sceming asleep, yet ever vigilant;</p>
+<p>Possessing senses fitted for enjoyment,</p>
+<p>Yet in all points restrained , protecting all</p>
+<p>Thy creatures, yet apparently indifferent.</p>
+<p>The ways which lead to everlasting bliss,</p>
+<p>Though variously distinguished in the Veda,</p>
+<p>Converge to thee alone, e’en as the streams</p>
+<p>Of Gan ga’s waters to their ovean home</p>
+<p>Thou art the only way, the only refuge</p>
+<p>Of all whose hearts are fixed on thee, whese acts</p>
+<p>Are centred in thee, and whose worldly longings,</p>
+<p>Checked and suppressed, have passed away for ever.</p>
+<p>Thy greatness is displayed before our eyes</p>
+<p>In this thy world and these thy mighty works,</p>
+<p>Yet through the Veda and by inference</p>
+<p>Alone can thy existence be established’.</p>
+<p>How then can we, the finite, tell thy essence ?</p>
+<p>Since merely by the thought of thee thy creatures</p>
+<p>Are purified, much more have other acts</p>
+<p>Which have thee for their object, full reward.</p>
+<p>As jewels lying deep in ovean’s bed,</p>
+<p>And fires deep hidden im the solar orb</p>
+<p>Are far beyond the reach of mortals, so thy deeds</p>
+<p>Exceed our praises Naught is unattaimed</p>
+<p>By thee, and naught is unattainable;</p>
+<p>Yet love, and love alone, for these thy worlds</p>
+<p>Moves thee to act, leads to thy incarnations?.</p>
+<p>That in the celebration of thy praises</p>
+<p>Our voices are restrained, deign to ascribe</p>
+<p>This to our limited capacities,</p>
+<p>Not to the limitation of thy glory. T next translate some moral sentiments and wise sayings from the Kiratarjuniya of Bharavi:</p>
+<p>Those who wish wel] towards their friends disdain</p>
+<p>To please them by fair words which are not true (I. 2). 1 This is an allusion to the three Pramanas of the Sankhya, viz. Pratyaksha, Anumina, and Apta-vaéana or Sabda; see p. 92. 2 See p 323 Better to have a great man for one’s foe Than court association with the low ([ 8). As drops of bitter medicine, though minute, May have a salutary force, so words Though few and painful, uttered scasonably, May rouse the prostrate energics of those Who meet misfortune with despondency (II. 4). Do nothing rashly, want of circumspection Is the chief cause of failure and disaster. Fortune, wise lover of the wise, selects Him for her lord who ere he acts, reflects (IT 30). He who with patience and deliberation Prepares the ground whence issue all his actions, Obtains, like those who water seeds and roots, An ample harvest of autumnal fruits (IL. 31). The body’s truest ornament consists In knowledge of the truth, of sacred knowledge The best embellishment ts self-control, Of self-control the gainiture is courage, Courage is best embellished by success (II. 32). In matters difficult and dark, concealed By doubt and disagreement-of opinion, The Veda, handed down by holy men, Explamed with clearness, and well put in practice, fake a night lamp throws light upon the way, Griding the prudent lest. they go astray (II. 33). To those who travel on the rugged road Trodden by virtuous and high-minded men, A fall, if pre-ordained by destiny, Becomes equivalent to exaltation; Such falls cause neither evil nor distress, The wise make failures equal to success (IT. 34). Would’st thou be eminent, all passion shun, Drive wrath away by wisdom; e’en the sun Ascends not to display his fullest light Till he has chased away the mists of night (IT. 36). That lord of earth, who equable in mind, Is on occasion lenient and kind, Then acts in season with severity, Rules like the sun by his own majesty (II. 38). The man who every sacred science knows, Yet has not strength to keep in check the foes That rise within him, mars his Fortune’s fame And brings her by his fecbleness to shame (II. 41). Be patient if thou would’st thy ends accomplish, For like to patience is there no appliance Effective of success, producing surely Abundant fruit of actions, never damped By failure, conquering unpediments (T1. 43). If the constituent members of a state Be in disorder, then a trifling war May cause a ruler’s ruin, just as fire Caused by the friction of the dried-up branches Of one small tree, may devastate a mountain (1T 51), Success is like a lovely woman, wooed sy many men, but folded in the arms Of him alone who free from. over-zeal Firmly persists and calmly perseveres (III. 40). The drops upon a lovely woman’s face Appear hke pearls; no marks avail to mar, But rather to her beauty add a grace (VII. 5). The noble-minded dedicate themselves To the promotion of the happimess Of others—e’en of those who injure them. True happiness consists in making happy (VIT. 13, 28). Let not a little fault in him who does An act of kindness, minish aught its value (VII. 15). If intercourse with noble-minded men, Though short and accidental, leads to profit, How great the benefit of constant friendship ! (VII 27 ) As persons though fatigued forbear to seck The shelter of the fragrant sandal-trees, If deadly serpents lurk beneath their roots, So must the intercourse of e’en the virtuous, If vicious men surround them, be avoided (VII. 29). A woman will not throw away a garland, Though soiled and dirty, which her lover gave; Not in the object lies a present’s worth, But in the love which it was meant to mark (VIII 37). To one who pines in solitude apart From those he loves, even the moon’s cool rays Appear unbearable; for in affliction Even a pleasant object heightens grief (IX. 30) Wine 1s averse from secresy ; it has A power to bring to light what is concealed— The hidden qualities both good and bad (IX. 68). True love is ever on the watch, and sees Risks even in its loved one’s happiness (IX. 70). Youth’s glories are as transicnt as the shadow Of an autumnal cloud , and sensual joys, Though pleasant at the moment, end in pain (XI. 12). Soon as a man is born, an adversary Confronts him, Death the Ender, ceaseless troubles Begin; his place of birth—the world— Must one day be abandoned, hence the wise Seek the full bliss of freedom from existence (XI 13)- Riches and pleasure are the root of evil, Hold them not dear, encourage not their growth, They are aggressors hard to be subdued, Destroyers of all knowledge and of truth (XI. 20). To one united with a much-loved object The empty turns to fulness ; evil fortune Brings festive joys; and disappointment, gain, But not to him who lives in separation— He in the midst of friends feels solitary; The pleasant causes grief, and life itself, Before so dear, pains like a piercing shaft (XI 27, 28) The enemies which rise within the body, Hard to be overcome—thy evil passions— Should manfully be fought; who conquers these Is equal to the conqueror of worlds (XI. 32). Why give thyself to pleasure? this day’s joys Are thought upon to-mor:ow, then like dreams They pass away and arc for ever lost (XI. 34). Who trusts the passions finds them base deceivers: Acting lke friends, they are his bitterest foes; Causing delight, they do him great unkindness; Hard to be shaken off, they yet desert him (XI. 35). THE ARTIFICIAL POEMS—-MORAL SENTIMENTS. The clear and quiet minds of prudent men, Though ruffled on the surface and disturbed Like the deep waters of the ocean, fear To pass the limits of self-mastery (XL. 54). The friendship of the bad 1s like the shade Of some precipitous bank with crumbling sides, Which falling buries him who sits beneath (XT 55). The natural hostility of beasts Is laid aside when flying from pursuers; So also when calamities impend The enmity of rivals has an end (XII 46). The following are from Book IT. of the Sisupala-badha of Migha (I translate nearly literally). Alhance should be formed with friendly foes, Not with unfriendly friends, of friend and foe The test is benefit and injury (37) He who excites the wrath of foes and then Sits down inactively, is like a man Who kindles withered grass and then lies near While a strong wind is blowing from beyond (42). He who by virtue of his rank, his actions, And qualities, effects no useful purpose, Is like a chance-invented word, his bith Is useless, for he merely bears a name (47) A man of feeble character resembles A reed that bends with every gust of wind (50) Soft words, intended to alleviate, Often foment the wrath of one enraged, Like drops of water poured on burning butter (55). A rambling speech whose meaning is confused, Though long, is spoken easily ; not so A clear, connected, logical discourse (73) Two only sources of success are known— Wisdom and effort; make them both thine own If thou would’st rise and haply gain a throne (76). Science is like a couch tu sapicnt men; Reclining there, they never feel fatigue (77).<sup id="fnref:p510-1"><a class="footnote-ref" href="#fn:p510-1">3</a></sup></p>
+<p>A subtle-witted man is like an arrow,</p>
+<p>Which rending little surface, enters deeply;</p>
+<p>But they whose minds are dull, resemble stones,</p>
+<p>Dashing with clumsy force, but never piercing (78).</p>
+<p>The foolish undertake a trifling act</p>
+<p>And soon desist, discouraged ; wiser men</p>
+<p>Engage in mighty works and persevere (79).</p>
+<p>The undeitaking of a careless man</p>
+<p>Succeeds not, though he use the right expedients;</p>
+<p>A clever hunter, though well placed in ambush,</p>
+<p>Kills not his quarry if he fall asleep (80)</p>
+<p>A monarch’s weapon 1s his intellect;</p>
+<p>Tlis minister and servants are lus limbs;</p>
+<p>Close secresy of counsel is his armour;</p>
+<p>Spies are his eyes; ambassadors, his mouth (82).</p>
+<p>That energy which veils itself in mildness</p>
+<p>Is most effective of its object, so</p>
+<p>The lamp that burns most brightly owes its force</p>
+<p>To oil drawn upwards by a hidden wick (85).</p>
+<p>Wise men rest not on destiny alone,</p>
+<p>Nor yet on manly effort, but on both (86)</p>
+<p>Weak persons gain their object when allied</p>
+<p>With strong associates, the rivulet</p>
+<p>Reaches the ocean by the river's aid (100).</p>
+<p>A good man’s intellect 1s piercing, yet</p>
+<p>Inflicts no wound; his actions are deliberate,</p>
+<p>Yet bold; his heart is warm, but never burns;</p>
+<p>His speech is cloquent, yet ever true (109)</p>
+<p>The Dramas. If we bear in mind that the nations of modern Europe can scarcely be said to have possessed a dramatic literature before the fifteenth century of the present era, the antiquity of the extant Hindi plays, some of which may be traced back to about the first or second century of our era, will of itself appear a remarkable circumstance. But to the age of these dramas must be added their undoubted literary value as repositories of much true poetry, though of an Oriental type. They are also valuable as representing the early condition of Hindi society, and as serving to illustrate some of its present peculiarities; for notwithstanding the increasing intercourse with Europe, India, like other Eastern countries, is slow in delivering itself from subjection to the stereotyped laws of tradition which appear to be stamped on its manners and social practices.</p>
+<p>In all likelihood the germ of the dramatic representations of the Hindiis, as of the Greeks, is to be sought for in public exhibitions of dancing, which consisted at first of simple movements of the body, executed in harmony with singing and music. Indeed, the root nat and the nouns ndtya and ndtaku, which are now applied to dramatic acting, are probably mere corruptions of art, ‘to dance,’ nrityd, ‘dancing, and nartaka, ‘a dancer. Of this dancing various styles were gradually invented, such as the Ldsya and Tdndava’, to express different actions or various sentiments and emotions.</p>
+<p>Very soon dancing was extended to include pantomimic gesticulations accompanied with more elaborate musical performances, and these gesticulations were aided by occasional exclamations between the intervals of singing. Finally, natural language took the place of music and singing, while gesticulation became merely subservient to emphasis in dramatic dialogue.</p>
+<p>When we come to actual dramatic writing we are obliged to confess that its origin, like that of epic poetry, ‘and of nearly every department of Sanskrit composition, is lost in remote antiquity. There is evidence that plays were acted in India as early as the reign of Asoka, in the third century B.c. At that period intercourse between<sup id="fnref:p512-1"><a class="footnote-ref" href="#fn:p512-1">4</a></sup> India and Greece had certainly commenced, but it does not appear that the Hindis borrowed either the matter or form of any of their dramas from the Greeks. (See Lassen’s Ind. Alt. TI. 507) Semitic nations have never inclined towards theatrical representations. The book of Job is a kind of dramatic dialogue. The same may be said of parts of the Song of Solomon, and there is occasional dialogue in the Makamat of al Haritvt and Thousand and One Nights; but neither the Hebrews nor Arabs seem to have carried dramatic ideas beyond this point. Among the Aryans, on the other hand, as well as among the Chinese, the drama appears to have arisen naturally. At least, its independent origin in Greece and India—both which countries also gave birth independently to epic poetry, grammar, philosophy, and logic—can scarcely be called in question, however probable it may be that an interchange of ideas took place in later times. In fact, the Hindi drama, while it has certainly much in common with the representations of other nations, has quite a distinctive character of its own which invests it with great interest. At the same time the English reader, when told that .the author of the earliest Hindi drama which has come down to us—the Mrié-chakatikd or ‘Clay-cart’—probably lived in the first or second century of the Christian era, will be inclined to wonder at the analogies it offers to our own dramatic compositions of about fifteen centuries later. The dexterity with which the plot is arranged, the ingenuity with which the incidents are connected, the skill with which the characters are delineated and contrasted, the boldness and felicity of the diction are scarcely unworthy of our own great dramatists. Nor does the parallel fail in the management of the stagebusiness, in minute directions to the actors and various scenic artifices. The asides and aparts, the exits and the entrances, the manner, attitude, and gait of the speakers, their tones of voice, tears, smiles, and laughter are as regularly indicated as in a modern drama.</p>
+<p>A great number of other ancient plays besides ‘the Clay-cart’ are extant, and many of the most celebrated have been printed. To classify these Hindi dramas according to European ideas, or even to arrange them under the general heads of tragedy and comedy, is impossible. Indeed, if a calamitous conclusion be necessary to consti- ‘tute a tragedy, Hindi plays are never tragedies’. They are rather mixed representations, in which happiness and misery, good and evil, right and wrong, justice and injustice are allowed to blend in confusion until the end of the drama. In the last act harmony is restored, tranquillity succceds to agitation, and the minds of the spectators, no longer perplexed by the ascendency of evil, are soothed and purified by the moral lesson deducible from the plot, or led to acquiesce in the inevitable results of Adrishta (see p. 69). Such dramatic conceptions are, in truth, exactly what might be expected to prevail among a people who look upon no occurrence in human life as really tragic, but regard evil and suffering of al) kinds as simply the unavoidable consequences of acts done by each soul, of its own fiee will, in former bodies. Nevertheless, to invest the subject of dramatic composition with dignity, a great sage is, as usual (compare Pp. 372), supposed to be its inventor. He is called Bharata, and is regarded as the author of a system of music, as well as of an Alankara-sdstra containing Sitras or rules. His work is constantly quoted as the original authority for dramatic composition”, On Bharata’s Sitras followed<sup id="fnref:p514-1"><a class="footnote-ref" href="#fn:p514-1">5</a></sup><sup id="fnref:p514-2"><a class="footnote-ref" href="#fn:p514-2">6</a></sup> various treatises which laid down minute precepts and regulations for the construction and conduct of plays, and subjected dramatic writing to the most refined and artificial rules of poetical and rhetorical style. Besides the Dasa-riipaha, Kiavya-prakasa, Kavyddarsa, and Sdhityadarpana, &amp;e., mentioned at pp. 453, 454, others are named which treat of dramatic composition as well as of ornaments (alankéra) and figures of rhetoric For example: the Advyélankara-rritti, by Vamana; the Alankéra-sarvasva, by Bhima, the Alanhtira-Laustubha, by Kavi Karnapiraka, the Auvaluyananda, by Apyaya [or Apya]-dikshita ; the Candraloka, by Jaya-deva , and a work on music, singing, and dancing, called the Sawyita-ratnakara, by Narn gadeva, thought by Wilson to have been written between the twelfth and thirteenth centuries.</p>
+<p>These treatises classify Sanskrit plays very elaborately under various subdivisions; and the Sahitya-darpanaa favourite authority’— divides them into two great classes, viz 1. Piaipaka, ‘principal dramas, of which there are ten species; 2. Upa-riépaka, ‘minor or inferior dramas,’ of which eighteen are enumerated. The trouble taken to invent titles for every variety of Hindi play, according to far more subtle shades of distinction than those denoted by our drama, melodrama, comedy, farce, and ballet, proves that dramatic composition has been more elaborately cultivated in India than in European countries. The ten species of Jeapaka are as follow: 1. The NGtaka, or ‘principal play,’ should consist of from five to ten acts (anAa), and should have a celebrated story (such as the history of Rama) for its plot (vastu). It should represent heroic or godlike characters, and good deeds; should be written in an elaborate style, and be full of noble sentiments. Moreover, it should contain all the five ‘joints’ or ‘junctures’ (sandhi)? of the plot; the four kinds of action<sup id="fnref:p515-1"><a class="footnote-ref" href="#fn:p515-1">7</a></sup><sup id="fnref:p515-2"><a class="footnote-ref" href="#fn:p515-2">8</a></sup> (vrittt) ; the sixty-four members (anga) or peculiar properties, and the thirty-six distinctive marks (/akshana). The hero or leading character (nd@yaka) should be of the kind described as high-spirited but firm A being either a royal sage of high family (as Dushyanta in the Sakuntala), or a god (as Krishna), or a demigod (devyddivya), who, though a god (ike Rima-éandra), thinks himself a man (xarabhamani, see note 3, p. 360). The principal sentiment or flavour (rasa, sec p. 454, note) should be either the erotic (srengara) or heroic (vira), and in the conclusion (nirvahana) the marvellous (adbhuta). It should be composed like the end of a cow’s tail (yo-pudchagra), ie so thut each of the acts is gradually made shorter. If it also contain the four Patahd-sthanaha or ‘striking points,’ and the number of its acts (aia) be ten, it is entitled to be called a Mahd-ndtaha. An example of the Nataka 1s the Sakuntala, and of the Mahd-nataka is the Bala-rimayana (see p. 488) 2. The Prakarana should resemble the Nataka in the number of its acts as well as in other respects, but the plot must be founded on some mundane or human story, invented by the poet, and have love for its principal sentiment, the hero or leading character being either a Brahman (as in the Mré-chakatika), or a minister (as in the Malati-madhava), or a merchant (as in the Pushpa-bhishita), of the description called firm and mild (dhira-prasanta), while the heroine (v@y2da) 18 sometimes a Woman of good family, sometimes a courtesan, or both. 3 The Bhdna, in one act, should consist of a variety of incidents, not progressively developed, the plot being invented by the poet. It should only have the opening and concluding juncture (sée note, p 466). An example is the Lila-madhulara. 4. The Vydyoya, in one act, should have a well-known story for its plot, and few females in its dramatis personae. Its hero should be some celebrated personage of the class called firm and haughty (v7 oddhata). Its principal sentiments or flavours (vasa, see p 454, note) should be the comic (hdsya), the erotic (sringa@ra), and the unmpassioned (santa).<sup id="fnref:p516-1"><a class="footnote-ref" href="#fn:p516-1">9</a></sup><sup id="fnref:p516-2"><a class="footnote-ref" href="#fn:p516-2">10</a></sup> Dima, in four acts, founded on some celebrated story; its principal sentiment should be the terrible (raudra); 1t should have sixteen heroes (a god, a Yaksha, a Rakshasa, a serpent, goblin, &amp;c.). An example 1s the Zripura-daha, ‘conflagration of Tripura’ (described in Bharata’s Sastra IV). 7. The Sha@-mroya, in four acts, founded on a mixed story (inigra-eritta), partly popular, and partly invented , the hero and rival hero (prati-ndyaha) should be either a mortal or a god. According to some it should have six heroes It derives its name from this, that the hero seeks (zhate) a divine female, who 1s as unattainable as a deer (mriya) 8 The Ania or Utsrishtukanka, m one act, should have ordinary men (prakrita-narah) for its heroes, its principal sentiment should be the pathetic (Aaruna), and its form (srishti) should transgress (wthranta) the usual rules. An example is the Sarmushthé-yayate 9 The Pathi, in one act, 18 so called because it forms a kind of garland (vithi) of various sentiments, and is supposed to contain thirteen members (aga) or peculiar properties. An example is the Malavida 10. The Prahasana, properly 1p one act, 1s a sort of farce representing 1eprobate characters (nendya), and the story is vented by the poet, the principal sentiment being the comic (Adsya), it may be either pure (suddha), of which the Kandarpa-keli, “love-sports, is an example, or mixed (sankirna), lke the Dhirta-carita, ‘adventures of a rogue ,’ or 1f may represent characters transformed (vikrita) by various disguises</p>
+<p>The eighteen Upa-ripakas need not be so fully described. Their names are as follow -</p>
+<p>1 The NG!iha, which is of two kinds—-NG@2k4 pure, and Prakarawha differing little from the Nitaka and Prakarana The Ratnivali is an example of the Natika 2 The 7'rotuda, in five, seven, eight, or nine acts; the plot should be founded on the story of a demigod, and the Vidishaka or ‘jesting Brahman’ should be introduced into every act An example is the Vikramorvasi 3 The Goshtht 4 The Sattaka 5. The Na/yavisaka, 6 The Prasthina 7. The Ullapya, 8. The Kavya 9g The Prenkhana. 10, The Rasaka. 11 The Samldpaka 12 The Sri-yadita, in one act, dedicated chiefly to the goddess Sri, 13. The Silpaka. 14 The Vilasika, 15. The Durmalhka. 16. The Prakarani 14 The Hallisa, chiefly consisting in music and singing 18 The Bhanka,</p>
+<p>As I have elsewhere stated (see Introduction to translation of the Sakuntala), it is probable that in India, as in Greece, scenic entertainments took place at religious festivals, and especially at the Spring festival (Vasantotsava, corresponding to the piesent Holi) in the month Phalguna. Kalidasa’s Sakuntala seems to have been acted at the commencement of the summer season—a period sacred to Kama-deva, the Indian god of love. We are told that it was enacted before an audience ‘consisting chiefly of men of education and discernment.’ Ag the greater part of every play was written in Sanskrit, which was certainly not the vernacular of the country at the time when the dramas were performed, few spectators could have been present who were not of the learned classes (see Introduction to this volume, p. xxix). This circumstance is in accordance with the constitution of Hindi society, whereby the productions of literature, as well as the offices of state, were reserved for the privileged castes. The following is a brief account of the construction of an ordinary Hindi Nataka. Every play opens with a prologue (prastévand) or, to speak more correctly, an introduction, designed to prepare the way for the entrance of the dramatis personae The prologue commences with a benediction (n@ndi) or prayer? (pronounced by a Brahman, or if the stage-manager happens to be a Brahman, by the manager lumself), in which the poet invokes the favour of his favourite deity in behalf of the audience — The blessing 18 generally follow cd by a dialogue bet ween the manager and one or two of the actors, m which an account is given of the author of the drama, a complimentary tribute 1s paid to the critical acumen of the spectators, and such a reference 1s made to past occurrences or present circumstances as may be necessary for the elucidation of the plot At the conclusion of the prologue, the manage, by some abrupt exclamation, adroitly introduces one of the dramatic personages, and the real performance commences The play being thus opened, 18 carried forward im scenes and acts, each scene being marked by the entrance of one character and the eait of another The dramatis personae are divided into three classes—the inferior characters (niéa), who are said to speak Prakrit in a monotunous unaccented tone (anudattoktya) , the middling (madhyama), and the superior (pradhana) These latter are to speak Sanskrit with<sup id="fnref:p518-1"><a class="footnote-ref" href="#fn:p518-1">11</a></sup> accent and expression (uddttoktyd). The commencement of a new act, like that of the whole piece, 1s often marked by an introductory monologue or dialogue spoken by one or more of the dramatis personae, and called Vishkambha or Pravegaka, In this scene allusion is made to events supposed to have occurred in the interval of the acts, and the audience is prepared to take up the thread of the story, which is then skilfully carried on to the concluding scene. The piece closes, as it began, with a prayer for national prosperity, addressed to the favourite deity, and spoken by one of the principal personages of the drama. Although, in the conduct of the plot, and the delineation of character, Hindi dramatists show considerable skill, yet in the plot itself, or, in the story on which it is founded, they rarely evince much fertility of invention. The narrative of Rama’s adventwes and other well-known fictions of Hindai mythology are constantly repeated. Love, too, according to Hindi notions, is the subject of most of their dramas. The hero and heroine are generally smitten with attachment for each other at first sight, and that, too, in no very interesting manner. By way of relief, however, an element of life is introduced in the character of the Vidashaka or ‘jester, who is the constant companion of the hero; and in the young maidens, who are the confidential friends of the heroine, and soon become possessed of her secret. By a curious regulation, the jester is always a Brahman; yet his business is to excite mirth by being ridiculous in person, age, and attire. Strictly he should be represented as grey-haired, hump-backed, lame, and ugly. He is a species of buffoon, who is allowed full liberty of speech, being himself a universal butt. His attempts at wit, which are rarely very successful, and his allusions to the pleasures of the table, of which he is a confessed votary, are absurdly contrasted with the sententious solemnity of the despaining hero, crossed in the prosecution of his love-suit. On the other hand, the shrewdness of the heroine’s confidantes never seems to fail them under the most trying circumstances; while their sly jokes and innuendos, their love of fun, their girlish xyinpathy with the progress of the love-affair, their warm affection for their friend, heighten the interest of the plot, and contiibute to vary its monotony. Let me now introduce a few remarks on certain well-known plays, some of which have been already mentioned. And first with regard tu the carliest extant Sanskrit drama—the Mrié-éhakatika or ‘ Clay-cart.’ This was attributed (probably out of mere flattery) to a royal author, king Siidraka, who is said to have reigned in the first or second century B.c. Its real autho. is unknown, and its exact date is, of course, uncertain According to Professor Weber, so much at least may be affirmed, ‘that it was composed at a time im which Buddhism was flourishing in full vigour.’ Some, indeed, may be inclined to infer from the fact of its describing a Sramana or Buddhist ascetic as appointed to the head of the Vihiras or monasteries, that one hundred years after Christ 18 too early an epoch to allow for the possibility of representing Buddhisin as vecupying such a position in India At any rate, the date of this drama ought not to be placed before the first century of ow: era’. The play ws in ten acts, and though too long and tedious to suit European theatrical ideas, has nevertheless considerable dramatic merit, the plot being ingeniously developed, and the interest well sustained by a rapid succession of stirring incidents and picturesquely diversified seenes of every-day life. In fact, its prctures of domestic manners, and descriptions of the natural intercourse of ordinary men and women, followed by the usual train of social evils, make it more mmteresting than other Sanskrit dramas, which, as a rule, introduce too much of the supernatural, und abound in overwrought poetical fancies unsuited to occidental minds. The hero o1 leading character (nd@yaka) of the ‘Clay-cart’ is Caru-datta, a virtuous Brahman, who by his extreme generosity has reduced himself to poverty. The heroine (né@yda@) is Vasanta-sena, a beautiful and wealthy lady, who although, according to the strictest standard of morality, not irreproachable in character, might still be described as conforming to the Hindi conception of a high-minded liberal woman. Moreover, her naturally virtuous disposition becomes strictly so from the moment of her first acquaintance with Garu-datta. Her affections are<sup id="fnref:p520-1"><a class="footnote-ref" href="#fn:p520-1">12</a></sup> then concentrated upon him, and she spurns the king’s brother-in-law, named Samsthanaka, a vicious, dissipated man, whose character is well depicted in striking contrast tu that of Caru-datta. As the one is a pattern of generosity, so the other stands out in bold relief as a typical embodiment of the lowest forms of depravity. They are both probably drawn to the life, but the latter delineation is the most remarkable as an evidence of the corruption of Oriental courts in ancient times, when it was often possible for a man, more degraded than a brute, to prosecute with impunity the selfish giatification of the woist passions under the shelter of high rank}. At the commencement of the second act, a gambler is introduced ruming away from the keepcr of a gaininghouse, named Mathura, and from another gambler. I lere translate the scene?: tst Gambler The master of the tables and the gamester are at my heels, how cun I escape them? Here 1s an empty temple, I will enter it walking bachwards, and pretend to be its 1dol Mithura Ho! there! stop thief! a gambler has lost ten Suvarnas, and is running off without paying—Stop him! stop him! 2nd Gambler We has 1un as far as this pot; but here the track is lost. Math Ah' I see, the footsteps are reversed, the rogue has walked backwards into this temple which has no image in 1t</p>
+<p>(They enter, and make signs to each other on discovering the object of them search, standing motionless on a pedestal )</p>
+<p>2nd Gambler, 1s this a wooden image, I wonder ?</p>
+<p>Math No, no, 1t must be made of stone, 1 think (So saying, they shake and pmch him) Never mind, sit we down here and play out our game. (They commence playing )</p>
+<p>1st Gambler (Stull acting the image, but looking on, and with difficulty restraining his wish to joi im the game—Aside.) The rattling of<sup id="fnref:p521-1"><a class="footnote-ref" href="#fn:p521-1">13</a></sup> dice is as tantalizing to a penniless man as the sound of drums to a dethroned monarch ; verily it is sweet as the note of a nightingale and Gambler The throw is mine! the throw is mine ! Math. No, no, it is mine, I say 1st Gambler. (Forgetting himself and jumping off the pedestal ) No, I tell you, 1t is mine. 2nd Gambler. We've caught him. Math Yes, rascal! yow re caught at last Hand over the Suvarnas. 1st Gambler. Worthy sir, I'll pay them in good time. Math, Wand them over this very minute, 1] say. (They beat him ) 1st Gambler. (Aside to 2nd Gumbler.) I'll pay you half, if you will forgive me the rest. 2nd Gambler Agreed 1st Gumbler. (Aside to Mathura.) I'll give you security for half if you will let me off the other half Math Agreed. 1st Gambler, Then, good morning to you, sirs, I’m off. Math WUallo! stop there, where ae you going so fast! Hand over the money ist Gambler See here, my good sirs, one has taken security for half, and the other has let me off the other half — Isn’t 1t clear J have nothing to pay ? Math No, no, my fine fellow, my name is Mathura, and I’m not such a fool as you take me for Don’t suppose I’m going to be cheated out of my ten Suvarnas in this way , hand them over, you scoundrel Upon that they set to work beating the unfortunate gambler, whose cries for help bring another gamester, who happens to be passing, to his rescue A general scuffle now takes place, and in the midst of the confusion the first gambler escapes In his flight he comes to the house of Vasanta-sena, and, finding the door open, rushes in. Vasanta-sena inquires who he 1s, and what he wants. He then recites his story, and makes known to her that he was once in the service of Caru-datta, who discharged him on account of reduced circumstances. Hence he had been driven to seek a livelhhood by gambling The mention of Caru-datta at once secures Vasanta-sena’s aid, and the pursuers having now tracked their fugitive to the door of her house, she sends them out a jewelled bracelet, which satisfies ther demands, and they retire. The gambler expresses the deepest giatitude, hopes m return to be of use to Vasanta-sena, and announces his intention of abandoning his disreputable habits, and becoming a Buddhist mendicant.</p>
+<p>The following is a soliloquy of which he delivers himself after he has settled down into an ascetical life (Act VITI). I tianslate somewhat freely:</p>
+<p>Hear me, ye foolish, I umplore</p>
+<p>Make sanctity your only store;</p>
+<p>Be satisfied with meagre fare;</p>
+<p>Of greed and gluttony beware;</p>
+<p>Shun slumber, practise lucubration,</p>
+<p>Sound the deep gong of meditation</p>
+<p>Restrain your appetites with zeal,</p>
+<p>Let not these thieves your merit steal;</p>
+<p>Be ever storing if anew,</p>
+<p>Aud keep eternity in view.</p>
+<p>Live ever thus hke me austerely,</p>
+<p>And be the home of Virtue merely</p>
+<p>Kall your five senses, murder then</p>
+<p>Women and all immoral men</p>
+<p>Whoe’er has slain these evils seven</p>
+<p>Has saved himself, and goes to heaven</p>
+<p>Nor think by shaven face and head</p>
+<p>To prove your appetites are dead;</p>
+<p>Who shears his head and not his heart</p>
+<p>Is an ascetic but in part,</p>
+<p>But he whose heart is closely lopped,</p>
+<p>Has also head and visage cropped In the end, Caru-datta and Vasanta-sena are happily married, but not till the Buddhist mendicant has saved the life of both. I pass on to the greatest of all Indian dramatists, Kalidasa. He is represented by some native authorities (though on insufficient grounds) to have lived in the time of a celebrated king, Vikramaditya, whose reign forms the starting-point of the Hindi era called Samvat, beginning fifty-seven years B.c. This king had his capital in Ujjayini (Oujein); he was a great patron of literature, and Kalidasa is described as one of the nine illustrious men called the nine jewels of his court. It is, however, more probable that Kalidasa lived and composed his works about the commencement of the third century '. His well-known poems have already been noticed at pp. 449-4517. He only wrote three plays—the Sakuntald, the Vikvumorvasi, and the Mhurihiquinustra, Of these, the Sakuntala, in seven acts, is by far the most celebrated and popular. I have endeavoured in my translation of this beautiful drama (fourth edition, published by W. iH. Allen &amp; Co.) to give some idea of the merits of a work which drew unqualified praise from such a poet as ' Professor Lassen places Kalidasa about the year 250 after Christ. Dr Bhiu Daji assigns him to the reign of a Vikramaditya in the siath century. Kalidasa probably lived at Uyaymi, as he describes it with much feeling m the Megha-diita, and to this circumstance may probably be traced his supposed connection with the great Vikramaditya. 2 Besides these, he is said to have written a poem called the Setuhavya or Setu-bandha, describing the bwilding of Raima’s bridge, and written for Pravara-sena, king of Kasmir A work on metres, called the Sruta-bodha, is also attributed to him This last may be by another Kahdasa, No doubt many works were ascribed to the greatest Indian poet, as to the greatest Indian philosopher, Sankara¢irya, which they<sup id="fnref:p524-1"><a class="footnote-ref" href="#fn:p524-1">14</a></sup><sup id="fnref:p524-2"><a class="footnote-ref" href="#fn:p524-2">15</a></sup> Goethe in the following words (Mr. E. B. Eastwick’s translation) Wouldst thou the young year’s blossoms and the fruits of its decline,</p>
+<p>And all by which the soul is charmed, enraptured, feasted, fed ? Wouldst thou the earth and heaven itself in one sole name combine 4</p>
+<p>I name thee, O Sakoontala ' and all at once is said. I merely extract from my own translation of the Sakuntala, two passages. The following is the hero Dushyanta’s description of a peculiar sensation to which he confesses himself subject, and to which perhaps the minds of sensitive persons, even in Western countries, are not altogether strangers (Act V. Translation, p. 121).</p>
+<p>Not seldom in our happy hours of ease,</p>
+<p>When thought 1s still, the sight of some fan form,</p>
+<p>Or mournful fall of music breathing low,</p>
+<p>Will stir strange fancies, thrilling all the soul</p>
+<p>With a mysterious sadness, and a sense</p>
+<p>Of vague, yet earnest longing Can it be</p>
+<p>That the dim memory of events long past,</p>
+<p>Or friendships formed m other states of being,</p>
+<p>Fhits lke a passing shadow o’er the spirit ?</p>
+<p>Here is a specimen of the poetical similes which occur constantly throughout the drama (Act V. Translation, p- 129)":</p>
+<p>The loftiest trees bend humbly to the ground</p>
+<p>Beneath the teeming burden of their fruit,</p>
+<p>High in the vernal sky the pregnant clouds</p>
+<p>Suspend their stately course, and, hanging low,</p>
+<p>Scatter their sparkling treasures o’er the earth</p>
+<p>And such is true benevolence; the good</p>
+<p>Are never rendered arrogant by riches</p>
+<p>The two other dramas composed by Kalidasa are the Vikramorvasi, ‘Urvasi won by valour, and the Médla-<sup id="fnref:p525-1"><a class="footnote-ref" href="#fn:p525-1">16</a></sup> vikdgnimitra, ‘story of Malavika and Agnimitra,’ the first of which is unequalled in poetical beauty by any other Indian drama except the Sakuntala. The Vikramorvasi is in only five acts, and its subject is easily told’: Urva-i, a nymph of heaven— the heroine of the piece—is carried off by a demon, and is rescued by the hero, king Puriravas, who, of course, falls in love with her. The usual impediments arise, caused by the inconvenient fact that the king has a wife alheady; but in the end the nymph is permitted by the god Indra to marry the mortal hero Subsequently, m consequence of a curse, Urvati becomes metamorphosed into a plant, and Purtiravas goes mad She is afterwards restored to her proper form through the efficacy of a magical gem, and her husband recovers lis reason They are happily reunited, but it is decreed that when Urvati’s son is seen by his father Purtravas she is to be recalled to heaven This induces her to conceal the birth of her son Ayus, and to intrust him for some years to the care of a female ascetic Accidentally father and son meet, and Urva¢i prepares to leave her husband; but Indra eompassionately revokes the decree, and the nymph is permitted to remain on earth as the hero’s second wife</p>
+<p>As to the Malavikignimitra, which is also rather a short play in five acts, the excellent German translation of it by Professor Weber of Berlin, published in 1856, and the scholarlike edition published in 1869 by Shankar P. Pandit of the Dekhan College’, have set at rest the vexed question of its authenticity, by enabling the student to compare it with Kalidasa’s acknowledged writings. So many analogies of thought, style, and diction in the Malavikagnimitra have been thus brought to light, that few can now have any doubt about the authorship of the extant drama. According to the statement in its own 1 Various editions of this play have been published; one by Lenz, another by myself. By far the best edition is by Dr Bollensen. Professor H H. Wilson’s spirited verse translation is well known. A prose translation was made by Professor E B Cowell and published in 1851.<sup id="fnref:p526-1"><a class="footnote-ref" href="#fn:p526-1">17</a></sup> prologue, it is evidently the veritable production of the author of the Sakuntald and Vikramorvaéi. Nevertheless, its inferiority to the two masterpieces of Kalidisa—notwithstanding considerable poetical and dramatic merit, and great beauty and simplicity of style—must be admitted on all hands. Perhaps this may be accounted for by supposing the Malavikagnimitra to have been Kalidasa’s first theatrical composition. Or possibly the scenes in which the dramatic action is laid, afforded the poet no opportunity (as in the other two plays) of displaying his marvellous powers of describing the beauties of nature and the habits of animals in rural and sylvan retreats. Its hero, king Agnimitra, is certainly a more ordinary and strictly human character than the semi-mythical Dushyanta and Purtravas, and the same may be said of its heroine Malavika, as compared with Sakuntala and Urvasi; but the plots of the three plays resceinble each other in depending for their interest on the successful prosecution of love-intrigues under very similar difficulties and impediments. In the Malavikagnimitra’, hing Agnimitra (son of Pushpamitra, founder of the Sunga dynasty of Magadha kings) falls im love with a girl named Malaviki—beclouging to the train of his queen Dharini’s attendants—from aceculentally seeing her portrait. As usual, the Vidishaka is employed as a go-between, and undertakes to procure the king a sight of the original. It happens that the principal queen, Dharini, has caused Malavika to be instructed in music, singing, and dancing. Hfence in the second act a sort of concert (Sangita), or trial of skill, is arranged, at which Malavika executes a very difficult part in a particular musical time—called the Madhya-laya— with wonderful brilliancy This, of course, captivates the king, and destroys his peace of mind. In spite of the opposition of lis two queens, Dharini and Iravati, and notwithstanding other hindrances, he contrives to carry on an intrigue with Malavika. Not that he attempts to marry her by unlawful means, nor<sup id="fnref:p527-1"><a class="footnote-ref" href="#fn:p527-1">18</a></sup> even against the wishes of his other wives. Polygamy is, of course, held to be legitimate in the household of Oriental Rajas. The difficulty consists in conciliating his two queens. This, however, he contrives in the end to accomplish, and their assent to his union with Malavika is at last obtained. In the course of the plot a Parivrajika or Buddhist female mendicant is introduced, which is regarded by Professor Weber as an argument for the antiquity of the drama. In the prologue Bhisa and Saumilla are mentioned as two poets, predecessors of Kalidasa. I here give an example of a wise sentiment from the prelude. The stage-manager, addressing the audience, Says:</p>
+<p>All that 1s old is not on that account</p>
+<p>Worthy of praise, nor is a novelty</p>
+<p>By reason of :ts newness to be censured.</p>
+<p>The wise decide not what 1s good or bad,</p>
+<p>Till they have tested merit for themselves.</p>
+<p>A foolish man trusts to another’s judgment. T come now to a more modern Indian dramatist named Bhavabhati and surnamed Sri-hantha, ‘whose voice is eloquence. His reputation is only second to that of Kalidasa. In the prelude to two of his plays he is described as the son of a Brahman named Nilakantha (his mother being Jatikarni), who was one of the descendants of Kaéyapa, living in a city called Padma-pura, and a follower of the Black Yajur-veda He is said to have been born somewhere in the district Berar, and to have flourished at the court of YaSovarman, who reigned at Kanouj (Kanya-kubja) about a.b. 720%. Like Kalidasa, he only wrote three plays. These are called the Mdlatimadhava, Maha-vira-éarita, and Uttara-radma-carita®. Of these three the Malati-madhava, in ten acts, is perhaps the best known to English Sanskrit scholars. The style<sup id="fnref:p528-1"><a class="footnote-ref" href="#fn:p528-1">19</a></sup><sup id="fnref:p528-2"><a class="footnote-ref" href="#fn:p528-2">20</a></sup> is more laboured and artificial than that of K4lidasa’s plays, and some of the metres adopted in the versification are of that complex kind which later Hindi poets delight to employ for the exhibition of their skill. In the prelude the poet is guilty of the bad taste of praising his own composition. Its plot, however, is more interesting than that of Kalidasa’s plays; its action is dramatic, and its pictures of domestic life and manners are most valuable, notwithstanding too free an introduction of the preternatural element, from which, as we have seen, the Mrié-Ghakatika&amp; is exceptionally free. The story has been well epitomized by Colebrooke*®. I give here but a hare outline: Two ministers of two neighbouring hings have agieed together privately that their children, Madhava and Malati, shall in due time marry each other. Unhapply for the accomplishment of thew project, one of the kings requires the father of Milati to make a match between his daughter and an ugly old court-favourite named Nandana, The minister, fearing to offend the monarch, consents to sacrifice Ins daughter Meanwhile Madhava is sent to finish his studies under an old Buddhist priestess named Kamandaki, who had been Malati’s nurse, and who contrives that she and Madhava shall meet and fall in love, though they do not at that time make known their mutual attachment. Soon afterwards the king prepares to enforce the marriage of Malati with his favourite Nandana The news, when brought to Malati, makes her desperate Another meeting takes jlace un Kamandaki’s garden between her and her lover Madhava, who is followed to the garden by a friend, Makaranda During their interview a great tumult and terific screains are heard. &lt;A tiger has escaped from an iron cage and spreads destruction everywhere. Madayantika, sister of Nandana, happens to be passing and is attacked by the tiger Madhava and Makaranda both rush to the rescue. The latter kills the animal and thus saves Madayantika, who is then brought in a half-fainting state into the garden.<sup id="fnref:p529-1"><a class="footnote-ref" href="#fn:p529-1">21</a></sup><sup id="fnref:p529-2"><a class="footnote-ref" href="#fn:p529-2">22</a></sup> The two couples are thus brought together, and Malati affiances herself there and then to Madhava. At this very moment a messenger arrives to summon Madayantika, Nandana’s sister, to be present at Nandana’s marriage with Malati, and another messenger summons Malati herself to the king’s palace. Madhava is mad with grief, and in despair makes the extraordinary resolution of purchasing the aid of evil demons by going to the cemetery and offering them living flesh, cut off from his own body, as food. The cemetery happens to be near the temple of the awful goddess Camunda (a form of Durga), presided over by a sorceress named Kapala-kundala and her preceptor, a terrible necromancer, Aghora-ghanta They have determined on offering some beautiful maiden as a human victim to the goddess Whith this object they carry off Malati, before her departure, wlule asleep on a terrace, and bringing her to the temple are about to kill her at Camunda’s shrine, when her cries attract the attention of Madhava, who is at that moment in the cemetery, offering his flesh to the demons He rushes forward, encounters the sorcerer Aghora-ghanta, and after a terrific hand-to-hand fight kills him and rescues Malati, who is thus restored to her family. The remainder of the story, occupying the five concluding acts, ix tediously protracted and scarcely worth following out = The prepmations for Malati’s matriage to Nandana go on, and the old priestess Kimandahi, who favows the union of Malati with her lover Madhava, contrives that, by the king’s ender, the bridal dress shall be put on at the very temple where her own nuuistrations are conducted. There she persnades Makaranda to substitute himself for the bride. We puts on the bridal dvess, 1s taken in procession to the house of Nandana, and goes through the form of being married to him Nandana, disgusted with the masculine appearance of his supposed bride, leaves Makaranda in the inner apartments, thus cnabling jim to effect an interview with Nandana’s sister Madayantika—the object of his own affections. Makaranda then makes himself known, and persuades her to run away with him to the place where Malati and Madhava have concealed themselves. Their flight 1s discovered, the king’s guards are sent in pursuit, a great fight follows, but Makaranda assisted by Madhava defeats his opponents. The bravery and handsome appearance of the two youths avert the king’s anger, and they are allowed to join their friends unpunished. In the midst of the confusion, however, Malati has been carried off by the sorceress Kapala-kundala in revenge for the death of ber preceptor Aghora-ghanta. Madhava is again in despair at this second obstacle to his union, but an old pupil of the priestess Kamandaki, named Saudamini, who has acquired extraordinary magical powers by her penances, opportuncly appears on the scene, delivers Milati from the sorceress, and brings about the happy marriage of Malati with Madhava and of Madayantikad with Makaranda. The following description of Madhava’s first interview with Malati is from the first act’:</p>
+<p>One day by curiosity impelled</p>
+<p>I sought the temple of the god of love.</p>
+<p>There I roved to and fro, glancing around,</p>
+<p>Till weary with my wandering I stood</p>
+<p>Close to a pool that laved a Vakul tree</p>
+<p>Tn the court-yard and precints of the temple</p>
+<p>The tree’s sweet blossoms wooed a swarm of bees</p>
+<p>To cull their nectar, and in idleness,</p>
+<p>To while away the time, I laid me down</p>
+<p>And gathered round me all the fallen flowers</p>
+<p>To weave a garland, when there issued forth</p>
+<p>From the interior fane a lovely maid.</p>
+<p>Stately her gait, yet graceful as the banner</p>
+<p>Waved by victorious Love o’er prostrate men,</p>
+<p>Her garb with fitting ornaments embellished</p>
+<p>Bespoke a youthful princess, her attendants</p>
+<p>Moved proudly as became their noble rank,</p>
+<p>She seemed a treasury of all the graces,</p>
+<p>Or Beauty’s store-house, where collected shone</p>
+<p>A bright assemblage of all fairest things</p>
+<p>To flame a perfect form , or rathc: was she</p>
+<p>The very guardian goddess of love’s shrine,</p>
+<p>Or did the great Creator mould her charms</p>
+<p>From some of Nature's loveliest materials—</p>
+<p>The moon, the lotus-stalk, and sweetest nectar ?</p>
+<p>I looked and in an instant both my eyes</p>
+<p>Seemed bathed with rapture and my inmost soul</p>
+<p>Was drawn towards her unresistingly,</p>
+<p>Like iron by the iron-loving magnet.</p>
+<p>The other two plays of Bhava-bhiti, called Mahd-vira- éarita and Uttara-rdma-éarita, form together a dramatic * Some expressions in my version have been suggested by Professor H. H. Wilson’s, but I have cudeavoured to make my own closer to the original. version of the story of the second Rama or Rima-éandra, as narrated in Valmiki’s Ramayana and Kalidasa’s Raghuvansgsa.</p>
+<p>The Mahdé-vira-éarita', in seven acts (often quoted in the Sahitya-darpana under the title Vira-arita), dramatizes the history of Rama, the great hero (mahd-vira), us told in the first six Books of the Ramayana, but with some variations. The author informs us in the prologue that his object in composing the play was ‘to delineate the sentiment (rasa) of heroism (vira, see note, p. 454) as exhibited in noble characters.’ The marvellous (adbhuta) sentiment is also said to be depicted, and the style of the action is called Bharati?. The first five acts carry the story to the commencement of the conflict between Rama and Ravana and between his army and the Rakshasas , but no fighting is allowed to take place on the stage, and no one is killed before the spectators Indra and his attendant spirits are supposed to view the scene from the air, and they describe its progress to the audience, as, for example, the cutting off of Ravana’s heads, the slaughter of the demons, the victory of Rama and recovery of Sita The seventh and last act represents the aerial voyage of Rama, Takshmana, Sita, Vibhishana, and their companions in the celestial car Pushpaka (once the property of Ravana) from Lanka back to Ayodhya As they move through the air, they desery some of the scenes of their previous adventures, and many poetical descriptions are here introduced. The cai at one time passes over the Dandaka forest, and even approaches the sun At length it descends at Ayodhya. Rama and Lakshmana are re-united to Bharata and S‘atrughna, and the four brothers once more embrace each other. Rama is then consecrated king by Vasishtha and Visvamitra, 1 Mr. John Pickford, one of my former Boden Scholars, some time Professor at Madras, has made a translation of this play from the Caleutta edition of 1857, and Professor H H Wilson has given an<sup id="fnref:p532-1"><a class="footnote-ref" href="#fn:p532-1">23</a></sup> The Uttara-rdma-éarita', in seven acts, continues the narrative and dramatizes the events described in the seventh Book or Uttara-kinda of the Ramayana (see pp. 339-341). I give a brief epitome’: Rama, when duly crowned at Ayodhya, seemed likely to enter upon a life of quiet enjoyment with his wife. But this would not have satisfied the Hindt conception of the impossibility of finding rest in this world (compare p. 411), nor harmonized with the idea of the pattern man Rama, born to suffering and self-denial. We are first informed that the family-priest Vasishtha, having to leave the capital for a time to assist at a sacrifice, utters a few words of parting advice to Rama, thus: ‘Remember that a king’s real glory consists in his people’s welfare.’ Rama replies. ‘I am ready to give up everything, happiness, love, pity—even Sita herself—if needful for my subjects’ good.’ Jn accordance with this promise he employs an emissary (named Durmukha) to ascertain the popular opinion as to his own treatment of his subjects, and is astonished to hear from Durmukha that they approve all his conduct but one thing They find fault with him for having taken back his wife after her long residence im a stranger’s house (para-griha-visu). In short, he is told that they still gossip and talk scandal about her and Ravana. .The scrupulously correct and over-sensitive Rama, though convinced of his wife’s fidelity after her submission to the fiery ordeal (p 360), and though she is now likely to become a mother, feels himself quite unable to allow the shghtert cause of offence to continue among the citizens. Torn by contending feelings, he steals away from his wife, while asleep, and directs Lakslimana to seclude her somewhere 1n the woods = Tlus is the first act. An imterval of twelve years elapses before the second act, during which time Sita is protected by divine agencies. In this interval, too, her twin sons, Kusa and Lava, are born and entrusted to the care of Valmiki, the author of the Ramayana, who educates them 1m his hermitage. This leads to the introduction at the beginning of the second uct of Valmiki’s stanza (drawn from him by his soka or surrow on beholding a bird, one of a pair, killed by a hunter), quoted from the Rimayana (I. 11. 18), where it is said to be the first Sloka ever invented. An incident now occurs which leads 1 The whole of this play is translated in Professor H. H. Wuilson’s Hindt Theatre 2 I have consulted the Rev. K. M. Banerjea’s article in the ‘Indian Antiquary’ for May 1872. Rama to revisit the Dandaka forest, the scene of his former exile. The child of a Brahman dies suddenly and unaccountably. His body is laid at Rama’s door Evidently some national sin is the cause of such a calamity, and an aerial voice informs him that an awful crime is being perpetrated ; for a Sidra, named Sambika, is practising religious austerities instead of confining himself to his proper province of waiting on the twice-born (Manu I 91). Rama instantly starts for the forest, discovers Sambika in the sacrilegious act, and strikes off his head But death by Rama’s hand confeis immortality on the Sidra, who appears as a celestial spirit, and thanks Rama for the glory and felicity thus obtained. Before returning to Ayodhya, Rama is induced to visit the hermitage of Agastya in the woods. Sita now reappears on the scene She is herself invisible to Rama, but able to thrill him with emotions by her touch. Rama’s distraction is described with great feeling ‘What does this mean?’ he says, ‘heavenly balm seems poured into my heart; a well-known touch changes my insensibility to life Is it Sita, or am T dreaming?’ This leads on to the last act of the drama. In the end, husband and wife are re-united, but not without supernatural agencies being again employed, and not. until Prithivi, the Earth, who, 1t appears, had taken charge of Sita, restores her to the world Valmiki then introduces Kuta and Lava to Rama, who recognizes in them his two sons. Happiness Is Once More restored to the whole family, and the play closes. We may note as remarkable that at the hegmumng of the fourth act a dialogue takes place between two young pupils of Valmiki, who are delighted because some guests, having visited the hermitage, afford hopes of a feast at which flesh meat is to constitute one of the dishes. Manu’s rule (V. 41, see p. 256 of this volume) is cited, whereby a Madhu-parka or offering of honey to a guest 1s directed to be accompanied with a dish of beef or veal, for on these occasions houscholders may kill calves, bulls, and goats (vatsatarim mahoksham vé mahdjam va nervapant? griha-medhinah). As a specimen of the poetry of the play, I here give Rama's description of his love for his wife (translated by Professor II. H. Wilson):</p>
+<p>Her presence is ambrosia to my sight;</p>
+<p>Her contact fragrant sandal; her fond arms,</p>
+<p>Twined round my neck, are a far richer clasp</p>
+<p>Than costliest gems, and in my house she reigns</p>
+<p>The guardian goddess of my fame and fortune.</p>
+<p>Oh! I could never bear again to lose her. Two other well-known plays, the Ratndvult and the Mudrd-rakshasa (both translated by Professor H. H. Wilson), ought to be mentioned. The Ratndvali, or ‘jewel-necklace,’ is a short play in four acts, attributed (like the Mri¢-chakatika, see p. 471) to a royal author, king Sri Harsha-deva'. There is nothing of the supernatural about this drama It may be called a comedy in which the characters are all moital men and women, and the incidents quite domestic. The play is connected with what appears to have been a familiar story, viz. the loves and intrigues of a certain king Udayana, and Vasava-datia, a princess of Ujjayini This tale is told in the Katha-sarit-sigara The king is there called Udayana (see the account in Wilson’s Essays, Dr. Rost’s edition, I 191), and 1s said to have carried off Vasava-datta, who is there the daughter of Candamahasena, while in the Ratudvali she is daughter of Pradyota, and is not said to be a princess of Ujjayini. The same story (along with the stories of Sakuntala and Unvasi) is alluded to towards the end of the second act of the Malati-madhava, and according to Professor Wilson is referred to by Kalidasa in the Megha-diita when he speaks of the Udayana-hatha as frequently recited m Ujjayini (verse 32). Dr. Fitz-Edward Hall has shown in his Preface to Subandhu’s Vdésava-datté that this romance has scarcely any feature in common with the Ratnavali story except the name of its heroine The plot of the Ratnaivali resembles in its love-intrigues that of the Vikramorvasi, Malavikignimitra, &amp;c, and im like manne: presents us with a valuable picture of Hindi manners in medieval times. The poet seems to have had no scruple m borrowing ideas and expressions from Kalidasa. The hero of the piece is generally spoken of as ‘the King,’ or else as Vatsa-rajah, king of Vatsa—a country</p>
+<p>1 This is probably a different Sri Harsha from the author of the Narshadha or Nawshadhiya (at p 450). The Nagananda (see p. 488), « Hindi-Buddhist drama, is attributed to the same author. Hindii poets appear to have been in the habit of flattering kings and great men in this way Professor E. B. Cowell is inclined to assign the Naginanda to a poet named Didvaka, mentioned in the Kavya-prakasa, while he conjectures that Bana, the author of the Kadambari, may have written the Ratnavali, which would place the date of this play (as shown by Dr. Fitz- Edward Hall) in the seventh century of our era. One native commentator on the Kavya-prakaéa asserts that Dhavaka wrote the Ratnavali. or people whose capital was Kaus&amp;ambhi. He 1s, however, called Udayana at the end of the first act, and before the play commences he is supposed to be already married to Vasava-datta, His minister's name is Yaugandhardyana or Yogandhardyana, his Vidishaka or jovial companion is called Vasantaka, and his general Rumanvat. The first scene introduces a curious description of the sports and practical jokes practised at the Spring festival (now called Holi), when plays were generally acted, and still continue to be performed in some parts of India. Sdayarch&amp; (otherwise called Ratnévali, from her jewel-necklace), a princess of Lauha (Ceylon), 1s accidentally brought to the king’s court, falls m love with him, and paints his picture. The king is, of course, equally struck with her His queen’s jealousy is excited by the discovery of the picture. She even succceds in imprisoning Sdgarika and putting fetters on her feet, and more than the ordinary impediments threaten to stop the progress of the love-affair All difficulties, however, are eventually removed, and the play ends, as usual, by the king’s conciliating lus first wife and gaining a second, I give one specimen of a sentiment uttered by the hero on hearing of the death of a brave enemy. He says: Mretyur api tasya slaghyo yasya ripavah purusha-hdram varnayant , that. is,</p>
+<p>How glorious 1» the death of that brave man</p>
+<p>Whose very enemies applaud his prowess The Mudrd-rdkshasa, or ‘signet-ring Rakshasa’,’ is by Visakha-datta, and is a political drama in seven acts, attributed to the twelfth century. This play is noteworthy as introducing the well-known Candra-gupta, king of Pataliputra, who was happily conjectured by Sir W. Jones to be identical with the Sandrakottus described by Megasthencs in Strabo as the most powerful Raja immediately succeeding Alexander’s death, and whose date (about 315 B.C.) serves as the only definite starting-point in Hindi chronology. Another celebrated character 1s his crafty minister Canakya, the Indian Macchiavell, and writer on Niti or ‘rules of<sup id="fnref:p536-1"><a class="footnote-ref" href="#fn:p536-1">24</a></sup> government and polity,’ and the reputed author of numerous moral and political precepts commonly current in India He is represented as having slain king Nanda and assisted Candra-gupta to the throne The principal design of the play is to describe how this wily Brahman Ganakya (also called Vishnu-gupta) effects a reconciliation between a person named Rakshasa, the minister of the murdered Nanda, and the persons on whose behalf he was killed. At the beginning of act VII. there is a curious scene in which a Candala or executioner leads a criminal to the place of execution (badhya-sthina) The latter bears a stake (Sa/a) on his shoulder, and is followed by his wife and child. The executioner calls out, ‘Make way, make way, good people! let every one who wishes to preserve his life, his property, or his family, avoid transgressing against the king as he would poison.’ (Cf. Mrié-chakatika, act X.)</p>
+<p>With regard to the interesting Hindi-Buddhist drama called Ndgdnanda or ‘joy of the snake-world, I must refer those who wish for an account of its contents to Professor Cowell’s Preface prefixed to Mr. Boyd’s, recent translation (see note, ». 486).</p>
+<p>Some other well-known plays have been before noticed. Thus, for example, the student will find mentioned at p 369 the Hanuman-nitaka, a Maha-ndtaka in fourteen acts', the Bdla-ramayond, a Maha-nditaka in ten acts, by Raja-sekhara (edited by Pandit Govinda Deva Siastii of Benares in 1869); the Prasanna-fghava in seven acts (edited by the same in 1868), the Anargha-rayhavu, and the Veni-samhira at p. 393, note 1. The Hdasydadrnava, a comic and satirical piece in two acts, is described in the appendix to Professor Wilson’s Hindi Theatre.</p>
+<p>Before, however, taking leave of the Hindi Theatre I ought to note a curious allegorical and philosophical play by Krishna-migra, who is supposed to have lived in the twelfth century of our era. The play is called Prabodha-Cundrodayu, ice. ‘rise of the moon of (true) intelligence or knowledge, and its dramatis personae<sup id="fnref:p537-1"><a class="footnote-ref" href="#fn:p537-1">25</a></sup> remind one of some of our old Moralities—acted in England about the time of Henry VIII—in which the Virtues and Vices were introduced as persons for the purpose of inculcating moral and religious truth. Thus in an old English Morality called Hvery-man some of the personifications are—God, Death, Every-man, Fellowship, Kindred, Good-deeds, Knowledge, Confession, Beauty, Strength, Discretion In Hycke-scorner—Contemplation, Pity, Imagination, Free-will In Lusty Juventus—Good Counsel, Knowledge, Satan, Ilypocrisy. Fellowship, Abominable Living, God’s Merciful Promises. Similarly in the Hindi Morality Prabodha-éandrodaya we have Faith, Vohtion, Op:mon, Imagination, Contemplation, Devotion, Quictude, Friendship, &amp;c. &amp;c., on one side; Error, Self-conceit, Hypocrisy, Love, Passion, Anger, Avarice, on the other The two sets of characters are, of course, opposed to each other, the object of the play being to show how the former become victorious over the latter, the Buddhists and other heretical sects being represented as adherents of the losing side.</p>
+<p>V. The Purduas.</p>
+<p>T must now advert briefly to the eighteen Purinas. They constitute an important department of Sanskrit literature in their connection with the later phases of Brahmanism, as exhibited in the doctrines of emanation, incarnation, and triple manifestation (tri-mirtz, see pp. 324-327), and are, in real fact, the proper Veda of popular Hindiism, having been designed to convey the exoteric doctrines of the “Veda to the lower castes and to women. On this account, indeed, they are sometimes called a fifth Veda (see note 2, p. 372). Thcir name Purdna signifies ‘old traditional story,’ and the eighteen ancient narratives to which this name is applied are said to have been compiled by the ancient sage Vydsa (also called Krislima-dvaipaiyana and Badarayana), the arranger of the Vedas and Maha-bharata (p. 372, with note 2), and the supposed founder of the Vedanta philosophy (p. 111, note 2). They are composed chiefly in the simple Sloka metre (with occasional passages in prose), and are, like the Maha-bharata, very encyclopedical in their range of subjects They must not, however, be confounded with the Itihdsas, which are properly the histories of heroic men, not gods, though these men were afterwards deified. The Puranas are properly the history of the gods themselves, interwoven with every variety of legendary tradition on other subjects Viewing them as a whole, the theology they teach is anything but simple, consistent, or uniform. While nominally tritheistic—to suit the three developments of Hindiism explained at p. 327the religion of the Puranas is practically polytheistic and yet essentially pantheistic. Underlying their whole teaching may be discerned the one grand doctrine which is generally found at the root of Hinda theology, whether Vedic or Purainic—pure uncompromising pantheism. But inteywoven with the radically pantheistic and Vedantic texture of these compositions, tinged as it is with other philosophical ideas (especially the Sankhyan doctrine of Prakriti), and diversified as it is with endless fanciful mythologies, theogonies, cosmogonies, and mythical genealogies, we have a whole body of teaching on nearly every subject of knowledge. The Puranas pretend to give the history of the whole universe from the most remote ages, und claim to be the inspired revealers of scientific as well as theological truth. They dogmatize on physical science, geography, the form of the earth (see p. 419), astronomy, chronology ; and even in the case of one or two Puranas, anatomy, medicine, grammar, and the use of military weapons. All this cycle of very questionable omniscience is conveyed in the form of leading dialogues (connecting numerous subordinate dialogues), in some of which a well-known and supposed divinely inspired sage, like Parasara, is the principal speaker, and answers the enquiries put to him by his disciples; while in others, Loma-harshana (or Roma-harshana), the pupil of Vyasa, is the narrator, being called Sita, that is, ‘Bard’ or ‘Encomiast, as one of an order of men to whom the reciting of the Itihdsas and Puranas was especially intrusted '. Strictly, however, every Purana is supposed to treat of only five topics: 1. The creation of the universe (sarga); 2. Its destruction and re-creation (profi-surga) 5 3. The genealogy of gods and patriarchs (vansa); 4. The reigns and periods of the Manus (many-antura) ; 5. The history of the solar and lunar races of kings (vansdnudarita*).<sup id="fnref:p540-1"><a class="footnote-ref" href="#fn:p540-1">26</a></sup> On this account the oldest native lexicographer Amara-sinha (see p. 171), whose date was placed by Professor H. H. Wilson at the end of the first century B.c., gives the word Panéa-lakshana, ‘characterized by five subjects, as a synonym of Purina. No doubt some kind of Puranas must have existed before his time, as we find the word mentioned in the Grihya-siitras of Agvaliyana (see p. 203 of this volume), and in Manu (see p. 215, note 1, and p- 256 of this volume). The fact that very few of the Purinas now extant, answer to the title Panéa-lakshana, and that the abstract given in the Matsya-purina of the contents of all the others, does not always agree with the extant works, either in the subjects described, or number of verses enumerated’, proves that, like the Raimiayana and Maha-bharata, they were preceded by more ancient works. In all probability there were Mala or original Puranas, as there once existed also a Mala Ramayana and Miilu Mahi-bharata. Indeed, in the Bhigavata-purina XII. vii 7, six Méla-samhitah or original collections are specially declared to have been taught by Vyasa to six sages, his pupils; and these six collections may have formed the commencing with the bad king Mim, who perished for his wickedness (Manu VII 41). His son was M2thi (who gave his name to the city), and his son was Janaka (so called as the real ‘father of the race’), the great and good Janaka, learned in Brahmanical lore, being, it appears, a descendant of this first Janaka The lunar race, to which the Pandavas belonged, had two principal branches, that of the Yadavas (commencing with Vadu, and comprising under it Arjuna Adrtavirya and Krishna), and that of the kings of Magadha The Yadavas had also a collateral<sup id="fnref:p541-1"><a class="footnote-ref" href="#fn:p541-1">27</a></sup> bases of the present works, which, as we shall presently see, are arranged in three groups of six. At any rate, it appears certain that the Puranas had an ancient groundwork, which may have been in some cases reduced by omissions or curtailments, before serving as a basis for the later superstructures. This groundwork became more or less overlaid from time to time by accretions and incrustations ; the epic poems, and especially the Maha-bharata, constituting the principal sources drawn upon for each successive augmentation of the original work. Nevertheless, it must always be borne in mind that the mythology of the Purinas is more developed than that of’ the Mahi-bharata, in which (as properly an Itihasa, and therefore only concerned with kings and heroic men) Vishnu and Siva are often little more than great heroes, and are not yet regarded as rival gods. In medieval times, when the present Purinas were compiled, the rivalry between the worshippers of Vishnu and Siva was in full foreethe fervour of their worship having been stimulated by the Brahmans as an aid to the expulsion of Buddhism—and the Puranas themselves were the expression and exponent of this phase of Hindiism. Hence the great antiquity ascribed to the present works by the Hindis, although it may have had the effect of investing them with a more sacred character than they could otherwise have acquired, is not supported by either internal or external evidence. The oldest we possess can scarcely date from a period more remote than the sixth or seventh century of our era. Of course the main object of most of the Puranas is, as I have already hinted, a sectarian one. They aii at exalting one of the three members of the Tri-mirti, Brahma, Vishnu, or Siva; those which relate to Brahma being sometimes called Rdjasa Puranas (from his own peculiar Guna rajas) , those which exalt Vishyu being designated Suttvika (from his Guna sattva); and those which prefer Siva being styled Tdmasa (from his Guna tamas). The reason for connecting them with the three Gunas will be understood by referring to p. 324. I now give the names of the eighteen Puranas according to the above three divisions ° A The Rajasa Puranas, or those which relate to Brahmi, are, 1 Brahma, 2. Brahmanda, 3. Brahma-vaivarta, 4. Markandeya, 5. Bhavishya, 6. Vamana. B. The Sattvika Puranas, or those which exalt Vishnu, are, 1. Veshnw, 2. Bhagavata, 3. Naradiya, 4. Garuda, 5. Padma, 6 Varaha. These six are usually called Vaishnava Puranas. C The Tamasa, or those which glorify Siva, are, 1. Siva, 2 Langa, 3. Skanda, 4 Agni, 5. Matsya, 6. Karma. These six are usually styled Saiva Puranas. For the ‘Agni,’ an ancient Purana called ‘Vayu,’ which is probably one of the oldest of the eighteen, is often substituted. Although it is certainly convenient to group the eighteen Puranas in these three divisions in accordance with the theory of the Tri-mirti or triple manifestation, it must not be supposed that the six Puranas in the first, or Kdjusa group, are devoted to the exclusive exaltation of Brahmd, whose worship has never been either general or popular (see note 2, p 327). Though these six Purinas abound in legends connected with the first member of the Triad, they resemble the other two groups in encouraging the worship of either Vishnu or Siva, and especially of Vishnu as the lover Krishna. According to Professor H H. Wilson some of them are even favourites with the Saktas (see p 502 of this volume), as promoting the adoration of the goddess Durga or Kali, the personified energy of Siva</p>
+<p>One of their number, the Markandeya, is (as Professor Banerjea has shown in the Preface to his excellent edition of this work) quite unscctarian in character. This Markandeya-purana is, therefore, probably one of the oldestperhaps as old as the eighth century of our cra, Part of it seems to be devoted to Brahm, part to Vishnu, and part consists of a Devi-mahatmya or exaltation of the female goddess. At the commencement Jaimini, the pupil of Vyasa, addresses himself to certain sapient birds (who had been Brahmans in a previous birth) and requests the solution of four theological and moral difficulties, viz 1. Why did Vishnu, himself being nirguna (see p. 95), take human form? 2 How could Draupadi become the common wife of the five Pandavas (see p. 387, with notes)? 3 Why had Buala-rama to expiate the crime of Brahmanicide committed by him while intoxicated (sec p. 391)? 4. Why did the five sons of Draupadi meet with untimely deaths, when Krishna and Arjuna were their protectors (see p. 390, note 2, and p. 409)? Another of this group of Purinas, the Brahma-vaivarta, inculeates the worship of the young Krishna (Bdlakrishna) and his favourite Radha, now so popular in Tndia ; from which circumstance this work is justly regarded as the most modern of all the Puranas. Of course it will be inferred from the statement at p- 329 that the second group of Purinas—the Sadttvika or Vaishnava—is the most popular, Of these the Bhaygavata and Vishnu, which are sometimes called Muhd-purdnas, ‘great Puradnas,’ are by far the best known and most generally esteemed. The Bhagavata-purina', in twelve Books, is perhaps the most popular of all the eighteen Purinas, since it is devoted to the exaltation of the favourite god Vishun or Krishna, one of whose names is Bhagavat. It is related to the Rishis at Nainusharanya by the Stita (see p. 497), but he only recites what was really narrated by the sage Suka, son of Vyasa, to Parikslit, king of Hastina-pura, and grandson of Arjuna, who in consequence of a curse was condemned to die by the bite of a snake in seven days, and who therefore goes to the banks of the Ganges to prepare for death. There he is visited by certain sages, amoung whom is Suka, who answers his inquiry (how can a man best prepare to die?) by relating the Bhigavata-purana as he received it from Vyasa. Colcbrooke believed it to be the work of the grammarian Vopadeva<sup id="fnref:p544-1"><a class="footnote-ref" href="#fn:p544-1">28</a></sup><sup id="fnref:p544-2"><a class="footnote-ref" href="#fn:p544-2">29</a></sup> Its most important Book is the tenth, which gives the early life of Krishna. This Book has its Hindi counterpart in the Prem Sagar, and has been translated into nearly all the languages of India. An epitome of this part of the work has already been given at p. 334. As an example of the style of the Puranas I here give the text of a story translated at p. 337 of this volume (and at the end of the Prem Sagar). It is condensed in Bhagavata-puriina X. Ixxxix. 1, thus: Sri-Suka uvata Sarasvatyds tate rajann Rishayah satram Gsata Vitarkah samabhit tesham trishv adhiseshu ko mahan || Tasya jijndsaya te vat Bhrigum Brahma-sutam nripa Taj jnaptyai preshaydm-asuh so’bhyagad Brahmanah sabham || Na tasmai prahvanam stotram éakre sattva-parikshaya Tasmai cukrodha Bhagavan prajvalan svena tejasé || Sa dtmany utthitam manyum dtma-jayatmand prabhuh Asisamad yathi vahnim sva-yonya varindtmanah || Tatah Kailasum ayamat sa tam devo mahesvarah Parirabdhum samdrebha utthaya bhrataram muda || Nadchat tvam asy utpathaya rr devas éukopa ha Silam udyamya tam hantum arebhe tiymu-locanah || Patitva padayor Devi santvayamasa tam gira Atho jayama Vaikuntham yatra devo Jandi danah || Sayanam Sriya utsange pada vakshasy atddayat Tata utthiya Bhagavan sahu Lakshmy&amp; satém gatih || Sva-talpad avaruhydtha nanama Strrasa muni Ahate svagatam Brahman nshidatrasane kshanam Ajanatim agatin vah hshantum arhatha nah prabho || Ativa komalau tata caranau te maha-mune Jty uktvd vpra-caranau marduyan svena panina || Punithi sahalokam mam loka-pilans-éa mad-gatan Padodukena thavatas tirthanam tirtha-harina || Adydham Bhagaval lakshmyd&amp; asain ehanta-bhajunam Vatsyaty urasi me bhiiter bhieat pate hatduhiasat ||</p>
+<p>The above story affords a good example of the view taken by the Bhagavata of the comparative excellence of the three members of the Tri-mirti.</p>
+<p>In VIII. vii. 44, the following sentiment occurs.</p>
+<p>When other men are pained the good man grieves—-</p>
+<p>Such care for others is the highest worship</p>
+<p>Of the Supreme Creator of mankind.</p>
+<p>Perhaps the Vishnu-purina, as conforming most nearly to the epithet Paiéa-lukshana (see p. 492), will give the best idea of this department of Sanskrit literature. It is in six Books, and is, of course, dedicated to the exaltation of Vishnu, whom it identifies with the Supreme Being Bvok I. treats of the creation of the universe; the peopling of the world and the descent of mankind from seven or nine patriarchs’, sons of Brahma; the destruction of the universe at the end of a Kalpa (see p. 333, note) and its re-creation (jaf sarya), and the reigns of kings during the first Manv-antara. Book II. describes the various worlds, heavens, hells, and planetary spheres; and gives the formation of the seven circular continents and concentric oceans as described at p. 419 of this volume. Book III. describes the arrangement of the Vedas, Itihasas, and Puranas by Vyasa, and the institution and rules of caste, in which it follows and resembles Manu. Book IV. gives lists of kings and dynasties. Book V. corresponds to Book X. of the Bhagavata-purana and is devoted to the life of Krishna. Bvok VI. describes the deterioration of mankind during the four ages, the destruction of the world by fire and water, and its dissolution at the end of a Kalpa. The above is a bare outline of the contents of this Purana. It is encyclopedical, like the others, and is rich in philosophical speculations and curious legends. A passage illustrating the Sankhyan tone of its philosophy will be found quoted at p. 101 of this volume. The great sage Parigara, father of Vyasa (p. 376, note 4), is supposed to relate the whole Purana to his disciple Maitreya. The narrative begins thus’: Having adored Vishnu, the lord of all, and revered Brahma and the rest, and done homage to the Guru, I will relate a Purana, equal to the Vedas [Pranamya Vishnum vsvesam Brahmadim pranipatya éu Gurum pranamya vakshyame Purdénam Veda-sammitam, 1. 3].</p>
+<p>The metre is generally the simple Sloka, with occasional stanzas in the Indra-vajra, Vanéa-sthavila, &amp;c. 1 The seven patriarchs or sages (vj cralutnth, sometimes identified with the seven stars of the Great Bear) were created by Brahma as progenitors of the human race, and are called his mind-born sons; they are, Maria, Atri, Angiras, Pulastya, Pulaha, Kratu, and Vasishtha To these two others are added in Vishnu-purana I. vii, viz. Daksha and Bhrigu In Manu I. 35, Narada is also added, making ten.<sup id="fnref:p546-1"><a class="footnote-ref" href="#fn:p546-1">30</a></sup> The following is a metrical version of the prayer of Paraéara, addressed to Vishnu, at the beginning of Book I. 2, (with which compare similar descriptions of the Supreme Being in the Upanishads and Bhagavad-gita, Pp. 45, 143-146 of this volume):</p>
+<p>Hail to thee, mighty Lord, all-potent Vishnu !</p>
+<p>Soul of the Universe, unchangeable,</p>
+<p>Holy, eternal, always one in nature,</p>
+<p>Whether revealed as Brahma, Hari, Siva—</p>
+<p>Creator or Preserver or Destroyer—</p>
+<p>Thou art the cause of final liberation;</p>
+<p>Whose form is one, yet manifold ; whose essence</p>
+<p>Is one, yet diverse ; tenuous, yet vast;</p>
+<p>Discernible, yet undiscernible;</p>
+<p>Root of the world, yet of the world composed,</p>
+<p>Prop of the universe ', yet more minute</p>
+<p>Than earth’s minutest particles ; abiding</p>
+<p>In every creature, yet without defilement,</p>
+<p>Imperishable, one with perfect wisdom.</p>
+<p>There is a curious story of the churning of the ocean for the production of the Amritu, ‘ambrosial food of immortality, in Book I. 9, (compare p. 330 of this volume.) It is noteworthy as differing considerably from that in Ramayana I. xlv. The passage represents Indra and the gods as having lost all their strength—in consequence of a curse pronounced on them by the choleric sage Durvasas—and so becoming subject to the demons. The gods apply to Vishnu in their distress, and even Brahma adores him in a long hymn. I give a portion of the story metrically, changing the order of the text in one or two places:</p>
+<p>The gods addressed the mighty Vishnu thus—</p>
+<p>‘Conquered in battle by the evil demons</p>
+<p>We fly to thee for succour, Soul of all,</p>
+<p>Pity and by thy might deliver us.’<sup id="fnref:p547-1"><a class="footnote-ref" href="#fn:p547-1">31</a></sup> Hari the lord, creator of the world, Thus by the gods implored, all graciously Replied—‘ Your strength shall be restored, ye gods; Only accomplish what I now command; Unite yourselves in peaceful combination With these your foes, collect all plants and herbs Of diverse kinds from every quarter ; cast them Into the sea of milk; take Mandara, The mountain, for a churning-stick, and Vasuki, The serpent, for a rope, together churn The ocean to produce the beverage— Source of all strength and immortality— Then reckon on my aid, I will take care Your foes shall share your toil, but not partake In its reward or drink th’ immortal draught.’ Thus by the god of gods advised, the host United in alliance with the demons. Straightway they gathered various herbs and cast them Into the waters, then they took the mountain To serve as churning-staff, and next the snake To serve as cord, and in the ocean’s midst Hari himself, present in tortoise-form, Became a pivot for the churning-staff. Then did they churn the sea of milk; and first Out of the waters rose the sacred Cow, God-worshipped Surabhi—eternal fountain Of milk and offerings of butter ; next, While holy Siddhas wondered at the Bight, With cyes all rolling, Varuni uprose— Goddess of wine. Then from the whirlpool sprang Fair Parijata, tree of Paradise, delight Of heavenly maidens, with its fragrant blossoms Perfuming the whole world. Th’ Apsarasas Troop of celestial nymphs, matchless in grace, Perfect in loveliness, were next produced. Then from the sea uprose the cool-rayed moon, Which Maha-deva seized ; terrific poison Next issued from the waters; this the snake-gods Claimed as their own. Then seated on a lotus Beuuty’s bright goddess, peerless S'ri, arose Out of the waves; and, with her, robed in white Came forth Dhanvantari, the gods’ physician</p>
+<p>Kk 2 500</p>
+<p>High in his hand he bore the cup of nectar—</p>
+<p>Life-giving draught—longed for by gods and demons.</p>
+<p>Then had the demons forcibly borne off</p>
+<p>The cup, and drained the precious beverage,</p>
+<p>Had not the mighty Vishnu interposed.</p>
+<p>Bewildering them, he gave it to the gods;</p>
+<p>Whereat incensed the demon troops assailed</p>
+<p>The host of heaven, but they with strength renewed</p>
+<p>Quaffing the draught, struck down their foes, who fell</p>
+<p>Headlong through space to lowest depths of hell. The following is part of the prayer of Muéukunda, Book V. 23:</p>
+<p>Lord of the Universe, the only refuge</p>
+<p>Of living beings, the alleviator</p>
+<p>Of pain, the benefactor of mankind,</p>
+<p>Show me thy fuvour and deliver me</p>
+<p>From evil , O creator of the world,</p>
+<p>Maker of all that has been and will be,</p>
+<p>Of all that moves and is immoveable,</p>
+<p>Thyself composed of what possesses form,</p>
+<p>And what is formless; limitless in bulk,</p>
+<p>Yet infinitely subtle , lord of all,</p>
+<p>Worthy of praise, I come to thee my refuge,</p>
+<p>Renouncing all attachment to the world,</p>
+<p>Longing for fulness of felicity —</p>
+<p>Extinction of myself, absorption into thee. The following account of the Kali or fourth age of the world—the age of universal degencracy—is from Book VI. 1, (compare p. 333, note 1, of this volume):</p>
+<p>Hear what will happen in the Kali age</p>
+<p>The usages and institutes of caste,</p>
+<p>Of order and of rank, will not prevail,</p>
+<p>Nor yet the precepts of the triple Veda.</p>
+<p>Religion will consist in wasting wealth,</p>
+<p>In fasting and performing penances</p>
+<p>At will; the man who owns most property</p>
+<p>And lavishly distributes it, will gain</p>
+<p>Dominion over others; noble rank</p>
+<p>Will give no claim to lordship; self-willed women</p>
+<p>Will seek their pleasure, and ambitious men</p>
+<p>Fix all their hopes on riches gained by fraud.</p>
+<p>Then women will be fickle and desert</p>
+<p>Their beggared husbands, loving them alone</p>
+<p>Who give them money. Kings instead of guarding</p>
+<p>Will rob their subjects, and abstract the wealth</p>
+<p>Of merchants, under plea of raising taxes.</p>
+<p>Then in the world’s last age the rights of men</p>
+<p>Will be confused, no property be safe,</p>
+<p>No joy and no prosperity be lasting. There are eighteen Upa-purdnas or ‘secondary Puranas, subordinate to the cightecen Mahé or principal Puranas, but as they are of less importance I shall do little more than simply give their names as follow 1 Sanatkumara,; 2. Nara-sinha or Nri-sinha; 3. Na@radzya or Vrihannaradiya’, 4. Swa, 5 Durvasasa, 6. Kapila, 7. Manava; 8. Ausanasi, 9g. Varuna; 10. Aahha, 11. Samba, 12. Nandi, 13. Saura; 14. Pardsara, 15. Aditya; 16. Mahesvara, 17. Bhagavata (thought to be a misreading for Bhargava), 18. Vaésishtha Another list given by Professor H. H. Wilson varics a little, thus: 1. Sanatkumara, 2 Nara-snha; 3 Nandi, 4 Swa-dharma, 5. Durvasasa; 6. Bhawshya,; 7. Kapila, 8. Manava, 9. Ausanasa; 10. Brahménda; 11. Varuna, 12. Kalika, 13° Mahesvara, 14. Samba, 15. Sawra; 16. Parasara; 17 Bhaigavata, 18. Kaurma With regard to the second or Mara-sinha Upa-purdéna we have an abstract of its contents by Rajendralaila Mitra in his Notices of MSS. (No. 1020), whence it appears that the general character of these works is very similar to that of the principal Purdnas. For example, Chapters 1-5 give the origin of creation, 6 the story of Vasishtha; 18. the praises of Vishnu , 22. the sular race, 23 the lunar race; 30. the terrestial sphere. That this work was well known at least five hundred years ago is proved by the fact that Madhavaéarya quotes from it.</p>
+<p>The Tantras. I have already alluded to the Tantras, which represent a phase of Hindiism generally later than that of the<sup id="fnref:p550-1"><a class="footnote-ref" href="#fn:p550-1">32</a></sup> Puranas, although some of the Puranas and Upa-purainas, such as the Skanda, Brahma-vaivarta, and Kalika, ate said to teach Tantrika doctrines, by promoting the worship of Prakriti and Durga.</p>
+<p>The Tantras are very numerous, but none have as yet been printed or translated in Europe. Practically they constitute a fifth Veda (in place of the Puranas) for the Saktas or worshippers of the active energizing will (sakt?) of a god—personified as his wife, or sometimes as the female half of his essence!.</p>
+<p>It must here be remarked that the principal Hinda deities are sometimes supposed to possess a double nature, or, in other words, two characters, one quiescent, the other active. The active is called his Sakti. Sometimes only eight Saktis are enumerated and sometimes nine, viz. Vaishnavi, Brahmani, Raudri, Mahesvari, Narasinhi, Varahi, Indrani, Karttiki, and Pradhanad. Others reckon fifty forms of the Sakti of Vishnu, besides Lakshmi, and fifty of Siva or Rudra, besides Durgdé or Gauri. Sarasvati is named as a Sakti of Vishnu and Rudra, as well as of Brahma. According to the Vayu-purdna, the female nature of Rudra (Siva) became two-fold, one half Asita or white, and the other half Sita or black, each of these again becoming manifold. The white or mild nature includes the Saktis Uma, Gauri, Lakshmi, Sarasvati, &amp;c., the black or fierce nature includes Durga, Kali, Candi, Camunda, &amp;e. This idea of personifying the will of a deity may have been originally suggested by the celebrated hymn (129) in the tenth Mandala of the Rig-veda, which, describing the creation, says that Will or Desire (Kama), the first germ (prathamam retas) of Mind, brought the universe into existence (see p. 22 of this volume). But in all probability, the Tantrika doctrine owes its development to the popularizing of the Sankhya theory<sup id="fnref:p551-1"><a class="footnote-ref" href="#fn:p551-1">33</a></sup> of Purusha and Prakyite (as described at p. 96 and p. 101 of this volume). The active producing principle, whether displayed in creation, maintenance, or destruction—each of which necessarily implies the other—became in the later stages of Hindiiism a living visible personification. Moreover, as destruction was more dreaded than creation or preservation, so the wife of the god Siva, presiding over dissolution, and called Kali, Durga, Parvati, Uma, Devt, Bhairavi, &amp;e., became the most important personage in the whole Pantheon to that great majority of worshippers whose religion was actuated by superstitious fears. Sometimes the god himself was regarded as consisting of two halves, representing the male principle on his right side, and the female on his left'!—both intimately united, and both necessary to re-creation as following on dissolution. It may be easily imagined that a creed like this, which regarded the blending of the male and female principles, not only as the necessary cause of production and reproduction, but also as the source of strength, vigour, and successful enterprise, soon degenerated into corrupt and superstitious practices. And, as a matter of fact, the Tantrika doctrines have in some cases lapsed into a degrading system of impurity and licentiousness. Nevertheless the original Tantra books, which simply inculcate the worship of the active energizing principle of<sup id="fnref:p552-1"><a class="footnote-ref" href="#fn:p552-1">34</a></sup> the deity—full as they are of doubtful symbolism, strange mysticism, and even directions for witchcraft and every kind of superstitious rite—are not necessarily in themselves impure. On the contrary, the best of them are believed to be free from gross allusions, however questionable may be the tendency of their teaching. The truth, I believe, is that they have never yet been thoroughly investigated by European scholars. When they become more so, their connection with a popular and distorted view of the Sankhyan theory of creation, and perhaps with some corrupt forms of Buddhism, will probably be made clear. It is certain that among the Northern Buddhists, especially in Nepal, a kind of worship of the terrific forms of Siva and Durga appears to have become interwoven with the Buddhistic system.</p>
+<p>In all probability, too, the mystical texts (Mantras) and magical formularies contained in the Tantras will be found to bring them into a closer relationship with the Atharva-veda than has been hitherto suspected.</p>
+<p>As so little is known of these mystical writings, it is not possible to decide at present as to which are the most ancient, and still less as to the date to be assigned to any of them. It may, however, be taken for granted that the extant treatises are, like the extant Purinas, founded on older works; and if the oldest known Purina is not older than the sixth or seventh century (see p. 493), an carlier date can scarcely be attributed to the oldest known Tantra’. Perhaps the Rudrau-ydmals is one of the most esteemed. Others are the Kalika, Mahd-nirvana. (attributed to Siva), Kuldrnava (or text-book of the Kaulas, see note, p. 503), S ydmed-rahasya, Sarada-tilaka, Mantra-mahodadhi, Uddisa, Kamada, Kamidkhyd.<sup id="fnref:p553-1"><a class="footnote-ref" href="#fn:p553-1">35</a></sup> I now note some of the subjects of which they treat, merely premising that the Tantras are generally in the form of a dialogue between Siva and Durga or Parvati, the latter inquiring as to the correct mode of performing certain secret ceremonies, or as to the mystical efficacy of various Mantras used as spells, charms, and magical formularies ; and the former instructing her. Properly a Tantra, like a Purana, ought to treat of five subjects, viz. 1. the creation; 2 the destruction of the world; 3. the worship of the gods; 4. the attainment of all objects, especially of six superhuman faculties; 5 the four modes of union with the Supreme Spirit. A great variety of other subjects, however, are introduced, and practically a great number of Tantras are merely handbooks or manuals of magic and witchcraft, and collections of Mantras for producing and averting evils. Such, at least, must be the conclusion arrived at, if we are to judge of them by the bare statement of their contents in the Catalogues published by Rajendralaila Mitra and others. I select the following as specimens of what they contain Praise of the female energy; spells for bringing people into subjection; for making them enamoured; for unsettling their minds; for fattening; for destroying sight, for producing dumbness, deafness, fevers, &amp;c ; for bringing on miscarriage, for destroying crops, for preventing various kinds of evil; modes of worshipping Kali ; methods of breathing in certain rites; language of birds, beasts, &amp;c.; worship of the female emblein, with the adjuncts of wine, flesh-meat, women, d&amp;c. This last is said to be the subject of the Kamakhya-tantra.</p>
+<p>VI. The Niti-sdstras.</p>
+<p>This department of Sanskrit literature may be regarded as including, in the first place, Niti-sastras proper, or works whose direct object is moral teaching; and, in the second, all the didactic portion of the epic poems and other works.</p>
+<p>The aim of the Niti-Sdstras proper is to serve as guides to correct conduct (nit?) in all the relations of domestic, social, and political life. They are either, A. collections of choice maxims, striking thoughts, and wise sentiments, in the form of metrical stanzas; or, B. books of fables in prose, which string together stories about animals and amusing apologues for the sake of the moral they contain, or to serve as frameworks for the introduction of metrical precepts. These latter often represent wise sayings orally current, or are cited from the regular collections and from other sources. But besides the Niti-Sastras proper, almost every department of Sanskrit literature contributes its share to moral teaching. Any one who studies the best Hindi writings cannot but be struck by the moral tone which everywhere pervades them. Indian writers, although they do not trouble themselves much about the history of past generations, constantly represent the present condition of human life as the result of actions in previous existences. Hence a right course of present conduct becomes an all-important consideration as bearing on future happiness; and we need not be surprised if, to satisfy a constant longing for Nit: or guidance and instruction in practical wisdom, nearly all departments of Sanskrit literature—Brahmanas, Upanishads, Law-books, Epic poems, and Puranas—are more or less didactic, nearly all delight in moralizing and philosophizing, nearly all abound in wise sayings and prudential rules. Scarcely a book or writing of any kind begins without an invocation to the Supreme Being or to some god supposed to represent his overruling functions, and as each work proceeds the writers constantly suspend the main topic, or turn aside from their regular subject for the purpose of interposing moral and religious reflections, and even long discourses, on the duties of life. This is especially the case in the Maha-bharata. Examples of the religious precepts, sentiments, and apothegms, scattered everywhere throughout Sanskrit literature, have already been given in this volume (see, for instance, pp. 282-294, 440, 457)}. We now, therefore, turn, in conclusion, to the two divisions of Niti-Sastras proper. A. With regard to the regular collections of moral maxims, sentiments, &amp;c., these are generally in metrical stanzas, and sometimes contain charming allusions to natural objects and domestic life, with occasional striking thoughts on the nature of God and the immortality of the soul, as well as sound ethical teaching in regard to the various relations and conditions of society. They are really mines of practical good sense. The knowledge of human nature displayed by the authors, the shrewd advice they give, and the censure they pass on human frailties—often in pointed, vigorous, and epigrammatic language—attest an amount of wisdom which, if it had been exhibited in practice, must have raised the Hindis to a high position among the nations of the earth. Whether, however, any entire collection of such stanzas can be attributed to any one particular author is doubtful. The Hindis, for the reasons we have already stated, have always delighted in apothegms. Numbers of wise sayings have, from time immemorial, been constantly quoted in conversation. Many thus orally current were of such antiquity that to settle their authorship was impossible. But occasional attempts were made to give permanence to the floating wisdom of the day, by stringing together in stanzas the most celebrated maxims and sayings like beads on a necklace; each necklace representing a separate topic, and the authorship of a<sup id="fnref:p556-1"><a class="footnote-ref" href="#fn:p556-1">36</a></sup> whole series being naturally ascribed to men of known wisdom, like Bhartri-hari and Canakya (see p. 487), much in the same way as the authorship of the Puranas and Mahi-bharata was referred to the sage Vyasa (see p. 372). Among these collections it will be sufficient to note: 1. The three hundred apothezme, ascribed to Bhartri-hart' (see p. 512), of which the 1st Sataka, or collection of a hundred verses, is on love (Sringara), and therefore more lyrical than didactic, the 2nd is on good conduct (nitz), and the 3rd on the renunciation of worldly desires (varragya). 2. The Vriddha-¢anakya or Rajaniti-sastra. 3 The Canaky Ya -Sataka or hundred verses (10g in one collection translated by Weber) of Canaky ya, minister of Gandra-gupta (sec under Mudra-rakshasa, p. 487). 4. The Amaru-sataka or one hundred erotic stanzas of Amaru (already described at p. 450). 5. The Sarn-gadhara-paddhati, ‘Sarn gadhara’s collection,’ an anthology professing to collect sententious verses from various sources and to give the names of most of the authors, to the number of about 2477. Some verses, however, are anonymous There are numerous other collections of didactic and erotic stanzas, some of which are quite modern, e g. the Subhashitarnava, Santi-Sataka, Nite-sankalana, Kavitamrita-kiipa, Kavitérnava, Jnana- sudhakara, Stoka-mala, the Bhamini-nlasa by Jagan-natha, the Caura-panéasika by Viblana (edited with Bhartri-hari by Von Bohlen)</p>
+<p>B. As to the collections of fables and apologues, these form a class of composition in which the natives of India are wholly unsurpassed.</p>
+<p>Sir W. Jones affirmed that the Hindis claimed for themselves three inventions: 1. the game of chess (éaturanga, see p. 264 of this volume); 2. the decimal figures (see p. 193); 3. the method of teaching by fables. To these might be added: 4. grammar (p. 173), 5- logic (p. 73).</p>
+<p>It is thought that both the Greek fabulist Aesop and the Arabian Lokman® (Lukmdn) owed much to the Hindis.<sup id="fnref:p557-1"><a class="footnote-ref" href="#fn:p557-1">37</a></sup><sup id="fnref:p557-2"><a class="footnote-ref" href="#fn:p557-2">38</a></sup> Indeed, in all likelihood, some ancient book of Sanskrit apologues, of which the present representative is the Panéa-tantra, and which has been translated or paraphrased into most of the dialects of India, as well as into Hebrew, Arabic, Syriac, Pahlavi, Persian, Turkish, Italian, French, German, English, and almost every known language of the literary world, is the original source of all the well-known fables current in Europe and Asia for more than two thousand years since the days of Herodotus (II. 134)}.</p>
+<p>This Paidéa-tantra?—which is itself the original source freed, he travelled about and visited Croesus, &amp;¢ As to Lokman, probably such a person once lived, though thought by some to be an imaginary character. He is certainly more likely to have borrowed ideas from Indian fabulists than from Job, or Abraham, whose nephew he is said by some Arabic writers to have been. The 31st chap. of the Kuran 1s called after him, God being made to say, ‘We have given him wisdom.’ 1 A Pahlavi version of the Panéa-tantra was the first real translation. It was made in the time of Nushirvan, about A. vp. 570, and perished with much of the Pahlavi literature when the Arabs invaded Persia Before its destruction it had been translated into Arabic, about A. D. 760, and was called A’alila wa Damna (=Sanskiit Haratake and Damanaka, the names of two jackals) or fables of the Brahman Bidpai. The well-known Persian dnvar-e-Suhaili, “lights of Canopus, of Husam Vai'1z, written about the begimming of the fifteenth century, was also an amplification of the Panéa-tantra. Abi-l Fazl, Akbar’s celebrated minister, also translated it into simpler Persian und called it ’lydr-i-Ddnish, ‘criterion of knowledge.” An Urdii version, called Aherad A/ros, ‘illuminator of the understanding,’ was made in 1803 by Hafizu’d din Almad The Hebrew version 18 attributed to one Rabbi Jocl This was translated into Latin by John of Capua at the end of the fifteenth century; and from this various Italian, Spanish, and German translations were made. The English Pilpay’s fables is said to have been taken from a French translation The best of the Turkish versions, called Humayin<sup id="fnref:p558-1"><a class="footnote-ref" href="#fn:p558-1">39</a></sup> of a still later work, the well-known class-book Hitopadesa, ‘friendly instruction—derives its name from being divided into five chapters (Tantras); but it is also commonly called the Pandéopdkhydna, ‘five collections of stories. The date of the extant Panda-tantra is usually placed about the end of the fifth century. But the fables of which it consists are many of them referable to a period long preceding the Christian era. It has even been conjectured that the notion of instructing in domestic, social, and political duties by means of stories in which animals figure as the speakers, first suggested itself to Hindi moralists when the doctrine of metempsychosis had taken root in India. We have seen that a most elaborate theory of transmigration of souls through plants, animals, men, and gods was propounded by Manu at least 500 years B.c., to which date we have conjecturally assigned the existing Code of the Manavas (see p. 67, note 1, and p. 280). Accordingly there is evidence that contemporaneously with the rise of Brahmanism in Manuv’s time, and the consequent growth of antagonistic systems like Buddhism and the Sinkhya philosophy, fables were commonly used to illustrate the teaching of these systems. Thus: In the whole fourth Book of the Sawvkhya-pravadana (see p. 89, note 1) there are constant exemplifications of philosophical truth by allusions to the habits of animals, as recorded in popular stories and proverbs. (For example, sarpa-vat, ‘like the serpent,’ IV. 12, bheki-vat, ‘like the female frog, IV. 16; suka-vat, ‘like the parrot, IV. 25, &amp;c.) Again, one of Katyadyana’s Varttikas or supplements to a rule of the grammarian Panini (IV. 2, 104; cf. IV. 3, 125) gives a name for the popular fable of the crows and owls (Ka@kolikika), the actual title of the fourth Tantra of the Panéa-tantra, Kdkoliktiya, being formed according to another rule of Panini (IV. 3, 88). This fable is also alluded to in the Sauptika-parvan of the Mahi-bharata (see p. 409 of this volume). In that Epic, too, other well-known fables are related. For example, the story of the three fishes occurring in Hitopadesga, Book IV, is found in Santi-parvan 4889 &amp;c., and that of Sunda and Upasunda in Adi-parvan 7619. The fables of the Panéa-tantra and Hitopadega are supposed to be narrated by a learned Brahman named Vishnu-éarman for the improvement of some young princes, whose royal father had expressed himself grieved -by their idle, dissolute habits. Of course, the fables are merely a vehicle for the instruction conveyed. They are strung together one within another, so that before one is finished another is commenced, and moral verses from all sources are interwoven with the narratives. A still larger collection of tales exists in Sanskrit literature. It is called the Kathd-sartt-sdégara, ‘ocean of rivers of stories, and was compiled by Soma-deva Bhatta of Kagmir, towards the end of the eleventh or beginning of the twelfth century, from a still larger work named Vrihat-kathd (ascribed to Gunddhyu): The Kathd-sarit-sagara’ consists of eighteen Books (Lambakas), containing in all 124 chapters (Zarangas). The second and third Books contain the celebrated story of Udayana (see p. 487). A contemporary of Soma-deva was Kalhana, who is said to have written the Rajatarangini, ‘stream of kings’—a chronicle of the kings of Kasmir—about A.D 1148. This is almost the only work in the whole range of Sanskrit literature which has any historical value. It is mostly composed in the common Sloka metre, and consists of eight chapters (Tarangas)’.</p>
+<p>Other collections of tales and works of fictionwhich are not, however, properly Niti-sistras—are the following 1. The Dasga-huméra-éarita, ‘adventures of ten princes,’ a series of tales in prose (but called by native authorities a A@vya or poem) by Dandin, who lived in the eleventh century. The style is studiously 1 The whole work has been excellently edited by Dr Hermann Brockhaus, all but the first five Lambakas being in the Roman character 2 The first six Books were edited and the whole work translated into French by M. Troyer in 1840, and analysed by Professor H. H. Wilson. See Dr Rost’s edition of his works. difficult, long compounds and rare grammatical forms being used. It was edited, with a long Introduction, by Professor H. H. Wilson in 1846. 2. The Vetdla-panca-vinéati, ‘twenty-five tales of a demon,’ ascribed to an author named Jambhala-datta. It is the original of the well-known Hindi collection of stories called Baital-padisi. The stories are told by a Vetala, or spirit, to king Vikramaditya, who tries to carry off a dead body occupied by the Vetala. 3. The Senhasana-dvatrinsat (sometimes called Vikrama-carita or ‘adventures of Vikramaditya’), stories related by the thirty-two images on king Vikramaditya’s throne which was dug up near Dhara, the capital of king Bhoja, to whom the tales are told, and who is supposed to have flourished in the tenth or eleventh century. It is the original of the Bengali Batris Sinhésan. 4. The Suka-saptat: or ‘seventy tales of a parrot, translated into many modern dialects of India (e. g. into Hindiistani under the title Totd-kahdni,; several Persian versions called Tvitt-naéma being also extant) 5. The Aathdrnava, ‘ocean of stories,’ a collection of about thirty-five comparatively modern stories, attributed to Siva-dasa. 6. The Bhoja-prabandha, a work by Ballala, celebrating the deeds of king Bhoja. 7. The Kddambari, a kind of novel by Vana or Bana, who flourished in the seventh century at the court of Harsha-vardhana or Siladitya, king of Kanauj. An analysis of this work is given by Professor Weber (vol. 1. p. 352 of his Indische Streifen). Good editions have been printed at Calcutta. 8. The Vasavadattaé, a» romance by Subandhu, written, according to Dr. Fitz~Edward Hall, not later than the early part of the seventh century (see the elaborate Preface to his excellent edition of the work in 1859). This and the previous story, although written in prose, arc regarded (like 1) as Kavyas or poems, and are supposed, like the Raghava-pandaviya (p. 450), to contain numerous words and phrases which convey a double sense.</p>
+<p>T conclude with examples from Bhartri-hari’s apothegms, from the Panéa-tantra, and from the Hitopadesa.</p>
+<p>The following are specimens from Bhartri-hari<sup id="fnref:p561-1"><a class="footnote-ref" href="#fn:p561-1">40</a></sup></p>
+<p>By aid of wise preceptors, my conceit,</p>
+<p>Like some disease, passed off, and now I live</p>
+<p>In the plain sense of what a fool I am (II. 8).</p>
+<p>The attribute most noble of the hand</p>
+<p>Is readiness in giving; of the head,</p>
+<p>Bending before a teacher; of the mouth,</p>
+<p>Veracious speaking ; of a victor’s arms,</p>
+<p>Undaunted valour; of the inner heart,</p>
+<p>Pureness the most unsullicd ; of the ears,</p>
+<p>Delight in hearing and receiving truth—</p>
+<p>These are adornments of high-minded men</p>
+<p>Better than all the majesty of Empire (II. 55).</p>
+<p>Better be thrown from some high peak,</p>
+<p>Or dashed to pieces, falling upon rocks;</p>
+<p>Better msert the hund between the fangs</p>
+<p>Of an envenomed serpent; better fall</p>
+<p>Into a fiery furnace, than destroy</p>
+<p>The character by stains of infamy (IT 77).</p>
+<p>Now for a little while a child, and now</p>
+<p>An amorous youth ; then for a season turned</p>
+<p>Into the wealthy houscholder ; then stripped</p>
+<p>Of all his viches, with deerepit lambs</p>
+<p>And wunkled frame, man creeps towards the end</p>
+<p>Of life’s erratie course; and, like an actor,</p>
+<p>Passes behind Death’s curtam out of view! (IIL 51). I now give, as an example of an Indian apologue, a nearly literal translation of a fable in the Panéa-tantra (Book V. 8th story):</p>
+<p>The Two-headed Weaver ?. Once upon a time there lived in a certain place a weaver (Aaulika) named Manthara, all the wood-work of whose loom one day fell to preces while he was weaving. Taking his axe (Au‘Adra), he set off to cut fresh timber to make a new loom, and finding a large Sin&lt;apa tree by the sea-side, and thinking to himself, ‘This will furnish plenty of wood for<sup id="fnref:p562-1"><a class="footnote-ref" href="#fn:p562-1">41</a></sup><sup id="fnref:p562-2"><a class="footnote-ref" href="#fn:p562-2">42</a></sup> my purpose,’ began to fell it. In the tree resuled a spirit (vyantara), who exclaimed on the first stroke of the axe, ‘Hallo, there! what are you about? this tree is my dwelling, and I can’t allow you to destroy it, for here I live very happily, inhaling the fresh breezes cooled by the ocean’s spray. The weaver replied, ‘What am I to do? unless I get wood, my family must starve. Be quick, then, and look out for another house; for cut your present one down I must, and that too instantly.’ The spirit replied, ‘I am really quite pleased with your candour, and you shall have any boon you like to ask for; but you shall not injure this tree.” The weaver said he would go home and consult a friend and his wife; and would then come back and let the spirit know what gift he would be willing to take in compensation for the loss of the tree To this the spirit assented. When the weaver returned home, he found there a particular friend of his—the village barber (xd@p2ta). To him he confided all that had occurred, telling him that he had forced the spirit to grant him a boon, and consulting his friend as to what he should demand. The barber said, ‘My good fellow, ask to bo made a king, then I'll be your prime minister, and we'll enjoy ourselves gloriously in this world and gain felicity in the next. Don’t you know the saying 1—</p>
+<p>A king by gifts on earth achieves renown</p>
+<p>And, when he dies, in heaven obtains a crown.’ The weaver approved his friend’s suggestion, but said he must first consult his wife. To this the barber strenuously objected, and reminded him of the proverb,</p>
+<p>‘Give women food, dress, gems, and all that’s nice,</p>
+<p>But tell them not your plans, if you are wise Besides, the sagacious son of Bhrigu has said as follows:</p>
+<p>If you have ought to do and want to do it,</p>
+<p>Don’t ask a woman’s counsel, or you'll rue it’ The weaver admitted the justice of his friend the barber’s observations, but insisted that fs wife was quite a model woman and wholly devoted to her husband’s welfare, and that he felt compelled to ask her opinion. Accordingly he went to her, and told her of the promise he had extorted from the spirit of the tree, and how the barber had recommended his asking to be made a king He then requested her advice as to what boon he should solicit. She replied, ‘You should never listen, husband, to barbers. What can they possibly know about anything? Surely you have heard the saying,</p>
+<p>No man of sense should take as his adviser</p>
+<p>A barber, dancer, mendicant, or miser. Besides, all the world knows that royalty leads to a perpetual round of troubles. The cares of peace and war, marching and encamping, making allies and quancllmg with them afterwards, never allow a monarch a moment's enjoyment Let me tell you then,</p>
+<p>Tf you are longing to be made a king,</p>
+<p>You've set your heart upon a foolish thing,</p>
+<p>The vase of unction at your coronation</p>
+<p>Will sprinkle you with water and vexation’ (Cf. P: ¥XXVii, 3 ) The weaver replied, ‘What you say, wife, is very just, but pray tell me what I am to ask for’ His wife rejoined, ‘I recommend you to seck the means of doimg more work. Formed as you now are, you can never weave more than one piece of cloth at a time. Ask for an additional pair of hands and another head, with which you may keep a loom going both before and behind you. The profits of the first loom will be enough for all household expenses, and with the proceeds of the second you'll be able to gain consequence and credit with your tribe, and a respectable position in this world and the neat. ‘Capital! capital!’ exclaimed the husband, mightily pleased with his excellent wife’s advice. Foithwith he repaired to the tree, and addressing the spirit, said, ‘As you have promised to grant me anything I ask for, give me another pan of arms, and an additional head’ No sooner said than done In an instant he became equpped with a couple of heads and four arms, and returned home, highly delighted with his new acquisitions. No sooner, however, did the villagers see him, than, greatly alarmed, they exclaimed, ‘A goblin! a goblin!’ and between striking him with sticks and pelting him with stones, speedily put an cud to his existence. The following sentiments are also from the Panéatantra</p>
+<p>Praise not the goodness of the grateful man</p>
+<p>Who acts with kindness to Ins benefactors</p>
+<p>He who does good to those who do lim wrong</p>
+<p>Alone deserves the epithet of good (I. 277)</p>
+<p>The misery a foolish man endures</p>
+<p>In seeking riches, is a hundred-fold</p>
+<p>More grievous than the sufferings of him</p>
+<p>Who strives to gain eternal blessedness (IL. 127)</p>
+<p>Hear thou a summary of righteousness,</p>
+<p>And ponder well the maxim: Never do</p>
+<p>To other persons what would pain thyself (IIL 104)</p>
+<p>tle The little minded ask: Belongs this man To our own family? The noble-hearted Regard the human race as all akin (V. 38). As a conclusion, I subjoin some sentiments from the Hitopadega or book of ‘friendly advice.” My translations are from Professor Johnson’s excellent edition: Fortune attends the lion-hearted man Who acts with energy; weak-minded persons Sit idly waiting for some gift of fate Banish all thought of destiny, and act With manly vigour, straining all thy nerve; When thou has put forth all thy energy The blame of failure will not rest with thee (Introd 31). Even a blockhead may respect inspire, So long as he is suitably attired; A fool may gain esteem among the wise, So long as he has sense to hold his tongue (Introd. 40). A piece of glass may hke a jewel glow, If but a lump of gold be placed below; So even fools to eminence may rise By close association with the wise (Introd 41) Never expect a prosperous result In seeking profit from an evil quarter— When there is taint of poison in the cup, E’en th’ ambrosial draught, which to the gods Is source of life immortal, tends to death (1. 5). Subjection to the senses has been called The road to ruin, and their subjugation The path to fortune; go by which you please (I. 29). A combination of e’en feeble things Is often potent to effect a purpose, E’en fragile straws, when twisted into ropes, May serve to bind a furious elephant (I. 35). A man of truest wisdom will resign His wealth, and e’en his life, for good of others; Better abandon life in a good cause, When death in any case is sure to happen (I. 45). He has all wealth who has a mind contented. To one whose foot is covered with a shoe The earth appears all carpeted with leather (I 152). "Tis right to sacrifice an individual For a whole household, and a family For a whole village, and a village even For a whole country’s good , but for one’s self And one’s own soul, one should give up the world (I. 159). Make the best use of thy prosperity, And then of thy reverses when they happen. For good and evil fortune come and go, Revolving like a wheel in sure rotation (I. 184). Strive not too anxiously for a subsistence, Thy Maker will provide thee sustenance, No sooner is a human being born Than milk for his support streams from the breast. (I. 190). He by whose hand the swans were painted white, And parrots green, and peacocks many-hued, Wul make provision for thy maintenance? (I. 191). Hiow can true happiness proceed from wealth, Which in its acquisition causes pain, In loss, affliction , in abundance, folly (I. 192)? A friend, the sight of whom 1s to the eyes A balm—who is the heart’s delight—who shares Our joys and sorrows—is a treasure rare. But other friendly persons who are ready To share in our prosperity, abound Friendship’s true touchstone is adveisity (I. 226) Whoever, quitting certainties, pursucs Uncertain things, may lose his certainties (I. 227). By drops of water falling one by one, Little by little, may a jar be filled, Such is the law of all accumulations Of money, knowledge, and religious merit (II 10) That man is sapient who knows how to suit His words to each occasion, his kind acts To each man’s worth, his anger to his power (II 48). Is anything by nature beautiful Or the reverse? Whatever pleases each, That only is by each thought beautiful (II. 50).</p>
+<p>1 Compare St. Matthew vi. 26 Disinclination to begin a work Through fear of failure, is a mark of weakness; Is food renounced through fear of mndigestion (IT. 54)? If glass be used to decorate a crown, While gems are taken to bedeck a foot, Tis not that any fault lies in the gem, But in the want of knowledge of the setter! (II. 72). A man may on affliction’s touchstone learn The worth of his own kindred, wife, and servants, Also of his own mind and character (IT. 79). A feverish display of over-zeal At the first outset, is an obstacle To all success, water, however cold, Will penetrate the ground by slow degrees (III 48) Even a foc, if he perform a kindness, Should be esteemed a kinsman; e’en a kinsman, If he do harm, should be esteemed a foe A malady, though bred within the body Does mischief, while a foreign drug that comes From some far forest does a friendly work (III 101). Whither have gone the rulers of the earth, With all their armies, all their regal pomp, And all their stately cquipages? Earth, That witnessed their departure, still abides (IV 68). F’en as a traveller, meeting with the shade Of some o’crhanging tree, awhile reposes, Then leaves its shelter to pursue his way, So men meet friends, then part with them for ever? (IV 73) Thou art thyself a stream whose sacred ford Is self-restraint, whose water 1s veracity, Whose bank is virtue, and whose waves are love, Here practise thy ablutions ; by mere water The inner man can ne’er be purified (IV go).<sup id="fnref:p567-1"><a class="footnote-ref" href="#fn:p567-1">43</a></sup><sup id="fnref:p567-2"><a class="footnote-ref" href="#fn:p567-2">44</a></sup></p>
+<p><em>Scan pages 498–567 of the <a href="https://www.indianculture.gov.in/rare-books/title=Indian_Wisdom:_Or_Examples_of_the_Religious,_Ph.../nid=3012750">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p498-1">
+<p>1. The Raghu-vansa or ‘history of Raghv’s race, in umeteen chapters, by Kalidasa, on the same subject as the Ramayana, viz the history of [Skt.] but beginning with a longer avcount of his ancestors, 2 the Kuméra-sambhava, by Kahdasa, on the ‘ birth of Kumara’ or Karttikeya, god of war, son of Siva and Pirvati,—originally in sixteen cantos, of which only seven are usually edited, though me more have been printed in the Pandit at Benares, 3. the Meyha-diata, ‘cloud-messenger,’ also by Kahdisa—a poem of 116 verses, in the Mandakranta metre (well edited by Professor Johnson), describing a message sent by a banished Yaksha to his wife in the Himalayas; a cloud being personified and converted into the messenger; 4 the Keratarjuniya, ‘buttle of the Kirata and Arjuna,’ by Bharavi, in eighteen cantos, on a subject taken from the fourth chapter of Maha-bharata III, viz. the penance performed by Anjuna, one of the Pandava princes, and his combat with Siva disguised as a Kirita or wild mountaineer (see p. 393); 5. the Sisupala-badha or ‘destruction of Siéu-piila,’&#160;<a class="footnote-backref" href="#fnref:p498-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p500-1">
+<p>? Professor Weber places him either in the third or sixth century,</p>
+<p>Gg2 Though in Latin we have something similar in Ennius, O Tite tute Tati tébi tanta tyranne tulrst.. It must be admitted, however, that the celebrated nursery stanza beginning Peter Peper picked a peck of pepper is an effort in the same direction. (the commentary to which, by Govinda, is called Kavya-pradipa). 4. The Dasa-riipaka, ‘description of the ten kinds of dramatic composition called&#160;<a class="footnote-backref" href="#fnref:p500-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p510-1">
+<p>This verse occurs also in Hitopadega IV. 16.&#160;<a class="footnote-backref" href="#fnref:p510-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p512-1">
+<p>The Tandava is a boisterous dance regarded as the peculiar invention of Siva; the Zasya is said to have been invented by Parvati; the Rasamandala is the circular dance of Krishna.&#160;<a class="footnote-backref" href="#fnref:p512-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p514-1">
+<p>, 7 A rule states that the killing of a hero is not to be hinted at This i does not always hold good. No one, however, 1s killed on the stage&#160;<a class="footnote-backref" href="#fnref:p514-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p514-2">
+<p>Dr. Fitz-Edward Hall has a MS. of the work in 36 Books, of which 18, 19, 20, and 34 were printed at the end of his Data-riipa Dr. Heymann is now editing the whole work,&#160;<a class="footnote-backref" href="#fnref:p514-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p515-1">
+<p>The Sahitya-darpana is in ten sections, treating of the nature and divisions of poetry, the various powers of a word, varieties of style, ornaments of style and blemishes (dosha), I have here consulted the late Dr. Ballantyne’s translation of part of it, published at Benares&#160;<a class="footnote-backref" href="#fnref:p515-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p515-2">
+<p>These five junctures are, 1. the mudhu or ‘opening; 2. the pratimukhe or ‘first development of the germ (vija) of the plot ;’ 3. the&#160;<a class="footnote-backref" href="#fnref:p515-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p516-1">
+<p>The Samavakara, in four acts, in which a great variety of subjects are mixed together (sumavakiryunée), xt dramatizes a well-known story, relating to gods and demons. An example is the Samudra-mathana, ‘churning of the ocean’ (described in Bharata’s Sastra IV). 6 The garbha or ‘actual development and growth of the germ,’ 4 the wmarsha or ‘some hindrance to its progress,’ 5. the nirvahana or upa-samhritt, ‘conclusion.’&#160;<a class="footnote-backref" href="#fnref:p516-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p516-2">
+<p>There are four kinds of heroes: 1. high-spirited but firm (dhirodatta), 2. firm and haughty (dhiroddhata), 3 gay and firm (dhiralahta) , 4. firm and nnild (dhira-prasania).</p>
+<p>Hh 2&#160;<a class="footnote-backref" href="#fnref:p516-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p518-1">
+<p>The fact that scarcely a single work in Sanskrit literature 1s commenecd without a prayer to some god, is, as Professor Banerjea has remarked, a testimony to the universal sentiment of piety animating the Hindi race&#160;<a class="footnote-backref" href="#fnref:p518-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p520-1">
+<p>Professor Lassen assigns it to about 150 after Christ.&#160;<a class="footnote-backref" href="#fnref:p520-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p521-1">
+<p>That this sort of personage was commonly found at the courts of Eastern kings is evident from the fact of his forming, under the name of the ‘Sukara,’ one of the stock characters im the dramatis personae of Indian plays. He is a king’s brother-in-law through one of his inferior wives, and is required by theatrical rules to be represented us foolish, frivolous, vicious, selfish, proud, and cruel ? Ihave made use of Stenzler’s excellent edition, and also consulted Professor H H. Wilson’s free translation. I hope to give an epitome of the whole play in a Second Series of Lectures.&#160;<a class="footnote-backref" href="#fnref:p521-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p524-1">
+<p>neither of them wrote&#160;<a class="footnote-backref" href="#fnref:p524-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p524-2">
+<p>As every Orientalist knows, Sir W. Jones was the first to translate the Sakuntala, but he had only access to the Bengal (Bengali) recension. Two other recensions exist, one in the North-west (commonly called the Devaniyarl) and one in the South of India. The last is the shortest, and the Bengal version is the longest. The Devanagari recension, translated by me into English, is generally considered the purest. Nevertheless Dr. R. Pischel in a learned dissertation maintains that the palm belongs to the Bengali, and it must be admitted that in some cases the Bengal version contains readings which appear more likely to represent the original. Professor Boltlingk’s edition of the Devanagari recension is well known. My edition of the same recension, with literal translations of the difficult passages and critical notes (published by Stephen Austin of Hertford), is now out of print. Dr. C. Burkhard has lately published a new edition of this recension with a useful vocabulary A good edition of the Bengal recension was prepared in Calcutta by Pandit Prem Chunder Tarkabagish, and brought out in 1860 under the superintendence of Professor E. B. Cowell.&#160;<a class="footnote-backref" href="#fnref:p524-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p525-1">
+<p>This verse occurs also in Bhartri-har: II. 62. He was the author of 300 moral, political, and erotic verses called Sringa@ra-sataka, Nite-s°, and Vazrdgya-s°.&#160;<a class="footnote-backref" href="#fnref:p525-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p526-1">
+<p>A previous edition was published at Bonn in 1840 by Dr. Tullberg.&#160;<a class="footnote-backref" href="#fnref:p526-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p527-1">
+<p>I have consulted Professor H. H. Wilson’s epitome of the play in the appendix to his Hindi Theatre.&#160;<a class="footnote-backref" href="#fnref:p527-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p528-1">
+<p>...4-lin, to Professor Lassen he lived about the year 710. Kanouj, now in ruins, ranks in antiquity next to Ayodhya It is situated in the North-west, on the Kalinadi, a branch of the Ganges, in the district of Furruckabad&#160;<a class="footnote-backref" href="#fnref:p528-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p528-2">
+<p>Caria is sometimes written éaritra. On recovering she naturally falls in love with her preserver Makaranda,&#160;<a class="footnote-backref" href="#fnref:p528-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p529-1">
+<p>Colebrooke especially mentions the Dandaka metre, for an account of which see page 166 of this volume.&#160;<a class="footnote-backref" href="#fnref:p529-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p529-2">
+<p>See Professor E, B. Cowell’s edition of his Essays, vol. ii. p 123.&#160;<a class="footnote-backref" href="#fnref:p529-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p532-1">
+<p>epitome of it in the appendix to his Hindi Theatre. ? The word Bharati may perhaps mean simply ‘language.’ But we may note here that the Sahitya-darpana enumerates four kinds of style or dramatic action (vritic), viz. 1. the Kashi, vivacious and graceful, 2. the Sdtvati or Sattvat?, abounding in descriptions of brave deeds and characterized by the marvellous; 3. the Arahafi, supernatural and terrible, 4. the Bhérafi, in which the vocal action is mostly in Sanskrit.</p>
+<p>3112&#160;<a class="footnote-backref" href="#fnref:p532-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-1">
+<p>Tf this title Mudra-rakshasa is a compound similar to Vikramorvas? and Abhijudna-sakuntalam, where there is madhyama-pada-lopa, it might be translated, ‘Rakshasa known by the signif ring,’ but 1t may possibly be one in which the terms are inverted, Some translate it as a Dvandva, ‘Rikshasa and the signet-ring.’ In the fifth act, Canakya’s emissary Siddhartha enters, bearing a letter marked with the signet-ring of the minister Rakshasa (amatya-rakshasasya mudra-lanchito lekhah),&#160;<a class="footnote-backref" href="#fnref:p536-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p537-1">
+<p>I possess an old and valuable MS. of this play, which I hope may one day be used in editing it. The edition published in Calcutta by Mahaiaja Kali-krishna Bahadur, in 1840, was not from the purest recension. It was lithographed at Bombay about ten years ago.&#160;<a class="footnote-backref" href="#fnref:p537-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p540-1">
+<p>A Sitita was properly the charioteer of a king, and was the son of a Kshatitya by a Brahmani. His business was to proclaim the heioie actions of the king and his ancestors, as he drove his chafiot to battle, or on state occasions. He had therefore to know by heart the epic poems and ancient ballads, in which the deeds of heroes were celebrated, and he had more to do with reciting portions of the Maha-bhirata and Itihaisas than with the Puranas. In Maha-bh I 1026 it is said that Sauti or Ugia-sravas (son of the Siita Loma-harshana) had learnt to recite a portion of the Maha-bharata from his father. Generally it 1s declared that Loma-harshana learnt to recite it from Vaigampayana, a pupil of Vyasa ? Certainly the recounting of royal gencalogies is an important part o! the Puranas. It consists, however, of a dry chromele of names. Sinular chronicles were probably written by the carly Greek historians, called Aoyoypdgdot (Thue. I. 21); but these developed into real histories, which the Indian never did. It was the duty of bards to commit their masters’ gencalogies to memory, and recite them at weddings or great festivals, and this is done by Bhats in India to this day. In Ramayana I. Ixx. 19, however, it is the family-priest Vasishtha who, before the marriage of the sons of Dagaratha with the daughters of Janaka, recites the genealogy of the solar line of kings reigning at Ayodhya. This dry genealogy of a race of kings is sometimes called Anuvansa. Several similar catalogues of the lunar race (Soma-vansa or Aila-vansa), who first reigned at Pratishthina, and afterwards at Hastina-pura, are found in the Mahabharata (see especially one in prose, with occasional Slokas called Anuvansa-sloka interspersed, Maha-bh. I. 3759 &amp;c.). Professor Lassen gives valuable lists at the end of vol. i. of his Ind. Alt. It must be noted that both the solar and lunar races have colluteral lines or branches. A principal branch of the solar consisted of the kings of Meth:la or Vadeha, line of kings of [Skt.] or VGréinasi. For the solar and lunar genealogies see pp. 346 and 376 of this volume.&#160;<a class="footnote-backref" href="#fnref:p540-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p541-1">
+<p>Thus the Bhavishya-purtina ought to consist of a revelation of future events by Brahma, but contains scarcely any prophecies. This work is rather a manual of religious observances; and the commencement, which treats of creation, is little else than a transcript of Manu. We may note, however, that Sankara Acarya often quotes the extant Vishnu-purana.&#160;<a class="footnote-backref" href="#fnref:p541-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p544-1">
+<p>(p 178 of this volume).</p>
+<p>This Purana has been well edited at Bombay with the commentary of Sridhara-svamin.&#160;<a class="footnote-backref" href="#fnref:p544-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p544-2">
+<p>A magnificent edition was commenced by Eugétne Burnouf at Paris in the ‘Collection Orientale,’ but its completion was prevented by that great scholar’s death.&#160;<a class="footnote-backref" href="#fnref:p544-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-1">
+<p>In my translations I have consulted Professor H. H. Wilson’s great work, but I have had the text of the Bodleian MS. before me.&#160;<a class="footnote-backref" href="#fnref:p546-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p547-1">
+<p>In the original these three attributes are, Mila-bhiito jagutah, jaganmayah, and adhara-bhito visvasya.&#160;<a class="footnote-backref" href="#fnref:p547-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p550-1">
+<p>According to Rajendralala Mitra this is called Vrihat to distinguish it from the Niaradiya, one of the Maha-puranas. He gives an abstract of it in No. 1021 of his valuable Notices of [Skt.]&#160;<a class="footnote-backref" href="#fnref:p550-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p551-1">
+<p>It is remarkable, as noticed by Professor H. H. Wilson, that Kullika-bhatta, in commenting on Manu II. 1, says, Srutis-da dur-vidha vaidiki tantriki éa, ‘revelation is two-fold, Vedic and Tantric.’&#160;<a class="footnote-backref" href="#fnref:p551-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p552-1">
+<p>This is the Ardha-nari or half male half female form of Siva. There are two divisions of the Saktas: 1. the Dakshindéarins, ‘ rightdoers,’ ‘right-hand worshippers,’ or Bhaktas, ‘devoted ones,’ who worship the goddess Parvati or Durga openly, and without impure practices; 2. the Vaméaéadrens, ‘left-doers,’ ‘left-hand worshippers,’ or Xaulas, “ancestral ones,’ who are said to perform all their rites in secret, a naked woman representing the goddess. The sacred books appealed to by 1. are called the Wigamas, by 2. the Agamas. The forms of worship are said to require the use of some one of the five Ma-kdras, ‘words beginning with the letter m,’ viz. 1. madya, wine; 2. mansa, flesh; 3. matsya, fish; 4. mudra, mystical gestures, 5 maithuna, intercourse of sexes.&#160;<a class="footnote-backref" href="#fnref:p552-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p553-1">
+<p>It has been noted that the oldest native lexicographer, Amara Sinha, does not give the meaning ‘sacred treatise’ to the word tantra, as later writers do.&#160;<a class="footnote-backref" href="#fnref:p553-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p556-1">
+<p>I need scarcely mention here so well-known and valuable a work as Dr. Bohtlingk’s Indische Spruche, which contains a complete collection of maxims, &amp;c., in three volumes, and gives the text of each apothegm critically, with a German translation.&#160;<a class="footnote-backref" href="#fnref:p556-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p557-1">
+<p>Edited by Von Bohlen, with a Latin translation, in 1833.&#160;<a class="footnote-backref" href="#fnref:p557-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p557-2">
+<p>See Professor Aufrecht’s article on this anthology in vol. xxvii of the Zeitschrift der Deutschen Morgenlandischen Gesellschaft. &#36; According to Herodotus and Plutarch, Aesop lived in the latter part of the sixth century B.c., and was once a slave at Samos. On being Namah, was made, according to Mr. E. B. Eastwick, in the reign of the Emperor Sulaiman I, by ‘Ali Chalabi bin Salih.&#160;<a class="footnote-backref" href="#fnref:p557-2" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p558-1">
+<p>Edited by Kosegarten in 1848, and lately in India by Professors Buhler and Kiclhorn. Translated into German, with an elaborate Introduction, by Professor Benfey in 1859&#160;<a class="footnote-backref" href="#fnref:p558-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p561-1">
+<p>Here in this world love’s only fruit is won, When two true hearts are blended into one; But when by disagreement love is blighted, *Twere better that two corpses were united (I. 29) Blinded by self-conceit and knowing nothing, Like elephant infatuate with passion, I thought within myself, I all things knew; But when by slow degrees I somewhat learnt,&#160;<a class="footnote-backref" href="#fnref:p561-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p562-1">
+<p>The parallel in Shakespeare need scarcely be suggested.&#160;<a class="footnote-backref" href="#fnref:p562-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p562-2">
+<p>I have omitted some verses in this story, and taken a few liberties. In my translations I have consulted Professor H. H. Wilson, and Professor Benfey’s German translation&#160;<a class="footnote-backref" href="#fnref:p562-2" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p567-1">
+<p>«Is such a thing as an emerald made worse than it was, if it 1s not praised ?’ Marcus Aurelius. Farrar’s ‘Seckcrs after God,’ p. 306.&#160;<a class="footnote-backref" href="#fnref:p567-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p567-2">
+<p>Compare p. 441, L. 11, of this volume. Many parallels in European writers will naturally suggest themselves to the educated reader while perusing the foregoing pages I have purposely avoided cumbering my notes with obvious comparisons.&#160;<a class="footnote-backref" href="#fnref:p567-2" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-xiv.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 14. LECTURE XIV">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+14. LECTURE XIV
+</div>
+</div>
+</a>
+<a href="index-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: INDEX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INDEX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
