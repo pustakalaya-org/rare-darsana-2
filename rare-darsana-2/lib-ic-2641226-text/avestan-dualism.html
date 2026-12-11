@@ -1,0 +1,838 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-2641226-text/avestan-dualism.html">
+<link rel="prev" href="the-moral-sense-elements-of-its-culture.html">
+<link rel="next" href="zrvan-akarana.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a672fd51ab"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. AVESTAN DUALISM - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-avestan-dualism" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. AVESTAN DUALISM
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Oriental Religions (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="topical-analysis.html" class="md-nav__link">
+<span class="md-ellipsis">
+TOPICAL ANALYSIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="advent-of-the-religion-of-personal-will-its-elements.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ADVENT OF THE RELIGION OF PERSONAL WILL. ITS ELEMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-moral-sense-elements-of-its-culture.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE MORAL SENSE. ELEMENTS OF ITS CULTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. AVESTAN DUALISM
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="avestan-dualism.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. AVESTAN DUALISM
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-avestan-dualism" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 AVESTAN DUALISM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="zrvan-akarana.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ZRVAN-AKARANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="morality-of-the-avesta.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. MORALITY OF THE AVESTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="zarathustra.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ZARATHUSTRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-avesta-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE AVESTA LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="cuneiform-monuments-of-the-accadian-and-the-assyrian.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CUNEIFORM MONUMENTS OF THE ACCADIAN AND THE ASSYRIAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hebrew-and-the-chaldean.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE HEBREW AND THE CHALDEAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="babylon-cyrus-persia.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. BABYLON, CYRUS, PERSIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="alexander-the-great.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ALEXANDER THE GREAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sassanian-empire.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE SASSANIAN EMPIRE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manichaeism.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. MANICHAEISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gnosticism.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. GNOSTICISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahomet.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. MAHOMET
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-shah-nameh-or-book-of-kings.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE SHAH-NAMEH; OR, BOOK OF KINGS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-avestan-dualism" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 AVESTAN DUALISM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-avestan-dualism">Chapter 3: AVESTAN DUALISM<a class="headerlink" href="#chapter-3-avestan-dualism" title="Permanent link">&para;</a></h1>
+<h2 id="31-avestan-dualism">3.1 AVESTAN DUALISM<a class="headerlink" href="#31-avestan-dualism" title="Permanent link">&para;</a></h2>
+<p>When we first find the faith of Zoroaster, the old fire-cultus has found a twofold personality, the substance of which is this: Ahuramazda,— “ the living creator,” “ all-wise Lord,”? “ source of light for the world,”* “ creator of the stars by his inborn fire” (or “mingling glory with the lights”*), and “by his intellect, of the good creatures, ruled by the zzdorn good mind ( Vohu-mané), Thou, heavenly Mazda, makest them grow,’’® “ giving with hands full of help to the good,” “ by the warmth of his pure fire strengthening the good things,”*® “creator of all good through the tongue of the good mind,” “ father of all rectitude” (or “purity”") in thought, word, and deed, “appearing in best thought and rectitude,” “ giving perfection, immortality, wealth, and devotion,”*—is opposed at every point by Angr6é-mainyus, “the hurtful spirit,”® or “the evil mind” (Akem-mané), “spirit of lies” or destruction, who poisons the mind with his impurity of thought, word, and deed. The one creates all that works for the good of man, physical and moral; the other in pure moral opposition, and at the same time, produces all evil thoughts and things. Thus all things have their moral and physical contvaries in oye.</p>
+<p>\: Haug: zum, etc., p. 302. : Selaglt Asete Ba. iii., Einleitung, i</p>
+<p>Yacna, xiii, 2; Haug- ‘apna, 7+ Spiegel.<sup id="fnref:p100-1"><a class="footnote-ref" href="#fn:p100-1">1</a></sup><sup id="fnref:p100-2"><a class="footnote-ref" href="#fn:p100-2">2</a></sup> These two spirits or principles are called primeval /wins; nor is there any distinction affirmed as to their origin. Good and evil, right and wrong, exist before them in the nature of things, it would seem; since they are said to have chosen between these, each his own part according to its wisdom or its folly, its truth. or falsechood.!| They simply are here, stand before the soul, and it must choose between them. It takes its part and pays its vows. These two united have created the facts of “life, death, and how the world shall be.”* The increaser says to the destroyer, “Neither our thoughts, doctrines, wills, vows, words, acts, laws, nor our souls agree.”*® The soul of a man cannot belong to both: ‘ May we be such as help the renovation of the world, and the wise spirits shall help us. This is to be united with wisdom.”4 “ Ahuramazda hears the helpers of good. May he guide me by his perfect wisdom!” “May thy kingdom come! O Ahura, give good to the pure man who lives righteously.”* “ So falls on the powers of falsehood (Drujé) annihilation. They who enlarge the glory of the good pass to the abode of the good mind ( Vohu-mané), of the wise (Masda), of the righteous (Asha).”* “Therefore perform the commandments which Mazda has given to men; for they are the perdition of the wicked, but profit to the pure, the fountain of happiness.”? “To the good the spirit of the earth tells the everlasting laws given by thy intellect, which none can abolish” ® (or<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">3</a></sup><sup id="fnref:p101-2"><a class="footnote-ref" href="#fn:p101-2">4</a></sup><sup id="fnref:p101-3"><a class="footnote-ref" href="#fn:p101-3">5</a></sup><sup id="fnref:p101-4"><a class="footnote-ref" href="#fn:p101-4">6</a></sup><sup id="fnref:p101-5"><a class="footnote-ref" href="#fn:p101-5">7</a></sup><sup id="fnref:p101-6"><a class="footnote-ref" href="#fn:p101-6">8</a></sup> through the earth,” says the Bundechesh, “so that it was rent by lies and strife, and at midday was dark as night.”! Powers of good, spiritual and holy, sometimes represented as qualities, sometimes almost personal (on the verge of becoming so at least, the idea hovering between these on the wings of the imagination and feeling), aid Ahuramazda and his good souls. Embattled hosts, forces of fraud, falsehood, destruction (Daévé), war in the elements against © them, to be resisted by prayer, by vows, by abjurations of their service, by praises of the best, and by good thoughts, words, and deeds. Indispensable is industry, raising cattle for food and wealth and progeny. “In Ahuramazda was the earth-spirit (Avmaiti), in him the spirit that formed the cow when he made her paths that she might go from the tiller of the soil to him who does not cultivate it.”? “Of these two, she prefers him who cultivates with care filled by the good spirit. But he who does not till her, but worships the Daevas, has no share in her good tidings.” Ahura protects the settled life of the (shepherd or) tiller. “ Listen not to the teachings of the wicked [robber tribes, doubtless], for he gives to destruction house, village, district, province; but kill them with the sword,” or “drive them away with strokes.”4 “The wicked,” says Zoroaster, “ protect those who oppose the holy and forbid the cattle to roam through the lands; whoever drives them out [foes of agriculture] follows the ways of wisdom in what concerns the herds.”’® These passages certainly seem to refer to the herdsman’s life as opposed to that of the wild brigand, or nomad in the worst sense. Harlez does not think it means anything like settled agricultural industry. So Spiegel. Haug’s translations are free and bold, and cover fixed settlements. But<sup id="fnref:p102-1"><a class="footnote-ref" href="#fn:p102-1">9</a></sup><sup id="fnref:p102-2"><a class="footnote-ref" href="#fn:p102-2">10</a></sup><sup id="fnref:p102-3"><a class="footnote-ref" href="#fn:p102-3">11</a></sup><sup id="fnref:p102-4"><a class="footnote-ref" href="#fn:p102-4">12</a></sup> at all events it is zvdustry that is enforced as against id/eness, amidst severe discouragements from foes human or demoniac, or both. ‘‘Whoso cares for the cattle with diligence is in the service of the good mind,”? or “ shall inhabit the fields of the righteous and good”? (that is, paradise). These wicked interlopers must not be spared. “T will remove from thy community disobedience and the evil mind, the despising of relationship, the Druj nearest the work [that is, idleness], the disdainer of obedience, the bad measure of the fodder of the cattle.”* It is difficult to understand who were the Dacva-worshippers who belonged to the army of Ahriman. Ina confession of faith, which is evidently of later origin than what has already been quoted as Zoroastrian, they are spoken of as sorcerers and robbers (of the earth, or cattle), and as doing damage to the quarters, or clans, of the true worshippers.* The Avesta gives no account of the origin of these unbelieving tribes. They are taken as existing facts, known as children of Ahriman by their unbelief in the pure law and their corresponding habits, —just as the Zoroastrians were known as of Ahura’s creation by their creed and conduct. It should seem that they were Ahriman’s offsct to the humanity produced by the Good Principle. As the Daevas are positively said to be propagators of lies and unbelief, something of a speculative nature probably entered into the grounds of strife. But that the sense of moral reprobation had at least as much to do with it as a difference of creed is evident from the stress laid on personal character, and the root of the dualism itself in thoroughly ethical contrasts. This service of Ahura, this hate of Ahriman, is a living fire; the symbol has mounted to the heavens of conduct. And if the infidel is hateful because he rejects the holy law, the<sup id="fnref:p103-1"><a class="footnote-ref" href="#fn:p103-1">13</a></sup> law itself is holy only because it commands things manly, becoming, just, and helpful, —which things to hate and persecute zs infidelity. Let it be noted, then, that whatever the original germs in natural phenomena out of which this dualistic personification was evolved, its substance is the moral earnestness of personal will. As we go on to those portions of the Avesta which represent a later stage of it than Zoroaster’s GAathas, we find the usual twofold evolution, of extensive application on the one hand, and intensive confinement on the other. The hosts of spiritual forces, good and evil, multiply around the central ideas of righteousness and iniquity; while the saving warfare tends to run down into the narrow ruts of petty ritualism. From the oldest and simplest Gathds down to the latest Yashts must have required nearly a thousand years of growth ;! and not only do the details of religious personification accumulate to the last,? but the wearisome iteration of names and powers in the prayers and praises of the ritual, and of symbolical gestures and forms of purification, and the comminutia of religious service upon all the various kinds of waters and fires, come to surpass all other known rites, till the fire on the altar has survived the spirit of the rite, and Zoroastrianism remains a monument of the self-destructiveness of personal worship. But for a time this evolution of Dualism was a form of living purpose, pressing into universal meaning, and inflaming all Nature with its fiery spirit. The Aryan instinctively passed from the abstract to the concrete, and the moral quality was sure to identify itself with some material relation. In the Vendidad (or law for expelling Daevas), still more in the Yashts (prayers and praises with legends), the objects and qualities at first blended in the substance of Ahura and his work became<sup id="fnref:p104-1"><a class="footnote-ref" href="#fn:p104-1">14</a></sup><sup id="fnref:p104-2"><a class="footnote-ref" href="#fn:p104-2">15</a></sup> positive persons, — “ multiplications” of him;? “ beneficent immortals;” like the Vedic Adityas. These were: Vohu-mané (the good mind); Asha-vahista (best purity) ;? Khshathra-vairya, wealth-giver (desired kingdom ;)? Armaiti (spirit of earth, or obedience); “all of like mind, speech, action, like their father and maker; each beholding the soul of another, meditating the best life.’* Add to these, Haurvataét and Ameretat (health and immortality), and we have, with Ahura himself, the sevenfold personality of righteousness, against which are drawn up Ahriman and his six spirits of evil, — will against will, Later, these powers that work good become distributed through the material world as presiding genii over animals, healing plants, remedics, metals, food, — all things from which benefit was derived.» The pure order of worship, embodied in the sacrifice, as Haoma, becomes a beautiful youth, who stands by Zoroaster in the flame to protect and teach him. And the very sentences of holy writ (AAunavairya) are no less than a divine being, forever victorious (Honovar), Then come hosts of Yazatas and Fravashis, genii, and spirits of the just, or the higher selves of good men, hovering over their conflict of good and evil, watchers and guardians of the right, —for these ideal souls are all on the side of good, and are invoked individually by the names of good men, by the hundred and thousand at a time, covering surely a long history, of which we know no more;7 and against these, innumerable Daevas, YAtus, Drujas, personified evil habits, diseases, monstrosities, or other horror in the phenomena of Nature or the imagination of man.6 And the good spirits gather about the eastern mountain Albérz (Hara-beresaiti), the world-centre,<sup id="fnref:p105-1"><a class="footnote-ref" href="#fn:p105-1">16</a></sup><sup id="fnref:p105-2"><a class="footnote-ref" href="#fn:p105-2">17</a></sup><sup id="fnref:p105-3"><a class="footnote-ref" href="#fn:p105-3">18</a></sup><sup id="fnref:p105-4"><a class="footnote-ref" href="#fn:p105-4">19</a></sup><sup id="fnref:p105-5"><a class="footnote-ref" href="#fn:p105-5">20</a></sup> whence Mithra rises with his horses of the Dawn to give light and safety to the world, where there is no night, nor cold, nor heat And the demons gather at Aves#ra, the world of darkness, and the gate of hell? To these personal antagonisms correspond physical ones,— happy cultivated lands of believers, loved of the earth, and of Ahura, and helped by all useful creatures, the cow, the cock, the dog, the ox, on one side; and on the other, rude wastes, noxious creatures, dark and deadly forces, like storms and droughts, and scourges that can and must be expelled from the holy earth. ‘Who rejoices the earth, O Ahura ?— He who adorns it with grain and grass, and fruit-trees ; who dries the moist lands, and waters the dry places.” é “ Whoso cultivates barley, cultivates virtue. When the wheat appears, the demons hiss ; when sprouts come, they whine ; when the stalks stand up, they cry ; and when the grain is in ear, they flee in rage and despair.” “The earth must not lie untilled, but be ploughed, that she may be no longer childless, but produce bulls for man, and be their beautiful dwelling-place. Whoever tills her with both hands, to him she bears fruit, as a lover brings a son to her beloved. Whoever tills her not, to him she says, ‘ Thou shalt stand at another’s gate begging food of those who have much.’”? To destroy noxious insects is the penance for sins. Plant the wilderness, drain the marsh, turn streams into the sands, raise flocks and herds, is the battle-cry of this “race that goes forth to possess the world and conquer evil by force of productive work. The sun in his victorious course, dispelling darkness and turning death to life, was the eternal monitor to this human war. And the helpers were ever at hand.<sup id="fnref:p106-1"><a class="footnote-ref" href="#fn:p106-1">21</a></sup><sup id="fnref:p106-2"><a class="footnote-ref" href="#fn:p106-2">22</a></sup><sup id="fnref:p106-3"><a class="footnote-ref" href="#fn:p106-3">23</a></sup> come! Ict the waters fall and spread abroad, thousand ten thousandfold waves, to destroy disease and death! Rise, O Sun, with swift steeds over Albérz, and illumine the creatures, on the path which Ahura hath made! The holy word says, ‘I will consecrate thy birth and growth, thy body and strength ; will make thee rich in children, in milk and fatness, in the cattle which roam the fields. Rise, O Moon, that holdest the germs of the herds !_ Rise, O splendid Stars (or, hid in depths], ye who hold the seed of the rain.” * The stars fight in their courses against Ahriman. The battle of the star Tistrya with the demon Apaosha (or the drought), as two horses, in the great sca Vouru-kasha,’ is the old storm-myth of the Vedas, expanded and endowed with higher meaning. On the other hand, the later mythology, probably under Semitic influence, treats the seven planets in the old Chaldean fashion, as evil powers warring on the orderly constellations, which they seemed to invade like roving nomads with their ever-varying aspects and moods.* The earth itself, as the soul of the primal Bull, makes complaint to Ahuramazda that it is torn in pieces; to which Ahura replies that this (which means ploughing) is for the sake of harvests for man; and Zarathustra is bidden to teach this gospel. Perhaps the soul of the Bull is not the earth, but the cattle themselves,® the useful brute creation, whose weal and woe are matters of profoundest interest for this religion. From the seed of the slain Bull (slain by Ahriman) come, in the later myth, the progenitors of all animals and plants.’ Animals are pure or impure, by rigid rule; but their relation to good and evil is determined not so much by their moral as by their physical qualities; often by some obscure or incidental association, or by transference from the old Aryan myth of<sup id="fnref:p107-1"><a class="footnote-ref" href="#fn:p107-1">24</a></sup><sup id="fnref:p107-2"><a class="footnote-ref" href="#fn:p107-2">25</a></sup><sup id="fnref:p107-3"><a class="footnote-ref" href="#fn:p107-3">26</a></sup> resemblance of his color to that of the light in the cloud ;! or of the ant, by that of the cloud to an ant-hill, covering up a swarming life; * or of serpent-like animals in general, which inherit the bad name of the ancient cloud-serpent.® Ardvi-¢dra, the strong healer, pours her waters for the relief of men and heroes. Saviors from disease and death are running streams and growing trees. The Bundchesh makes a mighty rain from heaven destroy evil creatures and Tistrya take the form of a white horse to remove the poisonous smell of their dead bodies. But whatever the origin of these -notions about certain classes of animals, such is the force of religious association that most of these impure creations are regarded by the later Parsis as really injurious.5 As in other religions, traditional doctrine had to be reconciled with facts by feats of accommodation. The Bundehesh, which classes animals by external characters, — mostly arbitrary and accidental ones, — makes Ahura say to the falcon, who, as the lightning, is one of his creation: ‘You do Ahriman’s will rather than mine, since you destroy so many smaller birds. But if I had not made you, Ahriman would have done so, and made you so great that no small bird could have lived.” ® Ahriman made the peacock a harmless bird; but it was only to show that he could make a good thing. All growing things were for man’s use. The great waters, which the star Tistrya had to win from the evil demon by a terrible struggle, held the seeds of all plants, which fall in the rain upon the earth; and ten thousand of them are for the healing of as many diseases.’ Haoma, death-dispelling, shall refresh the immortals. Every flower belongs to a<sup id="fnref:p108-1"><a class="footnote-ref" href="#fn:p108-1">27</a></sup><sup id="fnref:p108-2"><a class="footnote-ref" href="#fn:p108-2">28</a></sup><sup id="fnref:p108-3"><a class="footnote-ref" href="#fn:p108-3">29</a></sup><sup id="fnref:p108-4"><a class="footnote-ref" href="#fn:p108-4">30</a></sup><sup id="fnref:p108-5"><a class="footnote-ref" href="#fn:p108-5">31</a></sup> guardian god.’ Seventeen kinds of water were purified by Zoroaster2 Into the great sea there run a hundred thousand golden conduits from the mountain at the earth's centre (Hara-deresaiti), and the earth is fertilized, in aid of human toil, by streams and seas.’ “ Slowly through ages rises the great mountain to the everlasting Light,” and two thousand mountains spring from it to hold the earth firm* The paradise of the Avesta is the transfiguration of labor. It is a region of nine hundred kingdoms, full of cattle, beasts of burden, watch-dogs, and ruddy flames. The weapons of Yima are a golden spear, for piercing the earth; also a golden plough (perhaps shovel): with these he brings forth its fruits, expanding it threefold.® Work was the true “ purification,”"— live work of men on Nature. The facts of the world were not to be dodged; the senses were not to be ignored. The material was not put over against the spiritual as essentially evil. The good Ahura had made good things, and good laws for expanding their area by complying with their conditions and paying their price. There stands the world, visible as the fire that animatcs it,—our battle-ground to be redeemed from physical evils and from the moral evil which poisons and desolates it. This practical dualism was no dream, but sober earnest. Even long slumber is a demon to be spurned.®<sup id="fnref:p109-1"><a class="footnote-ref" href="#fn:p109-1">32</a></sup><sup id="fnref:p109-2"><a class="footnote-ref" href="#fn:p109-2">33</a></sup><sup id="fnref:p109-3"><a class="footnote-ref" href="#fn:p109-3">34</a></sup><sup id="fnref:p109-4"><a class="footnote-ref" href="#fn:p109-4">35</a></sup> There shall be no asceticism; no self-torture; no self-contempt; no excessive fasting nor violent grief; nothing that can enervate the soul and body by whose toil the world shall be redeemed with the righteousness of man.</p>
+<p>“?*T is an offence to the earth when the mourners for good people go about covered with dirt and loudly lamenting.” “He who does not eat, has no strength to live according to right order, nor to work.”? “To be helpless and enervated is the nature of a Druj (evil demon).” # Here was a religion that could make heroes, but never a monk. It poured out imprecations on all that caused sickness or death. It erected its altars to medicine, and made healing the noblest art.* Thrita, the hero, is honored as the first physician, — as in the Vedas also, where he is, as might be supposed from the difference of the races, a saint,—and the Yazata Airyama is invoked to smite sickness and death. “ We praise thee, O Earth, our dwelling-place; and thee, the lord thereof, Ahuramazda! and may there be in my dwelling, summer and winter, whatever brings health and long life to cattle, to men, and the children of the pure.”® It allowed no deed to be put off till the morrow which could be done to-day. It is wholly in the spirit of the carlier faith that the later Bundehesh says, “ Remember, in the resurrection the lost ones will say to you, ‘Why did you not teach me to do right, that so I, might have been saved?’” The household and the clan (town) must be purified by the same holy war.<sup id="fnref:p110-1"><a class="footnote-ref" href="#fn:p110-1">36</a></sup><sup id="fnref:p110-2"><a class="footnote-ref" href="#fn:p110-2">37</a></sup><sup id="fnref:p110-3"><a class="footnote-ref" href="#fn:p110-3">38</a></sup><sup id="fnref:p110-4"><a class="footnote-ref" href="#fn:p110-4">39</a></sup></p>
+<p>“ May obstinacy be destroyed by obedience in this dwelling, discord by peace, avarice by generosity, vanity by wisdom, lies by truthfulness, that the Immortals may long bless it with good maintenance and friendly help! Never be the splendor extinguished of prosperity or progeny, that we may shine with purity, and see thee, O Ahura, attaining unto thee (‘ without end, — Hardes).” “ May there be given to this clan purity, dominion, profit, majesty, splendor!” *</p>
+<p>Profoundest of all antagonisms was that of Life and Death; and in that centred the meaning of work. By his whole nature the Iranian was a reformer of the actual world, by creating whatever belonged to life, and destroying whatever belonged to death. Life was the fire he worshipped; living growth his ideal good. No sin more deadly than suicide? Never should die the flame of his enthusiasm for consuming all morbific and fatal things, for turning the dead clod into living organism, for sweeping the lines of cultivation farther and farther through drifting sands and wide salt plains and snowy wastes, — like quickening Mithra, life-giving Haoma, and Ormuzd, source of fire. Death he put far from him, his absolute negation: no contact with its decay, Let the corpse be carried out, away from living earth, from living streams, from the abodes of the living, and committed to the open Dakhma, and the solvent of the desert air; let him that has touched it be impure, and the demon be expelled from member to member till she leaves his body as a fly.* For letting it remain, *even though but a dog’s, in the ground two years, there is no atonement forever. Not for fifty years does the earth become pure again. Not till dust be turned to dust, does the very Dakhma bear to be approached by the pure.® Death is the chief weapon of Ahriman. In the spirit of the whole faith, the later myth tells us that he begins by slaying the primeval creatures of Ahura, the man Gayémard<sup id="fnref:p111-1"><a class="footnote-ref" href="#fn:p111-1">40</a></sup><sup id="fnref:p111-2"><a class="footnote-ref" href="#fn:p111-2">41</a></sup> and the Bull, who have lived in heavenly bliss six thousand years,—a celestial union.’ Thus is opened the long worldtragedy, by an act typical of the whole. But the seed of Gayémard was purified by the sun, and the whole race of man was born from it, to wage war against the murderer till he should be utterly subdued? Of a divine necessity, life overswept death just as good conquered evil; for both were one conception. ‘ The soul of the righteous desires immortality and the strength that overwhelms the wicked,” # or “attains to immortality, but that of the wicked has everlasting punishment.”* According to his choice in this life, the other holds him to the master to whom he belongs; he goes to the “house of hymns” (Garé-demdna) or the “house of destruction” (Drijé-demdua), across the “ bridge (Chinvat) of the judge” or “ gatherer,” where the questioning of his conscience concerning his life determines whether there be width enough for him to pass, and the angels or the demons take their own. The wicked spirits tremble when they breathe the perfume of the spirit of the pure. ‘“ Vohu-mané rises from his golden throne in paradise, and asks, How, O pure One, hast thou come hither, from the mortal to the immortal life?” “Joyously go the pure souls to the golden throne of Ahura and his immortal ones.”® “For he who knows purity, knows Ahura; to such he is father, brother, friend.”7 “Teach me to know thy laws, O Ahura, that I may walk by the help of thy pure spirit, beholding and communing with thee.”§ Through one’s own soul he is justified or condemned. A fragment from one of the latest writings of the faith (Minékhired), but fully in the spirit of the earlier ones, describes the soul of the pure after death as met on its way by a sweet wind from the mid-day, in<sup id="fnref:p112-1"><a class="footnote-ref" href="#fn:p112-1">42</a></sup><sup id="fnref:p112-2"><a class="footnote-ref" href="#fn:p112-2">43</a></sup><sup id="fnref:p112-3"><a class="footnote-ref" href="#fn:p112-3">44</a></sup><sup id="fnref:p112-4"><a class="footnote-ref" href="#fn:p112-4">45</a></sup> which comes the law of his own character, as a beautiful and stately maiden, who declares to him his own good words, thoughts, and deeds, and their heavenly rewards, and leads him to the divine ford, bestowed at Ahura's own command; and the soul of the wicked, met in like manner by his own law, as an evil odor, which brings him to the great darkness without beginning, and the poison from Ahriman’s hands! How Christian dogma is here anticipated!</p>
+<p>It is noticeable also that the parallel with Christian Dualism is carried out in the creation of an evil humanity by Ahriman, in opposition to the good;* only the curse is not a doom of depravity on the whole race, but the creation of wicked portions outside of the law. The war of elements in the old storm-cloud must transfuse the life of mankind and of the race. This appears in cpos and history as the strife of Iran with Turan. Such the unceasing warfare for possession of the soul of man. Immortality, in the Avesta, is not involved in transmigration like that of Brahmanism, nor in xtrudéna, the Buddhist’s refuge from transmigration; it docs not tend to absorption in Ahura; it does not mingle man with the brute, nor merge him with the god. It is distinctly and completely personal; the beginning of that relation to the future which has given Christianity its hold upon the Aryan world. All the tragedy, all the poetry, which has gathered around the conception of the individual as a boundless possibility of good or evil, not in this life only, but for everlasting existence, has its germ in the religion of Iran. The Jews did not come out of their gloomy and shadowy<sup id="fnref:p113-1"><a class="footnote-ref" href="#fn:p113-1">46</a></sup><sup id="fnref:p113-2"><a class="footnote-ref" href="#fn:p113-2">47</a></sup><sup id="fnref:p113-3"><a class="footnote-ref" href="#fn:p113-3">48</a></sup> Sheél till Persia had taught them in the exile this idea of the permanence of individual being; nor did Christianity add anything to the positiveness of this older faith in a future existence. Man's infinite worth divides the universe and draws all living powers to the one or the other side. On him, their central sum and purpose, the poles of creation turn, And it is no mere strife of flesh and blood, but one of spirit against spirit waged in the world of moral volition. Here is a race that converts its sensualities into ideas that it may master them in their essence. It is will and it is purpose that infects or purifies the clements; and nothing shall move man’s desire or dread in them but their reflex of his own spiritual attractions to the light or to the dark. He surrounded himself with legions of intensely active wills, rank over rank, sphere beyond sphere, penetrating and animating Nature, giving significance to its forces and forms; not moving in the play of harmony before the outward eye, like the gods of the asthctic Greck; not in mystical illusion, like the passive Hindu’'s, — but arrayed against each other, like the warring hosts of Milton’s Christian epic (which is but a modern Avesta), the rent republic of the spiritual universe in arms. The Platonic 7d dacpdviov, the immeasurable ideal space through which the perfection of deity gradually descended into union with the human, was here brimming and seething with the deadly conflict of opposing wills. The Iranian Satan was no poor monster with nostrils fire-breathing, with horns and hoofs of beast; no Lucifer fallen from heaven to play the rebel against God, on a throne of desperation and under omnipotent thunderbolts of doom,—but an invisible Presence, armed with personal power equal to his hate of good, infecting alike the outward and the inward worlds. The righteous purpose only could resist and overcome him; and its weapons were threefold.</p>
+<p>1, The spirit of Ahura; —</p>
+<p>“© Father over the herds and over the just through his love of justice, over the pure creation through its purity: ‘hou manifest giver of good, whose greatness, goodness, and beauty we desire (to auyment?)! May he protect us, direct us, by [our] purity, activity, liberality, and tenderness, with the fire of Ahura.” * “ Inquire of me, with a right spirit, — of me, the Creator, who is ready to answer ; so shall it be well with thee, and thou shalt attain to purity if thou seckest me”? 2. The word or law of Ahura (A/athra-gpefita): meaning, first, the revelation through Zoroaster, probably the five Githds; then the three sacred formulas, especially Ahuna-vairya embodying the praise of obedience and purity, and succor to the poor, as the kingdom of God,' which “ was before the heavens or the earth, the righteous or the unrightcous powers,” — and of which the recitation should, like the Hindu Gayatri, bring salvation; but the taking away of any part of it, in utterance, banishment as far from heaven as the world is wide:® and as the priestly ritualism increased, the efficacy of words to save became extended to a host of formulas for invocation and service, until the Persian Bible, in common with all Bibles, became a missal of superstition; and last, came the sacred authority of spoken truth to punish and destroy lies. A word is the first of sanctions which are called mithras ; and of a word in this sense Mithra is the guardian and avenger. “ Break not a promise (mtthva), neither with a just man, nor an unbeliever,” — for it is for the good and the bad alike. He who lies to Mithra destroys the whole land;<sup id="fnref:p115-1"><a class="footnote-ref" href="#fn:p115-1">49</a></sup><sup id="fnref:p115-2"><a class="footnote-ref" href="#fn:p115-2">50</a></sup><sup id="fnref:p115-3"><a class="footnote-ref" href="#fn:p115-3">51</a></sup> slays as many as a hundred evil doers.) “For Mithra cannot be deceived. Those who deal not false with him, he brings out of all their trouble; from the arms of liars he takes away might, from their feet strength, from their eyes sight, from their ears hearing. Mithra, who watches with ten thousand eyes, all-knowing, may not be deceived.’? Haug has well said that “the angel Rashnu-rasishia, the rightest righteousness,” whom the Yasht in his praise describes as present in all beings, places, and forms, represents the eternal laws of Nature and morality, like the Themis of the Greeks.® 3. Work: the sacred efficacy of labor; the praying, with the hands fulfilling the prayer, —as real three thousand years ago as to us to-day. The sweat of the brow was no curse to these builders of their heaven out of the conditions of the earth; no bitter fruit of a Fall, as with the Hebrew. Praise and prayer went with it, — service of God, redemption of man. Yima widened out the world, filled his paradise with cattle, beasts of burden, busy, happy men; and the Earth answered his prayer and the stroke of his spear, or plough, with her increase; and at command of Ahura, he drove his herds to milder climes, and bore the seeds of plants, and with work of hands and heel made a golden land, where harvests did not fail, where was no wrangling, no beggary, nor falsehood, poverty, nor sickness, nor ravenous creature of Ahriman, — all before his bitter fall So Egypt ascribed the plough to Osiris, the Greeks to Ceres, the Chinese to mythic kings; the Vedic Hindus to the Agvins, “sons of the sky;” the Scythians thought it fell from heaven.’ It was said that Hesiod, in his sentence, “the idle are enemies of the gods,” set a new law in place of the law of Oriental society. But Iran disproves the assertion. To<sup id="fnref:p116-1"><a class="footnote-ref" href="#fn:p116-1">52</a></sup><sup id="fnref:p116-2"><a class="footnote-ref" href="#fn:p116-2">53</a></sup> the Mazdean belongs the honor of having clearly and practically conceived, through the moral and religious earnestness of his grasp on the stern conditions of life, that divine work depends on human,!—not only on man’s hand-work, but the praise and prayer which, while fulfilling the law, assures its growth. “Grow,O Haoma, through my word,”</p>
+<p>The whole of this spiritual armor against evil is summed up in one sentence, the ever-recurring formula, — “ Rightness of thought, word, and deed;” often called “ purity,”® and constantly associated with forms and rites of purification, which are minutely detailed for priest and people in the Vendidad chapters, but by the very terms of the formula clearly centring in inward aspiration and moral endeavor. Neither thought, word, nor deed, alone suffices; but their integrity in the will, “Turn not away from the well-considered thought, the well-spoken word, the well-done action.”* “Call him the true fire-priest, who the whole night seeks guidance from a righteous understanding, fit for the bridge of judgment, and obtaining the life, righteousness, and perfection of paradise [the best life].” “Inquire, O Just One, of me, who am the Creator most bounteous and wise, and readiest to answer,—inquire, and it shall be well with thee."® For indeed “ purity” is no less than Ahuramazda himself, who is always called the “ Pure One,” and can be found only by the will that is at one with his. A perpetual warfare to redeem to its original goodness as his creation what his moral and physical opposite had poisoned, involved prescribed methods of procedure, based at first, there can be no doubt, on<sup id="fnref:p117-1"><a class="footnote-ref" href="#fn:p117-1">54</a></sup><sup id="fnref:p117-2"><a class="footnote-ref" href="#fn:p117-2">55</a></sup><sup id="fnref:p117-3"><a class="footnote-ref" href="#fn:p117-3">56</a></sup> obvious relations to the object in view; and even as they went on multiplying by mere prescription, they still represented at least the spirit and purpose of the Being through them adored and served. They were very much concerned in protecting against the contact of dead bodies. As the fire of life was the very body of virtue, so death was abhorred and accursed as the symbol of evil. Diseases, and all apparently abnormal physical conditions, or those which were accompanied with startling or mysterious phenomena, were also sources of impurity, It would be unprofitable to trace the various kinds or grounds of purification, which were multiplied by the immediate relation of religion to the bodily condition of the physical world. But all purification has value only as it helps to purity in thought, word, and deed. The very formula betrays the essence of virtue to have been truth, earnestness, the hate of lies, the love of the real. And this, which marks the whole history of Iranian belief, from the oldest Gathds to the latest Achemenian inscription, is the natural expression of that peculiar sense of dignity and worth in the person which enters the historic field with Iranian Wr//. The Avesta has no theory of the origin of evil other than as a fact involved in that freedom of choice which belongs to personality. Ahriman chooses falsehood before truth. It is only in the latest Pars? books that he is represented as the result of doubts in the Supreme Mind,—a notion which shows the persistence of the same theory. Yima’s fall from paradise is due to his fall from truth, under temptation of Ahriman. Mashya and Mashy4na, the first man and woman,—according to the same later mythology, mixed with Chaldean and Semitic traditions, —at first seeing the truth, and aspiring to do like the Yazatas, soon freely yield to the temptation of the Parsi Satan to believe the lie that he was the creator. They fall into delusions about eating and drinking, which deprave their bodies; are driven to searching out inventions for their support; lose their love, and dwell apart, and then sacrifice to Daevas.1 Seven couples proceeding from them give birth to different nations, while this Parst Adam and Eve become “like unto demons, and their souls will be in hell” till the resurrection? ‘Their descendants go back, reversing their track, to the pure life which needs no food; and when Sosyosh, the redeemer, comes, all is restored by the ordeal of fire. This very artificial story is made up of foreign elements, and has obviously no philosophical value. It is significant only as showing the persistence of the old Iranian instinct to trace all human experience to the free personality of man. Here, then, is the carlicst affirmation of human liberty as the substance of a religion, — the first genuine escape of man from the dominion of Fate, and introduction to the law, life, and progress of individual and personal energy. In this way the Iranian solved the problem of evil, stern and inevitable then as now; pointing out and entering the path of solution which all religions that succeeded him have followed. He did not ignore evil; tried neither to think it away by abstraction, nor to hide it under a heap of interests and pursuits. He bravely met it in his own will and in the world; pursued it through soul and sense, to the very bounds of his thought, battling it down with Ahuramazda's purity of thought and life, and Yima’s dagger of work.</p>
+<p>Is it correct to define the Avesta-religion as Dualism? That is, does it consciously affirm two equal forces, coeval in being, and eternally at war? The language certainly implies this, since the Good and the Evil principles are even called “'primeval twins”* in the oldest GéAthds,<sup id="fnref:p119-1"><a class="footnote-ref" href="#fn:p119-1">57</a></sup><sup id="fnref:p119-2"><a class="footnote-ref" href="#fn:p119-2">58</a></sup> ascribed to Zoroaster himself. Nothing could be more strongly stated than the intrinsic antagonism of these powers! It is difficult to understand how Haug can reconcile with the whole tenor of these writings his theory that the older portions at least are purely monotheistic, in the sense that the two “ minds,” good and evil, are both included in the conception of Ahuramazda; and still further, that the one represents the real, and the other the unreal,?— mere “ destruction or lie” (Druj),—these two being “united in the one God” as his “two spirits.”* The passages which Haug translates in accordance with this theory are differently rendered by Harlez, Spiegel, and Bleeck, who also agree with each other. Zoroaster's theology, in Haug’s view, recognizes one Creator of light and darkness, good and evil, like the Hebrew Jahveh;5 and is to be distinguished from his philosophy of evil, which was dualistic, The distinction is a rational one, though in the absence of certainty whether the specific Gathds on which it is based are rightly ascribed to Zoroaster, and in view of the disagreement of translators, it is doubtful if we are yet justified in making it. As to Jehovah, there is a distinction to be made. Hebrew and Iranian conceptions differ in respect of the focal distance of deity, as seen by man, — a distance so great in the one case (Hebrew), that the act of creating evil could not be supposed to involve anything analogous to human responsibility, especially responsibility to human reason or conscience, on a positively unlimited will, which might at its pleasure have transformed evil into good, or right into wrong; a distance in the other case (Iranian) so imperceptible, that to ascribe evil to God would be, first, to make Him directly responsible for that which it was His<sup id="fnref:p120-1"><a class="footnote-ref" href="#fn:p120-1">59</a></sup><sup id="fnref:p120-2"><a class="footnote-ref" href="#fn:p120-2">60</a></sup><sup id="fnref:p120-3"><a class="footnote-ref" href="#fn:p120-3">61</a></sup> very life to break down and destroy, as His essential opposite and innate foc; and next, to contradict that present character by which alone He was known to man. [or the Hebrew, good and evil, moral and physical, could more readily be ascribed to one creative source, because creation was, if not exactly production out of nothing, yet approaching to it, since the thing created was somchow external to the Creator; but for the Iranian, to whom creation was simply a spiritual self-affirmation, distinctly significant of its maker,’ good and evil were expressions of positively antagonistic wills, and could hardly as such be thrown back upon one and the same person. The attempt to do so was made in later, probably Sassanian, times (fifth century of Christianity), under Semitic influence, doubtless Babylonian,* and is still adhered to by the Parsts. Schemes prevailed deriving the world from ‘Time, Fate, Light, Space. Both Ormuzd and Ahriman were made to spring from Zrvan-akarana, ‘ Boundless Time,” —a substance sufficiently vague to be but semi-personal, if not impersonal, — in hopes to reconcile the older Dualism with a distincter demand for unity in the religious conception. A partial basis for this idea was, according to Haug, in the mistranslation of a passage in which it is said that the weapons to smite Ahriman were “made zz boundless time.”* But the history of the doctrine points to a deeper meaning. And although Haug considers Dualism to have been merely the philosophy, and monotheism the theology, of the older Avesta, he cannot but think that a philosophy which reconciles itself with monotheism by making a good<sup id="fnref:p121-1"><a class="footnote-ref" href="#fn:p121-1">62</a></sup><sup id="fnref:p121-2"><a class="footnote-ref" href="#fn:p121-2">63</a></sup> spirit create a bad one, in such way that the latter becomes a “twin spirit” with itself, is a speculation on the question of origin, which we should hardly expect to find in the early stages of a religion, or even in a monotheistic reformer at such a stage. It is only an advanced and refined monotheism that would abstract the positive quality of evil, especially moral evil, so completely as to subsume it under the plans and methods of a perfect being, — for example, upon ontological grounds, such as the necessity of imperfection in all finite processes. Hebrew monotheism was by no means consistent. Yet the Hebrews never ascribed human passions and vices to Jahveh, except so far as they could justify these to themselves by their nature or effects.! For myself, I do not think Zoroastrianism shows any signs whatever of a philosophy of evil, any more than Judaism. It is a moral and spiritual protest against evil; and it uses the phraseology of a twofold creation simply to concentrate and antagonize the two sides of actual experience, behind which it goes not. I agree with Haug so far as this, that I do not find pure Dualism in the religion of the Avesta; but still less do I find one good God dividing himself through creation into twin antagonistic principles. The Avesta affirms Ahura as superior, and Ahriman as inferior. ©</p>
+<p>1. There can be little doubt that Ahura is the Iranian representative, even genealogically, of the old Aryan Varuna? supreme Lord (Asura), and omniscient (vigvavedas) ordainer. of the laws of the universe and of the moral order, whose eyes behold every deed of man, and whose bonds (or nooses) are the inevitable penalties of<sup id="fnref:p122-1"><a class="footnote-ref" href="#fn:p122-1">64</a></sup><sup id="fnref:p122-2"><a class="footnote-ref" href="#fn:p122-2">65</a></sup> his sin! The same qualities and symbols belong to both; they are both associated with Mithra (the sun) ; both are gods of fire, parents of the Atiarvan, or personified sacrificial flame; both “ masters of all the gods.” Each is chief of a band of seven immortal powers, — the one Adityas, the other Amesha-cpefitas. Varuna was the far depth of space, the rounding heaven, the limits of thought and power; and thus, and thus only, naturally associated with the mystery of night, as well as with the orderly movement of the heavenly bodies, which night in fact revealed. Now it was easy for the Iranians to make this grandest of the old Asuras their supreme Ahura; but it was scarecly possible that they should have made him the source of Ahriman, since it was precisely this absoluteness of his moral being that determined them to choose him from among all the old deities as their supreme God. He is the unity of truth and light; he is light because truth. And this is precisely the significance of Ahura. The very essence of Ahriman, on the contrary, is the unity of falsehood and darkness; he is the one because the other. It is true that Varuna was also associated with the darkness of night; true also that there were aspects in his laws of penalty which fear might have turned into signs of hate: the “nooses of Varuna” were doubtless the terror of the wicked. His anger is indeed often spoken of? “As the night sun,” says a commentator, “he is even regarded as the god of evil.”® But evil from Varuna could only have been the penal sufferings of the sinncr,—the sign, not of moral evil in the god himself, but of righteousness. He is even called merciful to the sinner, and supplicated as providential care. There is nothing to hint of Ahrimanic quality in Varuna’s bonds of moral order, more than in his grand paths in the nightly sky.<sup id="fnref:p123-1"><a class="footnote-ref" href="#fn:p123-1">66</a></sup><sup id="fnref:p123-2"><a class="footnote-ref" href="#fn:p123-2">67</a></sup><sup id="fnref:p123-3"><a class="footnote-ref" href="#fn:p123-3">68</a></sup> 2. I observe that evil is everywhere conceived as inferior and secondary; and so far from being commanded to worship it as he does good, the believer is to hate, spurn, and destroy it. If it were a part of Ahura’s own being, that could not be. There is no such mysticism in Zoroaster as to inculcate the service of one spirit of God by destroying another spirit of God. Religion is ever the service of the ideal. But it is idle to imagine that which a man hates and fights through what he holds higher and nobler than it, to be his ideal,—in other words, to be his God. He may worship many gods, and some in fear of their power, as the Vedic Aryans did; but when he has gathered up the forces of the universe into two principles, —the one in accordance with his sense of duty and right, and his idea of constructive good; and the other utterly and absolutely in opposition thereto,—and believes himself called to the extirpation of the one and the exaltation and triumph of the other, it is not easy to see how he can be said to believe the two to be equal principles, or to worship the one as well as the other, or the one as a modification or expression of the other. That only which he holds highest and best, to which he gives his service, is his God. Now the Avesta is wholly in accordance with this rule. Ahura is the first to create. Ahriman creates, not independently, but only in opposition to Ahura; or, if Haug’s translation be correct, creates ‘“‘non-reality” only.1 Ahura makes good things, with calm, full consciousness of their inherent goodness and of their good issue. Ahriman makes evil things, under a delusion about their value, and learns their evil destiny only when it comes upon them. He is powerless when strongly opposed. His essential weakness, disappointment, and despair get the better of him on all momentous occasions, — as, for instance, the birth of Zoroaster,? when he flies with all his hosts to bury</p>
+<p>2 Yagna, xxx. 3, 4 2 Vendidad, xix. 147. himself in hell. He cannot prevent the good genii from striking him and driving away his powers Even in the later writings, —in which the two powers are so equalized that the one is throned in eternal light, the other in primeval darkness, — Ahura, by superior knowledge, cheats Ahriman into a truce for nine thousand years before their war should begin, thereby securing to himself the victory, anticipating him by creating the world of matter and man between their two realms, as a bulwark, and then, repeating the formula, A/una-vairya, so terrifics him at the discovery of what he has conceded that he hides himself for three thousand years. Down to the tenth century, and the heresy of Anselm of Canterbury, the Christian doctrine of the Atonement affirmed a similar stretch of cunning practised by Christ upon the Devil to deprive him of his legitimate rights to the soul of man, LEverything in the Avesta points to nonentity as the end to which Zoroastrianism would pursue its evil principle.® Some later Persian sects conceive of its relation to the good simply as that of the shadow to the light* Cudworth® quotes Plutarch and Theopompus to prove that Ahriman was inferior and transient; and affirms that the “ Dithcists ” (Magi) started with “a firm persuasion of the essential goodness of the Deity,” but to explain the evil in the world had “to suppose another animalish principle,® self-existent, or an evil god.” Ahura loves the good, and so creates it. But Ahriman exists only by negation, and only creates evil because he hates the good, and wishes<sup id="fnref:p125-1"><a class="footnote-ref" href="#fn:p125-1">69</a></sup><sup id="fnref:p125-2"><a class="footnote-ref" href="#fn:p125-2">70</a></sup><sup id="fnref:p125-3"><a class="footnote-ref" href="#fn:p125-3">71</a></sup><sup id="fnref:p125-4"><a class="footnote-ref" href="#fn:p125-4">72</a></sup><sup id="fnref:p125-5"><a class="footnote-ref" href="#fn:p125-5">73</a></sup><sup id="fnref:p125-6"><a class="footnote-ref" href="#fn:p125-6">74</a></sup> to kill it; and this, says the Bundchesh, is his eternal darkness. He is the god of negation. This anticipation of the highest sense of civilization, which sees in moral evil, as Goethe presents it in Mephistopheles, “the spirit that denies,” and in physical evil the dark force that waits to be mastered by the light, shows how profoundly rooted in human intuition is the reality of moral order, and the unity of the moral and physical universe. Evil, then, is here not God; it is the Adversary. It is not original, but secondary. It follows up good with its opposite, and that in the minutest details, but in a merely mechanical and imitative way; not as representing the essential possibility of misuse and disproportion in every power of good, but putting out something else as its external antagonist over against it. Its logic is futile and helpless, so far as it has any, and amounts to mere contradiction, which is not only not discussion, but the most contemptible form of resistance; and though succeeding so far as to seduce men to their destruction, is doomed to essential failure, having no root in the original purpose of things. Though without known beginning, it must have an end. The Avesta has, I repeat, no philosophy of evil. Ahriman is regarded as a mere purpose of destruction, without even so much as the ulterior end of pleasure in destroying others; at least we find no emphasis laid on such motive, so little reflective reason is there in this religion of pure personal will. How evil originated, how it is related to the universal good, how it could have power to resist this, do not enter into the question. The moral conflict has become all-absorbing, and speculative problems are barred out, or postponed for the tremendous realities of the conscience; everything centres in the divided will, and all that can be done is to expand the experience to cosmical proportions, as a conflict of opposing wills.</p>
+<p>2 Chap. i, And these forces are dealt with simply as actual beings, not as data for theogony or philosophy. But it is no more possible that the two should have been regarded as equal gods, than that the evil mind in the worshipper should have seemed to him to have equal rights with the good. ‘There was but one Supreme God; and the simple point for us to consider as between them, is, which did this religion honor and trust most, which docs the lawbook pronounce fittest to be trusted, mightiest for good, worthiest to be loved and pursued? The answer is: it nowhere concedes to Ahriman one attribute of deity, and nowhere refuses one to Ahura. Take for instance creative<sup id="fnref:p127-1"><a class="footnote-ref" href="#fn:p127-1">75</a></sup><sup id="fnref:p127-2"><a class="footnote-ref" href="#fn:p127-2">76</a></sup><sup id="fnref:p127-3"><a class="footnote-ref" href="#fn:p127-3">77</a></sup><sup id="fnref:p127-4"><a class="footnote-ref" href="#fn:p127-4">78</a></sup><sup id="fnref:p127-5"><a class="footnote-ref" href="#fn:p127-5">79</a></sup> “ Ahura: for whose kingdom, power, and mighty works, we praise him above all beings worthy to be adored, who dwell with our herds to protect them. The Fravashis of the pure, we praise; the best purity, fairest, immortal, glorious, containing all that is good ; the good spirit, the good kingdom, the good law, and the pure wisdom. “The clouds and mountains ;* all which the eye beholds through the good mind ; sun, stars, and morn which ushers in the day, —all move to thy praise, O righteous Ahura! ~And I with my mouth will sing thy praise, in truth, as long as I have breath. Let the creator aid with good mind all that increaseth right conduct, by his will.’?# Zarathustra asked Ahuramazda: “ Most munificent spirit, which was the word that thou spakest to me, which was before the heavens, before the water or earth, or animals, or trees, or fire, or before the righteous, before the demons and savage men (Daevas and impious men‘), before the whole material world?” ® Then for absolute and pure trust, take the first of the Gathds: for*the all-embracing names of Ahuramazda, the Ormazd-Yasht. Ahriman has no honor but the fear and hate his purpose inspires. And though the carlier books have left the issue of this great war to be inferred from this spirit of zeal and victory which animates them, yet the later writings have worked out the triumph of the good principle in a very positive eschatology. The Gathas hint this; they give Ahuramazda the place of law-giver and final judge over all men. ‘ Creator of blessing for the evil as well as the good, they only who, taught by his spirit, increase the purity of men, will come to thy kingdom,” ® or “shall be taught thy law.”7 “ Rewarding words and deeds, thou appointest evil to the wicked and blessing to the good, through thy holiness, at the last end of the<sup id="fnref:p128-1"><a class="footnote-ref" href="#fn:p128-1">80</a></sup><sup id="fnref:p128-2"><a class="footnote-ref" href="#fn:p128-2">81</a></sup><sup id="fnref:p128-3"><a class="footnote-ref" href="#fn:p128-3">82</a></sup> make life everlasting, incorruptible, full of vigor, when the dead shall rise again, and imperishable righteousness fill the world; when the evil one (or ones) will disappear, and his whole seed perish.”! Similar testimony to this victory of Ahura, the destruction of Ahriman, and the resurrection of the dead to immortality, is given by Plutarch* and by Theopompus? (fourth century B.c.). To this end of the struggle of three thousand years many prophets bring their aid, from Zoroaster to Sosyosh, all of whom have clear foreknowledge of the predestined triumph of good. According to the Bundehesh, latest of all, fifteen of these male saints and heroes, and as many female, will return at this glorious day and share its wondrous regenerative work, The purification by fire shall burn away all the dross of evil, even in Ahriman and the Serpent; hell shall fall to dust and disappear, and its place be filled with purity and bliss. The symbolic Bull and the mystic Haoma of the old faith will also reappear as the consummation of all sacrifice, bringing immortal life and becoming immortal food for all, and Ahura dispense to men imperishable garments and eternal bliss.4 In all this the doctrine of bodily resurrection is of course implied, and it seems quite superfluous to inquire after evidences of its antiquity. The personality consisted of soul and body, and their union was implied in all personal existence. So Jewish Rabbis taught: it is impossible for the dead to “rise” out of graves except in: bodies. In the oldest Gathas the resurrection idea does not seem to have been worked out, and the simple, immediate spiritual judgment of the Chinvat bridge precludes the sleep in dust which that idea involves after death. The Zamyd4d-Yasht © ZamyiddeYiasht, 21, 12. * Isis and Osiris,<sup id="fnref:p129-1"><a class="footnote-ref" href="#fn:p129-1">83</a></sup><sup id="fnref:p129-2"><a class="footnote-ref" href="#fn:p129-2">84</a></sup> perhaps intimates a visible immortality on this earth. I cannot but believe that the primitive Zoroastrian, like the Vedic, faith gave the Spirits of good men a body of fire, while the wicked were invested with symbolical bodies of darkness and decay. But so closely was soul related to sense, and sense to life, in Iranian conceptions, that these vague notions gradually gave way to that of a purely physical resurrection; and this involved a delay of judgment till the end of the world, when the dispersed atoms could at once be miraculously restored to every personal form.1_ The Bundehesh enters into an argument, which is substantially the model of the Christian, to show that even this was possible to the Omnipotence of Ahuramazda," and declares that each is to rise so unmistakable that men will recognize each other’s bodies and souls, and ask with earnest anxiety concerning their conduct since they met in life; the very period of life in which each died shall appear in him; the child’s dust rise as youth, the man’s as a man; and in the heavenly state, where no more children shall be born, each family shall keep its earthly form intact. It is difficult to believe that this final resurrection doctrine had much practical influence, even if it existed, during the period of the Avestan compositions, when there seems to have been a constant sense of the immediate presence, at least, of the Fravashis, or spirits of the pure, as of those who had already passed the Chinvat bridge into their reward. In Christianity the same vague inconsistency of sentiment prevails concerning the state of souls after death; on the one hand, they are thought of as conscious, if not present, and as already passed to eternal judgment; and on the other, as awaiting the last trump to rise from the dead at the end of the world. The con- 2 Rabbins also same. * Bundeheth, xxx. 1. Justi.<sup id="fnref:p130-1"><a class="footnote-ref" href="#fn:p130-1">85</a></sup> fusion of blind instincts concerning a state as yet unknown of course explains this inconsistency in both religions; but in both the determination of every man’s future throughout all time is held to belong to the just and righteous God, and resurrection and judgment alike to prove His triumph over the powers of evil. A conflict like this could end only in the utter destruction, or the perfect conversion, of the powers of evil. Both these issues are asserted in the Zoroastrian writings, the latter only in the latest. The earlier are too much absorbed in the internecine battle itself to dogmatize as to the way in which the triumph should be used, or to speculate as to the conditions absolutely requisite to the permanent suppression of evil-will. Heaven for the good, hell for the wicked; the corporeal world of Nature and man between these two, and the battle raging for the mastery of every soul, —this was all. Both these spheres are said to be without beginning, and immortality is affirmed of heaven; while hell is nowhere said to be without end? Had evil been regarded as a principle only, or as simply a fact, there would have been room for a philosophy of its origin, function, and end;? but as it was gathered up into a personal will, actuated by personal hate, and antagonized by equal<sup id="fnref:p131-1"><a class="footnote-ref" href="#fn:p131-1">86</a></sup><sup id="fnref:p131-2"><a class="footnote-ref" href="#fn:p131-2">87</a></sup> hate on the part of another will, the question was simply one of victory, and the interest purely personal and instant. And so it continued after the religion became accepted and instituted, and leisure was afforded for conceiving it as a whole, with all the final consequences it involved.? The Avesta asks not, What is the meaning of evil; what ends, spiritual and progressive, it is bound to serve; what its future in human and finite conditions; what its justification as an element of growth? No such questions can enter this purely personal system; but rather, What shall finally be done with these wicked wills, and with this primal wicked will when conquered, to insure their total suppression? Zoroastrianism, then, could not be satisfied with eternal punishments; it would purify the whole universe, — and such a hell would immortalize impurity. Zoroaster would utterly suppress evil,— and such a hell would be an endless demonstration that the evil-will stood fast, even in chains. It was too much in earnest not to wish the terrible strife to end. There were only two ways to end it: cither to annihilate the hostile will, or to convert it. The interpreters of the Bundehesh are divided on the question, whether Ahriman would be destroyed by the purifying fire of judgment, or brought to sing the praises of Ahura with all his hosts.* Both these solutions are maintained in the modern Parst church; and both seem to have been developed naturally enough out of the genius of the Zoroastrian faith. They certainly were not added to it through contact with the<sup id="fnref:p132-1"><a class="footnote-ref" href="#fn:p132-1">88</a></sup> religions of Media and Babylonia’ The old Accadian writings contain no working out of the problem of evil either by annihilation or conversion. The strife was against cosmical demons out of the abyss, who disturbed the order of the world, and brought disease, calamity, death, and unnatural or insane conduct upon men:* and these were to be repelled by conjuration and spell; but their relation to the moral being was external, and the need was, not of their extirpation, but their defeat. The ethical interest of the Iranian offset his horror of physical death by the heaven prepared beyond it for the good, but the Accadian sent both good and evil to a sheél of “darkness, where there is no food but dust; ” and though there were seven (astronomical) zones in this unblest land of shadows, these had no bearing on the final solution of the war of evil against good. To a faith so entirely absorbed in the present life as the Accadian, a resurrection of the dead to judgment, and a consequent purification of the spiritual universe, could have no meaning. The epic of Izdubar contains only one hint looking this way,— a fountain of life in the depths of the world of shades, described as affording power to Ishtar to return from these gloomy realms -to the light of day. Neither in a spiritual nor ethical point of view docs the Accadian religion, nor any of its combinations, compare with the Zoroastrian. Good and evil are not distinctly separated, and are often represented by the same deity The Assyrio-Babylonians merely inherited Accadian gods, and the Semitic element brought by Assyria added nothing to the development of these questions. Asshur and Bel and Nebo and Merodach exercised no such function in<sup id="fnref:p133-1"><a class="footnote-ref" href="#fn:p133-1">89</a></sup><sup id="fnref:p133-2"><a class="footnote-ref" href="#fn:p133-2">90</a></sup><sup id="fnref:p133-3"><a class="footnote-ref" href="#fn:p133-3">91</a></sup> regard to evil as Ahuramazda; represented no moral conflict, nor looked to any final dealing with the woes and sins of the world. Sensual excess, which Ahura put far from him, was in fact involved in the Semitic conception of deity itself; and Baal, Moloch, Jahveh, as gods of fire, were worshipped by rites, even of human sacrifice, which would have been incongruous with the spiritual meaning of that element in the Iranian faith, and made it unfit to serve as a purification of the world from sin. So that neither Accadian nor Semitic beliefs could have suggested a final disposal of evil through purifying fire, which should destroy the wicked seeds or convert their malignant will, On the other hand, this eschatology was a natural development of Zoroastrian beliefs, even as presented in the Gathas. And to their historical influence must be ascribed its prominence, not only in the Bundehesh of the Sassanian epoch, but in Hebrew literature subsequent to the exile; as in the Book of Daniel, the apocalyptic Enoch and Ezra, and in the carly Christian belief concerning the future life, the end of the world, and the last judgment.! Eternity of punishment belongs to a very different class of ideas, since it is as far as possible from recognizing the final purification of the universe from evil, or the final supremacy of good, although of course intended to do this in some degree. It is therefore thoroughly anti-Iranian, and its promulgation in Christianity and later Judaism must be ascribed to the peculiar intensity of those personal feelings in which the great moral reaction of Christianity originated, and especially to the Messianic apocalyptics of the two centuries preceding the birth of Jesus, — prominently, the Book of Daniel?<sup id="fnref:p134-1"><a class="footnote-ref" href="#fn:p134-1">92</a></sup><sup id="fnref:p134-2"><a class="footnote-ref" href="#fn:p134-2">93</a></sup> But the whole tenor of the Avesta implies, — and this is the grand thing about it, — the victory of good over evil, of right over wrong, the sovereignty of the law proclaimed in the conscience. As Ahuramazda was first, so He shall be last. Man, his creation, born radiant, with eyes looking upward, shall soar above his evil stars; and this, not by the destruction of his personal will, but by the natural and noble exercise of it. The Bundchesh says that “with consciousness and the F raves {ideal soul] Ahura brought love and wisdom unto men.” “ Which will ye choose, O ye souls of men, about to take earthly form, —to be made for warring against evil, that ye may afterwards become immortal, or to be protected against evil from the beginning?” ‘ And by their wisdom they choose to be made as creatures, to strive for immortal life.”? This worshipper of light could see all things resolving themselves into light at last. In the Gathds, his living trust in being on the side of Ahura, the just and pure one, is his all-sufficing confidence, while the fate of the evil is simply to be conquered at last. In the later Yagnas, Vendiddd, Yashts, and the Bundehesh, there gradually grew up a historic or rather prophetic construction of the process by which the end should be reached. The world-history is divided into four periods of three thousand years each,— during the first two of which Ahura creates freely his good world; during the third the strife begins and deepens; and during the fourth, opening with Zoroaster, three prophets appear at intervals of a thousand years, the last of whom, Sosyosh, brings the resurrection of bodies, judgment of souls, and destruction of evil,— according to the Bundehesh, by purixlvi. 12; xlix. ro; IT Maccabees, vii., xii. 44: of last judgment, Rabbins: of resurrection of body, Rabbins. Duschak: Die dibiisch-tolwend. Clawbenslehre, cte., pp. 181, 2. The extreme resemblance of Persian eschatology with that of Daniel is traced in Nicolas: Doctrimes Religienses des Fuifs, p. 303. Resurrection, with Danicl and Maccabees, is partial only, however. See also Duschak: Die diiisch-telnend. Glandenslehre, etc, p. 175.<sup id="fnref:p135-1"><a class="footnote-ref" href="#fn:p135-1">94</a></sup> fication of all good and evil, through fire, into capacity for blessedness. For this end the corporeal world is brought into being, that the good principle might, by mastering the intervening space between his own realm and the opposing one, absorb the latter, and make the universe one in himself? Lenormant? thinks it was “from rejecting the notion of original sin, and substituting the doctrine of emanation for that of creation, and fatalism for freedom, that most of the peoples of pagan [Aryan] antiquity were led to the melancholy theory of the Four Ages, as we find it in the sacred books of India and the poems of Hesiod ;” whereas the Bible, regarding man as free and not subject to fate, does not contain the idea of world-decadence. But there seems to be as much practical fatalism in the Hebrew conception of a tendency to sin in human nature— capable of causing man first to be expelled from Paradise, then to be almost extirpated by a deluge, and through all ages to be scourged by a divine wrath, from which even the chosen people are not free, and from which only a divine Messiah could deliver him — as in that pantheistic evolutionism of the Aryan, which if resulting in a more definite idea of a cycle of degeneracy, yet involved also the further consequence of a renewal of good beyond the destruction of an evil world. Surely, the God who creates man after His own pleasure is as truly a power of fate as the law that makes his history a decadence, and its end a dissolution of the evil it has caused, In fact the Hebrews, as well as the Hindus and Persians and Greeks, were led to the “ melancholy” theory of world-destruction, — certainly not less melancholy because it was to be the consequence<sup id="fnref:p136-1"><a class="footnote-ref" href="#fn:p136-1">95</a></sup><sup id="fnref:p136-2"><a class="footnote-ref" href="#fn:p136-2">96</a></sup> of original sin, than if it had been the sequel of gold, silver, brass, and iron periods. In fact, the Hebrews believed in such penal destruction, and transmitted the idea to Christianity, which made it a fundamental motive. As for freedom, no race ever abased itself before a personal God more than the older Hebrews; who believed that their jealous Jahveh punished curiosity by expulsion from Eden, and aspiration to social progress with confusion of tongues. They were more oppressed by that sense of separation from God which came from the emphasis laid on their freedom to sin, than the Aryan was by the sense of an emanation, even by fatality, which did not break the unity of Being. Semite, as well as Aryan, had his myth of a Golden Age and of man’s fall from it, thus confessing the power of historic decadence and that clement of fate which cannot be ignored. And of these the Aryan has been the prophet of progress: this was the meaning of destiny for him, and his doctrine of lost things; and his evolution is the philosophy of hope. The Persian was the very apostle of earnest ethical endeavor. He also had his myth of “ original sin,” of a Fall (of Yima, king of Paradise) through a lie; and Lenormant himself finds in the serpent created by Ahriman to poison his Eden and effect his ruin an echo of the same tradition on which the Bible story rests. This writer, even while making use of these resemblances to aggrandize Bible authority, is candid enough to confess that the Zoroastrian scriptures gave moral value to the older Chaldeo-Semitic conceptions of the Fall.</p>
+<p>Now, we have said that this religion does not deal in the metaphysics of evil; it dwells simply on the practical antagonism of right and wrong, and of the things which make for the one and for the other. It was not introversive enough to find the root of evil, as later systems have, in human nature, It was too much absorbed, as it seems<sup id="fnref:p137-1"><a class="footnote-ref" href="#fn:p137-1">97</a></sup> to me, in the hatred of it to ascribe it to the perfect God. It did not undertake to justify its existence under a wise Providence, as discipline, or culture. It docs not anywhere say positively, “This struggle shall develop moral strength and spiritual growth.” But did it not practically affirm this? Do men make it the life of their religion to war against wrong, without discovering that this resistance is after all to draw out and educate their wills by the pursuit of the ideal? There is no failure here to recognize the strength of the foe; the cup of evil is drunk to the dregs. The tragedy of sin and penalty, the martyrdom of heroism and love, the stern conditions of victory, the inexorable mathematics of moral and spiritual cost, are acknowledged in the whole structure of the religion, in every detail of the epos and dogma of this mighty strife for the possession of the soul of man. Never does the power of Ahriman fail to prove itself in the bodily life of the righteous. Never does the weakness of Ahriman fail to be made manifest in the moral gain and growth for the whole creation, that follow on his terrible but impotent revenge. The myth is at pains to foreshow this issue by infusing into his whole conduct of the strife an element of folly and fear. Through this earlier “holy war” there runs the Iranian instinct to overpoise the past with the future, experience with prophecy; to make failure and loss the stepping stones to progress. Darmesteter, who with marvellous ingenuity has traced the whole Avestan mythology as a process of evolution from the strife of the elements, has hinted this higher spiritual meaning in a striking summary, which deserves to be quoted: — “Thirty years Ahriman is powerless against the Bull;} three thousand years he trembles before Gayémard; ? thirty years he gnaws _ 3 The Boll is Ahura’s good creation, slain by Ahriman, from whose seed spring fertility and the human race. 2 The first man, slain by Abriman. the bit under the spur of Tahmurath ;! but at last all these perish. The stone and word of Zoroaster plunge him into hell; but Zoroaster himself must perish. According to the legend preserved by Clementine Homily, he is struck by the demon with lightning ; according to Firdisi, he is slain by the Turanians in the sack of Lalkh. According as the imagination conceives the thunder-storm in view of the light which preceded, or that which follows it, the god of light dies or is victorious. But the dead god is succeeded by another ; the slain is avenged by some relative, son, or brother in the myth. And the final victory is won by all the early heroes returning again; or by a descendant of Zoroaster, Caoshyaii¢.” * The impressive fact about this Iranian myth is that it affiliates each martyr of Ahura’s gospel both to his successor and to his predecessor; so that the sacred seed proves itself immortal, and death is constantly swallowed up in necessary victory. Gayémard comes from the seed of the Bull; from Gayémard comes the line of heroes who fight the dragon, or slay the demons, or hold the Devil himself in curb; from their line comes the prophet with his word of doom, before which Ahriman trembles; and when, spite of all the saints, heroes, and martyrs, the earth falls under the dominion of evil,S and the rotten body of humanity dissolves, it is but to reveal the reserved health and salvation in the omnipotent virtue of their return in one high host to judgment, not one gift or glory lost, the seed of Zoroaster at their head, and the souls of all just men, the better souls of all men, to evolve and people a purified world. The nature of this affiliation will appear from an outline of the myth in its relation to ideal progress. Yima, most blessed of men, ruler and maker of the earthly paradise, began to love lying speech, and fell.<sup id="fnref:p139-1"><a class="footnote-ref" href="#fn:p139-1">98</a></sup><sup id="fnref:p139-2"><a class="footnote-ref" href="#fn:p139-2">99</a></sup><sup id="fnref:p139-3"><a class="footnote-ref" href="#fn:p139-3">100</a></sup> Three times did his “ majesty,” or bliss, take the wings of a bird and fly away. Thrice was it seized and brought back. The first who brought back the bliss of Paradise was Mithra, the lord of wide pastures, all-hearing, all-beholding, truth-protecting Sun. (For he dispels the dark.) The second was Thraétona,’ born in farthest bounds of space,? whence come the rude blasts of the storm-cloud. He delivered from these, and from the sicknesses, pains, and wants that proceed from them. He wars with the great serpent of the cloud (Ashi-dahéka, the Vritra of the Vedas), and is called the victorious. The third was Kereg4gpa, who delivered from the wild beasts, the robber, and the armed wilderness-foe ; and he is called the Strong One. He is son of Thrita, whom the Vendidad calls the first of physicians, holder-back of sickness and death? But Yima's bliss was physical merely. These saviours saved only the man of the senses. Yima could not meditate on the law, nor bear it to men. His paradise was the reign of innocence and physical comfort: no cold nor heat, no disease nor death, till falschood entered; and with that the poison of Ahriman smote the natural order, which three physical forces did what they could to restore. But they were insufficient. So in fulness of time came Zoroaster, the greater deliverer through the law that commands purity of thought, word, and deed, —the law that forces evil powers back into invisible ways, and annihilates them in their spiritual being. The Haoma-Yasht ascribes all these saving forces to the devotion of men through sacrifice of the holy plant; the Crosh-Yasht, to Craosha, the incarnation of the law (his body the Mathra),5 who is associated with completing the forms of religious service, as well as with glorious works of protection and punishment, carry-<sup id="fnref:p140-1"><a class="footnote-ref" href="#fn:p140-1">101</a></sup><sup id="fnref:p140-2"><a class="footnote-ref" href="#fn:p140-2">102</a></sup> ing on the victorious strife of Zoroaster. No words can express the absolute trust of the worshipper in this all-mastering upholder and regencrator of the physical order, through the spirit of Ahura, arising from his dwelling on the holy mountain, that shines inwardly with its own light, and combining in himself the corporeal and spiritual worlds. And in the latter day, through fierce wars and portents, the spiritual, prophetic seed of Zoroaster bears other saviours (Caoshyantd, profitable ones);* and the shut doors of Yima’s paradise are rcopened, and men and beasts come forth to people the earth swept by the latter deluge of penal rain, till Caoshyaiig¢, “the Helper,” last and greatest, brings a new book of the law, and proclaims the long battle won, and the dead are raised to judgment, and all evil thought and deed are at an end. And all through the conflict, upheld by human prayer and praise, and upholding every good aim with inconceivable reserves of power and love, hover the innumerable Fravashis,? the ideal souls of all living beings, from Ahura to his humblest servant and his least work, — the onward pressure of the multitudinous universe itself, gathered up into one living aspiration to the Best. Notice here, first, the progress from material to spiritual deliverance, — destruction of outward monsters and physical woes; then deliverance from all rebellion and hatred against the good spirit, through the might of holy prophets and the supreme virtue of the holy law. Each step leads upward to the next, and the resources of the spirit are ever adequate to the need.* Notice next, that the earlier deliv-<sup id="fnref:p141-1"><a class="footnote-ref" href="#fn:p141-1">103</a></sup><sup id="fnref:p141-2"><a class="footnote-ref" href="#fn:p141-2">104</a></sup><sup id="fnref:p141-3"><a class="footnote-ref" href="#fn:p141-3">105</a></sup><sup id="fnref:p141-4"><a class="footnote-ref" href="#fn:p141-4">106</a></sup> erers, including Yima, belong also to the mythology of the Vedas; but whereas in the Vedas they are immortal gods, in the Avesta all, except Mithra, are mortal men. In other words, the war which Vedic mythology placed in the superhuman world is brought by the Iranian down to the solid ground of human life. It is man, however endowed and exalted in his powers, still man, that works out deliverance for himself. Thus the Yama of the Vedas is god of the future world. Yima of the Iranians is man blessed in the present world. The destroyers of monsters in the Vedas are solar powers personified as deities, and their work stops with releasing the refreshing showers from storm-clouds that hold them back among the mountains. Thraétona and Kereg4¢gpa in the Avesta, and Yima also, become saviours as men through the piety of their fathers ;1 and their work is ethical, restoring a world poisoned by human falsehood, and preparing the way for a spiritual law. The material and mythologic names, originally common to both races, have been wrought up into two differing forms of religious power; one of them putting man quite out of sight, the other exalting him by works worthy of a god. Religion has here become personal; its centre is the will; its energy, nerve-power; its work, practical deliverance from outward evils and inward sins by a strife that ends but in their destruction. Notice last, that through all the dualism in which evil gets such tremendous recognition, there runs the optimism of faith, that the world belongs to righteousness, and all things shall work to make good its claim. Or, to put it religiously, God will surely be ready with help at need, and appear, to save His world. Put these successive saviours of the Avestan faith beside that grand word of the Hindu Krishna (speaking for Vishnu, the all-preserving), “Whensoever virtue is enfeebled, or vice and injustice prevail, then do I become</p>
+<p>1 Yagna, ix. manifest, from age to age revealed to reassure the faltering steps of right;”2 or beside the Johannic doctrine of the “Word made flesh,” to fulfil what the prophets and Moses lacked. It is older than cither of these. Zoroastrianism illustrates the law, that religion ever seeks to make good superior to evil, and in some form or other, logical or otherwise, insists on its ultimate triumph. Religion is man’s endeavor to assure himself of this very thing; it is the promise. of his ideal to countervail the ills of life and the sense of sin, But religious assurance is in general more positive in its assertion of progress and ultimate redemption for society as a whole, through its appointed means, than in affirming the best issues for the individual. And just as Christianity contemplates vast numbers of the human race as destined to become devils in ctcrnal pain, so the Avesta makes the wicked turn into Dacvas, or spirits of evil;* and one gate of this terrible dualism leads to a populous hell. Even in such dismal failures to reconcile man with the conditions of life, we must acknowledge that religion aims at justice, that its retributions are imperfect efforts for righteous ethical sequence. On the Avestan ‘bridge of judgment, the balance hangs poised for all: the judges are Mithra, the truth; Rashnu, eternal righteousness; and Craosha, perfect obedience; and the questioning of the soul by itself is the last appeal. As in Christianity, the strict arithmetic of penalty is, clumsily enough, broken through by a gleam of at least more kindly spiritual economy, which applies supererogatory merits of saints to the cancelling of other men’s sins; so, if the theory of Spicgel is correct, the virtues of good Zoroastrians are believed to be laid up in a treasury of succor (A/igudua), to turn the scale, at the last judgment, in behalf of those whose own repentance has not quite outweighed their misdeeds.? If, 1 Shagavad-pita, iv. 6. ® Vendidid, vill. 100.<sup id="fnref:p143-1"><a class="footnote-ref" href="#fn:p143-1">107</a></sup> however, this Migvana, or middle world, is rather the intermediate space between heaven and hell, where those souls are held whose good and evil, are equal, it would be at all events an attempt to approximate exact justice, instead of admitting mercy. No more than any other religion of the past which bases the future destiny of the soul upon the analogy of personal relations in this world, as shown in private emotions, or in the courts of justice between man and man, does the religion of Zoroaster reach the assurance which reconciles our actual ignorance of the future with an ideal trust in the laws of our being, the unknown as well as the known. But the statement of its limits is also that of its characteristic power and function in human history. First of great religions, it revealed the power of the personal clement in the religious ideal; evolving out of man’s crude sense of the strife of material nature a conception of spiritual struggle and moral prophecy through the energy of individual will, and incarnating this conception in a personal Word, around whom the great conflict of good and evil gathered so supremely that all coming faiths were destined to draw from the fountains it opened in mankind. And not only did this affirmation of the dignity of the will assure the triumph of what the willer believed to be best, but saved him from the demoralizing effects of pure Dualism, which would have admitted no solution of the strife. A noble aspiration to unity shaped the whole system, proceeding from the necessity of the ideal will to secure an undivided ground of action, complete concentration of aim, free and simple self-development. Thus we find in the Avesta each class of objects traced to one beginning, —all waters to one source; all trees to one tree; all animals to the primal Bull; all men to one progenitor (Gayémard). Hence, castes are impossible: the king is parent of all men; the marriage rule is monogamy; the ethical law is responsibility to one personal principle of right..</p>
+<p>ZRVAN-AKARANA. ALL worship of personal Will involves Dualism, in some form, however incomplete. The power of choosing between opposites is indispensable to the freedom of will; and so long as pure will, as such, is held to be the supreme essence, the law which it is its only real freedom to obey is subordinated to its right of choice, —that is, to caprice; and the worship of will becomes the worship of miracle. This is the inevitable logic of all religions of this kind. But all religions have germs of growth out of this vicious circle. Even in Mazdcism, the typical religion of personal Will, there were intimations of this need of somewhat greater than such will; and these intimations associated themselves with its movement out of Dualism, prompting it to solve the antagonism of Ormuzd and Ahriman in a common source, This is the significance of the Zervanitic doctrine in later Mazdeism.2 It was one of a series of cosmogonic efforts, deriving the world from elements of universal order, such as Light, Space, Time, Fate: and a direct result of the most important of these conceptions, — namely, that of Fate.* Every thoughtful person must recognize universal law as master of all individual intentions or aims. The mind which has not learned that the world is governed by forces to which all wills of whatever power must conform, has had but slight experience of life. The noblest hope and desire are most closely confronted by insuperable limits. Before these primal conditions of existence, these inscrut-<sup id="fnref:p145-1"><a class="footnote-ref" href="#fn:p145-1">108</a></sup><sup id="fnref:p145-2"><a class="footnote-ref" href="#fn:p145-2">109</a></sup><sup id="fnref:p145-3"><a class="footnote-ref" href="#fn:p145-3">110</a></sup></p>
+<p><em>Scan pages 100–145 of the <a href="https://www.indianculture.gov.in/rare-books/title=Oriental_Religions_and_their_Relation_to_Univer.../nid=2641226">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p100-1">
+<p>Ibid., xxxi. 7; Hang. [Skt.] Ibid., xiii. 4; Haug. T Ibid., xlvi. 2; Spiegel. [Skt.] Ibid, xlvii, rand 2; Haug.&#160;<a class="footnote-backref" href="#fnref:p100-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-2">
+<p>Haug : Assays, etc. p. 304.&#160;<a class="footnote-backref" href="#fnref:p100-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>deceive ”°),</p>
+<p>Somchow by the very coming of good things come their negations, fired with living hate. “Ahriman bored&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-2">
+<p>Varna, xxx. [Skt.] Spiegel and Harlez Haug translates “one created reality ; the other, stou-reatity,” vy which term he cannot mean nothingness, but falsehood.&#160;<a class="footnote-backref" href="#fnref:p101-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-3">
+<p>Vague, xxx. 3 and 4&#160;<a class="footnote-backref" href="#fnref:p101-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-4">
+<p>Yarra, xliv.2 Haug, who does not think the two essentially opposed, translates “do not all these things follow us?’ Vagwa, xlv. a.&#160;<a class="footnote-backref" href="#fnref:p101-4" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-5">
+<p>Yaga, xxx. 9; Hang, Harlez, Spiegel. * Vacne, lit. 9.&#160;<a class="footnote-backref" href="#fnref:p101-5" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-6">
+<p>Pagna, xxx. 10; Spiegel. Haug says, “ All perfect things are gathered there.” T Vague, xxx. 11. 8 Yagna, xiii. 6; Hang. [Skt.] Harlez.&#160;<a class="footnote-backref" href="#fnref:p101-6" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-1">
+<p>Bundehesh. Justi, chap. iii.&#160;<a class="footnote-backref" href="#fnref:p102-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-2">
+<p>Yagna, xxxi. 9; Haug: “ to call upon him to till the soil.”&#160;<a class="footnote-backref" href="#fnref:p102-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-3">
+<p>Yana, xxxi. 10; Haug. * Yana, xxxi. 18.&#160;<a class="footnote-backref" href="#fnref:p102-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-4">
+<p>Yagna, xlv.; Harlez. [Skt.] Avesta, li. 28.&#160;<a class="footnote-backref" href="#fnref:p102-4" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-1">
+<p>Fagma, xxxiii. 3; Spiegel. 2 Yacna, xxxiii. 3; Haug. # Ibid., xxxiii, 4 :iSpiegel. « Ibid, xii.; Hang. Were they Turanian raiders?</p>
+<p>eS ee&#160;<a class="footnote-backref" href="#fnref:p103-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-1">
+<p>r200-4oo Bc. Haug: Zseays, etc., 26a-6s.&#160;<a class="footnote-backref" href="#fnref:p104-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-2">
+<p>Spiegel: Aran. Aiterth, ii. and Avesta, Bd iii,, Einleitung, describes them all.&#160;<a class="footnote-backref" href="#fnref:p104-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-1">
+<p>Darmesteter: Ormasd et Adriman, p. 43. 2 Hang, 306.&#160;<a class="footnote-backref" href="#fnref:p105-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-2">
+<p>Perfect king, Harlez. * Fravardin Yasht, 83, 84.&#160;<a class="footnote-backref" href="#fnref:p105-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-3">
+<p>Darmesteter : /raurvetdt et A meretit, [Skt.] Yagma, ix.&#160;<a class="footnote-backref" href="#fnref:p105-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-4">
+<p>See Boissicr: Religion Romaine, ii. 131. Fravardia Yasht.&#160;<a class="footnote-backref" href="#fnref:p105-4" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-5">
+<p>Sco Harlez: Avesta, i. 43.&#160;<a class="footnote-backref" href="#fnref:p105-5" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-1">
+<p>Praise to thee, O holy Bull, who givest increase; praise to’thee, gift of the Creator for the pure who are yet unborn! Rise, O Clouds,&#160;<a class="footnote-backref" href="#fnref:p106-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-2">
+<p>Mihr-Yaskt. 2 Vondidad, xm. 140-147.&#160;<a class="footnote-backref" href="#fnref:p106-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-3">
+<p>Vendidad, iii, 11-144 997-108} 79-95" the elemental strife, — as in the case of the beaver, by the&#160;<a class="footnote-backref" href="#fnref:p106-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-1">
+<p>The dews. &gt; Venedidad, xxi. [Skt.] The atmosphere (Darmesteter). * Minokhired, viii. 1; Bundehesh, v.&#160;<a class="footnote-backref" href="#fnref:p107-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-2">
+<p>Yara, xxix.; Hang. The Bumdeherk says it was comforted by being shown the Ferover of Zarathustra (chap. iv.).&#160;<a class="footnote-backref" href="#fnref:p107-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-3">
+<p>This is Roth’s view; the other is Haug’s. 1 Bundehesk, chap. x.&#160;<a class="footnote-backref" href="#fnref:p107-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-1">
+<p>Darmesteter: Ormazd et AAriman, 281, — again the old storm-myth.&#160;<a class="footnote-backref" href="#fnref:p108-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-2">
+<p>See Rig- Veda, iv. 19) 9&#160;<a class="footnote-backref" href="#fnref:p108-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-3">
+<p>Darmesteter; Ormazd ef Ahriman, 282-83. These explanations, however apparently fanciful, have undoubtedly very strong foundations in mythological evolution.&#160;<a class="footnote-backref" href="#fnref:p108-3" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-4">
+<p>Bundelesh, vii. &amp; Darmesteter: Ormasd ef Ahriman, 285.&#160;<a class="footnote-backref" href="#fnref:p108-4" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-5">
+<p>Darmesteter: Ormasd ef Ahriman, 286; Bundehesh, xiv. T Bundehesh, ix.&#160;<a class="footnote-backref" href="#fnref:p108-5" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-1">
+<p>The cock lifts up his voice with every splendid dawn, and cries:&#160;<a class="footnote-backref" href="#fnref:p109-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-2">
+<p>Arise, ye men! praise the Best! destroy the Daeva that would put back the world into sleep! Long sleeping becomes you not. Turn not away from the three best things, —right thoughts, right words, right works ; turn from the opposite of these!’ ‘Arise, tis day,’ says one to his bedfellow; ‘who rises first, comes first to paradise.... Bring fire, and be blest with herds and offspring.” *&#160;<a class="footnote-backref" href="#fnref:p109-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-3">
+<p>Bundehesh, xxvii. 2 Tid, xxi. * Ibid, xiii. « Ibid., xii.&#160;<a class="footnote-backref" href="#fnref:p109-3" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-4">
+<p>Vendidad, ii [Skt.] Vendidid, xi, 26-36. 1 Vendidad, xviii. 36-60,&#160;<a class="footnote-backref" href="#fnref:p109-4" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-1">
+<p>Vendidad, iti. 36, 37; 112-114. Harlez’s note on this seems unreasonable.&#160;<a class="footnote-backref" href="#fnref:p110-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-2">
+<p>Vendidad, xvii. 72.;&#160;<a class="footnote-backref" href="#fnref:p110-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-3">
+<p>The art of healing is made the subject of curious provisions. The surgeon shall make trial of his skill on the Daeva-worshipper first ; and if he fails three times on the trae worshipper, he shall not try again. His prices are fixed by law for men and beasts. Of the three kinds of physicians, users of knives, herbs, and holy spells, they who use the last, the sacred formulas, are the best. Wendidad, vii, 94-120.&#160;<a class="footnote-backref" href="#fnref:p110-3" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-4">
+<p>Vendiddd, xx. 11; xxii. [Skt.] Vagna, xvii. 53-55&#160;<a class="footnote-backref" href="#fnref:p110-4" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-1">
+<p>Yaga, lix. 2? Haug: Zssays, etc., 313. &gt; Vendiddd, vil.&#160;<a class="footnote-backref" href="#fnref:p111-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-2">
+<p>Vendidid, iii. 135. [Skt.] Vendiddd, vit 125, 127.&#160;<a class="footnote-backref" href="#fnref:p111-2" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-1">
+<p>Dumdeheth, xv. 2 Bumdehesh, xv.&#160;<a class="footnote-backref" href="#fnref:p112-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-2">
+<p>Yacna, xiv. 7; Harlez; Spiegel. 4 Vagna, xiv. 7; Haug.&#160;<a class="footnote-backref" href="#fnref:p112-2" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-3">
+<p>Vendidad, xix. 95, 9, 197. [Skt.] Vendidad, xix. w8; 103, 104.&#160;<a class="footnote-backref" href="#fnref:p112-3" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-4">
+<p>Yacna, xliv.; Haug, xiv. [Skt.] Vagna, xxzili,, xxxiv.&#160;<a class="footnote-backref" href="#fnref:p112-4" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-1">
+<p>See Spiegel’s Ahordah-A vesta, iii, The Sundehesk says that at the jadgment&#160;<a class="footnote-backref" href="#fnref:p113-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-2">
+<p>every one will see his own works, good or evil, as clear as white from black; each receives the reward of his doings; the good weep for the bad, and the bad for themselves.”” (Chap. xxxi.) Justi.&#160;<a class="footnote-backref" href="#fnref:p113-2" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-3">
+<p>Darmesteter: Ormazed et Akriman, 257. Vout the later mythology dorives all races, in all the seven quarters of the world, as well as all the strange amorphous kinds of men with which imagination had peopled the of Central Asia, from the seed of Gaydmard.&#160;<a class="footnote-backref" href="#fnref:p113-3" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-1">
+<p>Harlez, 2 Vacna, Wii. 10-12; Spiegel.&#160;<a class="footnote-backref" href="#fnref:p115-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-2">
+<p>Vendidied, xviii. 18-20. All the powers, symbolical and spiritual, consecrated by the traditional faith as belonging to Ahura, were instrumental in bis aid. ‘Thus the Iash/s say (xiti. 77) that Abriman is driven back by Atar and Vohu-mand, or fire and good thought; as in the Vedas by Indra and Prayer; that Aste-naAsite fire keeps guard over him in hell; that the maltitadinows Ferowers watch the wall which Abura las built around the holy mountain.&#160;<a class="footnote-backref" href="#fnref:p115-2" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-3">
+<p>Spiegel; AAordah-Avesta, Bd. ili 3. [Skt.] Yagna, xix. 12-15.&#160;<a class="footnote-backref" href="#fnref:p115-3" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-1">
+<p>Mihkr-Yasht, t, 2 Mihr-Yasht, 6, * Buays, ctc., 205.&#160;<a class="footnote-backref" href="#fnref:p116-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-2">
+<p>Vendidad, ii. 8 Herod. iv. 5&#160;<a class="footnote-backref" href="#fnref:p116-2" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-1">
+<p>See Tistrya and Fravardin Vash/s; Spiegel. 3 Yacea, x. 1.</p>
+<p>[Skt.] Aska — commonly rendered * purity," which was applied at once to gods and men, and which expressed at first the cosmic order, the religious norm and trath of things — became the vague expression of moral order; and the Asiaoen man became the good man, who fulfilled the duties of the law, etc. Darmesteter: Ormasd ef Ahriman, p. 13.&#160;<a class="footnote-backref" href="#fnref:p117-1" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-2">
+<p>Vendidad, xviii. 1-17, Haug; 41-12. Spiegel.&#160;<a class="footnote-backref" href="#fnref:p117-2" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-3">
+<p>Ibid., xviii. 6, 7, Haug; 15-20, Spiezel.&#160;<a class="footnote-backref" href="#fnref:p117-3" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-1">
+<p>Bundehesh, chap. xv.; Justi. [Skt.] Ibid.&#160;<a class="footnote-backref" href="#fnref:p119-1" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-2">
+<p>Bundehesk, chap, xxxi; Justi. * Varna, xxx, 3.&#160;<a class="footnote-backref" href="#fnref:p119-2" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-1">
+<p>See, especially, Vendidad. 2 Essays, ete, p. 303.&#160;<a class="footnote-backref" href="#fnref:p120-1" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-2">
+<p>Yagna, xix. 9. 4 Varna, xix. 9; xlv.2; Haug.&#160;<a class="footnote-backref" href="#fnref:p120-2" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-3">
+<p>II, Samuel xii. 21; Isaiah xlv. 7; Haug: Zssays, otc., p. 302.&#160;<a class="footnote-backref" href="#fnref:p120-3" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-1">
+<p>The idea of creation is expressed in the Avesta by the root dA, to institute, foser.”” Darmesteter: Ornasd et Ahriman, p. 23.</p>
+<p>? See Lenormant: Chaldean Magic, English edition, p, 230. So Spieeel: Stindien Hher das Zendsvetta [Skt.] d. Deutsch. Mergent. Gesellsch., [Skt.] 221). Rapp (in the same, xix. 83). Rawlieson, who identibes Zrvan-akarana with Rel Ziru-banit of the Assyrian inscription (Jour. Royal Asiatic Soc. xv. p. 245, note a). Pictet: Les Origines Iudo-Europtennes, ii, 717, Carr: L’Ancitn Orient, il. p. 375.&#160;<a class="footnote-backref" href="#fnref:p121-1" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-2">
+<p>Haug: Zeays, etc, p. 24&#160;<a class="footnote-backref" href="#fnref:p121-2" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p122-1">
+<p>In the earlier of the Jehovah passages referred to, the word “ evil” is not used positively, but with reference to its quality as penalty inflicted by Jehovah, and therefore as good; and even in the later, as the antithesis to “ peace,"? it signifies trouble, which is here referred to God, thus changing it into blessing,&#160;<a class="footnote-backref" href="#fnref:p122-1" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p122-2">
+<p>In Indo-European period, as Varana (Gr. Ouranos). See the author's /maia, chapter on “The Hymns.”&#160;<a class="footnote-backref" href="#fnref:p122-2" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p123-1">
+<p>Rig- Veda, viii. 42, 1; ii.27, 10; vii.S6. Seealso Darmesteter: Ormasd ef AAriman, 42.&#160;<a class="footnote-backref" href="#fnref:p123-1" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p123-2">
+<p>See ‘* Hymns to Varuna,” in Langlés’ Didlisthigue Orientale, p. 386 Rig-Veda, vil. 86,&#160;<a class="footnote-backref" href="#fnref:p123-2" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p123-3">
+<p>Langlés’ 3.4. Orient, p. 126. 4 Pig-Veda, vii. 85,&#160;<a class="footnote-backref" href="#fnref:p123-3" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-1">
+<p>Spiegel: Anteieche Alterthomskunde, ti. p 123. Tahmurath binds and rides him in form of a horse (FiasAf, xv. 12; xix. 29) He is powerless when sacrifice is made to the air (Yash, xv. 96). Zoroaster “reaches him against his will'’ (I7s4d, xvin. 19).&#160;<a class="footnote-backref" href="#fnref:p125-1" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-2">
+<p>Bundehvsh, chap. i.; Just See also Spiegel: Avesta, iii, J. Iii.&#160;<a class="footnote-backref" href="#fnref:p125-2" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-3">
+<p>Bundehesh, cap. [Skt.]&#160;<a class="footnote-backref" href="#fnref:p125-3" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-4">
+<p>Hyde: Veterum Persarum ... Religionis Historia, cap. xxii-&#160;<a class="footnote-backref" href="#fnref:p125-4" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-5">
+<p>Intetlectwal System, i. 354, 32&#160;<a class="footnote-backref" href="#fnref:p125-5" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-6">
+<p>Plutarch (/sie and Osiris, xlvi.) distinguishes Zorcaster from those who “ make two rival gods," as “calling the father God, the other Daemon.” So Aristotle: Metaphysics, xiii, 4&#160;<a class="footnote-backref" href="#fnref:p125-6" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-1">
+<p>power: —</p>
+<p>“Task of Thee, tell me the right, O Ahura! How arose the best (present) life? The beneficent spirit, O righteous Mazda, is the guardian to ward off every evil from man: the friend for all life (worlds').&#160;<a class="footnote-backref" href="#fnref:p127-1" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-2">
+<p>T ask of Thee, etc. Who was the father and creator of righteousness in the beginning? Who established the sun and the stars in their way? Who causes the moon to wax and wane? These, with what is known else, I desire to know,</p>
+<p>“Task of Thee, etc. Who upholds the earth and the skies that they fall not?) Who made the waters and the trees? Who is in the winds and storms that they so swiftly run? Who, O Mazda, has created the good (spiritual *) minded beings ?</p>
+<p>“Task of Thee, etc. Who created, perfect, the light and the dark ? Who the sleep and the activity [watching]? Who, morning, noon, and night, and the laws which tell the priest his duties ?</p>
+<p>“T ask of Thee, etc. Who has created the Bactrian home (devised wisdom’) with its properties (the kingdom *) ? Who fashioned, by weaving motion, the excellent son out of the father? (Who has rendered the son dear to the father?*) (Created the love of the father to the son?") To know these things, I approach thee, O Mazda, bounteous giver of all good, creating all beings !7&#160;<a class="footnote-backref" href="#fnref:p127-2" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-3">
+<p>Ahura: who created us, who formed us, who keeps us.’&#160;<a class="footnote-backref" href="#fnref:p127-3" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-4">
+<p>Harlez. 2 Ibid. * Spiegel. # Ibid.&#160;<a class="footnote-backref" href="#fnref:p127-4" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-5">
+<p>Harlez. * Spiegel.</p>
+<p>T Yagua, xliv. ; Haug, xliii.; Spiegel and Harlez. [Skt.] Varna, i. [Skt.] The Yashts, of later origin, describe the effect of the coming of a prophet [Skt.] at the last day, “to&#160;<a class="footnote-backref" href="#fnref:p127-5" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-1">
+<p>Vague, xxxvii.; Spiegel and Harlez. 2 Laminaries; Haug.&#160;<a class="footnote-backref" href="#fnref:p128-1" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-2">
+<p>Yacma, xlix,; Harlez. * Yagma, ux. ; Harlez.</p>
+<p>[Skt.] tbid., Haug. [Skt.] Ibid,, xlil. 4,6; Spiegel.&#160;<a class="footnote-backref" href="#fnref:p128-2" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-3">
+<p>Ibid., Harlez. [Skt.] Ibid., 5; Harlez.&#160;<a class="footnote-backref" href="#fnref:p128-3" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p129-1">
+<p>See Hang: Zsnys, etc., p. 8 9 4 Rundehesh, xxxi.; Justi.&#160;<a class="footnote-backref" href="#fnref:p129-1" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p129-2">
+<p>The beautiful description of the spirit after death, led on the third night across the Bridge and the Holy Mountain to the world of Abura,—“‘the pure souls go contented, to the golden thrones of Ahura,” cite (Mendiditd, xix.),—shows that this belief continued on to a later period.&#160;<a class="footnote-backref" href="#fnref:p129-2" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p130-1">
+<p>Yacna, xxiv. 14; xvi. 34. But in the Sundekesh, Abura creates the Fravashis before mankind ; chap. ii.&#160;<a class="footnote-backref" href="#fnref:p130-1" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p131-1">
+<p>The only passage in all the older Zend-Avesta which seems to assert eternal punishment is one where it is said of the idolatrous priests that they are so hardened that they ought to avoid the Bridge of Judgment, “to remain forever in the dwelling-place of destruction.” [Skt.] xivi. 11; Haug.) This can hardly serve to prove the dogma of eternal punishment in the absence of every other proof. Yet Carré so thinks (Z'A nefen Orient, ii- 326),&#160;<a class="footnote-backref" href="#fnref:p131-1" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p131-2">
+<p>According to the Bunaehesh, the interpretation of which is extremely uncertain, the good and evil shall at last be raised with their bodies, to pass for three days (after separation according to their characters) through liquid fire of the molten earth, and so be purified ; the end whereof, cither by the destraction of the very bad, at all events bya sifting process, or rather distilling, by which all evil should be worked off, shall be a pure world, without stain of evil mind. That this can mean that the worst peuple, those who have been already in Diteahk (hell) for ages, should in three days become perfectly pure, is incredible: the annihilation</p>
+<p>jon is more probable, And it is equally improbable that all should come into the ame bliss, since a new and more perfect heaven is “said to be created for the good. (See Bundchesh, xxxi.; Justi.) The Dadistan gives traditions of Z from the Mobads, one of which is that he said, ‘* God has commanded me, ‘Say thou to mankind that they are not to abide in bell forever; when their sins are expiated, they are delivered out of it.’ —&#160;<a class="footnote-backref" href="#fnref:p131-2" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-1">
+<p>In the Hindu pantheistic view of evil, it was natural that the early symbols should gradwally change their ings, even passing into opposite ones. They floated in the base of metamorphosis, where deity became all things in turn, and all things deity. Thus the serpent, iginally the cloud-&lt;d , slain by the god of lightning, became in India the coiled bed of the preserving God. But no symbol of evil became in Iran a type of good; the moral emphasis was too strong: So the conflict of the gods unknown to the Veda is a great feature of the eschatology of the Avesta, especially the Bwadehesh, as also of the Zadda, ? See Bundehesh, chap. xxxd., translated in Schwenck, Mythologie der Perses, 324-25.&#160;<a class="footnote-backref" href="#fnref:p132-1" title="Jump back to footnote 88 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p133-1">
+<p>The passages in Anquetil’s translations from the [Skt.] which teach this doctrine are mistranslated. They are quoted in Nicolas : Doctrines Religieuses des Fuifs, p. yor.&#160;<a class="footnote-backref" href="#fnref:p133-1" title="Jump back to footnote 89 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p133-2">
+<p>Soo Lenormant: Chaldean Afagic, Eng. ed , pp. 29, 30&#160;<a class="footnote-backref" href="#fnref:p133-2" title="Jump back to footnote 90 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p133-3">
+<p>See Schrader: //alenf. der Istar; and Records of The Past, vol. i. p. 139; and in the Allgemeine Zeitung, Augsburg, June 19, 1872. Also Lenormant, p, 165-66.&#160;<a class="footnote-backref" href="#fnref:p133-3" title="Jump back to footnote 91 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-1">
+<p>The doctrine of the resurrection of the body was penetrating Palestine in the time of Christ, and that af the immortality of the soul, derived from Platonism, spreading in Alexandria. Dut these two excluded each other. Nicolas: Doctrines Religiauses des Fuifs, p. 31.&#160;<a class="footnote-backref" href="#fnref:p134-1" title="Jump back to footnote 92 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-2">
+<p>See, for Hebrew ideas of hell-punishment, Sirac&amp;, vii. 17; of immortality in post-exilian period, Wisdom of Solomon, ii. 23; Josephus, B. J. it. 8 12: of resurrection, Ecclesiastes&#160;<a class="footnote-backref" href="#fnref:p134-2" title="Jump back to footnote 93 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p135-1">
+<p>Bundehesh, ii.; Justi,&#160;<a class="footnote-backref" href="#fnref:p135-1" title="Jump back to footnote 94 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-1">
+<p>Spiegel: Erim. Alterth, ii. 142. The Hebrews did not reach this till very late; and Paul's description of the triumph of Christianity at the last judgment, resolving all evil into obedience to God, is a carrying out of it (x Cor. xv. 24). The doctrine of final restitution of the world gradually penetrated Jewish belie&amp;, and the later Cabalistic writings resemble in this the Zoroastrian. Nicolas: Doctrines Religienses des Juifs, p- 305.&#160;<a class="footnote-backref" href="#fnref:p136-1" title="Jump back to footnote 95 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-2">
+<p>Contemporary Review for September, 1879.&#160;<a class="footnote-backref" href="#fnref:p136-2" title="Jump back to footnote 96 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-1">
+<p>Contemporary Review, September, 1879.&#160;<a class="footnote-backref" href="#fnref:p137-1" title="Jump back to footnote 97 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-1">
+<p>Mythic king of men, who chains Ahriman, and rides him asa horse over the earth; but tempted by his wife to fear, is devoured by the great enemy.&#160;<a class="footnote-backref" href="#fnref:p139-1" title="Jump back to footnote 98 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-2">
+<p>Darmesteter: Ormaad ef Ahriman, p. 211.&#160;<a class="footnote-backref" href="#fnref:p139-2" title="Jump back to footnote 99 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-3">
+<p>The terrible accounts of the depravity and misery of the world before the coming of the last redeemors is believed by Darnsesteter to be drawn in a large degree by the Buodehesh writers from the Mongol and Arabian wars. [Skt.] Corresponds in main with Vedic 7+ite (Indra’s helper).&#160;<a class="footnote-backref" href="#fnref:p139-3" title="Jump back to footnote 100 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p140-1">
+<p>Varena, Vedic Varuna. See careful analysis of the myth, as found in Zanydd-Yarkt, by Westergaard (Jind. Studien, iii. 402-440). This Yasbt was unknown to Anquetil.&#160;<a class="footnote-backref" href="#fnref:p140-1" title="Jump back to footnote 101 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p140-2">
+<p>Vendidid, xx. * Vendidad, ii. 10. 5 Yagna, lvi.&#160;<a class="footnote-backref" href="#fnref:p140-2" title="Jump back to footnote 102 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p141-1">
+<p>Vagea, li. 9, 10; Ivil. 9, 10; Haug,&#160;<a class="footnote-backref" href="#fnref:p141-1" title="Jump back to footnote 103 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p141-2">
+<p>Vague, xxxiv. 13; xllv. 11; xlv. 3. Spiegel: Brite, Alter th. il, 153.&#160;<a class="footnote-backref" href="#fnref:p141-2" title="Jump back to footnote 104 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p141-3">
+<p>Franardin- Fasht.&#160;<a class="footnote-backref" href="#fnref:p141-3" title="Jump back to footnote 105 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p141-4">
+<p>The myth of the storm-cloud, the battle of light with the elements, has risen to the spiritual warfare of the prophet’s word with the powers of falsehood, at the same time that the actors ceasing to be gods of the atmosphere, are the sons of men.&#160;<a class="footnote-backref" href="#fnref:p141-4" title="Jump back to footnote 106 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-1">
+<p>But this view is not confirmed by other writers. See, on one side, Spiegel, Eran. Alterth, fi. 17; on the other, Harlez, i. 265m; Haug, Zssays, ctc., p. 989} or Vendidéd, xix. 123.&#160;<a class="footnote-backref" href="#fnref:p143-1" title="Jump back to footnote 107 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-1">
+<p>able realities of law,—call it either cosmical or spiritual, —&#160;<a class="footnote-backref" href="#fnref:p145-1" title="Jump back to footnote 108 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-2">
+<p>Spleyel’s 4 cesta, ii. 218, note Hil. xxix.&#160;<a class="footnote-backref" href="#fnref:p145-2" title="Jump back to footnote 109 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-3">
+<p>The Parsts of the present time are not dualists; the old meaning of the Avesta&#160;<a class="footnote-backref" href="#fnref:p145-3" title="Jump back to footnote 110 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-moral-sense-elements-of-its-culture.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. THE MORAL SENSE. ELEMENTS OF ITS CULTURE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. THE MORAL SENSE. ELEMENTS OF ITS CULTURE
+</div>
+</div>
+</a>
+<a href="zrvan-akarana.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. ZRVAN-AKARANA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. ZRVAN-AKARANA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,530 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-2641226-text/topical-analysis.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="advent-of-the-religion-of-personal-will-its-elements.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a672fd51ab"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>TOPICAL ANALYSIS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#topical-analysis_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+TOPICAL ANALYSIS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Oriental Religions (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+TOPICAL ANALYSIS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="topical-analysis.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+TOPICAL ANALYSIS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#topical-analysis_1" class="md-nav__link">
+<span class="md-ellipsis">
+TOPICAL ANALYSIS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="advent-of-the-religion-of-personal-will-its-elements.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ADVENT OF THE RELIGION OF PERSONAL WILL. ITS ELEMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-moral-sense-elements-of-its-culture.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE MORAL SENSE. ELEMENTS OF ITS CULTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="avestan-dualism.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. AVESTAN DUALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="zrvan-akarana.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ZRVAN-AKARANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="morality-of-the-avesta.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. MORALITY OF THE AVESTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="zarathustra.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ZARATHUSTRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-avesta-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE AVESTA LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="cuneiform-monuments-of-the-accadian-and-the-assyrian.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CUNEIFORM MONUMENTS OF THE ACCADIAN AND THE ASSYRIAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hebrew-and-the-chaldean.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE HEBREW AND THE CHALDEAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="babylon-cyrus-persia.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. BABYLON, CYRUS, PERSIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="alexander-the-great.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ALEXANDER THE GREAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sassanian-empire.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE SASSANIAN EMPIRE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manichaeism.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. MANICHAEISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gnosticism.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. GNOSTICISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahomet.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. MAHOMET
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-shah-nameh-or-book-of-kings.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE SHAH-NAMEH; OR, BOOK OF KINGS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#topical-analysis_1" class="md-nav__link">
+<span class="md-ellipsis">
+TOPICAL ANALYSIS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="topical-analysis">TOPICAL ANALYSIS<a class="headerlink" href="#topical-analysis" title="Permanent link">&para;</a></h1>
+<h2 id="topical-analysis_1">TOPICAL ANALYSIS<a class="headerlink" href="#topical-analysis_1" title="Permanent link">&para;</a></h2>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0048.jpg" alt="Page 48 of the scan: a picture, a plate or a page with little text." loading="lazy" width="509" height="860">
+<figcaption><strong>Scan page 48.</strong> Page 48 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0049.jpg" alt="Page 49 of the scan: a picture, a plate or a page with little text." loading="lazy" width="514" height="857">
+<figcaption><strong>Scan page 49.</strong> Page 49 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0050.jpg" alt="Page 50 of the scan: a picture, a plate or a page with little text." loading="lazy" width="517" height="860">
+<figcaption><strong>Scan page 50.</strong> Page 50 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0051.jpg" alt="Page 51 of the scan: a picture, a plate or a page with little text." loading="lazy" width="514" height="857">
+<figcaption><strong>Scan page 51.</strong> Page 51 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 28–51 of the <a href="https://www.indianculture.gov.in/rare-books/title=Oriental_Religions_and_their_Relation_to_Univer.../nid=2641226">original scan</a>.</em></p>
+<p><sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">1</a></sup><sup id="fnref:p28-2"><a class="footnote-ref" href="#fn:p28-2">2</a></sup></p>
+<p>xxvi TOPICAL ANALYSIS. moon and star cult older than that of the sun, 23. The sense of liberty explains the difference of fire-symbolism among eastern and western Iranians, 24. The heroic legends of Yima, Thraétona, and KeregAgpa, transformations of Aryan symbols of the solar fire, 25, 26.</p>
+<p>TOPICAL ANALYSIS, XXVii sons, — Vohu-man6, Asha-vahista, Khshathra-vairya, Armaiti, Haurvatat, and Ameretit ; against these are drawn up Ahriman and his six spirits of evil, 58. To these personal antagonisms correspond physical ones, 59. Animals pure or impure, by rigid rule, 60, 6r. The paradise of the Avesta the transfiguration of labor, 62. A religion that could make heroes but never a monk, 63. Profoundest of antagonisms that of life and death ; life the fire worshipped; death put far away ; no contact with its decay; the chief weapon of Ahriman, 64; but overswept of life, by a divine necessity, 6s. The parallel with Christian dualism in the creation of an evil humanity by Ahriman, 66. Immortality not involved in transmigration ; or in absorption in Ahura, 66. Man’s worth divides the universe, and draws all powers to the one side or the other; Satan an invisible presence ; resisted and overcome by (1) the spirit of Ahura; (2) the word or law of Ahura; and (3) work, 67-69. The whole of this spiritual armor summed up in the formula, — “rightness of thought, word, and deed,” 70. The Avesta’s theory of evil involved in freedom of choice, 71; the earliest affirmation of human liberty as the substance of a religion, — the first genuine escape from Fate, 72. Does the Avesta affirm two equal forces 773. “Ormezd’ aad Ahriman spring from Zrvan-akarana, 74. The Author does not find pure Dualism; still less one God in the Avesta, 75. Ahura representative of Varuna, 75; evil from Varuna, not the sign of moral evil in the god, but of righteousness, 76. Evil everywhere inferior and secondary, 77, 78. Abhriman regarded as a mere purpose of destruction; only one Supreme God, 79, 80. Trust in Ahuramazda; fear of Ahriman, 81. Fire shall burn away the dross of evil; hell shall disappear, 82. Physical resurrection and judgment at the end of the world, 83. Ultimate destruction or conversion of powers of evil,. 84. Both solutions in the modern Parsi church, 85. Old Accadian writings contain no working out of problem of evil, 86. Assyrio- Babylonian, Hebrew, and Christian eschatology a development of Zoroastrian beliefs, 87. The grand thing implied in the Avesta the victory of good over evil, proclaimed in the conscience, 88. The theory of penal world-destruction held by Hebrews and transmitted to Christianity, 89, 90. Zoroastrianism recognizes the strength of evil, the tragedy of sin and penalty, the martyrdom of heroism and love, 91-93. Then deliverance, both material and spiritual, 94-97. ZRVAN-AKARANA similar to Fate, 98. Hindu Destiny, 99 The march of the heavenly bodies identified with Boundless Time, 100, tol. These principles forms of Heaven or the Sky, whence the Supreme’ ‘God of Indo-Europeans, 102, 103, «Wi ‘of Natare XXVili TOPICAL ANALYSIS. the sane and sacred track of humanity, 103. On this track lies the solution of Dualism, 103-105. II. MORALITY OF THE AVESTA..... . . 109-118<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">3</a></sup></p>
+<p>TOPICAL ANALYSIS. xxix 143. Old Avesta had its origin in eastern Iran, 144. Greek authors from the third century B. c. quote Avesta, 145. No other Bible in so unsatisfactory a condition, 146. Anquetil-Duperron’s pioneer work in opening Avestan literature to Europe, 147. Bibles of the world XXX TOPICAL ANALYSIS. ments; both wonders in early civilization, 179. Cuneiform writing carried monumental literature of Turanian, Semite, and Aryan, 180. Accarlians invented letters in primitive Mesopotamia, 181. Struggle of good and evil symbolized by light and darkness, 182. Accadians</p>
+<p>TOPICAL ANALYSIS, Xxxi ideal and actual, 213. The religious form of this mental type the worship of personal Will, 214. Our Assyrio-Chaldean study opens this phase of world-development, the foretype of modern religions, 215, 216. VI. THE HEBREW AND THE CHALDEAN . . 219-278 Babylon the “key of universal history ;” moral instinct not tracked to its human beginning in any one age; the whole human cosmos implicated in every step of human growth, 219. Inspiration of man his natural relation to the Infinite; Bibles, borrowers from older experiences; prophets taught from the heart of humanity, 220. The civilization of which Babylon was the type now added to those of India and China, 220. Its ideal the deified personal Will, 221. Assyrian conquerors the youth of the impulse to enthrone Will; Babylonian influence upon Jewish civilization, etc., 222. Arabia the ancestral land of Semitism; Babylon its earliest school, 223. Myths of Semite, Greek, and Pheenician point to an Assyrio-Chaldean origin, 223-226. Babylonian, Phenician, and Hebrew cosmogonies, 226. Hebrew and Chaldean customs like those in Accadian inscriptions, 227. Previous to Assyrian relations, much in Hebrew tradition of Canaanite origin, 228. Jahveh a sun-god, 228. El, Baal,and Moloch meant merely lord or king ; the worship of Jahveh combined with theirs ; all worshipped on the high-places, 229. First-born offered to Jahveh, 230. Jahveh or Jahveh-Eléhim of the Prophets of slow growth ; elevated above all surrounding deities 700 B.c.; as the Assyrians put other gods under the feet of Asshur ; a step toward monotheism, 231. The Hebrews half Arab, _ half Canaanite; their Law a slow evolution ; early aspirations of the Hebrews after a tribal god the substance of the Mosaic tradition, 233- Jahveh the real God; did not imply positive monotheism or exalted purity, 234. Jahveh of Isaiah grew from a beginning like Asshur of Assyria, 235. The majesty of righteous law came slowly out of spiritual experience, 236. Hebrew prophets under a Divine possession ; an outside Will communicating to chosen instruments; the Semitic god a divinized king; monotheism reached through a sense of tribal or national unity, 237. Intuition of God does not teach any form of deity ; simply the perception of substance higher than phenomena, 238. The Hebrews drew from the beliefs of Babylon, 240. The Hebrew Sabbath of Accadian origin, 241. . The Genesis story of creation in the cuneiform tablets, 242. Derived from the Chaldees, 243. Phoenician and Hebrew “deep a waste abyss ; old civilizations began with amphibious deities, 244. Ima- Xxxii TOPICAL ANALYSIS. gery of the sea, 245-247. Nature full of personal, human meaning; Pothos, Eros, Tiamat, Belus, 248. Intuition of order from strife-and strength of Will, 249. Older theism of the Avesta influenced Hebrew monotheism, 250. Hebrew story of creation poetic; idea of a creative word common to Hebrew and Persian, 251. Second Hebrew story of creation centres in the formation of man, 252. Hebrew story of creation an example of elaborate construction ; Eden legend a generalization of history, 253. Legend of the Temptation and Fall the Semitic conception of the origin of evil, 254. Explanation of man’s disobedience his arbitrary will; in the Avesta, the falsehood of the tempter ; illustrations, 255. Nothing answering to the Genesis fall of man in Chaldean inscriptions or traditions, 257. Modern theology has read a dogma into this legend of which it is innocent ; purpose of the legend to bring out of Adam a twofold race, the slaves of labor and the favorites of freedom, 26r. Genealogy of nations in the tenth chapter of Genesis ; the ten patriarchs had their foretype in Chaldean tradition, etc., 262. Floods overwhelming disobedient races connected with derivation of all things from a watery chaos, 264. Ark-form of the Deluge-myth, 266. Scene of Hebrew flood a remote region; narrative from a foreign source, 267. Hebrew legend has a conscious purpose; Chaldean simply an episode in an epic, 268, 269. Noah's sons the nations known to the Hebrews of the exile, 270. Legend of the Tower of Babel; a cuneiform tablet speaks of a confusion of counsels and of the destruction of a tower by Anu, 271. Universal Religion shrinks from ascribing personal motives to the Infinite Being, 274. The result of these Genesis studies briefly stated, 275-278.</p>
+<p>Il], POLITICAL FORCES. I. BABYLON, CYRUS, PERSIA. . . . « « « « 281-353 Persian empire a basis for the civilizations of the West; cuneiform<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">4</a></sup></p>
+<p>TOPICAL ANALYSIS. XXXiii has nothing but honor for the Chaldean city, 287. Her hospitality, religious and intellectual, 288. Not the persecutor of nations and faiths, 289. Hebrew exiles protected in life and property ; represented at court, 290. Returning exiles under Ezra’s Law a new XXXIV TOPICAL ANALYSIS. Xenophon paid the highest tribute to Persian institutions ; Plato scarcely behind him in praises. Coming of a great man opens the gates of imagination; Cyrus “father of mankind,” 335. Infancy and growth of Cyrus of messianic type, 336, 337. As hero of philo-<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">5</a></sup></p>
+<p>TOPICAL ANALYSIS. XXXV Destiny of Persian empire had Alexander lived, 393. Monarchical God of Europe could have been evolved from Ahuramazda, as well as from Jahveh, Allah, or Abba Father, 394. Revival of Oriental mon- Xxxvi TOPICAL ANALYSIS, Decay of Byzantine empire; sway of Islam ; a future of intellectual and political greatness, 435. History of Mazdak; severities in religion consistent with social and political freedom, 437.</p>
+<p>TOPICAL ANALYSIS, XXXVii 475. Vows of Manichzan elect like the old Avestan formula, — “purity of thought, word, and deed,” 476.. Manichzean bishop to Augustine, 477. Main charges against Manicheism Afagi¢ and Gnosticismt, 478, Plato crossed the seas to learn Magic; Persians called XXXViii TOPICAL ANALYSIS. clung to the idea of perfection in God, 13. Docetic Christ of Gnostic, and supernatural Christ of Church alike impossible, 514. To the Christian, evil was the work of Satan; to the Gnostic, the cosmic energy of the principle of darkness, 515. The characteristic feature of Gnosticism, — the endeavor to express the idea of God as an active process, 518. The germ of a thoroughly free religion; at once scientific and intuitive; no necessity for bridging chasm between Perfect Light and Utter Darkness, 520, 521.</p>
+<p>V. ISLAM. Scientific study of religious development reveals continuous progress towards recognition of the universe as Infinite and as One; movement of every race from polytheistic to monotheistic belic£; the monarchical idea transient, 525. Impersonal worship of ideas, principles, and laws the religion yet to come, 526. LEvery monarchical religion logically has resorted to the sword, 527. Opening of seventh century an epoch of disintegration, 528. Demand for assured trust in one supreme Will, 529. No God but God; Mahomet claimed a completer legislation than that of Abraham, Moses, or Christ, 530, 531- Islam enforced the logical right of revelation to sway every human sphere, 532. Could not escape resort to the sword, 533, 534- Arabia fit only to give birth to the prophet; not to establish his law, 535. Rapid growth of Christianity believed to be evidence of supernatural origin ; rapid conquest would prove Mahomet's claim more valid, 536. His expectation to make the world the kingdom of God the push of humanity, 537. His summons nothing unfamiliar to his countrymen, 538. The unity of God embedded in Arabian memory and faith, 539. Mosaism and Christianity familiar to the Arabs, 540. Mahomet’s first relations were with Jewish and Christian believers; did not derive inspiration from the Bible; knowledge of Old and New Testaments at second or third hand; knowledge of the past incomprehensible, 541-543. Preceded by a line of native poets who proclaimed Allah as above all gods, 544. Ancient “Rolls” of Mahomet probably the so-called “Rolls of Moses,” 546. Sought only to recall his people to the service of One they already knew; pretended to no message from an unheard-of Power or Name, 547. His morality that of all good men in his day, 548. Sentences from Koran, 550. Mahomet’s success not due to sensual appeals ; reward and penalty of Paradise,</p>
+<p>TOPICAL ANALYSIS. XXXIx 551. Democratic tone of his message, 552. Abolished privilege of sex in religious function. The pen, giver of Bibles to men, 553- Mahomet declared God spoke to all, to prophet and slave alike,<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">6</a></sup> xl TOPICAL ANALYSIS. had the temperament of genius and a tendency to melancholia, &#36;90. In youth a believer in the popular polytheism, slow to fix his faith on the unity of God; at last came the outflaming of his ideal, 592. Most who heard him gladly were the poor, ignorant, and despised,</p>
+<p>TOPICAL ANALYSIS. xli orthodoxy condensed into form what the Koranic logic required, 633. Ghazzali passed from intellectual scepticism to supernaturalistic faith, 634; had some glimmer of transcendental thought, 635. xiii TOPICAL ANALYSIS. the push of free-thought from within its name; intellectual scepticism and spiritual indifference of the Arab, 685. Other influences favorable to freedom, 686. The external impulse given to it by Zoroastrian traditions, 687. Tendency to intellectual as well as practical dishonesty, 688. The Mongol hordes had the qualities of beasts, 689. Yet not destitute of religion; the effect of Islam to expand a half-sceptical, half-believing impartiality, 690. The same impartiality in the treatment of woman; of the same nature the democratic freedom in the election of the Khan, Gor, 692. Their raids had no purpose but to supplant ancient States ; destruction of books and of literary men, 692. The influences of Iran transformed them into men, 693. Their dynasties the great days of Iranian poetry and thought; Togrul Beg, Alp Arslin, Haliga, Ghazin, 694-698. The Iranian population compared with these hardy nomads, 699. Genghis; his son Ogotai; Timfr, “the Lame,” 699-703. The empire of the nomad disappears ; the Uzbeg Tartars sweep over the land; Dairber begins the great Mogul empire in eastern Iran; Ismail sets up a native kingdom in Persia, and the old traditions emerge once more, 7o4. “ Timfir's Life and Institutes,” 705. A connection between the conquests of the Mongols and the progress of civilization; poetry and the arts revive; discoveries imported from the East by the Mongol, 707, 708. Il. THE SHAH-NAMEH; OR, BOOK OF KINGS. 711-782 A reproduction of the religious and political traditions of Iran, 711. A true history, though its personages and events are unknown, 712. Attempts of ingenious scholars to identify the heroes of Iran with Median and Scythian kings; its psychological history a tale of heroes, 713. The ethical and heroic meaning a dominant consciousness ; these antique personalities the inspiration and solace of the national heart, 714. The real depositaries of local or tribal traditions the proprietary chiefs, 715. Among these D&amp;nishvar compiled the Basitan-Nameh (A.D. 652); Omar consigned the whole mass of national legends to destruction, 716. At the end of the tenth century Mahmiid of Ghaznf resumes the collecting and places the materials in the hands of the king of Oriental poets, Firdfist, 717. His first triumph at a poetic tournament, 718. Could not escape envy, 719. Suspicions of his orthodoxy, 720. The great task done, Mahmfid pays but a fraction of the promised reward; the outraged poet flings it away, 721. But the wound was mortal, 722, Died in the full sense of his wrongs, 723. An epic in literature the complete ideal of a nation, 724. The</p>
+<p>TOPICAL ANALYSIS. xiii master-key of every epos, the dominant consciousness of the civilization which produced it, 725. The master-motive of the Shih- Nameh the tragedy of human destiny and the irony therein; never in it a failure of life’s summons to self-sacrifice and moral loyalty, 727, 728. The heroes of the Shah-Nameh thoroughly human, 729. Society born with Jemshfd, 730. The anti-Jemshfd appears in Zohak, the old Vedic cloud-god, 731. Destiny’s decrees cannot be stayed, 732. The legend of Selm, Tar, and Iraj, 733. The opening scenes of an epic whose movement embraces all history, 735. The tragedy of life sought in the play of nearest and dearest relations, 737, 738- The line of great Pehlevins of Seistan begins in SAm; the legend of SAm and Zal, 739. Za4land Rudabe, 740. Parentage of Rustem, the mightiest among the mighty, 741. The tale of Rustem and Sohr4b, 742-745. The dealing of a tragic Nemesis again in the story of Gusht4sp and Isfendiyar; the seven adventures of the young hero, 746. Rustem and Isfendiyfr, 747~749. Personal heroism the chief emancipator from patriarchal absolutism, 751. Sidvaksh disobeys his father and takes refuge with the king of Turan, 752. Kindly received ; then treacherously murdered ; at length avenged, 753, 754. The higher law of honor, sacrifice, love, and truth asserts itself against the authority of throne and priesthood, 755. The responsibility of kings to the heroic ideal runs through the epos, 757. Afrfsiy4b, the incarnation of Turanian hostility and guile; on the other hand Khosra the ideal king, 758. The close of his reign betrays the hand of Islam, 761. He is taken up to heaven alive; such the reward of ideal royalty, 762. The central figure of the epic embodies the merits and faults of the civilization, 763. In every great peril Rustem holds the fate of Iran, 764. This vast responsibility gives his life the highest ethical interest, 765,766. With Rustem and ZAl ends the heroic race of Iran; the story of Pirin the tragedy of a good man in a bad cause, 767. The religion of the Shah-Nameh monotheistic; inspired by the heroic traditions of Iran; down to the reign of Gushtasp no impassable religious line between Iran and Turan, 769. Advent of Zerdusht in his reign; the war with Turan becomes a religious war, 770. The story of Rustem and Isfendiyar echoed in that of Dari and Iskander, 771,772. Iskander counselled by Aristotle ; his death and obsequies, 773. Ardeshir the restorer of the faith ; the Sassanian kings preachers in a high moral strain, 774. Ardeshir proclaims that his “empire is justice;” his son ShapOr; the right of revolution, 775. Bahram elected king by the chiefs ; an ideal reign the result, 776. Noble precepts suggestive xliv TOPICAL ANALYSIS, of a Persian rather than Mahometan origin; influence of Mazdak upon king Kobfd, 777. The ethics of heroism not in the interest of a priesthood; Buzurjmihr, 778-781. Hormazd succeeds his father Nishirvan ; overturned by Bahram; close of the epos, 782. Editorial note, 783.</p>
+<p>PERSIA. ADVENT OF THE RELIGION OF PERSONAL WILL.</p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p28-1">
+<p>TOPICAL ANALYSIS.</p>
+<p>PERSIA. I. ADVENT OF THE RELIGION OF PERSONAL</p>
+<p>WILL. —ITS [Skt.] I. SYMBOLISM ...... oo eo oe 5H34 An epoch when we become conscious of ourselves as individuals, 5. One worships at this stage a personal WAT, 6. A higher stage beyond this, in which an ideal in conformity with the eternal order of the universe is worshipped, 6. The law of history found in the typical qualities of Hindu, Chinese, and Semite, 6. Iranian venereration for personal forces; the typical religion of Iran; elements of the Zarathustrian faith; the most significant the infenser play of symbolic expression, 7. Personality the basis of symbolic representation, 8. We think in symbols; language is symbolic; art, science, politics, trade are thought, dream, purpose symbolized, 9. Our nature the ground for conceiving of the world without us, ro. Nature represents to man that which he is, 11. Man finds images of God in Nature because of his own relations with the infinite, 11. An idol is a symbol, 12. Jahveh and the “ Father” of Jesus imperfect symbols of the inscrutable substance, 13. Religious symbols our human ideals taking external relations to us, 14. We as truly&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-2">
+<p>jdolaters ” as the heathen, 15. The Moral Order of the universe and Law symbols of the moral and spiritual in the sou), 15. Symbols the expression of harmonies between the soul and the outward world, 16. The Tree a symbol in all mythologies, 16. Christian symbolism in Catholic Mariolatry and Protestant Bibliolatry, 17. The difference between ancient and modern symbolism, 18, °The higher meanings of the cosmos in higher ideals in ourselyes;.19. Fire-SyMBOL, 20-34. Pyrolatry common to all reli ;20, [Skt.] Solar mythology ‘a stage beyond primitivé ‘fire- p, 22. The The gift of personifying abstract qualities displayed in the Avesta; the Amesha-Cphentas abstractions turned into gods, 27. Down to the present day the fire-altar of the Pirsis the hearth of their faith, 27, Other symbols had little value, 28, 29. Iran the true fire-temple of Nature, 30, The Persian the iconoclast of religious symbols, 31. The individual the living flame of Ahura, 32. The flame-symbol meant a spiritual power warring against evil, 33, 34. Il. THE MORAL SENSE ..... + + + « 37-50 The beginning of personality the advent of Will as as a personal power; humanity advances by creating symbols of its own ideal experience; fire the ideal bond of man with the universe, 37. This epoch the true birth of the Moral Sense also, 37. The war of Ormuzd and Ahriman a war of essential principles, 38. Differences between the Indian and Iranian regarded as of a very radical nature; but the theory unsatisfactory, 39, 40. Avestan Dualism of light and darkness of the Vedas also, 41. But the dark power not emphasized in the Vedas as in. the Avesta, 42. The Dualism of the Aryans germinant; of the Iranians positive principles warring for possession of the universe, 43. The sense of this strife the result of external conditions, 44. In India the will bent before gods; in Iran bloomed into heroes, 45. The plateau of Iran suggestive of the war of elements, 46; a fit arena for the hates of Ormuzd and Ahriman, 47; a school for the imagination and conscience, 48. Good and evil creations, Vendidd,i. 49. Such abstraction and personification not of an early stage of culture, 50. II. DEVELOPMENT. I. [Skt.] DUALISM .... 6 1 6 + ee « 53105 In the faith of Zoroaster, the old fire-cultus a twofold personality, — Ahuramazda and Angré-mainyus, 53. These two spirits or principles “primeval twins,” 54. Powers of good aid Ahura; the hosts of falschood and destruction war in the elements against them, 55. Unbelievers children of Ahriman; Zoroastrians of Ahura’s creation ; also there was a sense of moral reprobation or approval, 56. From the oldest Githfs to the latest Yashts a thousand years of growth, 57. The qualities at first blended in Ahura became -peér-&#160;<a class="footnote-backref" href="#fnref:p28-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>A morality which insists on the criminality of killing an otter as on the slaying of a man; trivial associations prove creatures pure or impure ; the dog a centre of superstitious awe, 108. A confusion of physical and moral spheres; does not forbid a marked degree of moral earnestness ; the value of outward acts in purity of thought and will, rog, 110. Marriage and polygamy, 112. All virtues in spreading the law of purity; the Iranians a chosen people to redeem the world, 113. The “pure man” a priest; no offering of blood to Ahura, 114. Caste never established in Iran ; yet an aristocratic tone in worship of Will even among early Iranians, 115. The destiny of men and spirits hangs on the majesty of Truth and the self-destruction of Falsehood, 116. Ill. ZARATHUSTRA .... oa . + + I2t=138 The obscurest figure in the line of Prophets and Messiahs, 120. His name cannot stand for any special individual, 121. Age of Zarathustra running all the way from Gooo to 600 B.C. 122. Chief personage in Avestan religion, 122. Median Magi doubtless deified Zoroaster, 123. Nativity of the Prophet is another mystery, 124. Zarathustrian idea or faith follows the track of Christ; in the early parts of the Avesta, Zoroaster hears Ahura as a man, 124. Ahura commits to him the good of the world; not easy to separate this stage from that of miracle, 125. Later, one of the chiefs over each region, probably as priest ; later still, benedictidns pronounced in his name ; future saviours his descendants, 126, 127. Mythology surrounded him with the usual halo of supernatural phenomena, 128. Doctrine of Zarathustra traceable back to the fifth century before Christ, 130. Zarathustra reformed the old Aryan religion, 131. Difference between Vedic and Avestan religions, Vedic worship of natural powers superseded by personal interest, 132. A transition from child-life in Nature to that of conscious will, 133. Iranian and Vedic religions may represent a long period of separation; the reformation embodied in the Avesta not the work of one man, 136. Earliest Gathis not a full-formed system of faith; 137. Yet contain a consciousness of world-purpose, ethical and spiritual, 138. IV. THE AVESTA LITERATURE ...... . 143-157 Twenty-one books or Nosks, treating of all possible subjects, probably mythical, 143. What has not been lost, confused and fragmentary, deposits of religious history of races, 148. Avesta like the rest, 149. Yagna made up of seventy sections of hymn, praise, and prayer; Vendidad, twenty-two chapters of conversations between Ahura and Zarathustra ; Vispered highly ritualized invocations and prayers; Yashts twenty-four pieces, each in celebration of some genie; Khordah-Avesta formulas for occasions and times, 150-152. Literature of Sassanian revival older than ritualistic portions of Avesta, 152. Sassanide restored native religion, 152. It blossomed into translations of Avesta, 153. Physical force swept its name almost out of being, but its soul passed into Mahometanism, Judaism, and Christianity, 154. Pehlevi literature analogous to Old Testament compilation after the exile, 155. Shows little spiritualizing tendency like school of Philo; yet Neoplatonic elements are discernible in it, rg6. Vv. CUNEIFORM [Skt.] OF THE [Skt.] - AND THE ASSYRIAN ...... . . « 16t216 Physical science involves historical antecedents ; mental evolution involves earlier stages and conditions, 161. We are products of past as well as present, 162, 163. Uncomprehended monuments of remote ages closed lips with secrets for the future, 164. At opening of present century Babylon and Nineveh still “heaps ;” yet with hints to thoughtful travellers; the inscriptions of Persepolis the starting point of discovery, 166. Then Calah rose from the heaps of Nimrud; then Nineveh and Babylon, reconstructing history; in half a century Behistun and the rocks of Susa and Van were serving a purpose as important as the Rosetta stone, 167. Ten thousand clay tablets of law, grammar, history, science, mythology, of fifteen hundred years, preserved for twenty centuries more, 168. Original texts confirmatory and contradictory of Biblical records; geography of Palestine, Arabia, and Egypt confirmed from inscriptions, 171. Assyrian chronology in opposition to that of the Bible, 172. Futile endeavors of harmonists, 174. Genealogy of Genesis not indorsed, 175. Chaldeans a tribe of Accadians ; authority of Berosus uncertain; primitive civilization of Mesopotamian basin not Semitic, 176. Cuneiform script met requirements of western Asiatic civilization ; Chinese of equal competency for ,the east of Asia, 178.’ The two great systems of writing, Turanian achievederived good and evil from one source, — Mul-ge, 183. Evil spirits in the air and desert, and in the mind and body of man as disease, 184. Jewish reverence for an ineffable Name from Accadians, 184. Hebrew and Greek mythology built on old Assyrian; a personal mediator in old Chaldean tablets, Silik-mulu-khi, 185. A personal guardian attends every one; the records of a civilization forty centuries old preserved, 187. Records of old Accadian kings ; their literature preserved in libraries ; literary capacity of old Turanians; oldest epic called Izdubar, 188. Accadian legends show perception of cosmical order, 189. Accadian passion for literature, 190. Accadian observation began astronomical work of Sargon’s library, tot. Commercial life of Babylon and Nineveh from this older civilization, 192. A long advance on patriarchal institutions, 192. Assyrians transmitted Turanian wisdom, 193. Antiquity borrowed more from valley of the Euphrates than from that of the Nile, 194. Oannes and his Annedoti mythic civilizers, 195. Mouth of the Euphrates the old centre of law and culture, 196. Turanian industry corresponded to Assyrian passion for military success, 197. Tribal exigencies created I] and Bel, Asshur and Jahveh, and Arapian. Allah, 198. Symbols of gods, 199. Energy of the Assyrian art, 200, Assyrian art differs from Egyptian as a flame of fire from a pyramid of stone, 201. Little of domestic architecture or popular amusement has come down to us, 202. Kings and people not mere voluptuaries ; empires perish from destructive external forces, 203. The Semite possessed military prowess ; elements more suited to culture, of Turanian origin, 204. Assyrian kings permitted no record of their crimes or defeats, 204. Yet not mere scourges of mankind, 205. The Semite’s passions the voices of gods, 206. Nebuchadnezzar sings of Merodach as the Psalmist of his Jahveh, 207. The king prayed directly to gods, yet had faith in dreams of seers, 208. Spiritual part of man in an underworld or raised to the heaven of the gods, 209. No Jaw of retribution after death; religious rites at the tomb, but nothing said of the future of the departed, 210. The Assyrian, like the Hebrew, interested in destiny on the earth, 211. Accadian poem of the Descent of Ishtar, 212. Chaldeo-Assyrian civilization a contrast to the Hindu and the Chinese ; Iranian nerve, Hindu thought, Chinese work, 213. Sub-ustance of the cuneiform records not realistic and positive ; at ence&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>records of immense number of tribes swept into subjection to a common master, 281. League of Lydia, Media, and Babylonia, 610 B.C. Median empire lasted less than a century; function of the Mede to introduce the Persian, 282. Left no literature, no permanent institutions ; signs of an energetic life, 283. Religious motor of modern civilizations worship of personality ; present chapter illustrates this law of history; Babylon revives at touch of Mede, 284. Another master to come, with greater genius for sway, - &#36;85.. The Hebrew prophets decry Babylon, 286. Yet Jeremiah people, 291. Sorrows of the exile intensified religious nationality; a certain democratic quality, germs of Maccabean heroes, 292. Rude Hebrews learned at Babylon the arts, traditions, and literature of an ancient and great civilization, 294. There in Parst customs began instruction of the people, reshaping of old prophecies and histories, etc., 296, 297. A nation’s existence and growth determined by conditions of climate, position, and race, 298. Incredible that Babylon became “heaps” because of moral and religious rottenness, 299. Persian civilization a product of Babylonian elements, 301. The spirit of Nineveh and Babylon moved in the arm of Cyrus, 302. Persia brought her distinctive function, 303. Who were the Persians? 304. Herodotus’ picture bears every mark of truth, 305. The Persians of Cyrus the ideal of Greek historians, 306. The Persians the typical Iranian race, 310. The Persian mind not the pure brain, not the passive muscle, but the flame-conductor between the two, 311. The Persian perished in his own fires of ambition and enterprise, 312-315. Obeyed the sturdy rules of Zoroaster, 316. The Persian instructed his children to ride, to shoot, and speak the truth, 317. Worship of Ormuzd; hatred of Ahriman, 318. Persian sculpture falls behind Assyrian ; ideal aspiration overflows all defects. Force of term nerve, as applied to Iranian races, 319. All worshippers of the flame, 320. Pure thought of the Hindu, plodding work of the Chinese, now a third type, which conducts the cerebral into muscular energy, 321. Self-deification of Iranian monarchs a political expression of personal Will. The family household the social unit, expanded into clans, 322. Many tribes free nomads, the most agricultural ; four classes, priests, soldiers, farmers, and artisans,” 323. The Persian noble, the king’s counsellor, yet ready to die for his king; manners; moral self-respect, 325. The Persians strove for the ideal, yet forgot not the practical, 326. Woman subject to the will of man; in the inscriptions and sculptures wholly ignored, 327. Persians could marry nearest kin, 328. Chivalrous treatment of women ; in later times priestesses. Arbitrary Will the law of Medes and Persians, 329. The empire pure product of individual Will, 330, 331. Beginning of respect for personality is in aristocratic institutions, 332- Positive sense of Persian freedom; Greek consciousness of manifest national destiny ; Persian sense of ,a great historic function, 333: sophical romance, receives in Xenophon’s ‘“ Cyropwdia” the finest personal tribute in all antiquity; ideal marred by limitations of its framer, 338-344. To the Greek, Cyrus was the child of Destiny; of Providential purpose to the Hebrew, 345. The ideal as depicted by the imagination of the ages, points to actual force in some degree correspondent, 348. From Cyrus’s day Iran meant no more a vast desert of warring hordes, but the Persia of the Great King; Rome showed in humanities of later legislation the pressure of Cyrus's heroic hand, 350. The hand which smote down the old gods of Asia, set up the coming God of Europe; without Cyrus “the Europe of to-day never would have existed,” 351. II) ALEXANDER THE GREAT ..... «+ « 357-390 Persia hailed him as her deliverer from disintegration and decay; he awoke the old Iranian loyalty to personal Will, 357-359. Pupil of Aristotle, reader of Homer, etc. Alexander the higher ideal for which Nineveh, Babylon, Mede, and Persian had educated the races of Iran, 360. Not European; once leaving Macedon for the East, he never returns ; Iranian tradition adopted him into the line of native kings, 361. The legend knows nothing of enormities, 362. Fitness of Alexander to fill old type of ideal personality, 363. Iran fed the imagination with colossal types of heroic Will, 364, 365. Later legends, 366. To Mirkhond the ideal philosopher as well as king, 367. Difficulty of reconciling outbreaks of fury with general conduct, 370, 371. Tragedy of personal character involved in human progress, 372. In Alexander an age shapes its instrument, 372-374. Zoroastrian priesthood put him in hell for burning the Nosks of the Avesta; ten Persian poets have sung the&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>Alexander-Saga,”’ 375. Some palliation for his violent acts, 376. Human master pronouncing himself a god, 377. Alexander proved his descent from Jove, 378. No vulgar marauder ; no praise thought extravagant, 381-383. Alexander aimed at progress, 384. Built institutions that were civilizations; his name protected the free thought of Aristotle at the Lyceum, 386. Cultus of his divinity in Egypt, 389. Nature, humanity, unity, brotherhood, were syllables shaping on the winds ; later Judaism, Christianity, and Islam find their way prepared, 390. archy might have foreclosed the Messianic tragedy; nothing in Iranian deity made world-influence impossible, 395. But Alexander’s purpose died with him; disappearance of the faith of Iran during the reigns of Macedonian and Parthian kings, 396. Macedonian strangers had little interest in Avesta, 397. Religion of the Parthians a cultus of the elements ; Magi transformed into revivalists of Ahura, 398 Collected and restored the old Avesta, 399. Conscience of Mazdeans not suppressed ; Parthians tolerant; Edessa a fountain of Christian learning, 400. Parthians by no means uncivilized; Mazdeism; intolerance expected from a religion of Divine Will, gor. Interference of Parthian kings with Iranian political institutions unimportant, 402. No Macedonian or Parthian king a fit centre of hero-worship, 403. Political stability rests on the religious nature, 404. Much in Parthians to rouse the hero-worship of Iran, 405. In comparison with Roman Cesars, Parthian enormities respectable, 406. Extermination of Parthians by Ardeshfr Babegan ; old religious organization of empire preserved, 407. The clergy, a kind of “ State within the State ;” Ardeshir rose to the place of Cyrus in hero-worship, 408. United the empire, 410. Old Avestan hate of unbelievers; the Aral) came to substitute a god and prophet; Vision of Ardadi-VirAf, 411. An older Dante, 412. Energy of Ardeshir more than rivalled by Shapir I., 413. Heroic ideal of Mazdeism fulfilled in Sassanian line; Shap(r I1., conqueror of Julian and his Roman and Arabian army, 414. Khosrai I. and I. equally famous in Roman wars, 415s. A daughter of Khosrfi the first female sovereign of Iran. This great historic structure went down before the blows of Rome and Islam, 417. Typical form of Iranian ideal in Khosri I. (Véshirwdn), 418-425. Khosrii’s services to future ages in collecting the heroic legends of Iran; native Persian literature perished at the Moslem conquest, 426. Age of Khosri brings him into comparison with the Roman emperor Justinian, 428. Persecutions by Justinian ; tool of an intolerant priesthood ; attempts to eradicate Pagan and heretical belief, 430. Justin, Maurice, Phocas, Heraclius, pursued the policy of unifying beliefs by the exercise of despotic will, 431. But a new and stronger will appeared in Allah of Islam; Justinian pure and his passions under control; evidences of real humanity, 432. Bearing of Stoicism upon Roman law, 433- Degeneracy of Roman civilization, 434- IV. [Skt.] I. [Skt.] ... . 2 + ee we e ss 441-498 Mani had attained the largest culture possible in his day; astronomer, physicist, musician, and artist of eminence, 441. He purposed to construct a universal system out of the ferment of beliefs in his time, 442. Put to death by Varahrin, a Sassanian king; but Christian emperors from Constantine to Justinian tried to exterminate the sect; Mani claimed to be a Christian, a Gnostic, 444. Reason his authority; personal will that of his opponents, 445. Judaism and Mazdeism intolerable to Christianity; Manichawism more intolerable, 446. Good and Evil in the Manichwan system, 447, 448. The true Christ crucified throughout Nature, 449. Manichwism a product of Iranian qualities ; Mani stands in need of just appreciation; Beausobre’s researches found him superior to his opponents, both Pagan and Christian, 450. Dualism 2 universal experience, 451. Manichzism more truly monotheistic than Mazdeism, 452. The key to Manichzism in its effort to avoid all intermixture of evil with God, as a pure and incorruptible essence, 453. Meaning of the Manichzan principle of evil, 457. Eternally separate from that of good, 458. The origin of moral evil in ignorance, 460. The human is shaped from the substance of the Supreme Light by the Mother of Life, 461. The Avestan Mithra the Manichan Christ, 462. Adam’s descendants had power to resist the ever-repeated first temptation through the light-element, the spiritual nature, 463. The Manichsean Christ Docetic, 464. Mani did not deny an apparent assumption of the flesh, 465. Truth and good tend through all changes to bring us back to themselves, 466. Manichwans accepted the penal woes of the last judgment, but denied the resurrection ; paid honors to the sun and moon, 468. Sin in the Manichewan mind a result of man’s nature rather than of his will, 469. Every soul forever prompted to free itself from the desires of the flesh, 470. Mani recognized a secular world to be necessary, as well as a religious, 47t. The pride of modern thought to have rehabilitated the material form, 472. Dualism not Atheism, 474. The charge of immorality against Manicheans rested upon the assumption that denial of orthodoxy inevitably led to immorality, persons most fitted by nature for truth and religious wisdom Magi, 479. Christian world persecuted Magic as the work of the Devil; invisible realm of powers hostile to God, however, just as real to Christian believers, 480-482. Simon Magus a gigantic nebulosity of legend? 483. Magic of Gnostics of the nature of Science, or rather was incipient science, 486. Supernatural magic of Church aimed at destruction of the natural magic of the scientist, 487. Under Christianity evil either result of God's will, or of the free-will which he has bestowed on man, 490. Paul adheres to old Jewish idea of Jahveh as the creator of evil in man; Christian doctrine of original sin and its expiation, 491. Man’s impotence and God's wrath a monstrous deduction slowly evolved, 492. Epicurus stated the case fairly, 493. The thinker sees that evil must exist as the condition of progress, 494. To believe in the unreality of evil requires a mystic elevation of faith ; but the belief has foundation in the facts of experience, 496. Science changes the old conception of evil by proving antagonism to be a necessity of existence and growth, 497. Inevitable antagonism, pain, and Joss must be accepted through an absolute trust in the integrity of the moral universe, 498. II. GNOSTICISM ..... 1... 4. 6 4 Sotesar Connection af Manichxism with Gnostic schools rendered it obnoxious to Christian Church; Gnosticism traced in ancient philosophy and literature, 501. Gnosis, or ideal knowledge; our word Agnosticism proves by implication the immortality of the aspiration it declares a fruitless dream, 502. Gnosticism resisted that personal absolutism which is the essence of supernaturalistic faith ; accepted the name of Christian, 503, 504. In Gnosticism, spiritual principles and ethical forces figured as persons, in true Iranian fashion, 505. The Church held this Gnostic epos to be blasphemy, 506. Heresy of the Gnostic that he put Christ among the AZons in a chain of being ; Gnostic powers all in the proem of John’s Gospel, 507. . The multitude incapable of receiving the higher Grosis, 508, 509. Nota few things laid to the charge of Gnostics highly creditable to their freedom and sense, 510. The claim of reason to,determine religiows conviction, 512. Christianity concentrated its hopes on an incarnation of God as the only refuge for man; Gnosticism&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>554, 555- Hardly a trace of Christian phraseology in Koran; ideas inherited from many preceding faiths, 556. The final result of a long evolution of the worship of personal Will, 557. In this terrible Will is the same tender care and pity that go with it in the Hebrew and Christian God, 558. The Divine origin of the revelation assumed as induditable, 559. Mahomet refers to the character of his book to prove it could come only from God, 560. No appeal to the supernatural in himself; yet he became a centre for legend, 561. To him the desert spoke without reserve; the desert the mother of the Semitic temperament, 562. Difference of the desert aspects of day and night the key to Semitic mythology, 564. Symbols of the desert, [Skt.] The desert the prophet’s cell and throne. Forth from its wastes march Moses, Zoroaster, Jesus, Mahomet, 568. Its influences account for Mahomet; shaped the race of which he was born, 570. Poetic literature of pre-Islamic Arabia; Aba Temmam’s poems ; frank acceptance of the realities of destiny, 571. Old Arab ideal, 572. Mahomet’s quotations doubtful ; Lokman the natural precursor of the Prophet, 573. Poets of Age of Ignorance ; their songs bursts of self-abandonment, 574. Imrfol- Kats, 575. Amrfi; verses of Lebid; the desert fates stern, 577. Mahomet’s call to religious unity followed up by the summons to boundless citizenship and mastery, 578. Declared war against the poets; yet himself the greatest of Arab poets, 579, 580. Gave his nation’s genius moral energy and obedience to a purpose; Carlyle put this mystery into words; Mahomet the focus of tendencies, 58. Genius and personal mastership; no explanation of, but the universe of mind, 582. Mahomet alone of religious founders shaped his work to success within his own lifetime, 583. The Koran the fountain of faith to millions of men for fifty generations, 534. The norm of books, the veritable Arabic speech of Allah ; a year after his death Zeyd gathers up the fragments, 585. Eighteen years afterwards, the same hand compiles a more careful text; it is not like the Sermon on the Mount; nor like the Buddhist Sutras ; nor like Plato’s conferences ; a prophet’s cry, Semitic to the core, 586. Mahomet himself the indubitable maker, 587. Incomprehensible that down into the present century his name has been synonymous with Satan, 588. The first word of justice to him spoken. by Sir John Mandeville; then came-scholars with clearest proof of a prophet in the natural order of historic movement, 589. Mahomet many of them slaves; then came the seventy “ Helpers,” 594. United hostile tribes in a common faith and purpose, 595. The sword involved in his monarchical creed, not deliberately chosen, 596. Political rather than religious authority propagated by the sword, 597. Can mark the period when the necessity of conquest took possession of Mahomet’s mind, 598. Confesses his faults; early death of Jesus fortunate for his example, 599. Polygamy the demand for male offspring in the East ; low as was Mahomet's estimate of woman, his regulations improved her condition, 600. In many senses a Turkish woman has more liberty than an English, Gor. Not to be expected that Mahomet should abolish slavery, 602. Tenderness of Mahomet towards brute creation, 603. Mahomet and the modern world, 604. Islam connects religions of personal Will and worship of Cosmic Order, Unity, and Law, Gos. The prophet of Divine Will practically inseparable from God, 606. Incarnations familiar to Asiatic races, 607. In Islam the process began in the idealization of Mahomet; continued in the worship of Ali; later in that of the twelve ImA4ms; Iran the land of hero-worship; apotheosis of Mahomet began very early, 608, 609. In Arabia, the free spirit of the desert refused this homage, 610. No doubt his real personality had much to do with his swift exaltation,611. Divinizing began immediately after his death, 612. His common replies quoted as the words of Allah, 613. The rage of deification naturally acts upon one representative, as in the worship of Jesus as God; yet in Islam it took a continuous form, 614. FAtimite dynasty in Africa, founded upon the divinity of Alf, 615. Im4ms supposed to have dropped their human natures, and been absorbed into the essence of Deity, 616. Ali-worship the endless tale of Persian sects, 617, 618, Ali and his Im4ms do not exhaust Islamic apotheosis, 619-622. Nothing more incongruous with the sublime Allah than adoration of saints, their tombs and miracles, 623. Swarms of adored Sheikhs, etc., 624. All this resisted in every age by rationalistic theists; Wahbabism the revival of old Arab individuality and natural scepticism, 625,626. Religious monarchism centred in personal claims, 627, 628. Division upon predestination and free-will, 629. Motazalites represented free thought; Khfrijites and others opposed sinlessness of the Prophet, 630, 631. Absolutism not unaffected by the struggle with liberty, 632. After a hundred and fifty years of. strife His precepts creditable to his mind and heart, 636. In Spain, the same logical necessities developed as in the East; glimpses of universal religion, 637. Motazelite controversies in Persia explained by continuities of religious history, 638. Kalim, after being the inspiration of liberalism, turned into the organ of orthodoxy, 640. An accession to the resources of free thought, —the Aristotelian writings, 641. A revolution for Islam, 642, Organon of Aristotle taught the ages to think, 644. Instinctive rejection of such a foe by supernaturalism; ethics of Aristotle had even greater fascination, 645. Aristotle’s demand for mental freedom, 647. Influences of Aristotelianism summed up in Averroés; expends his entire strength against Ghazzilf, 649; exerted a profound influence on Persian, Jewish, and Christian thought, 651. Scholars like AlfarAbf, Alkindi, Avicenna, and Averroés not blind worshippers of Aristotle, 652. Refused to accept immortality as a postulate, 653. When the orthodoxy of Ashart and Ghazz4lf triumphed, the freer philosophical writings passed over to the Jewish schools, 655. First effect of Arabic revival on Jewish thought, 656. Maimonides master of Jewish learning and thought, 657. Monotheism imposed bounds upon him, 659. In tenth century “Brothers of Purity” arose, 660. One of the noblest efforts in Universal Religion or Free Science ever made, 661-665. The reaction by Ghazzili and Ashart led to persecution of philosophy in all parts of Islam; yet orthodoxy could not escape the influence of science, 666. The sway of blind faith produced a mixture of hypocrisy and devotion, 671. These Mussulmans more effective forerunners of positive science than their Christian contemporaries ; after twelfth century Islam’s intellectual work seemed to be done, 672. First reason triumph of orthodoxy; second reason despotic politics of Islam, 673. Influence of conquest of Persia on Arab mind, 674. Arabs formed military camps in Irak, 676. Persians the leaders and shapers of Islamic culture; Arabs learned of these larger brains, music, architecture, sculpture, politics, etc., 679. At the time of the Crusades, Turkish and Mongol and Berber dynasties had risen on the Euphrates ; at the touch of the Mongol, the empire of the Arab vanished; power of Islam-as a faith or a name not weakened thereby, 681. Intolerance in its very nature, 682. Outbreaks of cruelty and fanaticism in its name due in part to a religion of autocratic Will, 683.. Not even Christianity has equalled Islam in&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="advent-of-the-religion-of-personal-will-its-elements.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. ADVENT OF THE RELIGION OF PERSONAL WILL. ITS ELEMENTS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. ADVENT OF THE RELIGION OF PERSONAL WILL. ITS ELEMENTS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

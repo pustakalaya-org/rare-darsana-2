@@ -1,0 +1,527 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana-2/rare-darsana-2/lib-ic-2641226-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="topical-analysis.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a672fd51ab"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Oriental Religions (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="topical-analysis.html" class="md-nav__link">
+<span class="md-ellipsis">
+TOPICAL ANALYSIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="advent-of-the-religion-of-personal-will-its-elements.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ADVENT OF THE RELIGION OF PERSONAL WILL. ITS ELEMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-moral-sense-elements-of-its-culture.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE MORAL SENSE. ELEMENTS OF ITS CULTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="avestan-dualism.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. AVESTAN DUALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="zrvan-akarana.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ZRVAN-AKARANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="morality-of-the-avesta.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. MORALITY OF THE AVESTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="zarathustra.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ZARATHUSTRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-avesta-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE AVESTA LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="cuneiform-monuments-of-the-accadian-and-the-assyrian.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CUNEIFORM MONUMENTS OF THE ACCADIAN AND THE ASSYRIAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hebrew-and-the-chaldean.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE HEBREW AND THE CHALDEAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="babylon-cyrus-persia.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. BABYLON, CYRUS, PERSIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="alexander-the-great.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ALEXANDER THE GREAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sassanian-empire.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE SASSANIAN EMPIRE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manichaeism.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. MANICHAEISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gnosticism.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. GNOSTICISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahomet.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. MAHOMET
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-shah-nameh-or-book-of-kings.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE SHAH-NAMEH; OR, BOOK OF KINGS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>versal Religion. . . . If I add that Samuel Johnson’s method of inquiry was thoroughly scientific, that his sympathies were absolutely cosmopolitan, while essentially religious, and that he laid down the results of his most painstaking inquiries in a style which carries the reader right along, fascinating as it is by its vivacity and sparkling lucidity, while intensely suggestive and instructive, I can but wonder that his countrymen in the United States did not give him that place among the foremost writers, thinkers, and scholars of the present day which he so fully deserves.” The Notes for the “Persia” were begun in 1877. In February, 1878, he says in a letter: ‘‘ This theme is largest of all. I should call it rev rather than Persia, but shall not. I am back among the cuneiform tablets and the sources, as I find more and more, of the religious history of the world, and especially of the great ‘ historic faiths,’ ” In February, 1880, he writes: “I get on with my ‘ Persia’ as well as I could expect, having this winter been wrestling with the obscure and impalpable relations of Manichaism and Gnosticism with the early Christian Church. Now I am on the pleasanter track of the Sid/-Nadmeh, and at the doors of Sufism, etc.”</p>
+<p>How early Mr. Johnson began his Oriental studies, it is difficult to tell with exactness. It could hardly have been later than the winter of 1852-53 that he gave in Salem -the lectures that were the germ of these volumes, and nearly all of the time intervening was given to some aspect of the subject. He died in February, 1882, leaving the “ Persia” unfinished, yet so nearly completed that a few weeks of diligent work spent in revising, writing out a chapter on Persian poetry, adding a paragraph here and there, arranging and paging, would have sufficed to perfect his labor. The chapters are precisely as he left them. Not a line has been added or taken away. So much only has been done as the necessities of publication required, and that was done with misgiving. The chapters on Zoroaster,</p>
+<p>INTRODUCTION. ix Mahomet, Alexander the Great; on Babylon, on Avestan Dualism; on Manichzism and Gnosticism; on the SAdéh- Némeh; the episodes on Aristotle, Cyrus, the Seleucid,— will interest and charm all readers; for the style is elegant, the language glowing, the sentiment lofty, and the insight keen. It seems hardly to have been a toil, so much love was in it, so absorbing a consecration. This man certainly did not labor for money, for he was poorer for all he did; nor for fame, of which he got little or none; but for truth alone, or for humanity, which can live only by truth. “The future,” he wrote, “must determine whether I was justified in undertaking so absorbing a charge. I should shudder when I think of its probable doom, did I not remember that at least I have Aad my reward in the pleasure of exploring the fields into which it has called me, and in watching the flow of universal laws through history, I certainly can expect no other reward; and on the whole am glad that I cannot.” How far the future will justify him remains to be seen. The reward he desired cannot, at all events, be taken away. It is, however, to be hoped that the reputation he deserved will at last be granted to him; at least, that his unselfish devotion will come to honor in the world of scholarship, so that his personal friends will not be the only ones to revere his character or admire his genius, There is an impression that Mr. Johnson's books are of little value because he was not an Orientalist, — that is, a student of Oriental languages, who obtained his knowledge at first hand, from origimal sources. The truth of the assertion is frankly admitted. The writer, though he knew something of Sanscrit, was quite unacquainted with the language of China or of Persia, and had never travelled in the East. For himself, he deemed this no disqualification for his task. ‘* I mean,” he said, “ to be prepared for x INTRODUCTION, the evil fame of attempting so much without knowledge of the forty thousand characters of the Chinese script. If I knew these, I should know nothing else. In the way of psychological interpretation, I should be simply nothing.” And again: “I am after the /aw; give me that, and I will use it where I want it. But illustrative details, except in the actual world of facts,—wrttten details,—bore me.” If the impression mentioned had been made only on the mind of the general public, it would be unfortunate; when made on the minds of critics it is deplorable. Yet even so fair-minded a scholar as Max Miiller can lend countenance to this accusation, Mr. Johnson's sincerity he cordially praises, as also his honesty and accuracy. In a letter to the “Index,” after Mr. Johnson's death, he pays the following tribute to the deceased writer: — “What I admire most in Samuel Johnson was his not being discouraged by the rubbish with which the religions of the East are overwhelmed, but his quietly looking for the nuggets. And has he not found them? And has he not found what is better than ever so many nuggets, — that great, golden dawn of truth, that there is @ redigion behind all religions, and that happy is the man who knows it in these days of materialism and atheism?” This warm praise is gravely qualified by the preceding passage, which reads thus: — ‘Samuel Johnson’s knowledge of Oriental religions was at second-hand; and the little accidents that must happen to an historian gr a philosopher who writes on Oriental religions at second-hand are just those that most exasperate Oriental scholars. ... There are few things in his volume on the Religion of India for which, at all events, he could not give chapter and verse, though chapter and verse may not always come from the right book.” Now nobody who knew Mr. Johnson can doubt that he was acquainted with all the books there were, and with their relative value. He indeed took the greatest pains to verify</p>
+<p>INTRODUCTION, xi his authorities; he consulted the five or six best Orientalists in the world, who had tried their hand at translating the literature of the Avesta, and he still complained that the versions were so unsatisfactory; his note-books show that he was familiar with Harlez, Haug, Spiegel, Darmesteter, Lenormant, Sayce, Renouf, Legge, Williams, West, the “Records of the Past,” the “ Sacred Books of the East,” not to mention the comparatively ._popular volumes of Rawlinson and Max Miiller. That he could have added anything in their own field to the contributions of students like these, is‘not to be supposed. He was able to compare them one with another, and divine the true- meaning of texts where they were at variance. As to the right books, scholars are not agreed. Different men will prefer different writings, according to their mental bias. Such a question is not to be decided by knowledge of a language so much as by intellectual perception, by the power to penetrate beneath the letter to the interior sense, and so to catch the genius of the people by a species of divination which discerns at a glance the real thought. This gift of insight, it is claimed, Mr. Johnson had, in extraordinary measure. As he read,—and he was an immense reader in English, French, German,—he pondered; and, in pondering, hit upon analogies that escaped more sapient breakers of stones on the road, In a letter dated May 26, 1878, he writes: “‘I am well along in Assyrian, Babylonian, and the rest of late Iranian discoveries. The interest of these cuneiform revelations in their bearing on Western religions,— which I find nobody, so far, among the investigators has any idea of,— is surpassing.” His chief concern was to find the idea, the chain of connection; and he was never satisfied till he had found it, and fairly put his mind upon it. He may have been mistaken; but the mistake, if there was one, was intellectual rather than critical. xii INTRODUCTION. A more serious charge against Mr. Johnson is that of writing with a preconceived purpose to establish a certain theory about religious development and religious creeds, a fixed philosophical view, which must of necessity warp to some degree the mental and moral estimates of the systems he studies. How far the charge is just in any aspect cannot be determined. In the opinion of the present writer, it is not just to any harmful degree. The investigations were not prompted, in the first instance, by the desire to establish an opinion, but by an old interest in that class of learning. The theory was a result of the investigations; the reason, perhaps, why they were pursued as far as they were; an inspiration towards the making of these books; one explanation of the singular glow of the style that animates the pages. The theory was a cord on which the facts were strung like pearls, a connecting link between the thoughts; but it never dominated the facts themselves, or decided on the method of their selection, or put a rule on their interpretation. Occasionally the discovery.of some point of view may have made him unduly enthusiastic, but the impression is sure to be corrected some pages further along, and a discerning reader can almost always make allowance for the incidental exaggeration.</p>
+<p>Mr. Johnson's theory, — as it may as well be confessed that he had one,—at any rate was broad, large, elastic in its character. It was not sectarian, even in the widest sense of the term. There was no partisanship in it. It had the breadth of pure spirituality. The spirit of it was generous, not as being apologetic, but as being lofty and deep. The expositions are positive, and they are noble; they do not bind, but unbind; they emancipate texts, cause obscure passages to leap into light, win forth the hidden wisdom of sentences. They do not stumble or grope, they use wings and fly. There is a surprising</p>
+<p>INTRODUCTION. xiii exhilaration in them; and although the reader may now and then demur at the rendering of a phrase, he can never accuse the author of distorting evidence, or of leaving statements out of sight.</p>
+<p>Moreover, the charge of having a theory must rest on Ewald, Baur, Renan, the author of “Ten Great Religions ;” in short on every writer who rises above the level of the commentator, exegetist, or word-monger. The historian always has a theory. Gibbon had one; Macaulay had one; Froude has one. An absolutely scientific account of anything complex is not to be looked for. Men with minds will use mind; and the use of mind cannot be had without some sort of tendency; and where there is tendency there is bias. If the theory is comprehensive enough to include all the facts, it answers every sane purpose; and if it is expansive enough to take in the foremost facts, it cannot soon be superseded. Mr. Johnson meets both conditions. He is both deep and high. To venture any estimate of his judgment of systems would be out of place here. The volumes are before the public: the critics will express their opinion of the contents as they may deem wise. But it may be safely said that not one of them will get beyond him, or will throw a dart further than he has launched his keen arrow. No living writer has reached the length of his conception, very few come near it. Even advanced thinkers are behind him. “ It has cost me labor enough, that is certain,” he writes to a friend; “ yet it is a labor of real love, combined with an intense sense of a great demand from the side ‘of spiritual culture and higher relations of sentiment and imagination, in the present condition of the races calling themselves ‘ Christian.’ I hope I have done something to stimulate these forces, and help toward the grand interpretations of natural religion that are yet to come.” xiv INTRODUCTION, This volume, like the others, is saturated through and through with the religious spirit. It was written in the service of religion; not of religion as commonly apprehended, but as the best dream of the soul of Humanity of its possible attainment. It is all aglow with faith in God and with hope for man. His biographer tells us that Mr. Johnson's oration on the Class Day of 1842 “was poetic even to rhapsody;” the same language might be applied to these chapters. The writer deserves, as well as Spinoza, to be called a “ god-intoxicated man.” When he speaks of Law, Order, Harmony, Beauty, he rises to ecstasy. The thought enchants him; his sentences burn. This, in fact, constitutes the chief fault that is to be found in the book. Some will think the enthusiasm of faith excessive. They will quarrel a little perhaps over what seems to them an undue extravagance of culogium in this place, and over an undue depreciation in that; over an unwarranted admiration of certain symbols, and an equally unwarranted criticism of others. But a fault of this kind is as noble as itis uncommon. And when the effect of it is to inspire one with reverence for high sentiments, it is easily pardoned. An error that enlarges the mind is very different from an error that enslaves it,—~ even granting that an error exists, of which we cannot be sure in this instance. Professor Eitel is of opinion that Mr. Johnson’s estimate of Christianity was experimental and practical, which gave him a knowledge of its deficiencics; while his estimate of other religions, being literary, was favorable to their ideal side. Mr. Johnson’s acquaintance with Eastern faiths was acquired certainly from books, but his opinion of Christianity was rather critical than experimental. At least his appreciation of its character and genius was derived quite ‘as much from study as from observation. Mr. Johnson was a teacher of the gospel of evolution.</p>
+<p>INTRODUCTION, xv I call it a gospel; for, as he received it, it was so. With materialism he had no sympathy. Such a doctrine was his abhorrence, the mark of his scorn and sarcasm, He says: —</p>
+<p>“We who insist that there is no ‘supernatural’ in the nature of things, that miracle is an absurdity on its face, are called supernatural-: ists by men who can digest, without a sign of wonder, such irrational or preternatural notions as those of a world of phenomena without substance, of things seen and touched without a faculty beyond understanding to bridge the way from ideal to real, of a moral philosophy based solely on calculations or on observed causes and effects, and on developing the whole conception of duty out of a synthesis of consequences. . . . This contempt of reason as above understanding, of substance as against phenomena, this denial of direct or intuitive perception of realities even the most universal, is certainly the high road to materialism.” _.; It will be seen that Mr. Johnson was a tranécéndentalist, and that he must have been able to reconcile transcendentalism with evolution, — two systems which are generally supposed to point in exactly opposite directions. He speaks in one of his letters of “the over-haste of science, physical and mechanical, to annihilate those sacred spaces and periods to which the personal virtues are more indebted than the times believe, for disciplines of faith, patience, and trust.” To another friend he writes, in January of 1882: “You know I find no inconsistency between evolution and the original fundamental necessities of all thought, on which the transcendental philosophy is founded. . . . What do men mean to do with the foundations that all freedom must stand upon, — personality, progress, transcendental perception and law? These are all forgotten in petty ‘crystallizations,’ or else mentioned only to be abused,” The réligion of Nature meant much more to him. than it does to other men. “ There is a spiritual ‘Religion of Nature’ as well as an unspiritual.... There is a vital gladness fed by the healthful perception of the glory and beauty of God's works, and of those inner motions that shape all ways to good.” The glory and beauty of these works he was never tired of exploring and interpreting. He delighted to think that mind itself, divinely as he estimated its endowment, “is evolved, not out of mere inorganic matter, but from the universe as a whole. This whole, however, is infinite, and involves inscrutable Substance, which, as recognizable only by mind, is therefore of one nature therewith. The lowest physical beginnings are thus, in virtue of the cosmic force by which they exist, actual mentalities or mental germs.” This conception is at the foundation of these chapters on the ancient Iranian faith. The design of the volume, in so far as it has a design apart from the endeavor to represent things as they actually were, is to celebrate the dignity and scope of this idea, to illustrate the advent of living mind into the universe, to set forth the potentialities of the cosmos, so far as this can be done on the field of history.</p>
+<p>Mr, Johnson’s conception of Deity was peculiar, if not unique. He was not an agnostic, although he did not pre-sume to dogmatize about the divine nature. He did not remand the thought of God to the region of the “ unknowable,” and then devote himself to the task of investigating the appearances of the world. On the contrary, he began with Supreme Mind, and saw evidences of its working in all visible manifestations. He was rather pantheistic, decidedly more pantheistic than theistic; but his pantheism had a human cast that brought it close to men’s sympathies. The adherence to pantheism is frankly avowed. Ina passage quoted from Edgar Quinet, pantheism is heartily accepted as the hope of the intellectual world; as being both vital and progressive, at once emancipating the human mind</p>
+<p>INTRODUCTION. xvii from mental prejudice, and opening before it a boundless prospect of advance. But when charged with identifying God with man because he could not separate the two as essentially distinct existences, he pronounced the interpretation “ preposterous,” and maintained that as polarities within the divine life, man being the finite and God the infinite term, there was eternal, though not essential, distinction between them. He continues: —</p>
+<p>“God going out of man ends man, ends God also. For what would infinite love be, so drained of its natural object? Infinite selfishness is not God. What is left for the bridge to start from, and what should it lead over to? But what if God be here already, in the nature itself that hopes, remembers, loves; that even grows by the inevitable lessons of folly, weakness, vices, crimes? By what mysterious, unfathomable energy do we live and move? The ever-flowing tides that sweep through human life, calm or terrible a8 character shall make them, the mysteries of good or evil, — what but these are the deeps man watches and explores, till he finds within them that transcendent purpose and eternal love which he inwardly means by the word God?” And again: —<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">1</a></sup> xviii INTRODUCTION, This language makes Mr. Johnson’s meaning clear to discerning minds. Dcity, in his view, is another name for Substance, Unity, Law, Cause. The ordinary intelligence may not take-in the conception, but with him it was vital, and meant a good deal more than the current theism implies. The idea exalted God as well as man; for it stripped away those accessories of personality, or as some will say, of individuality, —which render so difficult of ideal comprehension the thought of the Absolute Being. It would be a great mistake to suppose that this faith chilled in the smallest degree his human sympathies. On the contrary, it quickened them all, making them intense as well as spiritual. His zeal, patience, breadth, fortitude, hopefulness were in large measure due to it. The following extracts from letters to friends in bereavement show how warm it kept his heart: —<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">2</a></sup></p>
+<p>INTRODUCTION. xix by your devoted care has been called into those interior spheres where indeed the calmness and sweetness of her spirit have already seemed to you to be dwelling as in its constant home. Out of your mortal sight, but still in the arms of your unchangeable trust and love. There, too, her home.” And such as these were his meditations : — Through all the mysteries of our earthly lot, we would ever feel ourselves embosomed in the Infinite Strength and Peace, that with fatherly wisdom and motherly tenderness upholds and guides us, like stars in the sky, through our changes of night and day, of sunshine and storm.” “We would strive ever to commit ourselves to the serene and perfect laws that guide our human destiny, assured that what our nature appoints must be better for us than aught else we can desire or dream.”<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">3</a></sup> xx INTRODUCTION. domaine des faits, avaient été funestes, et que les choses humaines ne commencérent 4 micux aller que quand les idéologues cessérent de s’en occuper. Je m’habituais dés lors 4 suivre une régle singuliére, c’est de prendre pour mes jugements pratiques le centre-pieds exact de mes jugements théoriques, de ne regarder comme possible que ce que contredisait mes aspirations.” A singular rule indeed! Proper for a man without convictions. Samuel Johnson pursued exactly the opposite method. Nothing, in his judgment, was so practical as what was most ideal. He believed in his finest dream, and tried to enact it; being persuaded that the shortcomings of conduct were due to the absence of loftiness in the idea. The true fact was aspiration. All men, as he thought, responded to what was highest; and it was only because the highest was not presented that they were cruel, mean, and base in their lives. It was the aim of his existence to lift them up by revealing the divinity that was in them; and this he felt he*could do only by proclaiming the best he saw; and this he did always, the more persistently the older he grew.</p>
+<p>Of the influence of this faith on his personal character, I cannot trust myself to speak. Here is the language of his intimate friend Samuel Longfellow, who has written his memoir: —</p>
+<p>“With us abides as a memory and an aspiration the genuine nobility of soul. With us remains, a sacred and secure possession, the profound and elevated thought; the absolute faith in God; the clear, spiritual sight of things divine, ideal, invisible, as the realities; the keen moral judgment of men and events, untinged with bitterness; the reverent sensibility to all truly sacred things, equalled only by the prompt rejection of all that only pretended to be sacred ; the absolute sincerity and sturdy independence in thought, speech, and methods of action, which, while respecting the freedom of others, may not always _ have been able to do justice to methods different from his own ; the devotion to liberty in all its forms; the unwearied,search for truth, and</p>
+<p>INTRODUCTION. xxi the steady-working industry under the burden of bodily infirmity, the sensitive love of beauty in Nature and in art; the kindly sympathies and warm attachments; the too modest estimate of himself and the cordial recognition of the good work and worth of others; the bright mirth that lightened out of his habitual seriousness, — all these things abide with us, now that the voice is stilled and the hand lifeless.” As much as this all his friends will testify. One can only wish that the praise had been justified to those who were not his friends, by a few personal examples such as Mr. Longfellow could have adduced, had his sense of delicacy permitted. The story of Charles Lamb’s heroism would be paralleled by Samuel Johnson’s, if all were known. Of course, some of these qualities,—the basis of them all perhaps, — were due to constitutional bias and temperament; but the superstructure was erected by his faith: Of this there can be no question, as they who knew the man will bear witness. These things are said here in order that the intention and true bearing of these books may not be misapprehended. The bearing of the faith on character was in this instance very fine. The service rendered by such a man in this age of purely external literary activity is immense. Had he been a disciple of the current Christian philosophy, the moral conclusions from his theory might have been taken for granted; but as a teacher of the opposite school, it is important that the ethical results of his doctrine should be exhibited. His interpretation of the cosmic idea is so lofty, stimulating, inspiring; so full of encouragement to every high spiritual feeling; so elevating and kindling, — that one is glad to find him on that side. He lifts the whole exposition into a sphere of ideal faith. Although not technically he is. really a believer, and an enthusiastic one. The literal transcendentalist who holds that certain xxii INTRODUCTION, primal truths are planted, fully fashioned, in the nature of man, are corrected by this thinker, who declares: —</p>
+<p>“Of course, the transcendentalist cannot mean that at all times<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">4</a></sup><sup id="fnref:p25-2"><a class="footnote-ref" href="#fn:p25-2">5</a></sup><sup id="fnref:p25-3"><a class="footnote-ref" href="#fn:p25-3">6</a></sup></p>
+<p>INTRODUCTION. xxiii</p>
+<p>The ordinary rationalist who seems to be of opinion that criticism will eventually dethrone religion, is confronted by a scholar who is fairly abreast of the foremost students in this department, who reads all the books and hails literary discoveries with delight, yet who regards the work of criticism as provisional, as removing rubbish in order to reveal the walls of the “ city that has foundations; " who pulls away incumbrances that the “ house not made with hands” may be visible. The present volume abounds in conclusions which may startle casual readers, but which have no other: intention than to bring the ultimate principles to light. They are passages, not chambers; avenues to the land of promise, that better country which is seen from afar: The real value of books like these consists in their idea as well as in their knowledge. They are not content to vindicate ancient religions from aspersion, — that has been done already; it has even become the fashion to do it, among Orthodox people, too (witness the new volume called “The Faiths of the World”); nor do they admit the excellence of ancient religions in order that they may show how much more excellent Christianity is as the culmination of all antecedent faiths. ‘Fhe argument of Mr. Johnson is that the old religions are steps in the manifestation of mind, illustrations of the development of consciousness in man. The present volume, the masterpiece of the series, exhibits the evolution of the moral sentiment. The extensive affiliations of the Persian religion, its influence through Manicheism and Gnosticism on Christianity, its speculative ideas and social institutions, make it peculiarly interesting. No merely external study of dogmas and symbols, no critical knowledge of texts, is adequate to an appreciation of this. No partisanship, however generous, can do. justice to it. The finest -genius alone, fortified by competent learnxxiv INTRODUCTION. ing, can feel its full significance, In this aspect, Mr. Johnson’s account of Oriental Religions is unique in design and execution. That it has attracted no more attention is possibly owing to the circumstance of its entire originality. Neither the general public nor scholars are awake ‘to the - worth of ideas much beyond the line of accepted thinking. Mr. Johnson’s absolute frankness, perhaps, repels more than it attracts; but the time may come when merit like his will be honored as it should be. Should that period arrive, these three volumes will be welcomed as not only among the best expositions of Oricntal systems, but as the best and the first attempt at formulating the idea of intellectual and moral evolution, by far transcending in power any work now submitted to the thinking world.</p>
+<p>oO. B. F.</p>
+<p>Boston, April 1, 1884.</p>
+<p><em>Scan pages 11–27 of the <a href="https://www.indianculture.gov.in/rare-books/title=Oriental_Religions_and_their_Relation_to_Univer.../nid=2641226">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p20-1">
+<p>The love we feel, the truth we pursue, the honor we cherish, the moral beauty we revere, blend in with the eternity of the principles they flow from ; and then, glad as in the baptism of a harvest morning, expanding towards human need and the universal life of man, our souls walk free, breathing immortal air. That is God, — not an object, but an experience. Words are but symbols; they do not define. We say ‘Him.’ ‘It’ were as well, if thereby we mean life, wisdom, love. All words are but approximations ; the fact, the experience, remains the same. . . . The transcendental law becomes impulse and aspiration. Stirred by its ceaseless presence, men listen to the native affirmations of Mind: I am knowledge, and the medium of knowledge; ‘I am inspiration as well as tradition; the instant fire as well as the inherited fuel of ‘Ghought ; primal as well as resultant; sabainre as well as finite.” Ws ’ “I wish I could tell you how firmly I believe that feelings like these, s0 often treated as illusion, are true, are of God's own tender giving; that in them is the very heart of his teaching through the mystery that we call death. Our affections are forbidden by their Maker to doubt their own immortality. What protest they make against the destruction of what is still intensest reality to them, when all that the senses could hold by is gone forever!”&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>This loving care that folds in our little lives, how near it comes when we need it most! I feel as if it held you now in a tenderness such as none of us can know, and none know how to ask for! ‘The night will be light about you,’ calling you to what trust-like sleep, bringing out holy eternal stars! .. . This life that has been with you so long, close within your own, must still be yours. . . . Soon may the infinite motherly love make the heavens open where they are most darkened now, and the angels descend on your saddened home!”</p>
+<p>“I know how much your sister has been to you, ... And now it will all be spiritualized and made part of your efernad life. And you will know how to reap its still, ripe harvests, and to make them cheer and refresh a world that needs nothing so much as spiritual faith.” [Skt.] “T Jearn that the gentle sufferer who has so long been made happy&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>Whether we walk in the morning light or in flie night oe over, around, and beneath us are spread these Everlasting Arms. [Skt.] How real becomes the unseen world, no longer unfamiliar, but vents with the treasures and light of home! How we look through the half-opened gates into its glory and its peace, where the innocence and beauty of childhood must dwell in the life of which they are the image; and the ties that have been broken must be preserved in the love that made them ours ; and the powers we would have trained here must be unfolded in the same care that inspired our striving, and will not let it be in vain !”</p>
+<p>Now one can understand how this worshipper of the universe could write the hymn beginning, —</p>
+<p>“Father, in thy mysterious presence kneeling,</p>
+<p>Fain would our souls feel all thy kindling love.” There was no distance between belief and feeling, no oppositi6n of heart and head. This volume has herein a deeply spiritual purpose.</p>
+<p>M. Renan, —the sceptic,—in his “ Souvenirs,” "gays: “Tl se trouve que les plus beaux réves. transportés dans le&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>and by all persons the truths now specified are seen in the same objective form, nor even that they are always consciously recognized in any form. He means that, being involved in the movement of intelligence, they indicate realities, whether well or ill conceived, and are apprehended in proportion as man becomes aware of his own mental processes.”</p>
+<p>“It is not easy to see how we can have intuitive certainty of the continuance of our present form of consciousness in a future life ; still less of what awaits it in a future life. But it is certain that knowledge involves not only a sense of union with that which we know, but a real participation of the knowing faculty therein.”&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-2">
+<p>By intuition of God we do not mean a theological dogma or a devout sentiment; we do not mean belief in ‘@ God,’ Christian, or other, —but that presumption of the infinite as involved in our perception of the finite; of the whole as implied by the part; of substance behind all phenomena; and of thought as of one nature with its object, which the laws of mind require, and which can be detected fn’ conscious or unconscious forms, through all epochs and stages of religious belief.”</p>
+<p>In the same essay on “ Transcendentalism,” Mr. Johnson, discussing the intuition of moral law, says: —&#160;<a class="footnote-backref" href="#fnref:p25-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-3">
+<p>How explain as a ‘ greatest happiness principle,’ or an inherited product of observed consequences, that sovereign and eternal law of mind whose imperial edict lifts all calculations and measures into functions of an infinite meaning? And how vain to accredit or ascribe to revelation, institution, or redemption this necessary allegiance to the law of our own being, which is liberty and loyalty in one!</p>
+<p>“The crude evolutionist who believes in the production of the highest by inherent force of the lowest, who thinks of the universe as fashioned from below upward, has a formidable opponent in the fan who is persuaded that the world is fashioned from above down- »ward; that all facts point heavenward; that what we can know is the process of creative mind.”&#160;<a class="footnote-backref" href="#fnref:p25-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="topical-analysis.html" class="md-footer__link md-footer__link--next" aria-label="Next: TOPICAL ANALYSIS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+TOPICAL ANALYSIS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
